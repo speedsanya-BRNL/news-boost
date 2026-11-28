@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29 01:01",
+  "updated": "2026-11-29 03:01",
   "categories": [
     "Мир",
     "Европа",
@@ -15,55 +15,55 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "В Албании 19 человек пострадали из-за беспорядков в День независимости",
-      "link": "https://tass.ru/proisshestviya/28365379",
+      "title": "В Пензенской области в ДТП с автобусом погиб человек",
+      "link": "https://tass.ru/proisshestviya/28365453",
       "date": "Sat, 28 Nov 2026",
-      "description": "Медпомощь потребовалась шести полицейским, четырем журналистам и девяти протестующим",
+      "description": "Еще двое пострадали",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "\"Балтика\" обыграла \"Ахмат\" в матче РПЛ с двумя удалениями",
-      "link": "https://tass.ru/sport/28365377",
+      "title": "Дагестану направят более 482 млн рублей на компенсацию затрат из-за наводнения",
+      "link": "https://tass.ru/ekonomika/28365451",
       "date": "Sat, 28 Nov 2026",
-      "description": "Грозненцы потерпели первое поражение в РПЛ под руководством Ролана Гусева",
+      "description": "Их выделят из резервного фонда правительства",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Юрист Дрижакова: военные ВСУ боятся заявлять о пытках из-за страха преследования",
-      "link": "https://tass.ru/obschestvo/28365373",
+      "title": "В Самарской области рассказали о состоянии пострадавших в ДТП",
+      "link": "https://tass.ru/obschestvo/28365447",
       "date": "Sat, 28 Nov 2026",
-      "description": "По словам адвоката, те, кто подает заявления, часто остаются под командованием тех же офицеров, что затрудняет фиксацию фактов и д",
+      "description": "Несовершеннолетние находятся в состоянии средней степени тяжести, остальные - в средней и тяжелой степени тяжести",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "В части областей Украины 29 ноября будут действовать графики отключений света",
-      "link": "https://tass.ru/obschestvo/28365371",
+      "title": "Рассел стал победителем квалификации Гран-при Катара \"Формулы-1\"",
+      "link": "https://tass.ru/sport/28365445",
       "date": "Sat, 28 Nov 2026",
-      "description": "Для промышленных предприятий предусмотрены ограничения мощностей",
+      "description": "Второе место занял Кими Антонелли, третье - Ландо Норрис",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Гукеш и Синдаров сыграли вничью в четвертой партии матча за мировую шахматную корону",
-      "link": "https://tass.ru/sport/28365369",
+      "title": "В аэропортах Пензы и Саратова ввели ограничения",
+      "link": "https://tass.ru/ekonomika/28365443",
       "date": "Sat, 28 Nov 2026",
-      "description": "Общий счет матча - 2:2",
+      "description": "Об этом заявили в Росавиации",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "\"Манчестер Юнайтед\" впервые не выиграл в 10 матчах подряд в АПЛ",
-      "link": "https://tass.ru/sport/28365367",
+      "title": "В Карелии завели дело после обнаружения тела школьницы в лесу",
+      "link": "https://tass.ru/proisshestviya/28365441",
       "date": "Sat, 28 Nov 2026",
-      "description": "Манкунианцы потерпели разгромное поражение от \"Брентфорда\"",
+      "description": "По подозрению задержан знакомый погибшей",
       "image": ""
     },
     {
@@ -125,8 +125,17 @@
       "source": "DW Европа",
       "title": "DW",
       "link": "https://www.dw.com/russian/?maca=rus-rss-ru-eu-4384-rdf",
-      "date": "2026-11-28T16:27",
+      "date": "2026-11-28T18:02",
       "description": "News, Analysis and Service from Germany and Europe - in 30 Languages",
+      "image": ""
+    },
+    {
+      "region": "Европа",
+      "source": "DW Европа",
+      "title": "FT: базу с военными США в Англии атаковали дроны",
+      "link": "https://www.dw.com/ru/ft-базу-с-военными-сша-в-англии-атаковали-дроны/a-80086868?maca=rus-rss-ru-eu-4384-rdf",
+      "date": "2026-11-28T16:27",
+      "description": "Власти США и Великобритании не исключают, что к атаковавшим авиабазу Lakenheath дронам 13 ноября было прикреплено оружие, шпионско",
       "image": ""
     },
     {
@@ -163,15 +172,6 @@
       "link": "https://www.dw.com/ru/банк-raiffeisen-претендует-на-замороженные-активы-трейдера-из-рф-в-ес/a-80082951?maca=rus-rss-ru-eu-4384-rdf",
       "date": "2026-11-27T23:36",
       "description": "Банковская группа RBI хочет получить акции стройконцерна Strabag, принадлежащие трейдеру, связанному с Олегом Дерипаской. Ранее ро",
-      "image": ""
-    },
-    {
-      "region": "Европа",
-      "source": "DW Европа",
-      "title": "В Польше по делу об осквернении памятников задержали шесть человек",
-      "link": "https://www.dw.com/ru/в-польше-по-делу-об-осквернении-памятников-задержали-шесть-человек/a-80080878?maca=rus-rss-ru-eu-4384-rdf",
-      "date": "2026-11-27T17:37",
-      "description": "Прокуратура Польши считает, что осквернение трех памятников в Варшаве координировалось через мессенджер по заданию российской разв",
       "image": ""
     },
     {
@@ -231,6 +231,15 @@
     {
       "region": "Азия",
       "source": "Straits Times",
+      "title": "Eight countries urge Palestinian Authority to hold elections by early 2027",
+      "link": "https://www.straitstimes.com/asia/eight-countries-urge-palestinian-authority-to-hold-elections-by-early-2027",
+      "date": "Sun, 29 Nov 2026",
+      "description": "Nov 28 - Foreign ministers of eight countries have called on the Palestinian Authority to hold legislative and presidential electi",
+      "image": ""
+    },
+    {
+      "region": "Азия",
+      "source": "Straits Times",
       "title": "Taiwan’s ruling DPP concedes Taipei race, gains key cities",
       "link": "https://www.straitstimes.com/asia/east-asia/taiwans-ruling-dpp-concedes-taipei-race-gains-key-cities",
       "date": "Sat, 28 Nov 2026",
@@ -271,15 +280,6 @@
       "link": "https://www.straitstimes.com/asia/se-asia/air-strike-on-myanmar-wedding-venue-kills-several-witness-images",
       "date": "Sat, 28 Nov 2026",
       "description": "Videos show bloodied victims taken away for treatment after the strike in a village in Moe Bye.",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Straits Times",
-      "title": "Taipei mayor re-elected in tight race; opponent Puma Shen concedes defeat",
-      "link": "https://www.straitstimes.com/asia/east-asia/taiwan-ruling-party-says-its-candidate-puma-shen-lost-taipei-mayoral-election",
-      "date": "Sat, 28 Nov 2026",
-      "description": "Mayor Chiang Wan-an of the KMT is seen as a potential future presidential candidate.",
       "image": ""
     },
     {
@@ -438,56 +438,56 @@
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Германия обратилась к Украине с призывом после атаки в Ливии",
-      "link": "https://lenta.ru/news/2026/11/28/germaniya-obratilas-k-ukraine-s-prizyvom-posle-ataki-v-livii/",
+      "title": "Нетаньяху согласился уступить пост премьера",
+      "link": "https://lenta.ru/news/2026/11/29/netanyahu-soglasilsya-ustupit-post-premiera/",
       "date": "Sat, 28 Nov 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/11/28/20/20261128204909336/pic_1943278f9ba89a4dd6054a86c5546736.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/11/28/22/20261128225135515/pic_725ad793c3a59915d8d6fa39eb21087d.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Журова заявила о бешенстве иностранных лыжников из-за россиян",
-      "link": "https://lenta.ru/news/2026/11/28/zhurova-zayavila-o-beshenstve-inostrannyh-lyzhnikov-iz-za-rossiyan/",
+      "title": "Оценена вероятность Роналду забить гол на чемпионате мира 2030 года",
+      "link": "https://lenta.ru/news/2026/11/28/otsenena-veroyatnost-ronaldu-zabit-gol-na-chempionate-mira-2030-goda/",
       "date": "Sat, 28 Nov 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/11/28/20/20261128202604580/pic_7f48602999f002a54d21a078d8f92019.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/11/28/21/20261128213623634/pic_b3b4c82d0ece3e550fd381919d8d50fc.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Зеленский запретил СМИ освещать повреждения критической инфраструктуры",
-      "link": "https://lenta.ru/news/2026/11/28/zelenskiy-zapretil-smi-osveschat-povrezhdeniya-kriticheskoy-infrastruktury/",
+      "title": "«Манчестер Юнайтед» проиграл «Брентфорду» дома",
+      "link": "https://lenta.ru/news/2026/11/28/manchester-yunayted-proigral-brentfordu-doma/",
       "date": "Sat, 28 Nov 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/11/28/20/20261128200957084/pic_3655629e98d0122772998191aa26cdc8.jpg"
+      "image": "https://icdn.lenta.ru/assets/webpack/images/lenta_og.8735b949.png"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Под детской площадкой обнаружили бункер с марихуаной",
-      "link": "https://lenta.ru/news/2026/11/28/pod-detskoy-ploschadkoy-v-ispanskom-gorode-obnaruzhili-bunker-s-marihuanoy/",
+      "title": "Трамп проигнорировал премьера Японии на саммите в Шэньчжэне",
+      "link": "https://lenta.ru/news/2026/11/28/tramp-proignoriroval-premiera-yaponii-na-sammite-v-shenchzhene/",
       "date": "Sat, 28 Nov 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/11/28/20/20261128201430378/pic_9b1f683250c5fc9147e8cfc2771a78a4.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/11/28/22/20261128224653502/pic_3b35ec2ace2d77ac0f19bd0f4b3b4b67.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Россиянам рассказали о работе и регистрации телефона в IMEI-базе",
-      "link": "https://lenta.ru/news/2026/11/28/rossiyanam-rasskazali-o-rabote-i-registratsii-telefona-v-imei-baze/",
+      "title": "Названа причина отказа Германии заключить сделку по беспилотникам с Украиной",
+      "link": "https://lenta.ru/news/2026/11/28/nazvana-prichina-otkaza-germanii-zaklyuchit-sdelku-po-bespilotnikam-s-ukrainoy/",
       "date": "Sat, 28 Nov 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/11/28/19/20261128195511262/pic_8befac6adbd4110eacacd168f2823053.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/11/28/22/20261128223623280/pic_330cd3819b98ffd9fcc12e9006ee7c99.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "На Украине заявили об использовании российскими БПЛА сетей местного мобильного оператора",
-      "link": "https://lenta.ru/news/2026/11/28/na-ukraine-zayavili-ob-ispolzovanii-rossiyskimi-bpla-setey-mestnogo-mobilnogo-operatora/",
+      "title": "Мелони поставила Зеленского на место",
+      "link": "https://lenta.ru/news/2026/11/28/meloni-postavila-zelenskogo-na-mesto/",
       "date": "Sat, 28 Nov 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/11/28/19/20261128194150914/pic_6120e95fa56bb1bf85f5a019cb624b53.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/11/28/22/20261128224120713/pic_abebcfb5ae49e1f970f6d73aa6dabb2d.jpg"
     },
     {
       "region": "Барнаул",
