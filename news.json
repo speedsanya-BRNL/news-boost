@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28 21:01",
+  "updated": "2026-11-28 23:01",
   "categories": [
     "Мир",
     "Европа",
@@ -15,55 +15,55 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "В Брянской области при атаке дрона ВСУ пострадал водитель маршрутки",
-      "link": "https://tass.ru/proisshestviya/28365151",
+      "title": "FT: математики не до конца понимают решения сложнейших задач, полученные ИИ",
+      "link": "https://tass.ru/nauka/28365261",
       "date": "Sat, 28 Nov 2026",
-      "description": "",
+      "description": "Как отмечает газета, прогресс вызывает восхищение, однако одновременно порождает опасения по поводу невостребованности математиков",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Хуснуллин: все проектные решения по восстановлению Крымского моста приняты",
-      "link": "https://tass.ru/ekonomika/28365147",
+      "title": "Трамп: разлив реки из-за шторма уничтожил поле для гольфа в Вашингтоне",
+      "link": "https://tass.ru/mezhdunarodnaya-panorama/28365249",
       "date": "Sat, 28 Nov 2026",
-      "description": "Определены сроки работ",
-      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20250620/8302877.jpg"
-    },
-    {
-      "region": "Мир",
-      "source": "ТАСС",
-      "title": "В Горловке при атаке дрона ВСУ пострадала женщина",
-      "link": "https://tass.ru/proisshestviya/28365149",
-      "date": "Sat, 28 Nov 2026",
-      "description": "Также уничтожены частный дом и автомобиль",
+      "description": "Американский лидер заявил, что эта площадка теперь представляет опасность и непригодна для использования",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "На Украине полицейские не пустили адвокатов в Киево-Печерскую лавру",
-      "link": "https://tass.ru/mezhdunarodnaya-panorama/28365145",
+      "title": "В ФРГ из партии BSW вышло 30 человек после отказа исключить сотрудничество с АдГ",
+      "link": "https://tass.ru/mezhdunarodnaya-panorama/28365257",
       "date": "Sat, 28 Nov 2026",
-      "description": "Адвокат Никита Чекман отметил, что будет подавать жалобу в полицию, а также на имя омбудсмена",
+      "description": "На федеральном съезде в Дрездене большинство из 600 делегатов проголосовало против резолюции группы сооснователей BSW, которые тре",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "В ЛНР направили более 200 млн рублей на создание модульных библиотек",
-      "link": "https://tass.ru/ekonomika/28365141",
+      "title": "В Дагестане раскрыли мошенничество под видом международной торговой сети",
+      "link": "https://tass.ru/proisshestviya/28365251",
       "date": "Sat, 28 Nov 2026",
-      "description": "Их оснастили высокотехнологичной цифровой техникой, зонами отдыха и новыми изданиями",
+      "description": "Злоумышленники предлагали людям создать бизнес с высоким доходом и заплатить вступительный взнос",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "\"Трактор\" продлил победную серию до 3 матчей в КХЛ, обыграв \"Металлург\"",
-      "link": "https://tass.ru/sport/28365139",
+      "title": "В Одессе сотрудники ТЦК мобилизовали мужчину, сбив его перед этим на автомобиле",
+      "link": "https://tass.ru/proisshestviya/28365255",
       "date": "Sat, 28 Nov 2026",
-      "description": "Встреча завершилась со счетом 4:3 по буллитам",
+      "description": "Издание \"Время.ua\" сообщило, что работники территориального центра комплектования распылили ему в лицо газ",
+      "image": ""
+    },
+    {
+      "region": "Мир",
+      "source": "ТАСС",
+      "title": "В штате Кентукки при стрельбе пострадали семь человек",
+      "link": "https://tass.ru/proisshestviya/28365245",
+      "date": "Sat, 28 Nov 2026",
+      "description": "Среди них два подростка и пять взрослых",
       "image": ""
     },
     {
@@ -109,7 +109,7 @@
       "link": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
       "date": "Sat, 28 Nov 2026",
       "description": "The ChatGPT-maker alleges that tech giant Apple stole trade secrets through a former employee.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5f0d/live/51e85220-eb10-11f1-874e-81d351dd336c.jpg"
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ea05/live/8d3ca800-eb36-11f1-9c9c-710a05f9c274.jpg"
     },
     {
       "region": "Мир",
@@ -177,6 +177,15 @@
     {
       "region": "США",
       "source": "NPR News",
+      "title": "COP31 climate talks fail to reach an agreement on fossil fuel language",
+      "link": "https://www.npr.org/2026/11/28/nx-s1-6050187/cop31-talks-fall-apart",
+      "date": "Sat, 28 Nov 2026",
+      "description": "U.N. climate talks collapsed over whether to mention fossil fuels that cause global warning. Several countries and the E.U. would",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4007x2671+0+0/resize/4007x2671!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F34%2Fc7%2Fc29cb7ef4ed28f536dbb8f2a223f%2Fap26324395910618.jpg"
+    },
+    {
+      "region": "США",
+      "source": "NPR News",
       "title": "Perspective: A hero&apos;s name lives on",
       "link": "https://www.npr.org/2026/11/28/nx-s1-6045586/perspective-a-heros-name-lives-on",
       "date": "Sat, 28 Nov 2026",
@@ -186,11 +195,11 @@
     {
       "region": "США",
       "source": "NPR News",
-      "title": "Explosion at a school in eastern Afghanistan kills 7, wounds more than 90",
+      "title": "An explosion at a school in eastern Afghanistan kills 10, wounds 110",
       "link": "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan",
       "date": "Sat, 28 Nov 2026",
       "description": "Local officials said the blast appeared to have originated in a neighboring depot for mining explosives.",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1200x792+0+0/resize/1200x792!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fbb%2F39%2Feede82314a65a15e81e0bcdb4094%2Fap26310487621671.jpg"
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F09%2Fc6%2F4beced57455cb8ff17967d24abb2%2Fap26332491052304.jpg"
     },
     {
       "region": "США",
@@ -220,15 +229,6 @@
       "image": "undefined"
     },
     {
-      "region": "США",
-      "source": "NPR News",
-      "title": "French cinema star Gérard Depardieu ordered to stand trial for rape and sexual assault",
-      "link": "https://www.npr.org/2026/11/27/nx-s1-6055559/gerard-depardieu-trial-rape-france",
-      "date": "Fri, 27 Nov 2026",
-      "description": "The case has become one of the most prominent in France&apos;s reckoning with sexual violence, as the #MeToo movement has faced re",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2888x1926+0+0/resize/2888x1926!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa9%2Fea%2Ff523d8f84dfa9012828ba7f8a0e5%2Fap26330526061869.jpg"
-    },
-    {
       "region": "Азия",
       "source": "Straits Times",
       "title": "Taiwan’s ruling DPP concedes Taipei race, gains key cities",
@@ -243,7 +243,7 @@
       "title": "China zoo stops diet for its ageing star, a pudgy leopard",
       "link": "https://www.straitstimes.com/asia/east-asia/china-zoo-stops-diet-for-its-ageing-star-a-pudgy-leopard",
       "date": "Sat, 28 Nov 2026",
-      "description": "The pot-bellied leopard Pan Baobao's stardom boosted visitors to the zoo, which expanded the feline’s enclosure and placed him on",
+      "description": "The feline's stardom boosted visitors to the zoo, which expand his enclosure and placed him on a diet.",
       "image": ""
     },
     {
@@ -261,16 +261,16 @@
       "title": "Indian police disperse protest outside Meta offices with water cannon",
       "link": "https://www.straitstimes.com/asia/indian-police-disperse-protest-outside-meta-offices-with-water-cannon",
       "date": "Sat, 28 Nov 2026",
-      "description": "Police in the northern Indian state of Haryana used water cannon to disperse activists from the main opposition Congress party pro",
+      "description": "The protesters are accusing the company of censoring opposition voices.",
       "image": ""
     },
     {
       "region": "Азия",
       "source": "Straits Times",
-      "title": "Air strike on Myanmar wedding venue kills several: Witness, images",
+      "title": "Air strike on Myanmar wedding venue kills 20: Witness, images",
       "link": "https://www.straitstimes.com/asia/se-asia/air-strike-on-myanmar-wedding-venue-kills-several-witness-images",
       "date": "Sat, 28 Nov 2026",
-      "description": "Videos taken by the witness showed bloodied victims being taken away for treatment after the strike in a village in Moe Bye.",
+      "description": "Videos show bloodied victims taken away for treatment after the strike in a village in Moe Bye.",
       "image": ""
     },
     {
@@ -438,56 +438,92 @@
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Финская активистка заявила об изымании в ЕС детей у пророссийски настроенных семей",
-      "link": "https://lenta.ru/news/2026/11/28/finskaya-aktivistka-zayavila-ob-izymanii-v-es-detey-u-prorossiyski-nastroennyh-semey/",
+      "title": "Россиянин жестоко расправился со знакомым во время застолья",
+      "link": "https://lenta.ru/news/2026/11/28/rossiyanin-zhestoko-raspravilsya-so-znakomym-vo-vremya-zastolya/",
       "date": "Sat, 28 Nov 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/assets/webpack/images/lenta_og.8735b949.png"
+      "image": "https://icdn.lenta.ru/images/2026/11/28/18/20261128184313026/pic_661026b5a120687b83a4df35db51fd4e.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Собака выбежала на трассу женского спринта в Ханты-Мансийске",
-      "link": "https://lenta.ru/news/2026/11/28/sobaka-vybezhala-na-trassu-zhenskogo-sprinta-v-hanty-mansiyske/",
+      "title": "В Британии человеческий прах пустили на стройматериалы",
+      "link": "https://lenta.ru/news/2026/11/28/v-britanii-chelovecheskiy-prah-pustili-na-stroymaterialy/",
       "date": "Sat, 28 Nov 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/assets/webpack/images/lenta_og.8735b949.png"
+      "image": "https://icdn.lenta.ru/images/2026/11/28/18/20261128182528163/pic_03803383bc4e8fc7ef3f8929b47d3e01.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Собака выбежала на трассу женского спринта в Ханты-Мансийске",
-      "link": "https://lenta.ru/news/2026/11/28/sobaka-vybezhala-na-trassu-zhenskogo-sprinta-v-hanty-mansiyske/",
+      "title": "Трусова единственной из россиян отобралась в финал Гран-при",
+      "link": "https://lenta.ru/news/2026/11/28/trusova-edinstvennoy-iz-rossiyan-otobralas-v-final-gran-pri/",
       "date": "Sat, 28 Nov 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/assets/webpack/images/lenta_og.8735b949.png"
+      "image": "https://icdn.lenta.ru/images/2026/11/28/18/20261128183549913/pic_6f422129d386c5d42ad60b78c797a8bd.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "«Авангард» обыграл «Амур» седьмой раз подряд",
-      "link": "https://lenta.ru/news/2026/11/28/avangard-obygral-amur-sedmoy-raz-podryad/",
+      "title": "Екатерина Варнава снялась без штанов на фоне критики ее чрезмерной худобы",
+      "link": "https://lenta.ru/news/2026/11/28/ekaterina-varnava-snyalas-bez-shtanov-na-fone-kritiki-ee-chrezmernoy-hudoby/",
       "date": "Sat, 28 Nov 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/assets/webpack/images/lenta_og.8735b949.png"
+      "image": "https://icdn.lenta.ru/images/2026/11/27/10/20261127101710435/pic_df0bf326e27d6a066b7e758c76b40071.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Умер бывший защитник «Зенита» Василий Данилов",
-      "link": "https://lenta.ru/news/2026/11/28/umer-byvshiy-zaschitnik-zenita-vasiliy-danilov/",
+      "title": "Бывшего замгубернатора ЯНАО арестовали",
+      "link": "https://lenta.ru/news/2026/11/28/byvshego-zamgubernatora-yanao-arestovali/",
       "date": "Sat, 28 Nov 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/assets/webpack/images/lenta_og.8735b949.png"
+      "image": "https://icdn.lenta.ru/images/2026/11/28/18/20261128182940704/pic_5fbcafa8884b2527ddb83e620158985b.jpeg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Божко назначен и.о. главного тренера сборной России",
-      "link": "https://lenta.ru/news/2026/11/28/bozhko-naznachen-i-o-glavnogo-trenera-sbornoy-rossii/",
+      "title": "«Зенит» разгромил ЦСКА в матче РПЛ",
+      "link": "https://lenta.ru/news/2026/11/28/zenit-razgromil-tsska-v-matche-rpl/",
       "date": "Sat, 28 Nov 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/assets/webpack/images/lenta_og.8735b949.png"
+      "image": "https://icdn.lenta.ru/images/2026/11/28/18/20261128182027541/pic_b92ee5d468adbfa0659466e319b1898f.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "Доктор назвала причины вечно холодных ног",
+      "link": "https://www.amic.ru/news/doktor-nazvala-prichiny-vechno-holodnyh-nog-597648",
+      "date": "Sat, 28 Nov 2026",
+      "description": "Температура стоп связана с уровнем кровотока в организме",
+      "image": "https://www.amic.ru/images/news/news/597648_size2.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "Опасный провал на Ядринцева в Барнауле огородили и обследовали специалисты",
+      "link": "https://www.amic.ru/news/opasnyy-proval-na-yadrinceva-v-barnaule-ogorodili-i-obsledovali-specialisty-597701",
+      "date": "Sat, 28 Nov 2026",
+      "description": "Канализационная сеть продолжает работать без подпора",
+      "image": "https://www.amic.ru/images/news/news/597701_size2.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "Барнаульцам не удалось получить компенсации за несостоявшийся авиаперелет на Чукотку",
+      "link": "https://www.amic.ru/news/barnaulcam-ne-udalos-poluchit-kompensacii-za-nesostoyavshiysya-aviaperelet-na-chukotku-597693",
+      "date": "Sat, 28 Nov 2026",
+      "description": "Самолет, которым должны были вылететь барнаульцы, задержали из-за технической неисправности",
+      "image": "https://www.amic.ru/images/news/news/581879_size2.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "В Алтайском крае заготовили более двух тонн сосновых шишек для восстановления лесов",
+      "link": "https://www.amic.ru/news/v-altayskom-krae-zagotovili-bolee-dvuh-tonn-sosnovyh-shishek-dlya-vosstanovleniya-lesov-597675",
+      "date": "Sat, 28 Nov 2026",
+      "description": "Сформированных запасов семян региону хватит на несколько лет",
+      "image": "https://www.amic.ru/images/news/news/597675_size2.jpg"
     },
     {
       "region": "Барнаул",
@@ -506,42 +542,6 @@
       "date": "Sat, 28 Nov 2026",
       "description": "Пострадавшего доставили в медицинское учреждение, где его госпитализировали для оказания необходимой помощи",
       "image": "https://www.amic.ru/images/news/news/538772_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "В Новосибирске уборщица получила 50 тысяч рублей после оправдания по делу о краже 7 млн",
-      "link": "https://www.amic.ru/news/v-novosibirske-uborschica-poluchila-50-tysyach-rubley-posle-opravdaniya-po-delu-o-krazhe-7-mln-597699",
-      "date": "Sat, 28 Nov 2026",
-      "description": "Первоначально женщину привлекли к уголовной ответственности за кражу крупной суммы",
-      "image": "https://www.amic.ru/images/news/news/538369_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "В Барнауле за неделю произошло 17 ДТП с пешеходами. Водителей предупредили об опасности",
-      "link": "https://www.amic.ru/news/v-barnaule-za-nedelyu-proizoshlo-17-dtp-s-peshehodami-voditeley-predupredili-ob-opasnosti-597686",
-      "date": "Sat, 28 Nov 2026",
-      "description": "Сложные погодные условия требуют особой внимательности от всех участников движения",
-      "image": "https://www.amic.ru/images/news/news/572741_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "Школьники из Барнаула победили на региональном кибертурнире по Dota 2",
-      "link": "https://www.amic.ru/news/shkolniki-iz-barnaula-pobedili-na-regionalnom-kiberturnire-po-dota-2-597698",
-      "date": "Sat, 28 Nov 2026",
-      "description": "В школе поздравили учеников с победой и пожелали им новых достижений на предстоящих соревнования[",
-      "image": "https://www.amic.ru/images/news/news/597698_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "В России с 1 декабря введут новый ГОСТ для гостиниц, принимающих семьи с детьми",
-      "link": "https://www.amic.ru/news/v-rossii-s-1-dekabrya-vvedut-novyy-gost-dlya-gostinic-prinimayuschih-semi-s-detmi-597687",
-      "date": "Sat, 28 Nov 2026",
-      "description": "Документ устанавливает требования к наличию и оборудованию детских игровых зон",
-      "image": "https://www.amic.ru/images/news/news/595432_size2.jpg"
     }
   ]
 }
