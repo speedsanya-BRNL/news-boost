@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28 17:01",
+  "updated": "2026-11-28 19:01",
   "categories": [
     "Мир",
     "Европа",
@@ -15,56 +15,74 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "ВСУ ударили по шахтному оборудованию в ЛНР",
-      "link": "https://tass.ru/proisshestviya/28364807",
+      "title": "В Казахстане задержали женщину за поджог дома, в котором погибли пять человек",
+      "link": "https://tass.ru/proisshestviya/28364943",
       "date": "Sat, 28 Nov 2026",
-      "description": "",
+      "description": "Ее нашли по записям с камер наблюдения",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "В ЛНР от ударов ВСУ ранены шесть человек",
-      "link": "https://tass.ru/proisshestviya/28364805",
+      "title": "Число погибших из-за взрыва в афганской школе возросло до 10",
+      "link": "https://tass.ru/proisshestviya/28364959",
       "date": "Sat, 28 Nov 2026",
-      "description": "",
+      "description": "Число пострадавших увеличилось до 110",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Радионова назвала возвращение стабильности в прыжках Петросян вопросом времени",
-      "link": "https://tass.ru/sport/28364801",
+      "title": "Bild: в ФРГ усилили охрану компании, участвующей в сделке по дронам с Украиной",
+      "link": "https://tass.ru/mezhdunarodnaya-panorama/28364947",
       "date": "Sat, 28 Nov 2026",
-      "description": "",
+      "description": "Речь идет о предприятии Wingcopter, которое вместе с украинской фирмой Shadow Flytech займется производством разведывательных бесп",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "На Запорожье школы Михайловского округа весь год будут работать очно-заочно",
-      "link": "https://tass.ru/obschestvo/28364615",
+      "title": "Индонезийская провинция Ачех рассчитывает на инвестиционное сотрудничество с РФ",
+      "link": "https://tass.ru/ekonomika/28364957",
       "date": "Sat, 28 Nov 2026",
-      "description": "В случае опасности учителя будут переводить занятия в онлайн-режим",
+      "description": "Среди перспективных направлений взаимодействия представитель властей региона Малик Махмуд аль-Хайтар назвал судоходство, энергетик",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "В Вологде родители погибшей от истощения девочки умышленно лишали ее приемов пищи",
-      "link": "https://tass.ru/proisshestviya/28364797",
+      "title": "В Киеве снова объявили воздушную тревогу",
+      "link": "https://tass.ru/proisshestviya/28364961",
       "date": "Sat, 28 Nov 2026",
-      "description": "Заведены уголовные дела",
+      "description": "Сирены также работают еще в шести областях страны, включая Киевскую",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Захарова заявила, что ООН нужен капитальный ремонт",
-      "link": "https://tass.ru/politika/28364795",
+      "title": "Белоусов: бойцы 45-й бригады спецназа ВДВ успешно решают задачи на СВО",
+      "link": "https://tass.ru/armiya-i-opk/28364953",
       "date": "Sat, 28 Nov 2026",
-      "description": "Организации уже мало плавного реформирования, отметила официальный представитель МИД РФ",
-      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20250731/8373141.jpg"
+      "description": "Министр обороны РФ отметил, что военнослужащие бригады неизменно демонстрируют отличную выучку и силу духа",
+      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20250731/8373785.jpg"
+    },
+    {
+      "region": "Мир",
+      "source": "BBC World",
+      "title": "Afghanistan explosion kills 10 students and injures more than 100, official says",
+      "link": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
+      "date": "Sat, 28 Nov 2026",
+      "description": "A spokesman for Afghanistan's interior ministry says the blast was caused by carelessness at an explosives depot nearby.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2bd9/live/19b5f490-eb1d-11f1-8743-3f686b14075c.jpg"
+    },
+    {
+      "region": "Мир",
+      "source": "BBC World",
+      "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+      "link": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
+      "date": "Sat, 28 Nov 2026",
+      "description": "The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by the World Health Organization.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9f48/live/c26c94a0-eb21-11f1-99a1-253766e7ad8b.jpg"
     },
     {
       "region": "Мир",
@@ -103,30 +121,21 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6398/live/0d6eb230-5b6c-11f1-a914-b7de1b16af02.jpg"
     },
     {
-      "region": "Мир",
-      "source": "BBC World",
-      "title": "Australian wrestler Bronson Reed dies aged 38, WWE says",
-      "link": "https://www.bbc.co.uk/news/articles/cvwy08g70ldko?at_medium=RSS&at_campaign=rss",
-      "date": "Sat, 28 Nov 2026",
-      "description": "Tributes have flooded in for the 38-year-old Australian who is survived by his pregnant wife, Paige, their daughter.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/297c/live/0c5c0a20-eafd-11f1-83de-2b6b9d423090.jpg"
-    },
-    {
-      "region": "Мир",
-      "source": "BBC World",
-      "title": "Zelensky criticises 'strange' Trump-Putin friendship in BBC interview",
-      "link": "https://www.bbc.co.uk/news/articles/c820q9wgrpyyo?at_medium=RSS&at_campaign=rss",
-      "date": "Fri, 27 Nov 2026",
-      "description": "Ukraine's president voices frustration with US and says it is not pushing Russia hard enough in peace talks to end the war.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fdee/live/21e805d0-ea60-11f1-99b6-a35a62fa4264.jpg"
-    },
-    {
       "region": "Европа",
       "source": "DW Европа",
       "title": "DW",
       "link": "https://www.dw.com/russian/?maca=rus-rss-ru-eu-4384-rdf",
-      "date": "2026-11-28T06:00",
+      "date": "2026-11-28T10:09",
       "description": "News, Analysis and Service from Germany and Europe - in 30 Languages",
+      "image": ""
+    },
+    {
+      "region": "Европа",
+      "source": "DW Европа",
+      "title": "Испания накануне выборов: кто поборется за места в парламенте",
+      "link": "https://www.dw.com/ru/испания-накануне-выборов-кто-поборется-за-места-в-парламенте/a-80047448?maca=rus-rss-ru-eu-4384-rdf",
+      "date": "2026-11-28T06:00",
+      "description": "В Испании подходит к концу предвыборная кампания. Она ведется в атмосфере жесткого противостояния соперничающих партий, желающих п",
       "image": ""
     },
     {
@@ -166,13 +175,22 @@
       "image": ""
     },
     {
-      "region": "Европа",
-      "source": "DW Европа",
-      "title": "ФРГ предлагает ввести в ЕС выплаты авторам за конкурирующий ИИ-контент",
-      "link": "https://www.dw.com/ru/фрг-предлагает-ввести-в-ес-выплаты-авторам-за-конкурирующий-ии-контент/a-80078830?maca=rus-rss-ru-eu-4384-rdf",
-      "date": "2026-11-27T16:05",
-      "description": "Правительство Германии предлагает изменить положения авторского права в ЕС с учетом бума ИИ. Разработчиков могут обязать платить п",
-      "image": ""
+      "region": "США",
+      "source": "NPR News",
+      "title": "Explosion at a school in eastern Afghanistan kills 7, wounds more than 90",
+      "link": "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan",
+      "date": "Sat, 28 Nov 2026",
+      "description": "Local officials said the blast appeared to have originated in a neighboring depot for mining explosives.",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1200x792+0+0/resize/1200x792!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fbb%2F39%2Feede82314a65a15e81e0bcdb4094%2Fap26310487621671.jpg"
+    },
+    {
+      "region": "США",
+      "source": "NPR News",
+      "title": "New wave of Democratic attorneys general may reshape the justice system",
+      "link": "https://www.npr.org/2026/11/28/g-s1-155837/democratic-attorneys-general-justice-system-texas",
+      "date": "Sat, 28 Nov 2026",
+      "description": "The Democratic victories could have major effects for what alleged crimes are investigated, lawsuits filed and court cases heard a",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5966x3977+0+0/resize/5966x3977!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F34%2Fac%2F5997b06047b288aee65e30c7da98%2Fap26078063733457.jpg"
     },
     {
       "region": "США",
@@ -211,22 +229,40 @@
       "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4496x3000+0+0/resize/4496x3000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff2%2Fe6%2F842c0c584574bebf383c85a84897%2Fap26330589214672.jpg"
     },
     {
-      "region": "США",
-      "source": "NPR News",
-      "title": "Can luxury save Macy&apos;s?",
-      "link": "https://www.npr.org/2026/11/27/nx-s1-6026486/macys-tries-to-reinvent-with-luxury",
-      "date": "Fri, 27 Nov 2026",
-      "description": "This week&apos;s celebration of Macy&apos;s 100th Thanksgiving parade finds the department store at a turning point. After years o",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6192x4128+0+0/resize/6192x4128!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fce%2F42%2Fe92e56684604ba12db67369743e2%2Fgettyimages-2305985820.jpg"
+      "region": "Азия",
+      "source": "Straits Times",
+      "title": "Taiwan ruling party says its candidate, Puma Shen, lost Taipei mayoral election",
+      "link": "https://www.straitstimes.com/asia/taiwan-ruling-party-says-its-candidate-puma-shen-lost-taipei-mayoral-election",
+      "date": "Sat, 28 Nov 2026",
+      "description": "",
+      "image": ""
     },
     {
-      "region": "США",
-      "source": "NPR News",
-      "title": "Trump effectively ended asylum. Advocates look to the Supreme Court to restore it",
-      "link": "https://www.npr.org/2026/11/27/nx-s1-6037854/trump-effectively-ended-asylum-supreme-court",
-      "date": "Fri, 27 Nov 2026",
-      "description": "Trump&apos;s sweeping immigration changes — an asylum ban, mass firings and new legal maneuvers — have all but ended asylum. The h",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5079x3386+0+0/resize/5079x3386!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F22%2F2e%2Fbd2ef7014b16a3b474a9ef7aad59%2Fgettyimages-2301934612.jpg"
+      "region": "Азия",
+      "source": "Straits Times",
+      "title": "Australia’s conservatives win landslide victory in bellwether Victoria state",
+      "link": "https://www.straitstimes.com/asia/australianz/australias-conservatives-win-landslide-victory-in-bellwether-victoria-state",
+      "date": "Sat, 28 Nov 2026",
+      "description": "State Liberal Party leader Jess Wilson has vowed to restore fiscal discipline in the deeply indebted state.",
+      "image": ""
+    },
+    {
+      "region": "Азия",
+      "source": "Straits Times",
+      "title": "Conservatives set to win government in Australia's second-most populous state",
+      "link": "https://www.straitstimes.com/asia/conservatives-set-to-win-government-in-australias-second-most-populous-state",
+      "date": "Sat, 28 Nov 2026",
+      "description": "SYDNEY, Nov 28 - Conservatives were set to win Saturday's election in the Australian state of Victoria, denying a breakthrough by",
+      "image": ""
+    },
+    {
+      "region": "Азия",
+      "source": "Straits Times",
+      "title": "Afghanistan school blast kills 7 students, injures up to 99",
+      "link": "https://www.straitstimes.com/asia/afghanistan-school-blast-kills-7-students-injures-up-to-99",
+      "date": "Sat, 28 Nov 2026",
+      "description": "Nov 28 - An explosion near a school in Afghanistan's northeastern Kunar province killed seven students and injured up to 99 others",
+      "image": ""
     },
     {
       "region": "Азия",
@@ -244,42 +280,6 @@
       "link": "https://www.straitstimes.com/asia/south-asia/mumbai-will-get-its-first-desalination-plant-but-fishermen-fear-their-catches-will-dry-up",
       "date": "Sat, 28 Nov 2026",
       "description": "The project faces opposition from residents in the neighbourhoods where it plans to draw seawater.",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Straits Times",
-      "title": "2 bodies found in north-eastern Japan mountains, one may be high school girl",
-      "link": "https://www.straitstimes.com/asia/east-asia/2-bodies-found-in-north-eastern-japan-mountains-one-may-be-high-school-girl",
-      "date": "Sat, 28 Nov 2026",
-      "description": "A 33-year-old had been arrested on suspicion of kidnapping a minor.",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Straits Times",
-      "title": "Sarawak polls: GPS wins 29 seats unopposed at close of nominations",
-      "link": "https://www.straitstimes.com/asia/se-asia/sarawak-polls-gps-wins-29-seats-unopposed-at-close-of-nominations",
-      "date": "Sat, 28 Nov 2026",
-      "description": "This falls short of the 42 seats needed for a simple majority for the party to form the state government.",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Straits Times",
-      "title": "Ghosts of Bataan: Inside Philippines’ high-stakes gamble to revive its mothballed nuclear plant",
-      "link": "https://www.straitstimes.com/asia/se-asia/philippines-renews-nuclear-push-40-years-after-mothballing-bataan-plant",
-      "date": "Sat, 28 Nov 2026",
-      "description": "The Marcos government has renewed nuclear ambitions, but safety, cost and the plant's future remain uncertain.",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Straits Times",
-      "title": "No phone, no problem: How students in China are folding microdramas out of paper",
-      "link": "https://www.straitstimes.com/asia/east-asia/no-phone-no-problem-how-students-in-china-are-folding-microdramas-out-of-paper",
-      "date": "Sat, 28 Nov 2026",
-      "description": "Students read printouts of short-drama scenes after classroom phone bans.",
       "image": ""
     },
     {
@@ -393,6 +393,33 @@
     {
       "region": "Таиланд",
       "source": "Khaosod English",
+      "title": "Anutin urges five ACMECS nations to tackle cross-border pollution and online scams",
+      "link": "https://www.khaosodenglish.com/news/2026/11/28/anutin-urges-five-acmecs-nations-to-tackle-cross-border-pollution-and-online-scams/",
+      "date": "Sat, 28 Nov 2026",
+      "description": "HANOI, Vietnam — Prime Minister Anutin Charnvirakul has called for closer cooperation among five ACMECS member countries to tackle",
+      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/11/20261128162719_9670.jpg"
+    },
+    {
+      "region": "Таиланд",
+      "source": "Khaosod English",
+      "title": "Thailand detains 41 Thais in Mae Sot after Myawaddy casino raids",
+      "link": "https://www.khaosodenglish.com/news/2026/11/28/thailand-detains-41-thais-in-mae-sot-after-myawaddy-casino-raids/",
+      "date": "Sat, 28 Nov 2026",
+      "description": "TAK — 28 November 2026, Thai authorities detained 41 Thai nationals in Mae Sot after they crossed the Moei River outside official",
+      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/11/0-feat-39.jpg"
+    },
+    {
+      "region": "Таиланд",
+      "source": "Khaosod English",
+      "title": "Anutin orders illegal e-waste factories in Prachin Buri shut, vows prosecutions",
+      "link": "https://www.khaosodenglish.com/news/2026/11/28/anutin-orders-illegal-e-waste-factories-in-prachin-buri-shut-vows-prosecutions/",
+      "date": "Sat, 28 Nov 2026",
+      "description": "PRACHIN BURI — 28 November 2026, Prime Minister Anutin Charnvirakul said he had ordered illegal e-waste factories in Prachin Buri",
+      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/11/0-feat-38.jpg"
+    },
+    {
+      "region": "Таиланд",
+      "source": "Khaosod English",
       "title": "Patthavikorn Market vendors face heavy losses after Bangkok fire",
       "link": "https://www.khaosodenglish.com/news/crimecourtscalamity/calamity/2026/11/28/patthavikorn-market-vendors-face-heavy-losses-after-bangkok-fire/",
       "date": "Sat, 28 Nov 2026",
@@ -409,139 +436,112 @@
       "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/11/MRT-01-1.jpg"
     },
     {
-      "region": "Таиланд",
-      "source": "Khaosod English",
-      "title": "Chinese-owned Rayong factory turns away fire engines as smoke blankets village",
-      "link": "https://www.khaosodenglish.com/news/2026/11/28/chinese-owned-rayong-factory-turns-away-fire-engines-as-smoke-blankets-village/",
+      "region": "Россия",
+      "source": "Лента.ру",
+      "title": "Реки Таиланда стали смертельно опасны из-за мышьяка",
+      "link": "https://lenta.ru/news/2026/11/28/reki-tailanda-stali-smertelno-opasny-iz-za-myshyaka/",
       "date": "Sat, 28 Nov 2026",
-      "description": "RAYONG — 28 November 2026, Residents in Rayong’s Nikhom Phatthana district endured hours of smoke and a strong burning smell after",
-      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/11/0-feat-36.jpg"
-    },
-    {
-      "region": "Таиланд",
-      "source": "Khaosod English",
-      "title": "Thai exports rise 27.5% in October, on track for record year",
-      "link": "https://www.khaosodenglish.com/politics/2026/11/28/thai-exports-rise-27-5-in-october-on-track-for-record-year/",
-      "date": "Sat, 28 Nov 2026",
-      "description": "Technology and agriculture drive export growth BANGKOK — 27 November 2026, Thailand benefited from rising demand for network equip",
-      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/11/0-feat-35.jpg"
-    },
-    {
-      "region": "Таиланд",
-      "source": "Khaosod English",
-      "title": "Princess Bajrakitiyabha’s royal cremation set for 1-5 February 2027",
-      "link": "https://www.khaosodenglish.com/news/2026/11/28/princess-bajrakitiyabhas-royal-cremation-set-for-1-5-february-2027/",
-      "date": "Sat, 28 Nov 2026",
-      "description": "The royal cremation of Her Royal Highness Princess Bajrakitiyabha Narendira Debyavati, Krom Luang Rajasarini Siribajra Mahavajra R",
-      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/11/55-27-728x382-1.jpg"
+      "description": "",
+      "image": "https://icdn.lenta.ru/images/2026/11/28/14/20261128142442581/pic_0c046edcf4bb3f6990c039cefcb07934.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Надыршина завоевала бронзу на этапе Кубка мира в Китае",
-      "link": "https://lenta.ru/news/2026/11/28/nadyrshina-zavoevala-bronzu-na-etape-kubka-mira-v-kitae/",
+      "title": "Вышедший на обед врач-анестезиолог попал под мобилизацию на Украине",
+      "link": "https://lenta.ru/news/2026/11/28/vyshedshiy-na-obed-vrach-anesteziolog-popal-pod-mobilizatsiyu-na-ukraine/",
       "date": "Sat, 28 Nov 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/assets/webpack/images/lenta_og.8735b949.png"
+      "image": "https://icdn.lenta.ru/images/2026/11/28/14/20261128144522156/pic_47218ee30da78626694de1bb970613bc.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "«Торпедо» обыграло «СКА-Хабаровск» в Первой лиге",
-      "link": "https://lenta.ru/news/2026/11/28/torpedo-obygralo-ska-habarovsk-v-pervoy-lige/",
+      "title": "Умер главный советник Клинтона по России",
+      "link": "https://lenta.ru/news/2026/11/28/umer-glavnyy-sovetnik-klintona-po-rossii/",
       "date": "Sat, 28 Nov 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/11/28/12/20261128125320292/pic_dcd1350eaa0d4d7d53f79fa776ec532b.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/11/28/14/20261128143901717/pic_3e59f4b410a99651f1ad34cff5c46963.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Российского хоккеиста назвали худшим одноклубником в НХЛ",
-      "link": "https://lenta.ru/news/2026/11/28/rossiyskogo-hokkeista-nazvali-hudshim-odnoklubnikom-v-nhl/",
+      "title": "Названа бюджетная и полезная альтернатива красной рыбе",
+      "link": "https://lenta.ru/news/2026/11/28/nazvana-byudzhetnaya-i-poleznaya-alternativa-krasnoy-rybe/",
       "date": "Sat, 28 Nov 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/11/28/12/20261128123236213/pic_934e2e2391b421ed851b0b8d7ac7de3c.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/11/23/11/20261123112543777/pic_2e022a11aa518001b82732bea0e487c0.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "В США обанкротился банк с более чем вековой историей",
-      "link": "https://lenta.ru/news/2026/11/28/v-ssha-obankrotilsya-bank-s-bolee-chem-vekovoy-istoriey/",
+      "title": "Иран выступил с предупреждением всему миру",
+      "link": "https://lenta.ru/news/2026/11/28/iran-vystupil-s-preduprezhdeniem-vsemu-miru/",
       "date": "Sat, 28 Nov 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/11/28/12/20261128124208872/pic_c012964f37a444d8972678ecd840ef8c.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/11/28/14/20261128142556123/pic_20ff3459bfcdff033fde95f44ced1ef5.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "При атаке украинского беспилотника на машину больницы погибли медсестра и водитель",
-      "link": "https://lenta.ru/news/2026/11/28/pri-atake-ukrainskogo-bespilotnika-na-mashinu-bolnitsy-pogibli-medsestra-i-voditel/",
+      "title": "В Чечне объявили ракетную опасность",
+      "link": "https://lenta.ru/news/2026/11/28/v-chechne-ob-yavili-raketnuyu-opasnost/",
       "date": "Sat, 28 Nov 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/11/28/12/20261128124051313/pic_94ebc4aeb7a4ca2c0358f250f1191042.jpg"
-    },
-    {
-      "region": "Россия",
-      "source": "Лента.ру",
-      "title": "Североафриканская страна потребует компенсаций от Украины",
-      "link": "https://lenta.ru/news/2026/11/28/severoafrikanskaya-strana-potrebuet-kompensatsiy-ot-ukrainy/",
-      "date": "Sat, 28 Nov 2026",
-      "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/11/28/12/20261128122904015/pic_ded35cbfb249f7217fcce49e57f737bd.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/11/28/14/20261128142333915/pic_dfbd00b1972c655d18c0695f8f7e71ce.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "В Роспотребнадзоре рассказали, чем полезна треска и как лучше ее готовить",
-      "link": "https://www.amic.ru/news/v-rospotrebnadzore-rasskazali-chem-polezna-treska-i-kak-luchshe-ee-gotovit-597682",
+      "title": "Школьники из Барнаула победили на региональном кибертурнире по Dota 2",
+      "link": "https://www.amic.ru/news/shkolniki-iz-barnaula-pobedili-na-regionalnom-kiberturnire-po-dota-2-597698",
       "date": "Sat, 28 Nov 2026",
-      "description": "Отдельно в ведомстве рассказали о пользе печени трески",
-      "image": "https://www.amic.ru/images/news/news/592317_size2.jpg"
+      "description": "В школе поздравили учеников с победой и пожелали им новых достижений на предстоящих соревнования",
+      "image": "https://www.amic.ru/images/news/news/597698_size2.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "В Барнауле дорожные службы перешли на круглосуточный режим работы",
-      "link": "https://www.amic.ru/news/v-barnaule-dorozhnye-sluzhby-pereshli-na-kruglosutochnyy-rezhim-raboty-597690",
+      "title": "В России с 1 декабря введут новый ГОСТ для гостиниц, принимающих семьи с детьми",
+      "link": "https://www.amic.ru/news/v-rossii-s-1-dekabrya-vvedut-novyy-gost-dlya-gostinic-prinimayuschih-semi-s-detmi-597687",
       "date": "Sat, 28 Nov 2026",
-      "description": "Отдельное внимание коммунальщики уделили пешеходным зонам",
-      "image": "https://www.amic.ru/images/news/news/453960_size2.jpg"
+      "description": "Документ устанавливает требования к наличию и оборудованию детских игровых зон",
+      "image": "https://www.amic.ru/images/news/news/595432_size2.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "В России составили список самых дорогих направлений для новогодних поездок",
-      "link": "https://www.amic.ru/news/v-rossii-sostavili-spisok-samyh-dorogih-napravleniy-dlya-novogodnih-poezdok-597672",
+      "title": "\"Дыра в бездну\". В Барнауле на дороге образовался опасный провал",
+      "link": "https://www.amic.ru/news/dyra-v-bezdnu-v-barnaule-na-doroge-obrazovalsya-opasnyy-proval-597697",
       "date": "Sat, 28 Nov 2026",
-      "description": "Самыми дорогими авиабилетами для россиян на новогодние праздники стали перелеты в Чили, Панаму и Ирландию",
-      "image": "https://www.amic.ru/images/news/news/554506_size2.jpg"
+      "description": "Из-за снега и недостаточного освещения водители могут не сразу заметить препятствие",
+      "image": "https://www.amic.ru/images/news/news/597697_size2.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "В Кулунде демонтируют два подъезда дома, пострадавшего при взрыве газа",
-      "link": "https://www.amic.ru/news/v-kulunde-demontiruyut-dva-podezda-doma-postradavshego-pri-vzryve-gaza-597689",
+      "title": "Праздник начинается в лесу. С Алтая отправят тысячи пихт на новогодние базары",
+      "link": "https://www.amic.ru/news/prazdnik-nachinaetsya-v-lesu-s-altaya-otpravyat-tysyachi-piht-na-novogodnie-bazary-597685",
       "date": "Sat, 28 Nov 2026",
-      "description": "Большинство жильцов пострадавшей пятиэтажки сейчас временно проживают у родственников",
-      "image": "https://www.amic.ru/images/news/news/597689_size2.jpg"
+      "description": "Специалисты осмотрели подготовленные к отправке хвойные деревья",
+      "image": "https://www.amic.ru/images/news/news/597685_size2.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "Перенесенный на ногах грипп может обернуться серьезными проблемами со здоровьем",
-      "link": "https://www.amic.ru/news/perenesennyy-na-nogah-gripp-mozhet-obernutsya-sereznymi-problemami-so-zdorovem-597678",
+      "title": "Под Ростовом женщина убила бывшего сожителя и попросила родственников скрыть улики",
+      "link": "https://www.amic.ru/news/pod-rostovom-zhenschina-ubila-byvshego-sozhitelya-i-poprosila-rodstvennikov-skryt-uliki-597684",
       "date": "Sat, 28 Nov 2026",
-      "description": "Опасность гриппа для сердца подтверждают и научные исследования",
-      "image": "https://www.amic.ru/images/news/news/580848_size2.jpg"
+      "description": "Сохранить произошедшее в тайне не удалось",
+      "image": "https://www.amic.ru/images/news/news/538694_size2.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "До -16 градусов и метели. Какой будет погода в Алтайском крае в начале декабря",
-      "link": "https://www.amic.ru/news/do--16-gradusov-i-meteli-kakoy-budet-pogoda-v-altayskom-krae-v-nachale-dekabrya-597688",
+      "title": "В барнаульском парке \"Лесная сказка\" установили новые сирены для оповещения населения",
+      "link": "https://www.amic.ru/news/v-barnaulskom-parke-lesnaya-skazka-ustanovili-novye-sireny-dlya-opovescheniya-naseleniya-597683",
       "date": "Sat, 28 Nov 2026",
-      "description": "Водителям рекомендуют учитывать прогноз при планировании поездок",
-      "image": "https://www.amic.ru/images/news/news/555219_size2.jpg"
+      "description": "Монтаж оборудования провели специалисты городского управления по делам гражданской обороны и чрезвычайным ситуациям",
+      "image": "https://www.amic.ru/images/news/news/597683_size2.jpg"
     }
   ]
 }
