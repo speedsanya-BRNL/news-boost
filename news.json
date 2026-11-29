@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29 13:01",
+  "updated": "2026-11-29 15:01",
   "categories": [
     "Мир",
     "Европа",
@@ -15,55 +15,55 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "ЛНР получит более 230 млн рублей на восстановление воинских захоронений",
-      "link": "https://tass.ru/obschestvo/28365907",
+      "title": "Юрист Тютюнникова рассказала, в каких случаях СНИЛС запрашивают мошенники",
+      "link": "https://tass.ru/obschestvo/28366169",
       "date": "Sun, 29 Nov 2026",
-      "description": "Средства направят на восстановление 35 воинских захоронений в муниципалитетах республики",
+      "description": "Злоумышленники могут угрожать блокировкой услуг или обещать срочные выплаты, отметила почетный адвокат России",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Ветеран КГБ Егоров: Горбачев не пытался противодействовать распаду СССР",
-      "link": "https://tass.ru/politika/28366005",
+      "title": "Свищев: лишение Канады турниров World Aquatics",
+      "link": "https://tass.ru/sport/28366175",
       "date": "Sun, 29 Nov 2026",
-      "description": "Полковник в отставке заявил, что последний генсек ЦК КПСС не позволял спецслужбам бороться с надвигавшимся политическим кризисом",
+      "description": "Из Канады перенесли два турнира из-за позиции правительства страны не выдавать визы российским спортсменам",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "В Оренбургской области при пожаре в многоквартирном доме погиб человек",
-      "link": "https://tass.ru/proisshestviya/28366003",
+      "title": "Путин поздравил с юбилеем Евгения Миронова",
+      "link": "https://tass.ru/obschestvo/28366173",
       "date": "Sun, 29 Nov 2026",
-      "description": "Предположительной причиной возгорания стало нарушение правил эксплуатации газового оборудования",
+      "description": "Президент РФ отметил, что работы артиста обогатили отечественный кинематограф",
+      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20250128/8033157.jpg"
+    },
+    {
+      "region": "Мир",
+      "source": "ТАСС",
+      "title": "В районе пригорода Петропавловска-Камчатского заметили медведя",
+      "link": "https://tass.ru/obschestvo/28366171",
+      "date": "Sun, 29 Nov 2026",
+      "description": "Жителей попросили соблюдать осторожность",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Российский борец Усманов победил американца Марстеллера на турнире RAF в США",
-      "link": "https://tass.ru/sport/28365999",
+      "title": "Мишустин поздравил с юбилеем артиста Евгения Миронова",
+      "link": "https://tass.ru/obschestvo/28366167",
       "date": "Sun, 29 Nov 2026",
-      "description": "Соревнования проходили в Чикаго",
-      "image": ""
+      "description": "Премьер отметил уникальный актерский дар художественного руководителя Государственного театра наций",
+      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20241223/7980959.jpg"
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "В Смоленской области сбили 44 БПЛА",
-      "link": "https://tass.ru/proisshestviya/28366001",
+      "title": "В Киевском районе Донецка 15 тыс. жителей остались без света из-за аварии",
+      "link": "https://tass.ru/proisshestviya/28366165",
       "date": "Sun, 29 Nov 2026",
-      "description": "Пострадавших и повреждений нет",
-      "image": ""
-    },
-    {
-      "region": "Мир",
-      "source": "ТАСС",
-      "title": "Часть средств от продаж на ГУМ-ярмарке направят на поддержку участников СВО",
-      "link": "https://tass.ru/obschestvo/28365915",
-      "date": "Sun, 29 Nov 2026",
-      "description": "На эти средства планируют закупать генераторы, тепловые пушки, пауэрбанки, стабилизаторы напряжения, печи, газовые плиты и баллоны",
+      "description": "Специалисты аварийных бригад ведут работы",
       "image": ""
     },
     {
@@ -73,7 +73,7 @@
       "link": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
       "date": "Sun, 29 Nov 2026",
       "description": "Caretaker Prime Minister Benjamin Netanyahu will meet Gadi Eisenkot, who has a week to form an administration.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/db77/live/eabc95a0-eb98-11f1-bdd0-e527ae0222ff.jpg"
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7477/live/bada5500-eb5e-11f1-9cf7-135cfa88f02c.png"
     },
     {
       "region": "Мир",
@@ -125,8 +125,17 @@
       "source": "DW Европа",
       "title": "DW",
       "link": "https://www.dw.com/russian/?maca=rus-rss-ru-eu-4384-rdf",
-      "date": "2026-11-28T22:52",
+      "date": "2026-11-29T06:19",
       "description": "News, Analysis and Service from Germany and Europe - in 30 Languages",
+      "image": ""
+    },
+    {
+      "region": "Европа",
+      "source": "DW Европа",
+      "title": "В Албании митинг на День независимости перерос в стычки с полицией",
+      "link": "https://www.dw.com/ru/в-албании-митинг-на-день-независимости-перерос-в-стычки-с-полицией/a-80088481?maca=rus-rss-ru-eu-4384-rdf",
+      "date": "2026-11-28T22:52",
+      "description": "Протестующие в Албании уже несколько месяцев выступают против премьера Эди Рамы. Поводом для этого стали планы строительства гости",
       "image": ""
     },
     {
@@ -166,13 +175,13 @@
       "image": ""
     },
     {
-      "region": "Европа",
-      "source": "DW Европа",
-      "title": "Испания накануне выборов: кто поборется за места в парламенте",
-      "link": "https://www.dw.com/ru/испания-накануне-выборов-кто-поборется-за-места-в-парламенте/a-80047448?maca=rus-rss-ru-eu-4384-rdf",
-      "date": "2026-11-28T06:00",
-      "description": "В Испании подходит к концу предвыборная кампания. Она ведется в атмосфере жесткого противостояния соперничающих партий, желающих п",
-      "image": ""
+      "region": "США",
+      "source": "NPR News",
+      "title": "Beach Boys co-founder Mike Love dies aged 85",
+      "link": "https://www.npr.org/2026/11/29/nx-s1-6057076/beach-boys-co-founder-mike-love-dies-obit",
+      "date": "Sun, 29 Nov 2026",
+      "description": "Love sang lead vocals on songs like \"Surfin&apos; U.S.A.\" and \"California Girls\" for the Beach Boys.",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x2303+0+0/resize/3000x2303!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F85%2Fa7%2F284fc05245b7852b413f2df59328%2Fap6610300193.jpg"
     },
     {
       "region": "США",
@@ -220,13 +229,40 @@
       "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/843x1024+0+0/resize/843x1024!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa5%2F73%2Ff95434574849b1a0d80d1b9e7db3%2Fdoris-miller.jpg"
     },
     {
-      "region": "США",
-      "source": "NPR News",
-      "title": "An explosion at a school in eastern Afghanistan kills 10, wounds 110",
-      "link": "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan",
-      "date": "Sat, 28 Nov 2026",
-      "description": "Local officials said the blast appeared to have originated in a neighboring depot for mining explosives.",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F09%2Fc6%2F4beced57455cb8ff17967d24abb2%2Fap26332491052304.jpg"
+      "region": "Азия",
+      "source": "Straits Times",
+      "title": "Death toll from Pakistan building collapse rises to 15",
+      "link": "https://www.straitstimes.com/asia/south-asia/death-toll-from-pakistan-building-collapse-rises-to-15",
+      "date": "Sun, 29 Nov 2026",
+      "description": "Building collapses are frequent in Pakistan, largely due to inadequate safety standards and poor construction materials.",
+      "image": ""
+    },
+    {
+      "region": "Азия",
+      "source": "Straits Times",
+      "title": "Myanmar nationalists protest against UN court’s genocide ruling",
+      "link": "https://www.straitstimes.com/asia/se-asia/myanmar-nationalists-protest-un-courts-genocide-ruling",
+      "date": "Sun, 29 Nov 2026",
+      "description": "The ICJ in November found that Myanmar perpetrated genocide against its Rohingya minority.",
+      "image": ""
+    },
+    {
+      "region": "Азия",
+      "source": "Straits Times",
+      "title": "South Korea spy agency denies offering China intel on Taiwan",
+      "link": "https://www.straitstimes.com/asia/east-asia/south-korea-spy-agency-denies-offering-china-intel-on-taiwan",
+      "date": "Sun, 29 Nov 2026",
+      "description": "Broadcaster TV Chosun had reported that the NIS had offered China intelligence to win the release of a detained South Korean.",
+      "image": ""
+    },
+    {
+      "region": "Азия",
+      "source": "Straits Times",
+      "title": "Malaysia PM Anwar says he asked Loke to resume duties as Transport Minister",
+      "link": "https://www.straitstimes.com/asia/se-asia/malaysian-pm-anwar-says-he-asked-loke-to-resume-duties-as-transport-minister",
+      "date": "Sun, 29 Nov 2026",
+      "description": "Anwar maintained that the responsibility to serve the people and the country should take precedence.",
+      "image": ""
     },
     {
       "region": "Азия",
@@ -244,42 +280,6 @@
       "link": "https://www.straitstimes.com/asia/se-asia/cambodia-defends-five-year-wait-to-shed-least-developed-country-status-in-2029",
       "date": "Sun, 29 Nov 2026",
       "description": "Laos became the first country in South-east Asia to graduate from the UN category on Nov 24, after 55 years on the list.",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Straits Times",
-      "title": "New Zealand PM Luxon holds 'constructive' coalition talks with Opportunity's Wong",
-      "link": "https://www.straitstimes.com/asia/new-zealand-pm-luxon-holds-constructive-coalition-talks-with-opportunitys-wong",
-      "date": "Sun, 29 Nov 2026",
-      "description": "SYDNEY, Nov 29 - New Zealand Prime Minister Christopher Luxon on Sunday held talks with the centrist Opportunity Party to try to k",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Straits Times",
-      "title": "Victoria state election result is a call for change and warning for Albanese",
-      "link": "https://www.straitstimes.com/asia/australianz/victoria-state-election-result-is-a-call-for-change-and-warning-for-pm-albanese",
-      "date": "Sun, 29 Nov 2026",
-      "description": "Prime Minister Anthony Albanese faces a disgruntled nation increasingly in the mood for change.",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Straits Times",
-      "title": "Man dies after assault at train station near Tokyo’s Shibuya",
-      "link": "https://www.straitstimes.com/asia/east-asia/man-dies-after-assault-at-train-station-near-tokyos-shibuya",
-      "date": "Sun, 29 Nov 2026",
-      "description": "The suspect, described as in his 20s and around 170cm tall, fled the scene.",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Straits Times",
-      "title": "Who are Philippine ex-president Duterte’s alleged drug war ‘co-perpetrators’?",
-      "link": "https://www.straitstimes.com/asia/se-asia/who-are-philippine-ex-president-dutertes-alleged-drug-war-co-perpetrators",
-      "date": "Sun, 29 Nov 2026",
-      "description": "The court named eight men, who were all key officials during the 2016-2022 Duterte presidency.",
       "image": ""
     },
     {
@@ -339,6 +339,42 @@
     {
       "region": "Таиланд",
       "source": "The Thaiger",
+      "title": "Thailand seeks 20% cut in airline fare caps ahead of holidays",
+      "link": "https://thethaiger.com/news/world/aviation/thailand-20-percent-airline-fare-caps-holidays",
+      "date": "Sun, 29 Nov 2026",
+      "description": "Five airlines operating in Thailand have agreed to consider lowering their maximum ticket prices by 20% ahead of the New Year holi",
+      "image": "https://thethaiger.com/wp-content/uploads/2026/11/สำเนาของ-23-34-46.jpg"
+    },
+    {
+      "region": "Таиланд",
+      "source": "The Thaiger",
+      "title": "Anutin orders Prachin Buri e-waste factories shut as only 2 of 7 held licences",
+      "link": "https://thethaiger.com/news/eastern-thailand/anutin-prachin-buri-e-waste-factories-shut",
+      "date": "Sun, 29 Nov 2026",
+      "description": "The prime minister said operators stripped metals from imported electronic waste, then mixed the leftovers with soil and handed th",
+      "image": "https://thethaiger.com/wp-content/uploads/2021/09/tg-logo-sq-1200-wh-bl.jpg"
+    },
+    {
+      "region": "Таиланд",
+      "source": "The Thaiger",
+      "title": "British man wanted in Phuket cannabis case arrested in Ranong",
+      "link": "https://thethaiger.com/hot-news/crime/british-man-phuket-cannabis-case-arrested-ranong",
+      "date": "Sun, 29 Nov 2026",
+      "description": "A 24 year old British man wanted in Phuket over alleged illegal cannabis sales and unauthorised business operations was arrested n",
+      "image": "https://thethaiger.com/wp-content/uploads/2026/11/สำเนาของ-23-34-42.jpg"
+    },
+    {
+      "region": "Таиланд",
+      "source": "The Thaiger",
+      "title": "Crowds fill Pattaya Beach as fireworks festival ends, 1 billion baht expected",
+      "link": "https://thethaiger.com/news/pattaya/pattaya-fireworks-festival-final-night-crowds",
+      "date": "Sun, 29 Nov 2026",
+      "description": "Thai and foreign visitors packed Pattaya Beach for the final night of the 15th international fireworks festival, which organisers",
+      "image": "https://thethaiger.com/wp-content/uploads/2026/11/thaiger-Pattayas-billion-baht-night-sky.jpg"
+    },
+    {
+      "region": "Таиланд",
+      "source": "The Thaiger",
       "title": "Two youths die after pickup rams motorcycles outside Chiang Mai stadium",
       "link": "https://thethaiger.com/news/chiang-mai/chiang-mai-stadium-pickup-rams-motorcycles-two-youths-die",
       "date": "Sun, 29 Nov 2026",
@@ -356,39 +392,30 @@
     },
     {
       "region": "Таиланд",
-      "source": "The Thaiger",
-      "title": "Firefighters denied entry to Chinese-owned factory in Rayong",
-      "link": "https://thethaiger.com/news/national/firefighters-denied-entry-chinese-owned-factory-rayong",
+      "source": "Khaosod English",
+      "title": "Former army commander Boonsin to leave monkhood and resume military advisory role",
+      "link": "https://www.khaosodenglish.com/politics/2026/11/29/former-army-commander-boonsin-to-leave-monkhood-and-resume-military-advisory-role/",
       "date": "Sun, 29 Nov 2026",
-      "description": "Firefighters were reportedly refused entry to a Chinese-owned factory in Rayong after responding to a fire that sent smoke and a s",
-      "image": "https://thethaiger.com/wp-content/uploads/2026/11/สำเนาของ-23-34-36.jpg"
+      "description": "UDON THANI — 29 November 2026, Gen. Boonsin Padklang, former commander of the Second Army Region, is scheduled to leave the Buddhi",
+      "image": ""
     },
     {
       "region": "Таиланд",
-      "source": "The Thaiger",
-      "title": "Chinese man allegedly pulls gun on guard at Prachin Buri warehouse",
-      "link": "https://thethaiger.com/news/eastern-thailand/chinese-man-gun-guard-prachin-buri-warehouse",
+      "source": "Khaosod English",
+      "title": "Songkhla farmers report 100 cattle deaths amid foot-and-mouth disease concerns",
+      "link": "https://www.khaosodenglish.com/news/2026/11/29/songkhla-farmers-report-100-cattle-deaths-amid-foot-and-mouth-disease-concerns/",
       "date": "Sun, 29 Nov 2026",
-      "description": "Police reportedly arrested all suspects after a truck left a Prachin Buri warehouse with bags the company suspects held impounded",
-      "image": "https://thethaiger.com/wp-content/uploads/2026/11/thaiger-Gun-pulled-at-warehouse-gate.jpg"
+      "description": "SONGKHLA — 29 November 2026, the Southern Swine Raisers Trade Association has stepped up surveillance for foot-and-mouth disease (",
+      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/11/Songkhla-farmers-report-100-cattle-deaths-amid-foot-and-mouth-disease-concerns.jpg"
     },
     {
       "region": "Таиланд",
-      "source": "The Thaiger",
-      "title": "Thai woman loses 30,000 baht to fake foreign boyfriend",
-      "link": "https://thethaiger.com/news/chiang-mai/thai-woman-loses-30000-baht-fake-foreign-boyfriend",
+      "source": "Khaosod English",
+      "title": "Pattaya fireworks festival generates 1.84 billion baht, drone show considered for 2027",
+      "link": "https://www.khaosodenglish.com/tourism/2026/11/29/pattaya-fireworks-festival-generates-1-84-billion-baht-drone-show-considered-for-2027/",
       "date": "Sun, 29 Nov 2026",
-      "description": "A 63 year old Thai woman lost more than 30,000 baht of borrowed money to an online romance scam after travelling to Chiang Mai Int",
-      "image": "https://thethaiger.com/wp-content/uploads/2026/11/สำเนาของ-23-34-32-2.jpg"
-    },
-    {
-      "region": "Таиланд",
-      "source": "The Thaiger",
-      "title": "Immigration police arrest 6 South Koreans in Bangkok gambling raid",
-      "link": "https://thethaiger.com/news/bangkok/six-south-koreans-arrested-bang-na-gambling-raid-bangkok",
-      "date": "Sun, 29 Nov 2026",
-      "description": "Thai immigration police and South Korean officers raided a rented Bang Na house linked to five gambling websites with more than 20",
-      "image": "https://thethaiger.com/wp-content/uploads/2026/11/thaiger-Six-South-Korean-gambling-suspects-arrested.jpg"
+      "description": "CHONBURI — 29 November 2026, the Pattaya International Fireworks Festival 2026 recorded more than 407,000 visitor trips and genera",
+      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/11/Pattaya-fireworks-festival-generates-1.84-billion-baht-drone-show-considered-for-2027.jpg"
     },
     {
       "region": "Таиланд",
@@ -397,7 +424,7 @@
       "link": "https://www.khaosodenglish.com/news/2026/11/29/central-group-heir-phum-chirathivat-dies-in-accident/",
       "date": "Sun, 29 Nov 2026",
       "description": "BANGKOK — Phum Chirathivat, a next-generation business executive and heir to the Central Group business empire, has died following",
-      "image": ""
+      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/11/Central-Group-heir-Phum-Chirathivat-dies-in-accident.jpg"
     },
     {
       "region": "Таиланд",
@@ -409,85 +436,94 @@
       "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/11/Thailand-and-Myanmar-pledge-cooperation-on-cross-border-pollution-and-crime.jpg"
     },
     {
-      "region": "Таиланд",
-      "source": "Khaosod English",
-      "title": "Ukrainian man found with both legs broken at luxury Phuket condo",
-      "link": "https://www.khaosodenglish.com/news/2026/11/29/ukrainian-man-found-with-both-legs-broken-at-luxury-phuket-condo/",
+      "region": "Россия",
+      "source": "Лента.ру",
+      "title": "Французский аналитик назвал главное преимущество России",
+      "link": "https://lenta.ru/news/2026/11/29/frantsuzskiy-analitik-nazval-glavnoe-preimuschestvo-rossii/",
       "date": "Sun, 29 Nov 2026",
-      "description": "PHUKET — 28 November 2026, police are investigating after a 31-year-old Ukrainian man was found with both legs broken near a swimm",
-      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/11/Ukrainian-man-found-with-both-legs-broken-at-luxury-Phuket-condo.jpg"
-    },
-    {
-      "region": "Таиланд",
-      "source": "Khaosod English",
-      "title": "Fire destroys rooftop restaurant near Phra Nang Klao Bridge",
-      "link": "https://www.khaosodenglish.com/news/2026/11/29/fire-destroys-rooftop-restaurant-near-phra-nang-klao-bridge/",
-      "date": "Sun, 29 Nov 2026",
-      "description": "NONTHABURI — 29 November 2026, a fire broke out at a rooftop beer hall and restaurant overlooking the Chao Phraya River near Phra",
-      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/11/Fire-destroys-rooftop-restaurant-near-Phra-Nang-Klao-Bridge.jpg"
-    },
-    {
-      "region": "Таиланд",
-      "source": "Khaosod English",
-      "title": "Malaysian livestream seller draws backlash after shouting at grocery store guard",
-      "link": "https://www.khaosodenglish.com/life/2026/11/28/malaysian-livestream-seller-draws-backlash-after-shouting-at-grocery-store-guard/",
-      "date": "Sat, 28 Nov 2026",
-      "description": "A Malaysian livestream drew backlash online after footage showed her shouting at a security guard in front of the manager at popul",
-      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/11/0-0-feat-3.jpg"
+      "description": "",
+      "image": "https://icdn.lenta.ru/images/2026/11/29/10/20261129104658858/pic_a2b6ebcbf01e0dc6018858911efe0090.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Раскрыта реакция Европы на слова Кушнера о России и Украине",
-      "link": "https://lenta.ru/news/2026/11/29/raskryta-reaktsiya-evropy-na-slova-kushnera-o-rossii-i-ukraine/",
+      "title": "Сына певицы Валерии заподозрили в создании финансовой пирамиды",
+      "link": "https://lenta.ru/news/2026/11/29/syna-pevitsy-valerii-zapodozrili-v-sozdanii-finansovoy-piramidy/",
       "date": "Sun, 29 Nov 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/assets/webpack/images/lenta_og.8735b949.png"
+      "image": "https://icdn.lenta.ru/images/2026/11/29/10/20261129104030705/pic_8afb60382d292d3866edeed79222f7df.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Над территорией России за ночь сбили более тысячи украинских беспилотников",
-      "link": "https://lenta.ru/news/2026/11/29/nad-territoriey-rossii-za-noch-sbili-bolee-tysyachi-ukrainskih-bespilotnikov/",
+      "title": "Названо число атак ВСУ на Белгородскую область за сутки",
+      "link": "https://lenta.ru/news/2026/11/29/nazvano-chislo-atak-vsu-na-belgorodskuyu-oblast-za-sutki/",
       "date": "Sun, 29 Nov 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/11/29/08/20261129084519017/pic_7446a2cf13faa41196fa6b1aa9cbe630.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/11/29/10/20261129103211886/pic_c35d0699a56ff2cf5d052c8b330d3b66.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Российские военные ударили по центру хранения грузов ВСУ и мосту на Украине",
-      "link": "https://lenta.ru/news/2026/11/29/rossiyskie-voennye-udarili-po-tsentru-hraneniya-gruzov-vsu-i-mostu-na-ukraine/",
+      "title": "Молния ударила в российский самолет во время посадки",
+      "link": "https://lenta.ru/news/2026/11/29/molniya-udarila-v-rossiyskiy-samolet-vo-vremya-posadki/",
       "date": "Sun, 29 Nov 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/11/29/08/20261129083809963/pic_6031b88a7e0bfc7fb9835366523c0c25.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/11/29/10/20261129102808079/pic_84751ef507936612383990d8ca8b4a56.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "«Позволит доходам угнаться за ростом цен». В России снова призвали ввести тринадцатую пенсию",
-      "link": "https://lenta.ru/news/2026/11/29/long-pozvolit-dohodam-ugnatsya-za-rostom-tsen-v-rossii-snova-prizvali-vvesti-trinadtsatuyu-pensiyu/",
+      "title": "Россиянка перечислила пять переоцененных блюд Турции",
+      "link": "https://lenta.ru/news/2026/11/29/rossiyanka-perechislila-pyat-pereotsenennyh-blyud-turtsii/",
       "date": "Sun, 29 Nov 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/11/29/08/20261129082324200/pic_bb9254cc613ec31179b0146625cd8097.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/11/27/15/20261127152907129/pic_9eb4c21c37c1aa1d57e3e6faa26f6bf3.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Российские войска атаковали сухогруз с грузами двойного назначения в Черном море",
-      "link": "https://lenta.ru/news/2026/11/29/rossiyskie-voyska-atakovali-suhogruz-s-gruzami-dvoynogo-naznacheniya-v-chernom-more/",
+      "title": "Канаду лишили двух турниров из-за недопуска российских спортсменов",
+      "link": "https://lenta.ru/news/2026/11/29/kanadu-lishili-dvuh-turnirov-iz-za-nedopuska-rossiyskih-sportsmenov/",
       "date": "Sun, 29 Nov 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/11/29/08/20261129083917945/pic_7ac0eac411ebe4f698168dc3e4551e4b.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/11/29/10/20261129101022673/pic_12523b3f9e4d04c6a7ad5821af7e2f36.jpg"
     },
     {
-      "region": "Россия",
-      "source": "Лента.ру",
-      "title": "Российские войска поразили производящие боеприпасы для ВСУ цеха табачной фабрики",
-      "link": "https://lenta.ru/news/2026/11/29/rossiyskie-voyska-porazili-proizvodyaschie-boepripasy-dlya-vsu-tseha-tabachnoy-fabriki/",
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "Дед Мороз из Великого Устюга раскрыл свое заветное желание перед Новым годом",
+      "link": "https://www.amic.ru/news/ded-moroz-iz-velikogo-ustyuga-raskryl-svoe-zavetnoe-zhelanie-pered-novym-godom-597713",
       "date": "Sun, 29 Nov 2026",
-      "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/11/29/08/20261129083934500/pic_3c20268d8e5096a17348ff03104131ce.jpg"
+      "description": "Волшебник мечтает о мире во всем мире",
+      "image": "https://www.amic.ru/images/news/news/597713_size2.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "Алтай стал одним из самых популярных направлений для зимнего отдыха среди россиян",
+      "link": "https://www.amic.ru/news/altay-stal-odnim-iz-samyh-populyarnyh-napravleniy-dlya-zimnego-otdyha-sredi-rossiyan-597712",
+      "date": "Sun, 29 Nov 2026",
+      "description": "Но самым привлекательным туристическим местом стал Байкал",
+      "image": "https://www.amic.ru/images/news/news/555334_size2.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "В Барнауле убирают улицы после снегопада и метели",
+      "link": "https://www.amic.ru/news/v-barnaule-ubirayut-ulicy-posle-snegopada-i-meteli-597711",
+      "date": "Sun, 29 Nov 2026",
+      "description": "В городе также избавляются от наледей",
+      "image": "https://www.amic.ru/images/news/news/597711_size2.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "Онколог оценил возможность человечества победить рак",
+      "link": "https://www.amic.ru/news/onkolog-ocenil-vozmozhnost-chelovechestva-pobedit-rak-597708",
+      "date": "Sun, 29 Nov 2026",
+      "description": "Эксперт назвал такой исход маловероятным",
+      "image": "https://www.amic.ru/images/news/news/554625_size2.jpg"
     },
     {
       "region": "Барнаул",
@@ -495,53 +531,17 @@
       "title": "Дорожные службы привели в порядок улицы после ночного снегопада в Барнауле",
       "link": "https://www.amic.ru/news/dorozhnye-sluzhby-priveli-v-poryadok-ulicy-posle-nochnogo-snegopada-v-barnaule-597710",
       "date": "Sun, 29 Nov 2026",
-      "description": "Днем спцеиалисты продолжают работу",
+      "description": "Днем специалисты продолжают работу",
       "image": "https://www.amic.ru/images/news/news/597710_size2.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "\"Летит с небес не тая\". Сколько продлится снегопад, накрывший Барнаул в конце ноября",
+      "title": "\"Летит с небес, не тая\". Сколько продлится снегопад, накрывший Барнаул в конце ноября",
       "link": "https://www.amic.ru/news/letit-s-nebes-ne-taya-skolko-prodlitsya-snegopad-nakryvshiy-barnaul-v-konce-noyabrya-597709",
       "date": "Sun, 29 Nov 2026",
       "description": "Синоптики поделились прогнозом на ближайшие дни",
       "image": "https://www.amic.ru/images/news/news/538670_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "В Госдуме предложили ввести в России зарплату для мам",
-      "link": "https://www.amic.ru/news/v-gosdume-predlozhili-vvesti-v-rossii-zarplatu-dlya-mam-597706",
-      "date": "Sun, 29 Nov 2026",
-      "description": "\"Вложения в материнство — вложения в настоящее и будущее страны\", заявили там",
-      "image": "https://www.amic.ru/images/news/news/557344_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "Сибирячка скрылась с места ДТП и осталась без страховых выплат",
-      "link": "https://www.amic.ru/news/sibiryachka-skrylas-s-mesta-dtp-i-ostalas-bez-strahovyh-vyplat-597707",
-      "date": "Sun, 29 Nov 2026",
-      "description": "Суд не признал аварию страховым случаем",
-      "image": "https://www.amic.ru/images/news/news/559767_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "Алтайский конькобежец стал серебряным призером на Кубке России",
-      "link": "https://www.amic.ru/news/altayskiy-konkobezhec-stal-serebryanym-prizerom-na-kubke-rossii-597705",
-      "date": "Sun, 29 Nov 2026",
-      "description": "Регион на соревнованиях представляли четверо спортсменов",
-      "image": "https://www.amic.ru/images/news/news/597705_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "В центре Барнаула загорелась надворная постройка",
-      "link": "https://www.amic.ru/news/v-centre-barnaula-zagorelas-nadvornaya-postroyka-597704",
-      "date": "Sun, 29 Nov 2026",
-      "description": "В результате происшествия никто не пострадал",
-      "image": "https://www.amic.ru/images/news/news/378678_size2.jpg"
     }
   ]
 }
