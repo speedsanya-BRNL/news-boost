@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30 01:00",
+  "updated": "2026-11-30 03:01",
   "categories": [
     "Мир",
     "Европа",
@@ -15,55 +15,55 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "В ДНР светофоры продолжат работать при аварийных отключениях энергоснабжения",
-      "link": "https://tass.ru/obschestvo/28366879",
+      "title": "На выборах главы Гагаузии лидирует независимый кандидат Стояногло",
+      "link": "https://tass.ru/mezhdunarodnaya-panorama/28367001",
       "date": "Sun, 29 Nov 2026",
-      "description": "В то же время в регионе возможны отключения света ночью",
+      "description": "",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Депутаты \"Сильной Армении\" запустили флешмоб против проекта новой конституции",
-      "link": "https://tass.ru/mezhdunarodnaya-panorama/28366875",
+      "title": "В аэропорту Калуги ввели ограничения",
+      "link": "https://tass.ru/ekonomika/28366999",
       "date": "Sun, 29 Nov 2026",
-      "description": "Они разместили в своих соцсетях публикации, в которых пообещали не голосовать за вынесение проекта новой конституции на референдум",
+      "description": "Они необходимы для безопасности полетов",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "В Подмосковье подросток погиб от удара током на крыше электрички",
-      "link": "https://tass.ru/proisshestviya/28366873",
+      "title": "В Химках потушили пожар на складе",
+      "link": "https://tass.ru/proisshestviya/28366995",
       "date": "Sun, 29 Nov 2026",
-      "description": "Инцидент произошел на платформе станции Отдых МЦД-3",
-      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20261129/9607113.jpg"
-    },
-    {
-      "region": "Мир",
-      "source": "ТАСС",
-      "title": "В \"Мастерской \"12\" состоялась премьера спектакля \"Фро\" по рассказам Платонова",
-      "link": "https://tass.ru/kultura/28366865",
-      "date": "Sun, 29 Nov 2026",
-      "description": "Режиссер Александра Титова рассказала, что закладывала в постановку внутреннюю силу, на которую каждый человек должен опираться",
+      "description": "Специалисты МЧС России установят причину возгорания",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Ферстаппен гарантировал второе место в общем зачете \"Формулы-1\"",
-      "link": "https://tass.ru/sport/28366871",
+      "title": "На Ставрополье ввели режим повышенной готовности из-за снегопада",
+      "link": "https://tass.ru/obschestvo/28366993",
       "date": "Sun, 29 Nov 2026",
-      "description": "Чемпионом мира досрочно стал Кими Антонелли",
+      "description": "Также в регионе объявлено штормовое предупреждение",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Пушилин: котельные в ДНР будут обеспечиваться энергоснабжением в первую очередь",
-      "link": "https://tass.ru/politika/28366869",
+      "title": "В Калужской области ищут потушивших Вечный огонь снежками",
+      "link": "https://tass.ru/proisshestviya/28366991",
       "date": "Sun, 29 Nov 2026",
-      "description": "Глава региона отметил, что при аварийных отключениях без непопулярных решений, без болезненных решений не обойтись",
+      "description": "Полицейские устанавливают личности несовершеннолетних",
+      "image": ""
+    },
+    {
+      "region": "Мир",
+      "source": "ТАСС",
+      "title": "Аэропорт Калининграда вернулся к штатному расписанию после задержек",
+      "link": "https://tass.ru/ekonomika/28366989",
+      "date": "Sun, 29 Nov 2026",
+      "description": "На прилет и вылет 28 ноября задерживались 11 самолетов",
       "image": ""
     },
     {
@@ -90,7 +90,7 @@
       "title": "Тайваньская оппозиция отбивается от критиков Пекина за сохранение поста мэра Тайбэя",
       "link": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss",
       "date": "Sun, 29 Nov 2026",
-      "description": "Однако правящая ДПП, партия, которую Пекин считает сепаратистской, одержала победу в других областях, считающихся оплотами оппозиции.",
+      "description": "Однако правящая ДПП, партия, которую Пекин считает сепаратистской, одержала победу в других регионах, считающихся оплотами оппозиции.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0581/live/5cbbafc0-eb93-11f1-a094-5fdc692f3e33.jpg"
     },
     {
@@ -177,6 +177,15 @@
     {
       "region": "США",
       "source": "NPR News",
+      "title": "Ожидается, что штормы повлияют на путешествия некоторых людей, поскольку миллионы людей отправляются домой после Дня Благодарения",
+      "link": "https://www.npr.org/2026/11/29/nx-s1-6057169/storms-post-thanksgiving-holiday-travel-weather",
+      "date": "Sun, 29 Nov 2026",
+      "description": "Штормовая погода прогнозируется в один из самых загруженных периодов года для путешествий: TSA заявляет, что проверит три миллиона",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3498x2332+0+0/resize/3498x2332!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F42%2Fba%2Fb98d6d7c4273addda3dac8e899a6%2Fap26329792588583.jpg"
+    },
+    {
+      "region": "США",
+      "source": "NPR News",
       "title": "Совет колледжа утверждает, что хакеры, вероятно, использовали ИИ для доступа к учетным записям студентов",
       "link": "https://www.npr.org/2026/11/29/nx-s1-6057155/college-board-hackers-ai-access-student-accounts",
       "date": "Sun, 29 Nov 2026",
@@ -198,7 +207,7 @@
       "title": "Губернатор Гэвин Ньюсом взялся за бездомность. Когда он уходит, кризис в Калифорнии остается",
       "link": "https://www.npr.org/2026/11/29/nx-s1-6053126/gov-gavin-newsom-homelessness-californias-crisis",
       "date": "Sun, 29 Nov 2026",
-      "description": "Губернатор Калифорнии-демократ – и, вероятно, надеется на это в Белом доме – пытался решить проблему бездомности. Его амбициозная программа сдвинулась с места",
+      "description": "Губернатор Калифорнии-демократ – и, вероятно, подавал надежды в Белом доме – пытался решить проблему бездомности. Его амбициозная программа сдвинулась с места",
       "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5712x4284+0+0/resize/5712x4284!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F69%2Fe9%2Fee381fd9456c9bb1069803544621%2Fcalif-homelessness-tiny-home-03.jpg"
     },
     {
@@ -216,71 +225,8 @@
       "title": "Пакистан направит войска в Саудовскую Аравию для укрепления обороны после атак хуситов",
       "link": "https://www.npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks",
       "date": "Sun, 29 Nov 2026",
-      "description": "Военные Пакистана объявили в воскресенье, что отправят войска, чтобы помочь укрепить оборону Саудовской Аравии на фоне неустанной",
+      "description": "Пакистанские военные объявили в воскресенье, что отправят войска, чтобы помочь укрепить оборону Саудовской Аравии в условиях безжалостной",
       "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4804x3202+0+0/resize/4804x3202!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F92%2F1e%2F3ed507534e918ea18e22aa3b2233%2Fap26333289990434.jpg"
-    },
-    {
-      "region": "США",
-      "source": "NPR News",
-      "title": "5 способов, которыми штаты могут расширить доступ к голосованию после победы демократов на выборах",
-      "link": "https://www.npr.org/2026/11/29/nx-s1-6047662/state-voting-changes-democrats",
-      "date": "Sun, 29 Nov 2026",
-      "description": "Победы демократов в таких штатах, как Аризона, Пенсильвания и Висконсин, могут положить начало усилиям по расширению избирательных прав и доступа к избирательным бюллетеням",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8256x5504+0+0/resize/8256x5504!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6a%2F3d%2Fdbc590ce4f35b9e39ac3b4cfaa35%2Fgettyimages-2302892630.jpg"
-    },
-    {
-      "region": "США",
-      "source": "США (СМИ)",
-      "title": "«Вэнс – всё»: нового преемника Трампа предложили в США",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZllQLUU1SkNwTWJHMm1xbFJhaGRlVFNTV2JrSFZlcVMzQ2lzOFozdVBzRlVxRENBX1E5NldqdGM4MVRZYUV6STVoOFVrN0I4c3dQTENaQkc2Z1pRNzBvQ3hRaVRqR1l0YmhLSWR4ckdxdE5OX2tlZW9qSGowbnJNbnBYa3RrNDhp?oc=5",
-      "date": "Sat, 28 Nov 2026",
-      "description": "",
-      "image": ""
-    },
-    {
-      "region": "США",
-      "source": "США (СМИ)",
-      "title": "Крупнейшее банкротство банка в США за два года",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMko2S1R2c2otRzg1NkxySHI4eDJxalhqWWVZQU9fNUNhanMxR05qVC1Jb09TYlVQN0F4dVRqNVVnZHlMUnNIaUptQjY4ODBhY1JqeXVsRGFoNGtWUzByZEhoTzJaZjZEQjR0R24xQmNKbWlBMFlub2JGRDhHSjIxcWtUZ19PUDR4MGZnNDJhRk41bnN3d0JFOTFMVHJXWUFvUWZoNg?oc=5",
-      "date": "Sun, 29 Nov 2026",
-      "description": "",
-      "image": ""
-    },
-    {
-      "region": "США",
-      "source": "США (СМИ)",
-      "title": "В США беременную заключенную перевозили без наручников. Когда сотрудники тюрьмы вышли за гамбургерами, она просто пересела за руль и уехала",
-      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOLUs5T2cxYzdHZlloZFpwVllWQ3Nncldyb1RlSU5IRVN5TVJfZ1VVa18zVGpTbnFvVHlJaFl0eHUza2ludUF5Y1lkQnJCWldkdjFFUWc4R0djaXBuRHlGRmxSQ2pJQnlHa2ZmYUpyNkhTOXBSa3ZRU3RXaVYtMjhPVThwMlNoQUw4N3VSczV4VUNGRXRzLWxfbnFaXzAzZUktYXZqNmx4Y29nZ3JFWjhzOFI0UHRoTnJWOU1COGZndUczajM0SXhqTEVhR3U3SkJXSmREYko2QWV6Q3JFdjJoUWp4T1FPb0NndXJ1Mkt1QllhODVXMnRxNDhoeGJHaVNWTlhFaFgyeVlNZ0Zi0gGSAkFVX3lxTE5mVy04UndoNEl5SjIxc1Fpa1VWNHRWTVFwZWstRFlJOHNQSHlLeXZ5RVVTb0FGZTd0V0Z0YzdtNm5wYU9WTVdReXRwQjFsMzJucEZkUDFqQ2VXMlEwenNCUFk1Rm1ZT0phbThuc0MtTG1xWEVKWTNJak5hTFEyaE9CaFRRVUV4dEpjendNeW9oR3BMSVBFQXowVy1NdEhyM0JrVlVSVmk1VlVBSFBaNTFES04tOHhVanR0aWpnTDZHem9zbWZzY0FCUzhDZGlfbkN5OEFObmJjbWlQMF9RejJJd1AzT3huUUlOSGtIQXdfWEdvb0pHSEdTZG1Dd3d5SFpGZmxKNEpyZ2psdUxHYml6clE?oc=5",
-      "date": "Fri, 27 Nov 2026",
-      "description": "",
-      "image": ""
-    },
-    {
-      "region": "США",
-      "source": "США (СМИ)",
-      "title": "Live - \"Синее цунами\": демократы берут под контроль Палату представителей и Сенат",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBFNEtFREw4amtqTlJoOTh0Vk9DM3JvX0hrTmVfdjI0TUxZMmdqa2J5RDNPU3BNanJTMGhTemF2M01EZ3RqNXNWMTJkMFB6ZkUxZ3BISHI2elgwS3U5ZHdlTWIwN2lqUDg?oc=5",
-      "date": "Wed, 04 Nov 2026",
-      "description": "",
-      "image": ""
-    },
-    {
-      "region": "США",
-      "source": "США (СМИ)",
-      "title": "Иран использовал систему Starlink для ударов по американским войскам",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1PdXhIN1VpMHpIR3BPUXJyZ3psQzhzV0FSc2ZUeUhld3FJblZLMkFqcHJsNjdwb2lwcjdNNkY0azVESUhyVVloVERNd2p3QdIBS0FVX3lxTE5wMElIdHpvNTRHaWVpckJyaThnYS1Oc2NPaTZVNFdrSGFDUkVlbUZHdG8yUWFoRy1GV0hMTlVsMHZkLXdKRU9oT3Nwbw?oc=5",
-      "date": "Sun, 29 Nov 2026",
-      "description": "",
-      "image": ""
-    },
-    {
-      "region": "США",
-      "source": "США (СМИ)",
-      "title": "Иран сообщил об атаке США на рыбацкую лодку",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbWZtWEc4ejdwR1ozUGQ5ODNOWll4V2l6REdmSS0yUGN0Wk8xcHcyNTJ4Q2xxaEctVzdXWndLQTVCUnFrcTJtcnJISTZ4SVlVNkhWaUlkUjVnNC1UUURodlZtY0lfTm9TeTNEdXRxN3BXbWVxNU16Rkh5dXV4XzhfaFJqVdIBSkFVX3lxTE1TaXpKMVprUEVKMlpyd0Q0allRRk54QUFmWE9hUTZmbkgxYXlnbm9BYzBIV2FBZFd0N251WDVLQlBvZ1AxLVlaTm5B?oc=5",
-      "date": "Sun, 29 Nov 2026",
-      "description": "",
-      "image": ""
     },
     {
       "region": "Азия",
@@ -324,7 +270,7 @@
       "title": "Пума Шен из ДПП не смогла победить в Тайбэе, но произвела фурор на президентских выборах в Тайване в 2028 году",
       "link": "https://www.straitstimes.com/asia/east-asia/dpps-puma-shen-fails-to-win-taipei-but-makes-waves-for-taiwans-2028-presidential-poll",
       "date": "Sun, 29 Nov 2026",
-      "description": "Потеря Тайчжуна замутила ситуацию в выдвижении Гоминьданом своего кандидата в президенты на выборах 2028 года.",
+      "description": "Потеря Тайчжуна замутила ситуацию в выдвижении Гоминьданом своего кандидата в президенты на 2028 год.",
       "image": ""
     },
     {
@@ -334,60 +280,6 @@
       "link": "https://www.straitstimes.com/asia/se-asia/electricity-supply-to-sabahs-east-coast-gradually-restored",
       "date": "Sun, 29 Nov 2026",
       "description": "Линия электропередачи была восстановлена ​​на три дня раньше запланированного на 2 декабря срока.",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Азия (СМИ)",
-      "title": "Лукашенко направился в поездку по странам Персидского залива и Юго-Восточной Азии",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE10MWtNMDBMU1ZmdjZsQ3ktNDFwSjlzb2p6czhETURJV0t3SkVFQmZKOTdMSFM4OTVpdEdBVDh2ZElOb3RDVW15Uzl6RVlsQdIBS0FVX3lxTE9ueG5oOHJtT3RMQzZISUlpR3FwZFZCd3VzUTVtY25hRzZFQ0RDV2NjTUZIbm5YdWpYZ1JxZnFPcWhPUkZDSXlSN0pPUQ?oc=5",
-      "date": "Fri, 27 Nov 2026",
-      "description": "",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Азия (СМИ)",
-      "title": "В Улан-Баторе пройдет Чемпионат Азии по пауэрлифтингу",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE05S1B4NFJZY2NjYkQ3bEZXZkZNV25PdzVTaHIzR1FIVm5udEx0TXlzZWRFYklsa0ZJaUxoNVYyLVFpU3Z5X2NZWQ?oc=5",
-      "date": "Sun, 29 Nov 2026",
-      "description": "",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Азия (СМИ)",
-      "title": "Nvidia остановила поставки ИИ-серверов сразу в четыре страны Азии",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNS2RQRlR0aXRWMWtqTnQ1ckZ6ZURxeVdUY3VJcmQwRWFhQXZYQjdDc0ZaRmJPMFJDN1NjNjFkWE5kZW5ZS0UyejQ3RVRNSmV5eVhVVVhnM3JFeThzdGwxYVN3bjlheEczQWd0eEQ4ekZmcnpjU3REb19DaDBXUE5kNW9ncWtFR09wVnBMQ2k5S1F0NTM1QWFxc3ZRUWRMS1NhZ1BvWnRXOFlYNWfSAbABQVVfeXFMTk5aQ19GcUxXSEZ2V3VBU2R6cjhmU0pkM2JYUW45d2Y4aC1KRWdtZG00MG1LMWZfSDhIdGVPV3ZFcEVRcXU0aHM0Vm5tNEExeWxhOXhuV3NUcl9Ydlg3YlAyQnk0ZWw2LTR0X2ZUYWVYZ3BRQVdQZ21OVGJFYnZxQjRKQ1pjbXBsVXNXa3p5Zmt1UDhjaWFKX29PZnhKaTZVSk9YZmUtdWgxN3NxNFR5a3o?oc=5",
-      "date": "Fri, 27 Nov 2026",
-      "description": "",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Азия (СМИ)",
-      "title": "Как законно спилить дерево в Таджикистане? - Азия-Плюс",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSjdQNHFINXRhQVFmdU5XVzVURmE2Y2lucFZmV2VHQlVoLUNmeTFUYVRTVnc5Ti1GYUFjdG1kUTR5VHFpVWYwdUdxdHhUSXROTU8zUzVsOHFKYjhpUnMydlJBNTFaM0Zib2VoelUzZGNkWjg4bi1SSEdpZ3YyT2lBZg?oc=5",
-      "date": "Sun, 29 Nov 2026",
-      "description": "",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Азия (СМИ)",
-      "title": "Медиагруппа «Большая Азия» начинает сотрудничество с Телерадиокомпанией Чэнду",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcnVwbkl4VGFRRG02NllQSWJZYXRXN2RCQzc0dk1FcVF3am5VUEExZ3hLTTlYZVpNMmY1ZXBLMWFTSDRoSDNvMlZtZjRtM3BaRFlIT3ZuMlJ6YlJiS2hTZVVZOXJKT2tzNEZDWms3MTc2VDlwVkRVS0l2VENVTkhFX29LcFhoT0hSMmpKQS0xTS1QbFVHVHhlbmdPdkhVRHlo?oc=5",
-      "date": "Fri, 27 Nov 2026",
-      "description": "",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Азия (СМИ)",
-      "title": "Россиянин поехал в Азию и стал семенем по документам",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUmV4ODAyek1nS2kyVEI1eDhWS0Q2MXJ1LUlxVkt0Z2F4NWNWT25Xd190dFRYcVc0ZUFZUFdkS1ZHUGdLdGl2T0xhU3VXQnZMY2ZwZzlRakNTdlY1R3RLd2dRY3hhMTVTcGtyQjJ5MzVCN1NSQmJIWkFXNkVfS1ZnQzJBeWcxdGs1SjVQUFhXSVJzNDhENkV1c9IBnAFBVV95cUxPR3Z3X1l3bjh4WUlOb3FubFBxT3k2LVJ6cDZyZm52UUtJRlhYRjZscjI2S0ZRQVgxMGFyOHNkZWpvdE94OFVXeC1rZVZxNmRGV0RmcXlOY2NHcDRhQVUzRlpfY2J3WGlHRTY2UTJRZ3lidE5RSndnMXUzemhpVkx4aVpwSUFCVHBoUVFRcGdlVFVKN2o3eWt3c3J5emc?oc=5",
-      "date": "Sun, 29 Nov 2026",
-      "description": "",
       "image": ""
     },
     {
@@ -443,60 +335,6 @@
       "date": "Thu, 26 Nov 2026",
       "description": "",
       "image": "https://video.cgtn.com/news/2026-11-26/From-Fisherwoman-to-Birdwatcher-1SnE7mPpARO/video/wu_1k8ara98d9in1eop1hca1b59k3ga/wu_1k8ara98d9in1eop1hca1b59k3ga-1280.jpg"
-    },
-    {
-      "region": "Китай",
-      "source": "Китай (СМИ)",
-      "title": "Собянин поздравил москвичей с наградами на чемпионате по робототехнике в Китае",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE82VFRsYjQxQm0tX0RHZzFCN2RnamFkc2JjNzZFbU1VZGx1TWlaakNBNDRVeWVjSnpWYmRGV1ZDZXVrNGd2NVkwSFQ1LUhxTnNnWF9B?oc=5",
-      "date": "Sun, 29 Nov 2026",
-      "description": "",
-      "image": ""
-    },
-    {
-      "region": "Китай",
-      "source": "Китай (СМИ)",
-      "title": "В Китае начались экзамены для приема на госслужбу в 2027 году",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBmX0tHWlB4NFFrWDdHeGxoeFpvbEk5Y3ozS1loVTVFaDNIRkJGLUxvcjRHQXlWVS1lWjMtaDA3WWlETFBJZGdscTRYSEo5Rkt4RkVmUmFONVhhM2JWN3p4Qkcxbm5mZ3V2TzQ3czM2V2JEODhaZ0dFaEltQnM?oc=5",
-      "date": "Sun, 29 Nov 2026",
-      "description": "",
-      "image": ""
-    },
-    {
-      "region": "Китай",
-      "source": "Китай (СМИ)",
-      "title": "Ким Чен Ын и Си Цзиньпин могут встретиться уже в начале декабря",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTXZVdXEtNzlnQkFqMkdOU21jYi1aczZyMFBBajAyMVlYdkxzQlNxOEVfa0pqdm9HaTZ5T1JDOVFleUdhUDZDSllqSDZmVEZGUV85WnExOU1obk1RaDg0b0Z3cXpZUHdua243Vjc0OWl1NjJ1UWV4RGtlNy11NzRkanF0Z2xWZjNOdmVmMHRfU3hONDh6a2JTZ3Rpb0NyN2E0eVdzY0M4NEdCRnFxRGc?oc=5",
-      "date": "Sun, 29 Nov 2026",
-      "description": "",
-      "image": ""
-    },
-    {
-      "region": "Китай",
-      "source": "Китай (СМИ)",
-      "title": "В Китае впервые обнаружили целый череп южного мамонта",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5lNzk5d1pGNzQ2Yzh3TVd2QmxLY3ZaWnQ0bXRPTk16cy02RTZOMmwySmxfOEZZekNiV05hSnRFbnRnOE1ObXcwSnpHejl6Z9IBS0FVX3lxTFBTRzc0MmNSNTR3NHl0VnN1bGowWmFOaHVfRnZtU2pua0Y4Mi1keUM3S2VIRmZ1dWFmWDQ4aksxb3VSWWIwYWJxVHNJcw?oc=5",
-      "date": "Sat, 28 Nov 2026",
-      "description": "",
-      "image": ""
-    },
-    {
-      "region": "Китай",
-      "source": "Китай (СМИ)",
-      "title": "Археологи нашли в Китае останки денисовцев и неизвестной группы древних людей",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaU4teEQ5R1pBbkREOXNPM1J2V2Q1dmNhQ2hjVVdUWE12UE9IUGVnT1NKM3VoV182dU1LU1JoVW5ybUR3YlVKZEZ2b3hfak5MR2xrSlB2d1BTVWFCaXM5clFlMFVuV2pQWFAyVXVFbnRDOEtGeVVmMkI5NEh6dU90TWtJZHhURElXY1BGSlFPRzh1QlJGVUlyamdPZk9Pb09oM2g4VjNyQdIBQkFVX3lxTE9WZGh2aWlRQ21yZDd5LUFXTFpfZjY2UEY2enNBV0pQdDU5RmhaS3JQZjBHMDZDTzZTR2FlM1hNcm9Ydw?oc=5",
-      "date": "Fri, 27 Nov 2026",
-      "description": "",
-      "image": ""
-    },
-    {
-      "region": "Китай",
-      "source": "Китай (СМИ)",
-      "title": "В Китае отреагировали на новые пошлины США, о которых стало известно после визита Трампа",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcXZEb2pvbWZ1MDVCR3FUdmRVQUNLWS0zYlcybjlrRHp2cmd1Qk4yTkxmQ1ZCeXZ4cldzcU9nWEowRWUxVmloZWtBZGRYN012MXgtQWlqTDZEYWN2Uzd5aDdSLTVtdWdVcmtxZThibTlBOFk3VVlreTJ2VmV4cFhwNlBYQ0NMZnc0QWhLVXgzcVo1Vm5SYnBjX05ySlFMRFZKN1B2ZTJFbzZLSmFnRGduZ2RoUTZWUmtlRmc?oc=5",
-      "date": "Thu, 26 Nov 2026",
-      "description": "",
-      "image": ""
     },
     {
       "region": "Таиланд",
@@ -598,166 +436,58 @@
       "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/11/Former-army-commander-Boonsin-to-leave-monkhood-and-resume-military-advisory-role.jpg"
     },
     {
-      "region": "Таиланд",
-      "source": "Таиланд (СМИ)",
-      "title": "В каких отелях Таиланда еще есть места на Новый год",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNX0pwR0pPdlZncnlSZFZ3cjRHb0hNZ1g4MjhpdjJRODlrZWJ1OFZjcEJwWDVHRXVweGtteldNekFRM0ZCUTQ5ZEJuSU1uZ3FqdUhqc2dGN3R1b0lfczd1S2owOTdnNEcxdlE3d3VPeVNJRDlEajk5NktveUxlNmNLSGZmb2tkLWVpVWlfOEtmWS1hMEpabHNj0gGcAUFVX3lxTE96c3RxMEtpUzJ5dGVaV211NVd2VEJhdzN0QmFSb21VTXZTbVctSEExSXdyWmhkY3lfX1o4UVhCMFQ1RERnRUcwa3ZwRWIzcE5Icy05NXcyTndVcmswbm41d09SLVpWUGhwNFRJaDVHTVFHcTNDNjU2T2tRR2lrOTBLbm5kd1ZUSDkwY0RuWjh4c0VET2dfNVozZXRFbA?oc=5",
-      "date": "Fri, 27 Nov 2026",
-      "description": "",
-      "image": ""
-    },
-    {
-      "region": "Таиланд",
-      "source": "Таиланд (СМИ)",
-      "title": "Таиланд уже не тот: чем разочаровывает и привлекает Азия — честный отзыв нижегородки",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdFRWNmZ2SG81LWlFU2dMQnJGUjlhRlFTUjJnSXNxbmdWdy05MzdmaHVOdFpjV09SYllFNWdRUzhtX3c1UnhqVFBKOEEwMHFrWThhX1ZFTk1CZXp2XzZ0b3NxVklYQUt5dWJVbW83WF91THFqaHJmUlMtR2Q1S3JsQnJ2VnFBWjIybEdhbW1lSl9acXRiN1N3NEpNV1l3aVFjYVFsbFdWbFZHQTc2QzVhSDdYUkhGT2V2aUM3TVVHbTRoOUU2bXRsTA?oc=5",
+      "region": "Россия",
+      "source": "Лента.ру",
+      "title": "Джигурда вспомнил перелет перед инфарктом",
+      "link": "https://lenta.ru/news/2026/11/30/dzhigurda-vspomnil-perelet-pered-infarktom/",
       "date": "Sun, 29 Nov 2026",
       "description": "",
-      "image": ""
-    },
-    {
-      "region": "Таиланд",
-      "source": "Таиланд (СМИ)",
-      "title": "Реки Таиланда стали смертельно опасны из-за мышьяка",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPS1FFX0w5Tnktbmx1OXFMM2hsQU1Eak5LZlRTb2pjejdqUTFIU0lJcEgzLWhsa0Z5WWVabjhLMUlLTTFaU1phbmlXYnlSTVdaQTl3enlyY0VydkVpTEJfMVdZcGx3SzVKVE1kcWVxMXplbmlOTmtRbzNpdHZhNVBhcWFsTzVpdGxXdXo0TWJTM0lIZjVSTWFDb1hrVXE?oc=5",
-      "date": "Sat, 28 Nov 2026",
-      "description": "",
-      "image": ""
-    },
-    {
-      "region": "Таиланд",
-      "source": "Таиланд (СМИ)",
-      "title": "В реках Таиланда нашли мышьяк: опасно ли ехать туда на отдых?",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9zQmV3c2xJelNDcmJsRi1xcThSeV80THZnY0NhOWJmMGJURWN3eEg2NkdxT2N6NVBZanJoaEh4UjU1WHFkUWt4TnpTaGtuRGItakpfdlZmMXo?oc=5",
-      "date": "Sat, 28 Nov 2026",
-      "description": "",
-      "image": ""
-    },
-    {
-      "region": "Таиланд",
-      "source": "Таиланд (СМИ)",
-      "title": "Таиланд пригрозил санкциями повстанцам Мьянмы из-за загрязнения рек мышьяком",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZDBnUW5ZVHN2NG8xbnBWanc3bTREV0dpNkVuWjlVcVB4VGk2YjctQklBd0d6ck1yZzNrWVJKMVJva0xEUGw5MEI4Rk92OGwyXzJWQW15aXNjbWllRWdMcWQ1Ulh6V0g2ZE4zTW1MTzYyM0JsbThxMXZxTHc1Wk1NZUNLMXloUnpaQlZiMzhUZTVOQnV4?oc=5",
-      "date": "Sat, 28 Nov 2026",
-      "description": "",
-      "image": ""
-    },
-    {
-      "region": "Таиланд",
-      "source": "Таиланд (СМИ)",
-      "title": "Таиланд планирует соглашение с ЕС к концу 2027 года после сделки с США",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1ScWVINlNPYU9HbTJ5NmoyX0QteHhJZzlTYzlIMTd3eldWbXZfaVBLZzZGR0hjemw2U3ZMTXlLSVdmVnhtRExfOTdDRVVHbjgtQ3pEZ0FMUUtnY2g1a181Z3lYZVoxQ3pPMmVRMl9TV2EzQ3l1WVRn?oc=5",
-      "date": "Sat, 28 Nov 2026",
-      "description": "",
-      "image": ""
-    },
-    {
-      "region": "Паттайя",
-      "source": "Паттайя (СМИ)",
-      "title": "Следы крови и разбитые стёкла: в отеле в Паттайе нашли тело россиянки — страшные фото",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQjJ2Zmc4c0swaTI3Ylh0SWVicE1EX1pXaEtBOE1wSVJvWnZzeGFWaC1SX2NNbHVpVE1SdGUtUm9DdW1FODRZWDYtR1EtcFc2WXhfRTZ6QWtqN0JCeGN5cncyWVZnU3N2bW1WYkVEaWQ0cHpxUFhhR0R2c2E4MTFJeDVmZTVGTnIxOGhaMEptWVQ2ZXlnV25ueDkwSlJaWjF1SzFELVYxMnMxU1dBbXlEMU5PWdIBuwFBVV95cUxPc3NIRFd3d0pBckc3aHUxMThpOWl4QVliWS1YNGFuRXh3bWpCUXdaZjhwNGE1Nkd3QmpJNGtlUmlYUkViYkZwMnloajFzTHdnU1pncWdUUDRZYWJIcnl3LWtVSWNUbEdRbFQ2YnZWcWc0YnpDX29UNVptZ2xyUTBSRko5Q3hKMjlhTzhTYmVBSm5nQ21kSmc4RTVFalRhWkRQeUFtVGhnTjRkQWRXbFRtY3F2aVVMc3pXdEZJ?oc=5",
-      "date": "Sat, 28 Nov 2026",
-      "description": "",
-      "image": ""
-    },
-    {
-      "region": "Паттайя",
-      "source": "Паттайя (СМИ)",
-      "title": "Россиянку нашли мёртвой в отеле в Паттайе после ссоры с возлюбленным",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWXdzWEtfZzBYYjdmSW1jSVFvTElZSHlPN0E2SGNjXzNraUtpdFp4NE5DT0U5aElhdUhqSE52YWpkSlByTkliaWU1b0NQcXdFdFo3UlJabDdjbDQ2dTVUR1hweXhjNmtIV1Z3dHM4NkEyMEQtdzFsVENoMkoteXRXM0pESVFuTkdPN3NHcFJHMkNHZTJsZHJmSk05ejdaQQ?oc=5",
-      "date": "Sat, 28 Nov 2026",
-      "description": "",
-      "image": ""
-    },
-    {
-      "region": "Паттайя",
-      "source": "Паттайя (СМИ)",
-      "title": "Россиянка погибла в отеле в Таиланде при неясных обстоятельствах",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1jTHZxYmNmTmNnQ1AtbGc2UndzOWZRSTdhTUpINExCNVk3MTVTTjNLMnEzMjMtQXdJM3lXYTRKeDZWc1BQV2psdEl0TDRXZ0ZadnotRTA1MA?oc=5",
-      "date": "Sat, 28 Nov 2026",
-      "description": "",
-      "image": ""
-    },
-    {
-      "region": "Паттайя",
-      "source": "Паттайя (СМИ)",
-      "title": "Турист из России упал с 15-го этажа в Таиланде, но выжил",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOM2x0dkp3QmNGYUZaTUUwSWNZQk5faVYwdjJvNlRreWRwOWx4VkxjUzNOLXNTMU9XQ24xNGhfY1kwbHFiRHEwRTk3YUIzZDRBRWtvT0lraXU0VldIamI2MFNZbnV0R193QTlqSGJaYndnQlBuZkJtNzRKcGVpWUZVbHFpWnZ1N1JfNHZ6WGsyUGRvLVMw?oc=5",
-      "date": "Fri, 27 Nov 2026",
-      "description": "",
-      "image": ""
-    },
-    {
-      "region": "Паттайя",
-      "source": "Паттайя (СМИ)",
-      "title": "Россиянин выжил после падения с 15-го этажа в Паттайе",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPOV85RnJPZGZ5aEF5QTA0aE5sU3ZBc1dod0FMUmNpbHJuekdOaGctRWtSSHA2MTM1bnB6eTdxZnRsUGlKWkZYTVBEbTQ3R2x6NlpMbkN2MjEySDdMSG16SVFPajRCN21KbF9FNTRJeGZpU2ZBTUU3TUtiMnc1S1JkemZNNF9kUmVUSWVmb9IBlAFBVV95cUxQV0VvdGwxUDNBYUJjVktrZzlYVkU3R3FkNlVJc2NFWEp5aWtkN2FYTVdYZmFxRkVkaVNaLTl6WmRqbkd4cC1BRENCcU9FTUVyZlZQanFTY0U5emdtektjSTlTaU9VdDZ1RUlUVHZWOEE5am91N2o4SEVNUkdNeFFId3pHU0tucjFKRVh1Z2NtUlBEemN0?oc=5",
-      "date": "Fri, 27 Nov 2026",
-      "description": "",
-      "image": ""
-    },
-    {
-      "region": "Паттайя",
-      "source": "Паттайя (СМИ)",
-      "title": "30-летний россиянин чудом выжил, упав с 15-го этажа отеля в Паттайе",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSWd2bFhuWWNvWkZsY2ZWcmZaeVNMa1pMMVI0TGxYWk5rTTlLTDNoaDlTRzN2a0lGVXpvdG5zdWxFWms0LUkzWWpoekpaVHBjRTB3VDBndzA2NGYxTmRxSHplMVR5dG1JOW84cmRyeS1IYzFMMTdialk1RkFmOFNnNFpiMWhzb2N3SEhNM3NRbkRTdU9URUhoZXEwSy16R3JZcnYxbjdwSEhib1NQWnc?oc=5",
-      "date": "Fri, 27 Nov 2026",
-      "description": "",
-      "image": ""
+      "image": "https://icdn.lenta.ru/images/2026/11/29/22/20261129225757314/pic_74f5a1997b88b4aabea3c1e40c2ff74f.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "SpaceX запустила к МКС грузовой корабль Cygnus XL",
-      "link": "https://lenta.ru/news/2026/11/29/spacex-zapustila-k-mks-gruzovoy-korabl-cygnus-xl/",
+      "title": "Раскрыто число покинувших Украину граждан",
+      "link": "https://lenta.ru/news/2026/11/29/raskryto-chislo-pokinuvshih-ukrainu-grazhdan/",
       "date": "Sun, 29 Nov 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/11/29/20/20261129203818805/pic_b1c1ab2b4b6629116b9cbcac56e4dbae.jpeg"
+      "image": "https://icdn.lenta.ru/images/2026/11/29/22/20261129224935276/pic_3eda35e35e43bb9159836a390021a3b8.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Федерация водных видов спорта оценила лишение Канады турниров из-за недопуска россиян",
-      "link": "https://lenta.ru/news/2026/11/29/federatsiya-vodnyh-vidov-sporta-otsenila-lishenie-kanady-turnirov-iz-za-nedopuska-rossiyan/",
+      "title": "В отношении Европы к Киеву заметили изменение",
+      "link": "https://lenta.ru/news/2026/11/29/v-otnoshenii-evropy-k-kievu-zametili-izmenenie/",
       "date": "Sun, 29 Nov 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/11/29/17/20261129172326019/pic_c2fde1913906f94cdf1ab8ff3cf6f0f6.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/11/29/22/20261129225044403/pic_0c51df3654d64eb1b6730650171d385f.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Нейтральная страна создала риск попадания своего оружия на Украину",
-      "link": "https://lenta.ru/news/2026/11/29/neytralnaya-strana-sozdala-risk-popadaniya-svoego-oruzhiya-na-ukrainu/",
+      "title": "Оценены шансы «Спартака» обыграть аутсайдера РПЛ",
+      "link": "https://lenta.ru/news/2026/11/29/otseneny-shansy-spartaka-obygrat-autsaydera-rpl/",
       "date": "Sun, 29 Nov 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/11/29/20/20261129204335115/pic_62adac2b83be4ad3cc892ad30658644d.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/11/29/18/20261129185644904/pic_1b3c21ab47e14b6a69552159d95923f6.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Желание НАТО уйти под землю оценили",
-      "link": "https://lenta.ru/news/2026/11/29/zhelanie-nato-uyti-pod-zemlyu-otsenili/",
+      "title": "Армения сделает предложение России",
+      "link": "https://lenta.ru/news/2026/11/29/armeniya-sdelaet-predlozhenie-rossii/",
       "date": "Sun, 29 Nov 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/11/29/20/20261129204220134/pic_8280b9b7a031b31025bb7e941040a7ce.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/11/29/22/20261129223451945/pic_7cfb439c77746cdb4ff21fd93f9010f2.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Россиян предупредили о неожиданной причине крови во рту по утрам",
-      "link": "https://lenta.ru/news/2026/11/29/rossiyan-predupredili-o-neozhidannoy-prichine-krovi-vo-rtu-po-utram/",
+      "title": "Перро выиграл спринт на первом этапе Кубка мира",
+      "link": "https://lenta.ru/news/2026/11/29/perro-vyigral-sprint-na-pervom-etape-kubka-mira/",
       "date": "Sun, 29 Nov 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/11/29/20/20261129201634625/pic_b97d0f6b5d2c2d07d88cf45a4772e866.jpg"
-    },
-    {
-      "region": "Россия",
-      "source": "Лента.ру",
-      "title": "Раскрыта причина экстренной посадки самолета с пассажирами в российском городе",
-      "link": "https://lenta.ru/news/2026/11/29/raskryta-prichina-ekstrennoy-posadki-samoleta-s-passazhirami-v-rossiyskom-gorode/",
-      "date": "Sun, 29 Nov 2026",
-      "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/11/29/20/20261129200804371/pic_7eacb20b87c4db94d36f25a7e7e6a3fe.jpg"
+      "image": "https://icdn.lenta.ru/assets/webpack/images/lenta_og.8735b949.png"
     },
     {
       "region": "Барнаул",
@@ -812,168 +542,6 @@
       "date": "Sun, 29 Nov 2026",
       "description": "При этом ожидаются порывы ветра",
       "image": "https://www.amic.ru/images/news/news/570109_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Катунь 24",
-      "title": "День склоняет Рака к приключениям, а Стрелец будет востребован как никогда. Гороскоп на 28 ноября",
-      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1oQ1J0TzdoOXJxNnV4eXZzTzdubHVYV1ZnV2M5TDNHU3ZQQm45dUlPaERqbkFiNXEtTHdoaUVHb0VqN2It?oc=5",
-      "date": "Fri, 27 Nov 2026",
-      "description": "",
-      "image": ""
-    },
-    {
-      "region": "Барнаул",
-      "source": "Катунь 24",
-      "title": "В Близнецах проснется настоящий бухгалтер, а Лев может демонстрировать упадок сил. Гороскоп на 26 ноября",
-      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9VMU52MHZ3Zm0yNnZSVWtIN3ZQN2FfUEZxaVBXOUdCNGtEb0ZsdEdTdllKMUpkSXR6YlJPTjRualUtdjcx?oc=5",
-      "date": "Wed, 25 Nov 2026",
-      "description": "",
-      "image": ""
-    },
-    {
-      "region": "Барнаул",
-      "source": "Катунь 24",
-      "title": "мировой судья",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE40b2pYOXliajR3OW5zYWlBcWp0ZGs3cnZ6VWZKcVRzQkRBc0Jsa2g2SVZjdWZtY2lhbFpqWl9LRDhmSm9RYnZ0TXNXdkFTZw?oc=5",
-      "date": "Sun, 29 Nov 2026",
-      "description": "",
-      "image": ""
-    },
-    {
-      "region": "Барнаул",
-      "source": "Катунь 24",
-      "title": "Активность Тельца будет не всегда уместна, а фантазия Девы заработает на пятерку с плюсом. Гороскоп на 27 ноября",
-      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5sMnlJQUNKa2I3VmJ5WFFuSFlHeGwyNUQxdHpCSkJfZUlQMzFBVGxTYzIxYzItQk1CZWZDdVBkYUV5YW85?oc=5",
-      "date": "Thu, 26 Nov 2026",
-      "description": "",
-      "image": ""
-    },
-    {
-      "region": "Барнаул",
-      "source": "Катунь 24",
-      "title": "Выпуск новостей в 20:30, 27 ноября 2026 года",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ZWF9QU09GQ3p2WEkyVDZpNUU2Q05odHdYNGVBV1NoOTE0ZWI1azJDbHFsUnBVTjJKdTUxa1BYM1E2ZjBtZWRwVEZteGhrTWVnR1FlbWdyQWpWZU5faklF?oc=5",
-      "date": "Fri, 27 Nov 2026",
-      "description": "",
-      "image": ""
-    },
-    {
-      "region": "Барнаул",
-      "source": "Катунь 24",
-      "title": "Овен рискует заскучать, а Близнецы будут полны энергии. Гороскоп на 24 ноября",
-      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9TdWo1ZXVrbjN3UzBPak8zVk5SQWFoeU52T2FLYXhnMlZwWVJkSl95WTE2R3pDbzI1YUJDV3JBMWFFSVJQ?oc=5",
-      "date": "Mon, 23 Nov 2026",
-      "description": "",
-      "image": ""
-    },
-    {
-      "region": "Барнаул",
-      "source": "Алтапресс",
-      "title": "Порывы ветра и мокрый снег превратили прогулки по Барнаулу в быстрые перебежки. Фоторепортаж от altapress.ru",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNdXFQM3hWdDFYRGNBNXhCRF95Um0tMXI4SzF3cDVCMUdQT3RiZkNNNWRXUEd4V0hraXdzUUQ0Tk5FOE9YWTUtUE5GR0pvVDlMTm43VWtaN2MtVk9SbGJRZ0J1cFpHdEFPWVhPRDVHdXh5NEwxQTE5SE9JVVoyQWl1WFhxWC1iUXFqNGFtTnBlOUpNWmk5VmF0SnFSTjh3TGpSU1NSblVncXdrcEFhXzF2Sm95RXJNODVKdENIZjQ2OHBENGdkQkpwV3BSMWY3ajlPaEVsTnVXb0hzNkE?oc=5",
-      "date": "Sat, 28 Nov 2026",
-      "description": "",
-      "image": ""
-    },
-    {
-      "region": "Барнаул",
-      "source": "Алтапресс",
-      "title": "Что произошло на Алтае 29 ноября",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9tbGVNWXBGTDJoVlJzTkF0c29IZ1lLX1BJc1FjNDVXWGdHUC1ZNlJWaGJiT3NNajcya3dVQm9zeXJGcWxDRWM0d2ZCLVQwQVdlaE9VV29venZNQjNpdHppM19sdFFmOC1Nb0xnM0RFTlV4Uy1GS2c?oc=5",
-      "date": "Sun, 29 Nov 2026",
-      "description": "",
-      "image": ""
-    },
-    {
-      "region": "Барнаул",
-      "source": "Алтапресс",
-      "title": "День матери в 2026 году: дата, есть традиции и награды",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdjBuVDZpcnB3bXRwd2tVLXl6aHkzVm9oS0kwNUdISHlGVlo5dThmdFpzeWZIQ3hIX0UtVmd4Y3AzOTdrQ2xrRlRjZm9qWm5SejFkcEJxOVVfWDlId0pIZVM2N3M4S0QxYnJUY2tVcm1VWUJaM1N6STN4aC1acDdsLTJ6RkRDUnBIQ2VF?oc=5",
-      "date": "Sun, 29 Nov 2026",
-      "description": "",
-      "image": ""
-    },
-    {
-      "region": "Барнаул",
-      "source": "Алтапресс",
-      "title": "Что произошло на Алтае 28 ноября",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQb0FuZExFRFVTeVR5a3p6SU9HdncyN3EtY1JnZnhheVZtOGxPOXhPbGtUX3dkN2Q0b3dEcHNBcmtqaG9uTFlMb3J1M2FBYVdsQUhhYUZiSlN3T3NSYlZYNEZtZ3BXOUQ3SWVXZmp4bXRQVWdkbjdubTRhekRtb3h3eGhoMVRZbnUyVkQ3Y1Z4THhOVHE3THA5X2FNZ0JQNGpCcTZhcGJRUnFSdHl1UWJqNDVyTXZrQUgxR1FGNQ?oc=5",
-      "date": "Sat, 28 Nov 2026",
-      "description": "",
-      "image": ""
-    },
-    {
-      "region": "Барнаул",
-      "source": "Алтапресс",
-      "title": "Алтайский заповедник поделился кадрами снега в Яйлю. Фото",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPV3VxN2xNYktEZFdBWS13WmlxZ0V1NU56TEpqSHc5NDZHMmZpaHBETVlaVVFXY0NGNGxuc2EyNG9uMGZKTEpMRjlVM09EODQyNmZLMlFiV2E2dzNtSHBEbGxEeUxpRFdqeU1qVHUxRVNDN0EwdWM4TE5VWW91ZWpuN0tlZUd0Qy1PQ1BaYXgteVppX0oxV3doaA?oc=5",
-      "date": "Sun, 29 Nov 2026",
-      "description": "",
-      "image": ""
-    },
-    {
-      "region": "Барнаул",
-      "source": "Алтапресс",
-      "title": "Третьего пациента с оспой обезьян экстренно госпитализировали в России",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbm1XMVJpUzdlbG9VM2hYcHFmMzRoM0V3bUFCcmlvWnUzdzZNekluTGxfVUdBUkVvQWRqb1JpUUZfVkdhMlpPMHhqMjN4VW5qSjh6U1dEQzFvNkZBT0UzVlh5YmpjQUV0WTQwdjM3N2lGVW9ZNjhCTG5vQmpKV04zUS1GcmtPeTNURWNVbG4yYlJWbXgxaXl4bnpqOFdZNlVtMXgxWTJzM0J1ZGsyWEt0MXFn?oc=5",
-      "date": "Sat, 28 Nov 2026",
-      "description": "",
-      "image": ""
-    },
-    {
-      "region": "Барнаул",
-      "source": "Барнаул (СМИ)",
-      "title": "В Барнауле 608 домов отключили от холодной воды из-за аварии",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVjI4SUpwcWZqaGZISjhhMG9ycm5GcUtHZFJJV2dCY0dOanNQdGJxWW1Uc1lQbHoyaU1PdzNoYm5RaEt5LXZJYmttMnN1TkQxY2hIbXIxRl96dmJSNnRwREkxS3BBN3VDOEc5ZkNPSlNZUUs5cE96UjFHT0JBRWxLempBWUpMbHFPSmFrczJJR0xGR09PMTFIa2930gFLQVVfeXFMTUYzTEdqNzR2ckJiV0pyWVZzVTBqVjQ2Q0wxMVIwM09PYmhGNEZjYjA0eGNYUmFIYkNXV0s2dHZsRWp2aUNuaXVhSF9z?oc=5",
-      "date": "Sun, 29 Nov 2026",
-      "description": "",
-      "image": ""
-    },
-    {
-      "region": "Барнаул",
-      "source": "Барнаул (СМИ)",
-      "title": "В Барнауле на несколько часов отключат воду в ряде зданий",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdFk1ZEpsSDBBRnZaVDRyS25kNjh6WGVkUFpYalFIeEV2VkYxS0ppYlFBSUh3Mk91RGxXX2lxeV9zaFhQTExxSm1PVGpRSzNwSUJweTVDb3B3MGxTbEl3RE9Tb0cwSDNOZjRVS1pKY1ZVbGs0SFNpZXBfSUVmUmNVVF9IMVk2QjQ2SkFjMkJjMHBOVFRVdjlV?oc=5",
-      "date": "Thu, 26 Nov 2026",
-      "description": "",
-      "image": ""
-    },
-    {
-      "region": "Барнаул",
-      "source": "Барнаул (СМИ)",
-      "title": "Десятки частных домов и многоэтажки в Барнауле остались без холодной воды",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRW9XaktSWTRuUlI2V2UtcldzeVAzXzJFQ1lENWtXbkhmalNTdXVXMVd0aTJkWmZtYUtZYkpTNFZVb3cwRXkzSmNocDhxajFxYVdPU0tlOV9lZFdFM09EVHM0WngybzdRSzJRdnBhenUtUVRRcjJQNWtTTjBEaU5obGhiRmxCNzMzQjNJN3A3eEZrZlJKcktjTDRDWXdhN0M3Ny1RUTJpM2hWSGdIUFE?oc=5",
-      "date": "Sat, 28 Nov 2026",
-      "description": "",
-      "image": ""
-    },
-    {
-      "region": "Барнаул",
-      "source": "Барнаул (СМИ)",
-      "title": "Какая погода будет в Алтайском крае в первые дни декабря 2026 года?",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOM09uLWpTTVAxZUozMUNzZ3Q0ZXFYNjR2LTduZjlEU3dBQnMxNDJlTThfSWhKVms2bFM0eWJNNGVpTjF0RFlnX0NsLVYyNmI0Z3U4LUczWnFnNDllUU4xT3pESjFjci1rblhHWnVVV2tIcW9la1YxQ1VEQmJUZG9uMDdQb0tXRlZ5d1U1elIxekPSAUtBVV95cUxONnd5a1haMklpTWE4UnRkWGRLTzFpLWNveWt0Sml0czhVMlhFc1ktOVRJYVI3RVVSNXdmUzUyOG5MbF9adHFXLTY1YTQ?oc=5",
-      "date": "Sun, 29 Nov 2026",
-      "description": "",
-      "image": ""
-    },
-    {
-      "region": "Барнаул",
-      "source": "Барнаул (СМИ)",
-      "title": "Жители Алтайского края показали обстановку на трассах в разгулявшуюся метель. Видео",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTjh6cnhKRTB0YlQ4MXZCYVJWbWdEZTRHMHJEYVBSYWQzanFWTjhYZTlJOF94bG9CblFUbVlYcVlLc1NfS3g1TmpjSUpDUzNrTVpSeVNRVWt0MkMtaHJycjVpRFY4QUxnN0d5b3pJRUxSbDZmb3dDdVFoMVBVUjhhTzF1Ukd3Y2xqUzNWcW9HSU9uZGtwTGxkZFlpUjItQWl6NnF4VC1CRDFiZDlTTWVvX05WLTVzTE9oWDhBSWx3?oc=5",
-      "date": "Sun, 29 Nov 2026",
-      "description": "",
-      "image": ""
-    },
-    {
-      "region": "Барнаул",
-      "source": "Барнаул (СМИ)",
-      "title": "В Барнауле расчищают дороги после снегопада",
-      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9qQkltMzRDYjM1VXRGdXV2UU41SUVpZ2QzZmstTzYwdFdGUUJqQl93Tms0d3AyQlFzQ0gyVTBvNHJsS2Za?oc=5",
-      "date": "Sun, 29 Nov 2026",
-      "description": "",
-      "image": ""
     }
   ]
 }
