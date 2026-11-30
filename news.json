@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30 07:01",
+  "updated": "2026-11-30 09:01",
   "categories": [
     "Мир",
     "Европа",
@@ -15,17 +15,26 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "На Камчатке за неделю выросло количество землетрясений",
-      "link": "https://tass.ru/proisshestviya/28367271",
+      "title": "В Киеве и еще 12 областях Украины объявили воздушную тревогу",
+      "link": "https://tass.ru/proisshestviya/28367341",
       "date": "Mon, 30 Nov 2026",
-      "description": "В регионе произошло 13 сейсмособытий",
+      "description": "Речь идет о Киевской, Днепропетровской, Ивано-Франковской, Львовской, Николаевской, Одесской, Полтавской, Ровненской, Тернопольско",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "На Камчатке с подрядчика взыскали более 500 тыс. рублей за срыв проекта зоопарка",
-      "link": "https://tass.ru/ekonomika/28367269",
+      "title": "USAID в 2023 году передало Украине $16 млрд",
+      "link": "https://tass.ru/ekonomika/28367333",
+      "date": "Mon, 30 Nov 2026",
+      "description": "Это почти в два раза превышает совокупные расходы на следующие девять государств в первой десятке",
+      "image": ""
+    },
+    {
+      "region": "Мир",
+      "source": "ТАСС",
+      "title": "\"Ведомости\": большинство жителей пяти стран Африки положительно относятся к РФ",
+      "link": "https://tass.ru/obschestvo/28367331",
       "date": "Mon, 30 Nov 2026",
       "description": "",
       "image": ""
@@ -33,100 +42,109 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "В Британии компенсируют бизнесу расходы за привлечение ветеранов к учениям",
-      "link": "https://tass.ru/mezhdunarodnaya-panorama/28367267",
+      "title": "\"Ведомости\": лишь 10% родителей уверены, что их дети не растеряются при ЧС",
+      "link": "https://tass.ru/obschestvo/28367329",
       "date": "Mon, 30 Nov 2026",
-      "description": "",
+      "description": "При этом почти все опрошенные хотя бы несколько раз обсуждали с детьми правила безопасности, пишет газета со ссылкой на исследован",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Жительница Камчатки получила срок за хищение 8 млн рублей у пенсионерки",
-      "link": "https://tass.ru/proisshestviya/28367265",
+      "title": "Telegraph: ВМС Британии рискуют остаться без готовых к бою подлодок",
+      "link": "https://tass.ru/mezhdunarodnaya-panorama/28367325",
       "date": "Mon, 30 Nov 2026",
-      "description": "Женщине назначили семь лет лишения свободы",
+      "description": "Речь идет об атомных подводных лодках типа Astute, сообщила газета",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "В Магадане после падения ребенка на детской площадке завели дело",
-      "link": "https://tass.ru/proisshestviya/28367263",
+      "title": "ВТБ ожидает снижения ключевой ставки ниже 10% к 2030 году",
+      "link": "https://tass.ru/ekonomika/28367323",
       "date": "Mon, 30 Nov 2026",
-      "description": "ЧП произошло в поселке Снежном",
-      "image": ""
-    },
-    {
-      "region": "Мир",
-      "source": "ТАСС",
-      "title": "В Москве представили спектакль \"Мещанская свадьба. Версия\"",
-      "link": "https://tass.ru/kultura/28367261",
-      "date": "Mon, 30 Nov 2026",
-      "description": "",
-      "image": ""
+      "description": "По прогнозу банка в 2027 году средняя ключевая ставка будет на уровне 13,5%, отметил первый зампред правления Дмитрий Пьянов",
+      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20261130/9607363.jpg"
     },
     {
       "region": "Мир",
       "source": "BBC World",
-      "title": "Соперники в израильском руководстве обсуждают разногласия, но переговоров больше не планируется, говорится в сообщениях",
+      "title": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
       "link": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
       "date": "Sun, 29 Nov 2026",
-      "description": "Временный премьер-министр Биньямин Нетаньяху и лидер оппозиции Гади Айзенкот стремились преодолеть «существенные разногласия» между",
+      "description": "Caretaker PM Benjamin Netanyahu and opposition leader Gadi Eisenkot had sought to bridge the \"substantial differences\" between the",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7477/live/bada5500-eb5e-11f1-9cf7-135cfa88f02c.png"
     },
     {
       "region": "Мир",
       "source": "BBC World",
-      "title": "«Они просто продолжали убивать»: суд по делу об убийстве экс-президента вновь откроет воспоминания о жестокой войне с наркотиками",
-      "link": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
-      "date": "Sat, 28 Nov 2026",
-      "description": "Он предлагает тысячам жертв антинаркотической кампании Родриго Дутерте, в которых отказано в ответственности с момента начала убийств.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6e29/live/615389e0-ea3f-11f1-9fc4-ef897a334b75.jpg"
-    },
-    {
-      "region": "Мир",
-      "source": "BBC World",
-      "title": "Тайваньская оппозиция отбивается от критиков Пекина за сохранение поста мэра Тайбэя",
-      "link": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss",
-      "date": "Sun, 29 Nov 2026",
-      "description": "Однако правящая ДПП, партия, которую Пекин считает сепаратистской, одержала победу в других областях, считающихся оплотами оппозиции.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0581/live/5cbbafc0-eb93-11f1-a094-5fdc692f3e33.jpg"
-    },
-    {
-      "region": "Мир",
-      "source": "BBC World",
-      "title": "Швейцария голосует за смягчение строгих правил экспорта оружия",
+      "title": "Switzerland votes to ease strict arms export rules",
       "link": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
       "date": "Sun, 29 Nov 2026",
-      "description": "Этот шаг позволит продавать оружие 36 западным странам, даже если они находятся в состоянии войны, но оппоненты предупреждают, что это угрожает нейтральности страны",
+      "description": "The move will allow arms sales to 36 Western countries even if they are at war, but opponents warn it threatens the country's neut",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5727/live/c53470b0-ebf1-11f1-99b6-a35a62fa4264.jpg"
     },
     {
       "region": "Мир",
       "source": "BBC World",
-      "title": "Около 2000 мигрантов прибывают на Крит на лодках с пятницы, заявляют греческие чиновники",
+      "title": "North Korean barbecue boom points to cash influx from war and cyber-crime",
+      "link": "https://www.bbc.co.uk/news/articles/c64gn0lkvzq9o?at_medium=RSS&at_campaign=rss",
+      "date": "Sun, 29 Nov 2026",
+      "description": "A string of expensive new barbecue restaurants is seen as a sign of a burgeoning consumption class.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de0c/live/e16a33d0-e711-11f1-8eab-2f1116919fa3.jpg"
+    },
+    {
+      "region": "Мир",
+      "source": "BBC World",
+      "title": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
       "link": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
       "date": "Sun, 29 Nov 2026",
-      "description": "По словам министра миграции Греции, большой приток мигрантов в выходные стал самым тяжелым за год.",
+      "description": "The large influx of migrants over the weekend has been the most difficult of the year, Greece's migration minister says.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b5ba/live/2acf5a20-ec10-11f1-91ad-8d4d8e136525.jpg"
     },
     {
       "region": "Мир",
       "source": "BBC World",
-      "title": "Фанат Гарри Стайлса получил травму, упав с балкона на концерте",
+      "title": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
+      "link": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
+      "date": "Sat, 28 Nov 2026",
+      "description": "It offers thousands of victims of Rodrigo Duterte's anti-drug campaign the accountability denied since the killings began.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6e29/live/615389e0-ea3f-11f1-9fc4-ef897a334b75.jpg"
+    },
+    {
+      "region": "Мир",
+      "source": "BBC World",
+      "title": "Harry Styles fan injured after falling from balcony at concert",
       "link": "https://www.bbc.co.uk/news/articles/c6174pld80rko?at_medium=RSS&at_campaign=rss",
       "date": "Sun, 29 Nov 2026",
-      "description": "Зрители с ужасом наблюдали, как женщина потеряла равновесие, позируя для фотографии после шоу в Мельбурне.",
+      "description": "Audience members watched on in horror as the woman lost her balance while posing for a photo after the show in Melbourne.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ee43/live/e511b200-ec35-11f1-99b6-a35a62fa4264.jpg"
     },
     {
       "region": "Европа",
       "source": "DW Европа",
-      "title": "ДВ",
+      "title": "DW",
       "link": "https://www.dw.com/russian/?maca=rus-rss-ru-eu-4384-rdf",
+      "date": "2026-11-30T01:31",
+      "description": "News, Analysis and Service from Germany and Europe - in 30 Languages",
+      "image": ""
+    },
+    {
+      "region": "Европа",
+      "source": "DW Европа",
+      "title": "Консервативная и ультраправая партии побеждают на выборах в Испании",
+      "link": "https://www.dw.com/ru/консервативная-и-ультраправая-партии-побеждают-на-выборах-в-испании/a-80093667?maca=rus-rss-ru-eu-4384-rdf",
+      "date": "2026-11-30T00:18",
+      "description": "Консервативная Народная партия Альберто Нуньеса Фейхоо и правопопулистская партия \"Вокс\" по итогам выборов получают 187 мест в 350",
+      "image": ""
+    },
+    {
+      "region": "Европа",
+      "source": "DW Европа",
+      "title": "На выборах в Испании лидируют Народная партия и крайне правая \"Голос\"",
+      "link": "https://www.dw.com/ru/на-выборах-в-испании-лидируют-народная-партия-и-крайне-правая-голос/a-80093160?maca=rus-rss-ru-eu-4384-rdf",
       "date": "2026-11-29T20:12",
-      "description": "Новости, аналитика и услуги из Германии и Европы – на 30 языках",
+      "description": "Правительство в Испании, судя по данным экзитполов, смогут сформировать совместно консервативная Народная партия и крайне правая \"",
       "image": ""
     },
     {
@@ -157,162 +175,144 @@
       "image": ""
     },
     {
-      "region": "Европа",
-      "source": "DW Европа",
-      "title": "Мелони: Национальные интересы Италии важнее поддержки Украины. Рим осудил удар ВСУ по порту в Бенгази",
-      "link": "https://www.dw.com/ru/мелони-национальные-интересы-италии-важнее-поддержки-украины-рим-осудил-удар-всу-по-порту-в-бенгази/a-80089722?maca=rus-rss-ru-eu-4384-rdf",
-      "date": "2026-11-29T10:50",
-      "description": "Премьер-министр Италии Джорджа Мелони заявила, что национальные интересы важнее поддержки Украины. Политик раскритиковала удар ВСУ",
-      "image": ""
-    },
-    {
-      "region": "Европа",
-      "source": "DW Европа",
-      "title": "Испания выбирает парламент на фоне политического кризиса",
-      "link": "https://www.dw.com/ru/испания-выбирает-парламент-на-фоне-политического-кризиса/a-80047448?maca=rus-rss-ru-eu-4384-rdf",
-      "date": "2026-11-29T06:19",
-      "description": "Согласно опросам, консервативная Народная партия может выиграть досрочные выборы в Испании. Однако для формирования правительства ",
-      "image": ""
-    },
-    {
       "region": "США",
       "source": "NPR News",
-      "title": "ВЫБОРЫ В ИСПАНИИ",
-      "link": "https://www.npr.org/2026/11/29/nx-s1-6054932/spain-elections",
+      "title": "Spain&apos;s conservative party wins, but will need far-right to govern",
+      "link": "https://www.npr.org/2026/11/29/nx-s1-6054932/spains-far-right-to-form-a-coalition-with-conservatives",
       "date": "Sun, 29 Nov 2026",
-      "description": "Крайне правая партия готова сыграть ключевую роль в принятии решения о том, кто будет контролировать правительство Испании, после того, что многие считают наиболее вероятным",
-      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6054932"
+      "description": "A far-right party is poised to play a key role in deciding who controls Spain&apos;s government following what many see as the mos",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F98%2Fad%2Fb423c7314e2e826beeb2c6849b05%2Fap26333778215758.jpg"
     },
     {
       "region": "США",
       "source": "NPR News",
-      "title": "Ожидается, что штормы повлияют на путешествия некоторых людей, поскольку миллионы людей отправляются домой после Дня Благодарения",
+      "title": "Storms expected to affect travel for some as millions head home after Thanksgiving",
       "link": "https://www.npr.org/2026/11/29/nx-s1-6057169/storms-post-thanksgiving-holiday-travel-weather",
       "date": "Sun, 29 Nov 2026",
-      "description": "Штормовая погода прогнозируется в один из самых загруженных периодов года для путешествий: TSA заявляет, что проверит три миллиона",
+      "description": "Stormy weather is forecast for one of the busiest periods of the year for travel, with the TSA saying it will screen three million",
       "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3498x2332+0+0/resize/3498x2332!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F42%2Fba%2Fb98d6d7c4273addda3dac8e899a6%2Fap26329792588583.jpg"
     },
     {
       "region": "США",
       "source": "NPR News",
-      "title": "Совет колледжа утверждает, что хакеры, вероятно, использовали ИИ для доступа к учетным записям студентов",
+      "title": "College Board says hackers likely used AI to access student accounts",
       "link": "https://www.npr.org/2026/11/29/nx-s1-6057155/college-board-hackers-ai-access-student-accounts",
       "date": "Sun, 29 Nov 2026",
-      "description": "Администратор SAT сказал, что хакеры, вероятно, использовали инструменты искусственного интеллекта, чтобы проникнуть в системы, которые студенты используют для открытия счетов и подачи заявок на финансовые",
+      "description": "The SAT administrator said hackers likely used AI tools to get into systems students use to open accounts and apply for financial",
       "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4667x3111+0+0/resize/4667x3111!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fad%2Fb7%2F5f03292a47d6a55a21f0d68e176c%2Fgettyimages-2304715858.jpg"
     },
     {
       "region": "США",
       "source": "NPR News",
-      "title": "Thriftmas: Праздничные покупатели выбирают подержанные магазины, чтобы сэкономить деньги в этом году",
+      "title": "Thriftmas: Holiday shoppers are choosing second-hand stores to save money this year",
       "link": "https://www.npr.org/2026/11/29/nx-s1-6054130/thriftmas-holiday-shoppers-are-choosing-second-hand-stores-to-save-money-this-year",
       "date": "Sun, 29 Nov 2026",
-      "description": "Многие покупатели в этот праздничный сезон идут на поводу у высоких цен, совершая покупки в комиссионных магазинах. Эмили Фэн из NPR посетила Fia Thomas&ap",
+      "description": "Many shoppers are bucking high prices this holiday season by shopping at thrift stores. NPR&apos;s Emily Feng visits Fia Thomas&ap",
       "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6054130"
     },
     {
       "region": "США",
       "source": "NPR News",
-      "title": "Губернатор Гэвин Ньюсом взялся за бездомность. Когда он уходит, кризис в Калифорнии остается",
+      "title": "Gov. Gavin Newsom took on homelessness. As he exits, California&apos;s crisis remains",
       "link": "https://www.npr.org/2026/11/29/nx-s1-6053126/gov-gavin-newsom-homelessness-californias-crisis",
       "date": "Sun, 29 Nov 2026",
-      "description": "Губернатор Калифорнии-демократ – и, вероятно, надеется на это в Белом доме – пытался решить проблему бездомности. Его амбициозная программа сдвинулась с места",
+      "description": "The Democratic governor of California — and likely White House hopeful — tried to tackle homelessness. His ambitious agenda moved",
       "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5712x4284+0+0/resize/5712x4284!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F69%2Fe9%2Fee381fd9456c9bb1069803544621%2Fcalif-homelessness-tiny-home-03.jpg"
     },
     {
       "region": "США",
       "source": "NPR News",
-      "title": "Израиль Нетаньяху и Айзенкот встретились, чтобы обсудить формирование «правительства национального единства»",
+      "title": "Israel&apos;s Netanyahu and Eisenkot met to discuss forming &apos;national unity government&apos;",
       "link": "https://www.npr.org/2026/11/29/nx-s1-6057115/israels-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government",
       "date": "Sun, 29 Nov 2026",
-      "description": "В совместном заявлении их партий в воскресенье говорится, что они обсудили «формирование правительства национального единства» с «обеими сторонами».",
+      "description": "A joint statement by their parties Sunday said they had discussed \"the formation of a national unity government,\" with \"both sides",
       "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5616x3744+0+0/resize/5616x3744!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe2%2F3d%2F77f490a148a6b4f305f449794ccc%2Fap26321816304261.jpg"
     },
     {
       "region": "Азия",
       "source": "Straits Times",
-      "title": "Таиланд запретит экспорт химикатов в редкоземельные рудники Мьянмы",
+      "title": "North Korea’s Kim Jong Un to visit China at Xi’s invitation",
+      "link": "https://www.straitstimes.com/asia/east-asia/north-koreas-kim-jong-un-to-visit-china-at-xis-invitation",
+      "date": "Mon, 30 Nov 2026",
+      "description": "The visit would mark Kim’s second meeting with Xi in 2026.",
+      "image": ""
+    },
+    {
+      "region": "Азия",
+      "source": "Straits Times",
+      "title": "Japan crown prince turns 61, talks of retirement",
+      "link": "https://www.straitstimes.com/asia/east-asia/japan-crown-prince-turns-61-talks-of-retirement",
+      "date": "Mon, 30 Nov 2026",
+      "description": "He believes there is a need to retire at a certain age as a healthy life expectancy is about 72 years.",
+      "image": ""
+    },
+    {
+      "region": "Азия",
+      "source": "Straits Times",
+      "title": "Gold price correction sparks renewed buying interest among Malaysians",
+      "link": "https://www.straitstimes.com/asia/se-asia/gold-price-correction-sparks-renewed-buying-interest-among-malaysians",
+      "date": "Mon, 30 Nov 2026",
+      "description": "More young people are turning to gold as their first investment.",
+      "image": ""
+    },
+    {
+      "region": "Азия",
+      "source": "Straits Times",
+      "title": "Contra-lane flow for commercial vehicles to begin at Causeway from Dec 1",
+      "link": "https://www.straitstimes.com/asia/se-asia/contra-lane-flow-for-commercial-vehicles-to-begin-at-causeway-from-dec-1",
+      "date": "Mon, 30 Nov 2026",
+      "description": "It is a form of traffic management that temporarily reverses the direction of traffic on existing lanes to ease congestion.",
+      "image": ""
+    },
+    {
+      "region": "Азия",
+      "source": "Straits Times",
+      "title": "Ex-Philippine leader Duterte faces ICC murder trial",
+      "link": "https://www.straitstimes.com/asia/se-asia/ex-philippine-leader-duterte-faces-icc-murder-trial",
+      "date": "Mon, 30 Nov 2026",
+      "description": "Prosecutors say he created, funded and armed death squads responsible for thousands of extrajudicial killings.",
+      "image": ""
+    },
+    {
+      "region": "Азия",
+      "source": "Straits Times",
+      "title": "Thailand to ban export of chemicals to Myanmar rare-earth mines",
       "link": "https://www.straitstimes.com/asia/se-asia/thailand-to-ban-export-of-chemicals-to-myanmar-rare-earth-mines",
       "date": "Mon, 30 Nov 2026",
-      "description": "Повышенный уровень мышьяка в реках на севере вызвал тревогу общественного здравоохранения.",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Straits Times",
-      "title": "В солнечной Индонезии борьба за власть из-за экспорта солнечной энергии рискует нанести ущерб инвесторам",
-      "link": "https://www.straitstimes.com/asia/se-asia/in-sunny-indonesia-a-power-struggle-over-solar-energy-exports-risks-hurting-investors",
-      "date": "Mon, 30 Nov 2026",
-      "description": "Поставщик плавучих солнечных компонентов заявляет, что ни экспортный план, ни внутренний рынок не дают инвесторам никакой уверенности.",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Straits Times",
-      "title": "Китайский космический корабль «Шэньчжоу-23» с пакистанским астронавтом приземлился",
-      "link": "https://www.straitstimes.com/asia/east-asia/chinas-shenzhou-23-spacecraft-carrying-pakistani-astronaut-begins-journey-back-to-earth",
-      "date": "Mon, 30 Nov 2026",
-      "description": "Ожидается, что путь от расстыковки до приземления займет около 5,5 часов.",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Straits Times",
-      "title": "Вооруженные люди убили 11 шахтеров в пакистанском Белуджистане",
-      "link": "https://www.straitstimes.com/asia/gunmen-kill-11-coal-miners-in-pakistans-balochistan",
-      "date": "Sun, 29 Nov 2026",
-      "description": "ЛАХОР, 29 ноября – В воскресенье боевики устроили засаду на два грузовика с шахтерами в юго-западной провинции Пакистана Белуджистан, тыс.",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Straits Times",
-      "title": "Вооруженные люди убили 11 человек, устроив засаду на автомобили, перевозившие шахтеров, на беспокойном юго-западе Пакистана",
-      "link": "https://www.straitstimes.com/asia/south-asia/gunmen-kill-11-in-ambush-on-vehicles-carrying-coal-miners-in-restive-southwestern-pakistan",
-      "date": "Sun, 29 Nov 2026",
-      "description": "По данным полиции, в настоящее время ведется поисковая операция по розыску и задержанию нападавших.",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Straits Times",
-      "title": "Бангладеш спасла 317 человек из лодки, направлявшейся в Малайзию",
-      "link": "https://www.straitstimes.com/asia/south-asia/bangladesh-rescues-317-people-from-malaysia-bound-boat",
-      "date": "Sun, 29 Nov 2026",
-      "description": "Власти получили информацию о сети торговли людьми, незаконно перевозящей людей в Малайзию по морю.",
+      "description": "Elevated arsenic levels in rivers in the north raised a public health alarm.",
       "image": ""
     },
     {
       "region": "Китай",
       "source": "CGTN Китай",
-      "title": "Музей Нагасаки тихо отказывается от «резни в Нанкине» как «инцидента»",
+      "title": "Nagasaki museum quietly drops Nanjing 'massacre' for 'incident'",
       "link": "https://news.cgtn.com/news/2026-11-28/Nagasaki-museum-quietly-drops-Nanjing-massacre-for-incident--1SrDJ7WdkfS/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
       "date": "Sat, 28 Nov 2026",
-      "description": "Японский город Нагасаки незаметно пытается переписать историю.",
+      "description": "The Japanese city of Nagasaki is quietly trying to rewrite history.",
       "image": "https://news.cgtn.com/news/2026-11-28/Nagasaki-museum-quietly-drops-Nanjing-massacre-for-incident--1SrDJ7WdkfS/img/0e7e890696b84233a4ea161e8814c1b9/0e7e890696b84233a4ea161e8814c1b9-750.png"
     },
     {
       "region": "Китай",
       "source": "CGTN Китай",
-      "title": "Китай-Монголия-Россия междунар. пассажирский поезд прибыл в Улан-Батор",
+      "title": "China-Mongolia-Russia intl. passenger train arrives in Ulan Bator",
       "link": "https://news.cgtn.com/news/2026-11-27/China-Mongolia-Russia-intl-passenger-train-arrives-in-Ulan-Bator-1Sp9dgapp4c/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
       "date": "Fri, 27 Nov 2026",
-      "description": "Первый международный пассажирский поезд Китай-Монголия-Россия (V3/4) из Пекина в Иркутск прибыл на железнодорожный вокзал Улан-Батора",
+      "description": "The inaugural China-Mongolia-Russia international passenger train (V3/4) from Beijing to Irkutsk arrived at Ulan Bator Railway Sta",
       "image": "https://news.cgtn.com/news/2026-11-27/China-Mongolia-Russia-intl-passenger-train-arrives-in-Ulan-Bator-1Sp9dgapp4c/img/841bcb2346b448d2a59ce14f4c37da8b/841bcb2346b448d2a59ce14f4c37da8b-750.png"
     },
     {
       "region": "Китай",
       "source": "CGTN Китай",
-      "title": "Представитель Китая заявил, что Япония нарушает мир в Азиатско-Тихоокеанском регионе",
+      "title": "Chinese spokesperson says Japan disrupts peace in Asia-Pacific",
       "link": "https://news.cgtn.com/news/2026-11-27/Chinese-spokesperson-says-Japan-disrupts-peace-in-Asia-Pacific-1Sp9gszJIZ2/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
       "date": "Fri, 27 Nov 2026",
-      "description": "Действия Японии по расширению своего военного присутствия в Южно-Китайском море и углублению военного сотрудничества со странами региона вызывают у вас",
+      "description": "Japan's moves to expand its military presence in the South China Sea and deepen military cooperation with regional countries are u",
       "image": "https://news.cgtn.com/news/2026-11-27/Chinese-spokesperson-says-Japan-disrupts-peace-in-Asia-Pacific-1Sp9gszJIZ2/img/8afce14d36f441b8afca63935349b7a4/8afce14d36f441b8afca63935349b7a4-750.png"
     },
     {
       "region": "Китай",
       "source": "CGTN Китай",
-      "title": "Видение Сунь Ятсена вновь обсуждалось на форуме по обе стороны пролива",
+      "title": "Sun Yat-sen's Vision Revisited at a Cross-Strait Forum",
       "link": "https://news.cgtn.com/news/2026-11-26/Sun-Yat-sen-s-Vision-Revisited-at-a-Cross-Strait-Forum-1Soe2nEEQve/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
       "date": "Thu, 26 Nov 2026",
       "description": "",
@@ -321,7 +321,7 @@
     {
       "region": "Китай",
       "source": "CGTN Китай",
-      "title": "Верните нашу чистую землю",
+      "title": "Return Our Clean Land",
       "link": "https://news.cgtn.com/news/2026-11-27/Return-Our-Clean-Land-1SodNQJfZqE/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
       "date": "Thu, 26 Nov 2026",
       "description": "",
@@ -330,7 +330,7 @@
     {
       "region": "Китай",
       "source": "CGTN Китай",
-      "title": "От рыбачки до орнитолога",
+      "title": "From Fisherwoman to Birdwatcher",
       "link": "https://news.cgtn.com/news/2026-11-26/From-Fisherwoman-to-Birdwatcher-1SnE7mPpARO/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
       "date": "Thu, 26 Nov 2026",
       "description": "",
@@ -339,209 +339,209 @@
     {
       "region": "Таиланд",
       "source": "The Thaiger",
-      "title": "Погода в Таиланде сегодня, 30 ноября: сильный дождь в 15 провинциях",
+      "title": "Thailand weather today, 30 November: heavy rain in 15 provinces",
       "link": "https://thethaiger.com/hot-news/weather/thailand-weather-today-30-november-2026",
       "date": "Sun, 29 Nov 2026",
-      "description": "В бюллетене TMD от 30 ноября 2026 года ожидается сильный дождь в 15 провинциях, очень сильный в Чумпхоне, Накхонситхаммарате и Сонгкхле. Взрыв",
+      "description": "TMD's bulletin of 30 November 2026 expects heavy rain in 15 provinces, very heavy in Chumphon, Nakhon Si Thammarat, Songkhla. Bang",
       "image": "https://thethaiger.com/wp-content/uploads/2026/09/weather-today-storm.jpg"
     },
     {
       "region": "Таиланд",
       "source": "The Thaiger",
-      "title": "Таиланд приближается к разрешению движения частных поездов по государственным путям",
+      "title": "Thailand moves closer to allowing private trains on state tracks",
       "link": "https://thethaiger.com/news/national/thailand-private-trains-state-railway-tracks",
       "date": "Sun, 29 Nov 2026",
-      "description": "Таиланд готовится разрешить частным компаниям управлять пассажирскими, туристическими и грузовыми поездами на государственной железной дороге Таиланда",
+      "description": "Thailand is preparing to allow private companies to operate passenger, tourist and freight trains on the State Railway of Thailand",
       "image": "https://thethaiger.com/wp-content/uploads/2026/11/สำเนาของ-23-34-60.jpg"
     },
     {
       "region": "Таиланд",
       "source": "The Thaiger",
-      "title": "Мьянма арестовала 26 тайцев по подозрению в незаконной деятельности в сфере азартных игр",
+      "title": "Myanmar arrests 26 Thais over alleged illegal gambling work",
       "link": "https://thethaiger.com/hot-news/crime/myanmar-arrests-26-thais-illegal-gambling-tachileik",
       "date": "Sun, 29 Nov 2026",
-      "description": "Солдаты Мьянмы арестовали 26 граждан Таиланда, участвовавших в незаконной операции по азартным играм в Интернете, во время рейдов в Тачилейке, на другом конце",
+      "description": "Myanmar soldiers arrested 26 Thai nationals working for an illegal online gambling operation during raids in Tachileik, across the",
       "image": "https://thethaiger.com/wp-content/uploads/2026/11/สำเนาของ-23-34-58.jpg"
     },
     {
       "region": "Таиланд",
       "source": "The Thaiger",
-      "title": "Тайский мужчина празднует 47-й день рождения с 4000 спиртных напитков",
+      "title": "Thai man celebrates 47th birthday with 4,000 spirits",
       "link": "https://thethaiger.com/news/national/thai-man-birthday-party-4000-spirits-buriram",
       "date": "Sun, 29 Nov 2026",
-      "description": "Мужчина из Бурирама отпраздновал свое 47-летие, устроив вечеринку на кладбище, на которой присутствовало около 4000 духов, 28 ноября, ded",
+      "description": "A man in Buriram celebrated his 47th birthday by throwing a party for an estimated 4,000 spirits at a cemetery on November 28, ded",
       "image": "https://thethaiger.com/wp-content/uploads/2026/11/สำเนาของ-23-34-50.jpg"
     },
     {
       "region": "Таиланд",
       "source": "The Thaiger",
-      "title": "Таиланд ожидает, что первая коммерческая авиакомпания, использующая дроны, начнет осуществлять грузовые перевозки в 2027 году",
+      "title": "Thailand expects first commercial drone airline to fly cargo in 2027",
       "link": "https://thethaiger.com/news/world/aviation/thailand-commercial-drone-airline-2027",
       "date": "Sun, 29 Nov 2026",
-      "description": "Одна тайская компания подала заявку на регистрацию коммерческой авиакомпании, производящей дроны. Авиационный регулятор работает по закону и радиочастотам",
+      "description": "One Thai company has applied to register a commercial drone airline. The aviation regulator works on the law and radio frequencies",
       "image": "https://thethaiger.com/wp-content/uploads/2026/11/thaiger-first-commercial-drone-airline.jpg"
     },
     {
       "region": "Таиланд",
       "source": "The Thaiger",
-      "title": "Жертвы оползня в Патонге все еще не получили выплату, поскольку переговоры о компенсации застопорились",
+      "title": "Patong landslide victims still unpaid as compensation talks stall",
       "link": "https://thethaiger.com/news/phuket/patong-landslide-victims-compensation-talks-stall",
       "date": "Sun, 29 Nov 2026",
-      "description": "Жители и предприятия, пострадавшие от наводнений и оползней 26 октября в Патонге, Пхукет, все еще ждут компенсации.",
+      "description": "Residents and businesses affected by the October 26 floods and landslides in Patong, Phuket, are still waiting for compensation, w",
       "image": "https://thethaiger.com/wp-content/uploads/2026/11/สำเนาของ-23-34-49.jpg"
     },
     {
       "region": "Таиланд",
       "source": "Khaosod English",
-      "title": "Иностранец спасается от затонувшего внедорожника во время сильного дождя, затопившего остров Самуи",
+      "title": "Foreign man escapes sinking SUV as heavy rain floods Koh Samui",
       "link": "https://www.khaosodenglish.com/news/2026/11/29/foreign-man-escapes-sinking-suv-as-heavy-rain-floods-koh-samui/",
       "date": "Sun, 29 Nov 2026",
-      "description": "СУРАТ ТХАНИ — 29 ноября 2026 г. сильные и продолжительные дожди спровоцировали в воскресенье масштабное наводнение на острове Самуи, вызвав",
+      "description": "SURAT THANI — 29 November 2026, heavy and persistent rainfall triggered widespread flooding across Koh Samui on Sunday, forcing a",
       "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/11/Foreign-man-escapes-sinking-SUV-as-heavy-rain-floods-Koh-Samui.jpg"
     },
     {
       "region": "Таиланд",
       "source": "Khaosod English",
-      "title": "Фестиваль обезьян в Лопбури привлекает тайских и иностранных туристов",
+      "title": "Lopburi monkey buffet festival draws Thai and international tourists",
       "link": "https://www.khaosodenglish.com/life/2026/11/29/lopburi-monkey-buffet-festival-draws-thai-and-international-tourists/",
       "date": "Sun, 29 Nov 2026",
-      "description": "ЛОПБУРИ — 29 ноября 2026 года, тайские и международные туристы собрались в храме Пхра Кан на 38-й ежегодный шведский стол с обезьянами Лопбури",
+      "description": "LOPBURI — 29 November 2026, Thai and international tourists gathered at Phra Kan Shrine for the 38th annual Lopburi Monkey Buffet",
       "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/11/Lopburi-monkey-buffet-festival-draws-Thai-and-international-tourists.jpg"
     },
     {
       "region": "Таиланд",
       "source": "Khaosod English",
-      "title": "Таиланд внесет в черный список малайзийского онлайн-продавца из-за несанкционированной работы и скандальных прямых трансляций",
+      "title": "Thailand to blacklist Malaysian online seller over unauthorised work and controversial livestreams",
       "link": "https://www.khaosodenglish.com/featured/2026/11/29/thailand-to-blacklist-malaysian-online-seller-over-unauthorised-work-and-controversial-livestreams/",
       "date": "Sun, 29 Nov 2026",
-      "description": "29 ноября 2026 г. — Иммиграционное бюро Таиланда распорядилось о судебном иске и внесении в черный список малайзийского онлайн-продавца",
+      "description": "29 November 2026 — Thailand&#8217;s Immigration Bureau has ordered legal action and the blacklisting of a Malaysian online seller",
       "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/11/Thailand-to-blacklist-Malaysian-online-seller-over-unauthorised-work-and-controversial-livestreams.jpg"
     },
     {
       "region": "Таиланд",
       "source": "Khaosod English",
-      "title": "Анутин пошутил о выдающейся награде премьер-министра после того, как его назвали выдающимся отцом",
+      "title": "Anutin jokes about outstanding PM award after being named outstanding father",
       "link": "https://www.khaosodenglish.com/politics/2026/11/29/anutin-jokes-about-outstanding-pm-award-after-being-named-outstanding-father/",
       "date": "Sun, 29 Nov 2026",
-      "description": "БАНГКОК — 29 ноября 2026 года, премьер-министр Анутин Чарнвиракул ответил с улыбкой после того, как его назвали лауреатом премии Na 2026",
+      "description": "BANGKOK — 29 November 2026, Prime Minister Anutin Charnvirakul responded with a smile after being named a recipient of the 2026 Na",
       "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/11/Anutin-jokes-about-outstanding-PM-award-after-being-named-outstanding-father.jpg"
     },
     {
       "region": "Таиланд",
       "source": "Khaosod English",
-      "title": "Бывший командующий армией Бунсин оставит монашество и возобновит работу военного советника",
+      "title": "Former army commander Boonsin to leave monkhood and resume military advisory role",
       "link": "https://www.khaosodenglish.com/politics/2026/11/29/former-army-commander-boonsin-to-leave-monkhood-and-resume-military-advisory-role/",
       "date": "Sun, 29 Nov 2026",
-      "description": "УДОН ТХАНИ – 29 ноября 2026 г. генерал Бунсин Падкланг, бывший командующий 2-м армейским округом, должен покинуть Буддхи.",
+      "description": "UDON THANI — 29 November 2026, Gen. Boonsin Padklang, former commander of the Second Army Region, is scheduled to leave the Buddhi",
       "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/11/Former-army-commander-Boonsin-to-leave-monkhood-and-resume-military-advisory-role.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Шансы на смену подхода Европы к России оценили",
-      "link": "https://lenta.ru/news/2026/11/30/shansy-na-smenu-podhoda-evropy-k-rossii-otsenili/",
+      "title": "Названа причина запугивания украинцев",
+      "link": "https://lenta.ru/news/2026/11/30/v-mid-nazvali-prichinu-zapugivaniya-ukraintsev/",
       "date": "Mon, 30 Nov 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/11/30/02/20261130025548485/pic_4867b23e84929a2ce8ae2575ddcbd8eb.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/11/30/04/20261130044910016/pic_1c25b6edd5be7aa78b728caae28f28f7.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "В Турции прекратила работу популярная у россиян платежная система",
-      "link": "https://lenta.ru/news/2026/11/30/v-turtsii-prekratila-rabotu-populyarnaya-u-rossiyan-platezhnaya-sistema/",
+      "title": "Число сбитых над Ленинградской областью дронов возросло",
+      "link": "https://lenta.ru/news/2026/11/30/chislo-sbityh-nad-leningradskoy-oblastyu-dronov-vozroslo/",
       "date": "Mon, 30 Nov 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/11/30/02/20261130024443087/pic_9a501b26344a64dcf0d5632153720054.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/11/30/04/20261130045002596/pic_aadf0b7af7253fab3041a7f12bef1f09.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Назван неочевидный совет при покупке телевизора",
-      "link": "https://lenta.ru/news/2026/11/30/tv-buy/",
+      "title": "Россиянам назвали основания для замены водительских прав",
+      "link": "https://lenta.ru/news/2026/11/30/rossiyanam-nazvali-osnovaniya-dlya-zameny-voditelskih-prav/",
       "date": "Mon, 30 Nov 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/11/27/12/20261127124640443/pic_ab0bfa94c771a4cc6ba74c9cbf5b9c0b.jpg"
+      "image": "https://icdn.lenta.ru/assets/webpack/images/lenta_og.8735b949.png"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Мужчина случайно отправил не то фото в семейный чат и заставил жену сгореть от стыда",
-      "link": "https://lenta.ru/news/2026/11/30/shared-a-pic/",
+      "title": "Назван способ подготовиться к отключению электричества зимой",
+      "link": "https://lenta.ru/news/2026/11/30/winter-energy/",
       "date": "Mon, 30 Nov 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/11/27/11/20261127112940770/pic_94d2890674c297f98f0d2e3a11647c53.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/11/27/13/20261127130110998/pic_9d04ece99cb2668e330be259a0b49620.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Мошенники начали рассылать поддельные сообщения от имени школ и детсадов",
-      "link": "https://lenta.ru/news/2026/11/30/moshenniki-nachali-rassylat-poddelnye-soobscheniya-ot-imeni-shkol-i-detsadov/",
+      "title": "Нескольким категориям россиян напомнили о досрочном выходе на пенсию",
+      "link": "https://lenta.ru/news/2026/11/30/neskolkim-kategoriyam-rossiyan-napomnili-o-dosrochnom-vyhode-na-pensiyu/",
       "date": "Mon, 30 Nov 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/11/30/02/20261130022858256/pic_6879f25dca3fe72ecf9e29f516baab03.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/11/30/04/20261130042358042/pic_50992754e9fa8b0a7fc193727968dc67.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "БПЛА атаковали Ленобласть",
-      "link": "https://lenta.ru/news/2026/11/30/bpla-atakovali-lenoblast/",
+      "title": "Названо направление с тяжелыми стрелковыми боями",
+      "link": "https://lenta.ru/news/2026/11/30/nazvano-napravlenie-s-tyazhelymi-strelkovymi-boyami/",
       "date": "Mon, 30 Nov 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/11/30/02/20261130022728216/pic_20f154259dffe25fa85a85c0a2e7a2f7.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/11/30/04/20261130042201649/pic_1639c11d47ca10312ae0757c7e65355a.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "Бордель на месте лицея и 500 проституток на город. Как в старом Барнауле торговали любовью",
-      "link": "https://www.amic.ru/news/bordel-na-meste-liceya-i-500-prostitutok-na-gorod-kak-v-starom-barnaule-torgovali-lyubovyu-597734",
+      "title": "Восьмибалльные пробки осложнили движение по улицам Барнаула утром 30 ноября",
+      "link": "https://www.amic.ru/news/vosmiballnye-probki-oslozhnili-dvizhenie-po-ulicam-barnaula-utrom-30-noyabrya-597747",
       "date": "Mon, 30 Nov 2026",
-      "description": "Частный гид Юлия Дворникова рассказала, сколько клиентов принимали куртизанки и за что их хозяев отправляли в тюрьму",
-      "image": "https://www.amic.ru/images/news/news/597734_size2.jpg"
+      "description": "Одной из причин осложнения дорожной ситуации стали многочисленные аварии",
+      "image": "https://www.amic.ru/images/news/news/597747_size2.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "Российские школьники получили шесть медалей на олимпиаде по математике в Китае",
-      "link": "https://www.amic.ru/news/rossiyskie-shkolniki-poluchili-shest-medaley-na-olimpiade-po-matematike-v-kitae-597731",
+      "title": "В России рассказали о новом способе предотвращения кредитного мошенничества",
+      "link": "https://www.amic.ru/news/v-rossii-rasskazali-o-novom-sposobe-predotvrascheniya-kreditnogo-moshennichestva-597737",
       "date": "Mon, 30 Nov 2026",
-      "description": "Глава Минпросвещения РФ отметил, что учащиеся из России достойно защищают честь страны на международных соревнованиях",
-      "image": "https://www.amic.ru/images/news/news/538161_size2.jpg"
+      "description": "Новые правила должны устранить одну из главных уязвимостей действующей системы кредитования",
+      "image": "https://www.amic.ru/images/news/news/591715_size2.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "Автокредиты, ЭКО и технологический сбор. Что изменится в жизни россиян с декабря 2026 года",
-      "link": "https://www.amic.ru/news/avtokredity-eko-i-tehnologicheskiy-sbor-chto-izmenitsya-v-zhizni-rossiyan-s-dekabrya-2026-goda-597659",
+      "title": "Дом писателя и купеческий особняк. Какое имущество Барнаул выставит на продажу в 2027 году",
+      "link": "https://www.amic.ru/news/dom-pisatelya-i-kupecheskiy-osobnyak-kakoe-imuschestvo-barnaul-vystavit-na-prodazhu-v-2027-godu-597637",
       "date": "Mon, 30 Nov 2026",
-      "description": "За ноутбуки и смартфоны будут взимать налог, а за ж/д билеты вернут меньше денег",
-      "image": "https://www.amic.ru/images/news/news/597659_size2.jpg"
+      "description": "Власти рассчитывают ежегодно получать от приватизации муниципального имущества 16,7 млн рублей",
+      "image": "https://www.amic.ru/images/news/news/557426_size2.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "Завершите начатое. Астрологический прогноз для каждого знака зодиака на 30 ноября",
-      "link": "https://www.amic.ru/news/zavershite-nachatoe-astrologicheskiy-prognoz-dlya-kazhdogo-znaka-zodiaka-na-30-noyabrya-597597",
+      "title": "Пайетки, бархат и перья. Как произвести \"вау-эффект\" на новогоднем корпоративе — 2027",
+      "link": "https://www.amic.ru/news/pizhama-perya-i-nemnogo-bleska-chto-nadet-na-novogodniy-korporativ--2027-597638",
       "date": "Mon, 30 Nov 2026",
-      "description": "Дела, которые тянутся уже довольно долго, нужно закончить любыми усилиями",
-      "image": "https://www.amic.ru/images/news/news/597597_size2.jpg"
+      "description": "Что в тренде и сколько стоит образ, рассказали стилисты",
+      "image": "https://www.amic.ru/images/news/news/597638_size2.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "\"Бюджет победы\". Почему главный финплан РФ нравится чиновникам и раздражает экономистов",
-      "link": "https://www.amic.ru/news/byudzhet-pobedy-pochemu-glavnyy-finplan-rf-nravitsya-chinovnikam-i-razdrazhaet-ekonomistov-597653",
+      "title": "Черный чай оказался самым доступным для россиян среди всех видов напитка",
+      "link": "https://www.amic.ru/news/chernyy-chay-okazalsya-samym-dostupnym-dlya-rossiyan-sredi-vseh-vidov-napitka-597736",
       "date": "Mon, 30 Nov 2026",
-      "description": "Основной финансовый документ страны содержит рост \"боевых\" затрат, низкую цену на нефть и недостаточные затраты на экономику",
-      "image": "https://www.amic.ru/images/news/news/597653_size2.jpg"
+      "description": "Отдельно специалисты проанализировали корпоративные закупки напитков",
+      "image": "https://www.amic.ru/images/news/news/578916_size2.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "До -8. Какую погоду ждать в Алтайском крае в последний день осени",
-      "link": "https://www.amic.ru/news/do--8-kakuyu-pogodu-zhdat-v-altayskom-krae-v-posledniy-den-oseni-597730",
+      "title": "В Барнауле с 30 ноября перекрыли площадь Свободы и часть Социалистического проспекта",
+      "link": "https://www.amic.ru/news/v-barnaule-s-30-noyabrya-perekryli-ploschad-svobody-i-chast-socialisticheskogo-prospekta-597735",
       "date": "Mon, 30 Nov 2026",
-      "description": "В регионе обещают снегопад с метелями",
-      "image": "https://www.amic.ru/images/news/news/448765_size2.jpg"
+      "description": "Открытие новогоднего городка запланировано на 25 декабря",
+      "image": "https://www.amic.ru/images/news/news/597735_size2.jpg"
     }
   ]
 }
