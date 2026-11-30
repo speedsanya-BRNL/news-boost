@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30 05:01",
+  "updated": "2026-11-30 07:01",
   "categories": [
     "Мир",
     "Европа",
@@ -15,8 +15,17 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Итальянские теннисисты в четвертый раз подряд выиграли Кубок Дэвиса",
-      "link": "https://tass.ru/sport/28367191",
+      "title": "На Камчатке за неделю выросло количество землетрясений",
+      "link": "https://tass.ru/proisshestviya/28367271",
+      "date": "Mon, 30 Nov 2026",
+      "description": "В регионе произошло 13 сейсмособытий",
+      "image": ""
+    },
+    {
+      "region": "Мир",
+      "source": "ТАСС",
+      "title": "На Камчатке с подрядчика взыскали более 500 тыс. рублей за срыв проекта зоопарка",
+      "link": "https://tass.ru/ekonomika/28367269",
       "date": "Mon, 30 Nov 2026",
       "description": "",
       "image": ""
@@ -24,8 +33,8 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Трамп счел прогрессом согласие Киева на прекращение огня по линии фронта",
-      "link": "https://tass.ru/mezhdunarodnaya-panorama/28367189",
+      "title": "В Британии компенсируют бизнесу расходы за привлечение ветеранов к учениям",
+      "link": "https://tass.ru/mezhdunarodnaya-panorama/28367267",
       "date": "Mon, 30 Nov 2026",
       "description": "",
       "image": ""
@@ -33,35 +42,26 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Трамп уверен, что Россия и Европа урегулируют проблемы в отношениях",
-      "link": "https://tass.ru/mezhdunarodnaya-panorama/28367187",
+      "title": "Жительница Камчатки получила срок за хищение 8 млн рублей у пенсионерки",
+      "link": "https://tass.ru/proisshestviya/28367265",
       "date": "Mon, 30 Nov 2026",
-      "description": "Президент США также отметил существующие вопросы между странами",
+      "description": "Женщине назначили семь лет лишения свободы",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "На Камчатке заметили горячий поток на новом куполе вулкана Шивелуч",
-      "link": "https://tass.ru/proisshestviya/28367181",
+      "title": "В Магадане после падения ребенка на детской площадке завели дело",
+      "link": "https://tass.ru/proisshestviya/28367263",
       "date": "Mon, 30 Nov 2026",
-      "description": "",
+      "description": "ЧП произошло в поселке Снежном",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "ХАМАС по-прежнему привержен соглашению по Газе, включая вопрос разоружения",
-      "link": "https://tass.ru/mezhdunarodnaya-panorama/28367183",
-      "date": "Mon, 30 Nov 2026",
-      "description": "",
-      "image": ""
-    },
-    {
-      "region": "Мир",
-      "source": "ТАСС",
-      "title": "Мэр Кишинева поздравил экс-генпрокурора с победой на выборах главы Гагаузии",
-      "link": "https://tass.ru/mezhdunarodnaya-panorama/28367177",
+      "title": "В Москве представили спектакль \"Мещанская свадьба. Версия\"",
+      "link": "https://tass.ru/kultura/28367261",
       "date": "Mon, 30 Nov 2026",
       "description": "",
       "image": ""
@@ -90,7 +90,7 @@
       "title": "Тайваньская оппозиция отбивается от критиков Пекина за сохранение поста мэра Тайбэя",
       "link": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss",
       "date": "Sun, 29 Nov 2026",
-      "description": "Однако правящая ДПП, партия, которую Пекин считает сепаратистской, одержала победу в других регионах, считающихся оплотами оппозиции.",
+      "description": "Однако правящая ДПП, партия, которую Пекин считает сепаратистской, одержала победу в других областях, считающихся оплотами оппозиции.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0581/live/5cbbafc0-eb93-11f1-a094-5fdc692f3e33.jpg"
     },
     {
@@ -177,6 +177,15 @@
     {
       "region": "США",
       "source": "NPR News",
+      "title": "ВЫБОРЫ В ИСПАНИИ",
+      "link": "https://www.npr.org/2026/11/29/nx-s1-6054932/spain-elections",
+      "date": "Sun, 29 Nov 2026",
+      "description": "Крайне правая партия готова сыграть ключевую роль в принятии решения о том, кто будет контролировать правительство Испании, после того, что многие считают наиболее вероятным",
+      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6054932"
+    },
+    {
+      "region": "США",
+      "source": "NPR News",
       "title": "Ожидается, что штормы повлияют на путешествия некоторых людей, поскольку миллионы людей отправляются домой после Дня Благодарения",
       "link": "https://www.npr.org/2026/11/29/nx-s1-6057169/storms-post-thanksgiving-holiday-travel-weather",
       "date": "Sun, 29 Nov 2026",
@@ -207,26 +216,35 @@
       "title": "Губернатор Гэвин Ньюсом взялся за бездомность. Когда он уходит, кризис в Калифорнии остается",
       "link": "https://www.npr.org/2026/11/29/nx-s1-6053126/gov-gavin-newsom-homelessness-californias-crisis",
       "date": "Sun, 29 Nov 2026",
-      "description": "Губернатор Калифорнии-демократ – и, вероятно, подавал надежды в Белом доме – пытался решить проблему бездомности. Его амбициозная программа сдвинулась с места",
+      "description": "Губернатор Калифорнии-демократ – и, вероятно, надеется на это в Белом доме – пытался решить проблему бездомности. Его амбициозная программа сдвинулась с места",
       "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5712x4284+0+0/resize/5712x4284!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F69%2Fe9%2Fee381fd9456c9bb1069803544621%2Fcalif-homelessness-tiny-home-03.jpg"
     },
     {
       "region": "США",
       "source": "NPR News",
-      "title": "Израильские Нетаньяху и Айзенкот встретились, чтобы обсудить формирование «правительства национального единства»",
+      "title": "Израиль Нетаньяху и Айзенкот встретились, чтобы обсудить формирование «правительства национального единства»",
       "link": "https://www.npr.org/2026/11/29/nx-s1-6057115/israels-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government",
       "date": "Sun, 29 Nov 2026",
-      "description": "В совместном заявлении их партий в воскресенье говорится, что они обсудили «формирование правительства национального единства», причем «обе стороны",
+      "description": "В совместном заявлении их партий в воскресенье говорится, что они обсудили «формирование правительства национального единства» с «обеими сторонами».",
       "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5616x3744+0+0/resize/5616x3744!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe2%2F3d%2F77f490a148a6b4f305f449794ccc%2Fap26321816304261.jpg"
     },
     {
-      "region": "США",
-      "source": "NPR News",
-      "title": "Пакистан направит войска в Саудовскую Аравию для укрепления обороны после атак хуситов",
-      "link": "https://www.npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks",
-      "date": "Sun, 29 Nov 2026",
-      "description": "Пакистанские военные объявили в воскресенье, что отправят войска, чтобы помочь укрепить оборону Саудовской Аравии в условиях безжалостной",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4804x3202+0+0/resize/4804x3202!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F92%2F1e%2F3ed507534e918ea18e22aa3b2233%2Fap26333289990434.jpg"
+      "region": "Азия",
+      "source": "Straits Times",
+      "title": "Таиланд запретит экспорт химикатов в редкоземельные рудники Мьянмы",
+      "link": "https://www.straitstimes.com/asia/se-asia/thailand-to-ban-export-of-chemicals-to-myanmar-rare-earth-mines",
+      "date": "Mon, 30 Nov 2026",
+      "description": "Повышенный уровень мышьяка в реках на севере вызвал тревогу общественного здравоохранения.",
+      "image": ""
+    },
+    {
+      "region": "Азия",
+      "source": "Straits Times",
+      "title": "В солнечной Индонезии борьба за власть из-за экспорта солнечной энергии рискует нанести ущерб инвесторам",
+      "link": "https://www.straitstimes.com/asia/se-asia/in-sunny-indonesia-a-power-struggle-over-solar-energy-exports-risks-hurting-investors",
+      "date": "Mon, 30 Nov 2026",
+      "description": "Поставщик плавучих солнечных компонентов заявляет, что ни экспортный план, ни внутренний рынок не дают инвесторам никакой уверенности.",
+      "image": ""
     },
     {
       "region": "Азия",
@@ -258,28 +276,10 @@
     {
       "region": "Азия",
       "source": "Straits Times",
-      "title": "Бангладеш спасает 317 человек из лодки, направлявшейся в Малайзию",
+      "title": "Бангладеш спасла 317 человек из лодки, направлявшейся в Малайзию",
       "link": "https://www.straitstimes.com/asia/south-asia/bangladesh-rescues-317-people-from-malaysia-bound-boat",
       "date": "Sun, 29 Nov 2026",
       "description": "Власти получили информацию о сети торговли людьми, незаконно перевозящей людей в Малайзию по морю.",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Straits Times",
-      "title": "Пума Шен из ДПП не смогла победить в Тайбэе, но произвела фурор на президентских выборах в Тайване в 2028 году",
-      "link": "https://www.straitstimes.com/asia/east-asia/dpps-puma-shen-fails-to-win-taipei-but-makes-waves-for-taiwans-2028-presidential-poll",
-      "date": "Sun, 29 Nov 2026",
-      "description": "Потеря Тайчжуна замутила ситуацию в выдвижении Гоминьданом своего кандидата в президенты на 2028 год.",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Straits Times",
-      "title": "Электроснабжение восточного побережья штата Сабах постепенно восстанавливается",
-      "link": "https://www.straitstimes.com/asia/se-asia/electricity-supply-to-sabahs-east-coast-gradually-restored",
-      "date": "Sun, 29 Nov 2026",
-      "description": "Линия электропередачи была восстановлена ​​на три дня раньше запланированного на 2 декабря срока.",
       "image": ""
     },
     {
@@ -339,6 +339,15 @@
     {
       "region": "Таиланд",
       "source": "The Thaiger",
+      "title": "Погода в Таиланде сегодня, 30 ноября: сильный дождь в 15 провинциях",
+      "link": "https://thethaiger.com/hot-news/weather/thailand-weather-today-30-november-2026",
+      "date": "Sun, 29 Nov 2026",
+      "description": "В бюллетене TMD от 30 ноября 2026 года ожидается сильный дождь в 15 провинциях, очень сильный в Чумпхоне, Накхонситхаммарате и Сонгкхле. Взрыв",
+      "image": "https://thethaiger.com/wp-content/uploads/2026/09/weather-today-storm.jpg"
+    },
+    {
+      "region": "Таиланд",
+      "source": "The Thaiger",
       "title": "Таиланд приближается к разрешению движения частных поездов по государственным путям",
       "link": "https://thethaiger.com/news/national/thailand-private-trains-state-railway-tracks",
       "date": "Sun, 29 Nov 2026",
@@ -378,17 +387,8 @@
       "title": "Жертвы оползня в Патонге все еще не получили выплату, поскольку переговоры о компенсации застопорились",
       "link": "https://thethaiger.com/news/phuket/patong-landslide-victims-compensation-talks-stall",
       "date": "Sun, 29 Nov 2026",
-      "description": "Жители и предприятия, пострадавшие от наводнения и оползней 26 октября в Патонге, Пхукет, все еще ждут компенсации, w",
+      "description": "Жители и предприятия, пострадавшие от наводнений и оползней 26 октября в Патонге, Пхукет, все еще ждут компенсации.",
       "image": "https://thethaiger.com/wp-content/uploads/2026/11/สำเนาของ-23-34-49.jpg"
-    },
-    {
-      "region": "Таиланд",
-      "source": "The Thaiger",
-      "title": "Пожар уничтожил ресторан-пивоварню на крыше на берегу реки в Нонтхабури",
-      "link": "https://thethaiger.com/news/central-thailand/nonthaburi-fire-riverside-rooftop-brewery-restaurant",
-      "date": "Sun, 29 Nov 2026",
-      "description": "Взрывы прогремели, когда пожар охватил пивоварню и ресторан на крыше возле реки Чао Прайя в Сай Ма, Нонтхабури. Перестрелка",
-      "image": "https://thethaiger.com/wp-content/uploads/2026/11/thaiger-Fire-tops-riverside-building.jpg"
     },
     {
       "region": "Таиланд",
@@ -438,110 +438,110 @@
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Следствие прокомментировало необычную версию исчезновения Усольцевых",
-      "link": "https://lenta.ru/news/2026/11/30/sledstvie-prokommentirovalo-neobychnuyu-versiyu-ischeznoveniya-usoltsevyh/",
+      "title": "Шансы на смену подхода Европы к России оценили",
+      "link": "https://lenta.ru/news/2026/11/30/shansy-na-smenu-podhoda-evropy-k-rossii-otsenili/",
       "date": "Mon, 30 Nov 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/11/30/00/20261130005433571/pic_9478881f11f3e840d4ef98c5ebccd300.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/11/30/02/20261130025548485/pic_4867b23e84929a2ce8ae2575ddcbd8eb.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Трамп прокомментировал информацию об использовании Ираном Starlink для ударов по США",
-      "link": "https://lenta.ru/news/2026/11/30/tramp-prokommentiroval-informatsiyu-ob-ispolzovanii-iranom-starlink-dlya-udarov-po-ssha/",
+      "title": "В Турции прекратила работу популярная у россиян платежная система",
+      "link": "https://lenta.ru/news/2026/11/30/v-turtsii-prekratila-rabotu-populyarnaya-u-rossiyan-platezhnaya-sistema/",
       "date": "Mon, 30 Nov 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/11/30/00/20261130005435255/pic_1f938dcd814e57b6a3171785cab4f8a1.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/11/30/02/20261130024443087/pic_9a501b26344a64dcf0d5632153720054.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "В ЕС испугались потери контроля над компаниями в России из-за новых санкций",
-      "link": "https://lenta.ru/news/2026/11/30/v-es-ispugalis-poteri-kontrolya-nad-kompaniyami-v-rossii-iz-za-novyh-sanktsiy/",
+      "title": "Назван неочевидный совет при покупке телевизора",
+      "link": "https://lenta.ru/news/2026/11/30/tv-buy/",
       "date": "Mon, 30 Nov 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/11/30/00/20261130003614494/pic_0c51df3654d64eb1b6730650171d385f.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/11/27/12/20261127124640443/pic_ab0bfa94c771a4cc6ba74c9cbf5b9c0b.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Стало известно о последствиях пожара в посольстве страны НАТО в Москве",
-      "link": "https://lenta.ru/news/2026/11/30/stalo-izvestno-o-posledstviyah-pozhara-v-posolstve-strany-nato-v-moskve/",
+      "title": "Мужчина случайно отправил не то фото в семейный чат и заставил жену сгореть от стыда",
+      "link": "https://lenta.ru/news/2026/11/30/shared-a-pic/",
       "date": "Mon, 30 Nov 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/11/30/00/20261130003050304/pic_34a8eaef65198ba1c3cfcca8af8b5771.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/11/27/11/20261127112940770/pic_94d2890674c297f98f0d2e3a11647c53.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "31-летняя учительница пять раз занялась сексом со школьником и избежала тюрьмы",
-      "link": "https://lenta.ru/news/2026/11/30/31-letnyaya-uchitelnitsa-pyat-raz-zanyalas-seksom-so-shkolnikom-i-izbezhala-tyurmy/",
+      "title": "Мошенники начали рассылать поддельные сообщения от имени школ и детсадов",
+      "link": "https://lenta.ru/news/2026/11/30/moshenniki-nachali-rassylat-poddelnye-soobscheniya-ot-imeni-shkol-i-detsadov/",
       "date": "Mon, 30 Nov 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/11/27/13/20261127133948228/pic_19fc3d9c337232a9c5e990d4eba219af.jpeg"
+      "image": "https://icdn.lenta.ru/images/2026/11/30/02/20261130022858256/pic_6879f25dca3fe72ecf9e29f516baab03.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Разницу между автоматическими и ручными кофемашинами объяснили",
-      "link": "https://lenta.ru/news/2026/11/30/coffe/",
+      "title": "БПЛА атаковали Ленобласть",
+      "link": "https://lenta.ru/news/2026/11/30/bpla-atakovali-lenoblast/",
       "date": "Mon, 30 Nov 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/11/27/11/20261127114251864/pic_4330738f8b09fe3fa6f3e0d2995eeb35.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/11/30/02/20261130022728216/pic_20f154259dffe25fa85a85c0a2e7a2f7.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "Такой день. День матери и 608 домов с отключенной холодной водой",
-      "link": "https://www.amic.ru/news/takoy-den-597728",
-      "date": "Sun, 29 Nov 2026",
-      "description": "О главных событиях России и Алтайского края за 29 ноября",
-      "image": "https://www.amic.ru/images/news/news/571002_size2.jpg"
+      "title": "Бордель на месте лицея и 500 проституток на город. Как в старом Барнауле торговали любовью",
+      "link": "https://www.amic.ru/news/bordel-na-meste-liceya-i-500-prostitutok-na-gorod-kak-v-starom-barnaule-torgovali-lyubovyu-597734",
+      "date": "Mon, 30 Nov 2026",
+      "description": "Частный гид Юлия Дворникова рассказала, сколько клиентов принимали куртизанки и за что их хозяев отправляли в тюрьму",
+      "image": "https://www.amic.ru/images/news/news/597734_size2.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "В Карелии 14-летнюю девочку нашли мертвой в лесополосе",
-      "link": "https://www.amic.ru/news/v-kalerii-14-letnyuyu-devochku-nashli-mertvoy-v-lesopolose-597727",
-      "date": "Sun, 29 Nov 2026",
-      "description": "В убийстве подростка подозревают ее 16-летнего знакомого",
-      "image": "https://www.amic.ru/images/news/news/553999_size2.jpg"
+      "title": "Российские школьники получили шесть медалей на олимпиаде по математике в Китае",
+      "link": "https://www.amic.ru/news/rossiyskie-shkolniki-poluchili-shest-medaley-na-olimpiade-po-matematike-v-kitae-597731",
+      "date": "Mon, 30 Nov 2026",
+      "description": "Глава Минпросвещения РФ отметил, что учащиеся из России достойно защищают честь страны на международных соревнованиях",
+      "image": "https://www.amic.ru/images/news/news/538161_size2.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "Диетолог порекомендовала \"не голодать\" перед Новым годом",
-      "link": "https://www.amic.ru/news/dietolog-porekomendovala-ne-golodat-pered-novym-godom-597726",
-      "date": "Sun, 29 Nov 2026",
-      "description": "По ее словам, это является самой большой ошибкой",
-      "image": "https://www.amic.ru/images/news/news/575167_size2.jpg"
+      "title": "Автокредиты, ЭКО и технологический сбор. Что изменится в жизни россиян с декабря 2026 года",
+      "link": "https://www.amic.ru/news/avtokredity-eko-i-tehnologicheskiy-sbor-chto-izmenitsya-v-zhizni-rossiyan-s-dekabrya-2026-goda-597659",
+      "date": "Mon, 30 Nov 2026",
+      "description": "За ноутбуки и смартфоны будут взимать налог, а за ж/д билеты вернут меньше денег",
+      "image": "https://www.amic.ru/images/news/news/597659_size2.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "Детей из семьи, в которой девочка умерла от истощения, может взять под опеку их бабушка",
-      "link": "https://www.amic.ru/news/detey-iz-semi-v-kotoroy-devochka-umerla-ot-istoscheniya-mozhet-vzyat-pod-opeku-ih-babushka-597725",
-      "date": "Sun, 29 Nov 2026",
-      "description": "Родителей несовершеннолетних заключили под стражу",
-      "image": "https://www.amic.ru/images/news/news/573638_size2.jpg"
+      "title": "Завершите начатое. Астрологический прогноз для каждого знака зодиака на 30 ноября",
+      "link": "https://www.amic.ru/news/zavershite-nachatoe-astrologicheskiy-prognoz-dlya-kazhdogo-znaka-zodiaka-na-30-noyabrya-597597",
+      "date": "Mon, 30 Nov 2026",
+      "description": "Дела, которые тянутся уже довольно долго, нужно закончить любыми усилиями",
+      "image": "https://www.amic.ru/images/news/news/597597_size2.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "\"Пока не ощущается\". Новак прокомментировал дефицит топлива в России",
-      "link": "https://www.amic.ru/news/poka-ne-oschuschaetsya-novak-prokommentiroval-deficit-topliva-v-rossii-597724",
-      "date": "Sun, 29 Nov 2026",
-      "description": "По словам политика, он в стране не ощущается",
-      "image": "https://www.amic.ru/images/news/news/580235_size2.jpg"
+      "title": "\"Бюджет победы\". Почему главный финплан РФ нравится чиновникам и раздражает экономистов",
+      "link": "https://www.amic.ru/news/byudzhet-pobedy-pochemu-glavnyy-finplan-rf-nravitsya-chinovnikam-i-razdrazhaet-ekonomistov-597653",
+      "date": "Mon, 30 Nov 2026",
+      "description": "Основной финансовый документ страны содержит рост \"боевых\" затрат, низкую цену на нефть и недостаточные затраты на экономику",
+      "image": "https://www.amic.ru/images/news/news/597653_size2.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "В первые дни декабря в Алтайском крае пройдет снегопад",
-      "link": "https://www.amic.ru/news/v-pervye-dni-dekabrya-v-altayskom-krae-proydet-snegopad-597723",
-      "date": "Sun, 29 Nov 2026",
-      "description": "При этом ожидаются порывы ветра",
-      "image": "https://www.amic.ru/images/news/news/570109_size2.jpg"
+      "title": "До -8. Какую погоду ждать в Алтайском крае в последний день осени",
+      "link": "https://www.amic.ru/news/do--8-kakuyu-pogodu-zhdat-v-altayskom-krae-v-posledniy-den-oseni-597730",
+      "date": "Mon, 30 Nov 2026",
+      "description": "В регионе обещают снегопад с метелями",
+      "image": "https://www.amic.ru/images/news/news/448765_size2.jpg"
     }
   ]
 }
