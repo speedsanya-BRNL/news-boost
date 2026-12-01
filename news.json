@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01 15:01",
+  "updated": "2026-12-01 17:01",
   "categories": [
     "Мир",
     "Европа",
@@ -15,26 +15,35 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Чекунков: СМП должен стать альтернативой южным транспортным маршрутам для Азии",
-      "link": "https://tass.ru/ekonomika/28371693",
+      "title": "N-TV: Ford впервые почти за 100 лет прекратит выпуск автомобилей в Германии",
+      "link": "https://tass.ru/ekonomika/28372353",
       "date": "Tue, 01 Dec 2026",
-      "description": "Как сообщил глава Минвостокразвития, развитие Трансарктического транспортного коридора должно сопровождаться созданием комплексной",
-      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20250529/8262191.jpg"
-    },
-    {
-      "region": "Мир",
-      "source": "ТАСС",
-      "title": "В РАН заявили, что изучение ВИЧ помогло создать препараты против других инфекций",
-      "link": "https://tass.ru/nauka/28371695",
-      "date": "Tue, 01 Dec 2026",
-      "description": "Первый вице-президент Союза медицинского сообщества \"Национальная медицинская палата\" Александр Румянцев заявил, что исследование ",
+      "description": "По данным телеканала, компания сохранит производство запчастей в Кёльне",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Минфин уменьшит план по заимствованиям",
-      "link": "https://tass.ru/ekonomika/28371743",
+      "title": "В Пятигорске выявили загрязнение почвы битумом",
+      "link": "https://tass.ru/obschestvo/28372307",
+      "date": "Tue, 01 Dec 2026",
+      "description": "Муниципалитет обязали устранить очаги загрязнения",
+      "image": ""
+    },
+    {
+      "region": "Мир",
+      "source": "ТАСС",
+      "title": "В Черкассах произошло несколько серий взрывов",
+      "link": "https://tass.ru/proisshestviya/28372327",
+      "date": "Tue, 01 Dec 2026",
+      "description": "На большей части территории Украины объявлена воздушная тревога",
+      "image": ""
+    },
+    {
+      "region": "Мир",
+      "source": "ТАСС",
+      "title": "Алекперов оценил стоимость международных активов \"Лукойла\"",
+      "link": "https://tass.ru/ekonomika/28372323",
       "date": "Tue, 01 Dec 2026",
       "description": "",
       "image": ""
@@ -42,47 +51,20 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "В Казахстане сообщили о жалобах на нарушение зрения при приеме \"Оземпика\"",
-      "link": "https://tass.ru/obschestvo/28371651",
+      "title": "В России более 400 тыс. многодетных матерей получили повышенные пенсии",
+      "link": "https://tass.ru/obschestvo/28372251",
       "date": "Tue, 01 Dec 2026",
-      "description": "По данным Комитета фармации Минздрава республики, за 2025 год и первые 10 месяцев 2026 года в национальную базу поступило 90 сообщ",
+      "description": "В 2026 году сняли ограничение по максимальному числу учитываемых детей",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Силуанов: увеличение ФНБ позволяет меньше \"беспокоиться\" о внешнем воздействии",
-      "link": "https://tass.ru/ekonomika/28371723",
+      "title": "Жительницу Верхнеуральска будут судить за убийство новорожденного сына",
+      "link": "https://tass.ru/proisshestviya/28372305",
       "date": "Tue, 01 Dec 2026",
-      "description": "",
-      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20250619/8298849.jpg"
-    },
-    {
-      "region": "Мир",
-      "source": "ТАСС",
-      "title": "Каприн рассказал об особых подходах к лечению рака у пациентов с ВИЧ",
-      "link": "https://tass.ru/obschestvo/28371715",
-      "date": "Tue, 01 Dec 2026",
-      "description": "Речь идет уже о других режимах лучевой терапии, комбинированного комплексного лекарственного лечения, отметил главный внештатный о",
+      "description": "По версии следствия, после домашних родов она сожгла ребенка в печи",
       "image": ""
-    },
-    {
-      "region": "Мир",
-      "source": "BBC World",
-      "title": "The retired Israeli generals protecting Palestinians from West Bank settler attacks",
-      "link": "https://www.bbc.co.uk/news/articles/cv5y1pzre737o?at_medium=RSS&at_campaign=rss",
-      "date": "Tue, 01 Dec 2026",
-      "description": "They are trying to prevent attacks on Palestinians harvesting olives after a surge in settler violence this year.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/18fb/live/36cfa290-ece1-11f1-bea7-dbdff43ac2cf.jpg"
-    },
-    {
-      "region": "Мир",
-      "source": "BBC World",
-      "title": "What Spain's election means for Europe",
-      "link": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&at_campaign=rss",
-      "date": "Mon, 30 Nov 2026",
-      "description": "Spain's is one of a series of elections that could reshape the continent if voters elsewhere follow its lead and embrace parties o",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cb79/live/42e241f0-eceb-11f1-bea7-dbdff43ac2cf.jpg"
     },
     {
       "region": "Мир",
@@ -108,8 +90,26 @@
       "title": "US judge pauses planned firing squad execution of Fort Hood attacker",
       "link": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss",
       "date": "Tue, 01 Dec 2026",
-      "description": "Nidal Hasan was scheduled to be executed 3 December for the 2009 attack, during which he shot and killed 13 unarmed soldiers and i",
+      "description": "Nidal Hasan was scheduled to be executed Thursday for the 2009 attack in which he killed 13 unarmed soldiers.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/925e/live/a14aee40-ed13-11f1-99a1-253766e7ad8b.jpg"
+    },
+    {
+      "region": "Мир",
+      "source": "BBC World",
+      "title": "Anthropic says it has found theoretical weaknesses in encryption technology",
+      "link": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
+      "date": "Tue, 01 Dec 2026",
+      "description": "It says the results do not have consequences for today’s security systems but raise questions about the future of online security.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7586/live/0cd05a20-ed4a-11f1-a094-5fdc692f3e33.jpg"
+    },
+    {
+      "region": "Мир",
+      "source": "BBC World",
+      "title": "Pakistan asks Netflix to block Indian content in tit-for-tat move",
+      "link": "https://www.bbc.co.uk/news/articles/c9n70e4g3r7yo?at_medium=RSS&at_campaign=rss",
+      "date": "Tue, 01 Dec 2026",
+      "description": "The move comes days after a controversy in India over Netflix's first Pakistani original series Jo Bachay Hain Sang Samait Lo.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ab0f/live/27105c30-ed56-11f1-9331-5f10f19f68d9.jpg"
     },
     {
       "region": "Мир",
@@ -118,7 +118,7 @@
       "link": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss",
       "date": "Mon, 30 Nov 2026",
       "description": "Estonia has shut its road and pedestrian border crossings with Russia for at least six months over national security concerns.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/464b/live/0cef0450-ed0b-11f1-80a2-134e283dd7fd.jpg"
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/77d6/live/6ab4ede0-ed68-11f1-99b6-a35a62fa4264.jpg"
     },
     {
       "region": "Европа",
@@ -195,10 +195,10 @@
     {
       "region": "США",
       "source": "NPR News",
-      "title": "North Korea&apos;s Kim Jong Un heads to China for first state visit",
+      "title": "North Korean leader Kim Jong Un arrives in Beijing for his first state visit to China",
       "link": "https://www.npr.org/2026/11/30/g-s1-156285/north-koreas-kim-jong-un-heads-to-china-for-first-state-visit",
       "date": "Mon, 30 Nov 2026",
-      "description": "It&apos;s Kim&apos;s second visit to China in a month. Observers say Kim&apos;s train was expected to arrive in Beijing on Tuesday",
+      "description": "China has long been North Korea&apos;s main diplomatic backer and economic pipeline. But there have been questions about the count",
       "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6788x4525+0+0/resize/6788x4525!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F69%2Fa8%2F9453c2384a00b2321ca8b8705f3c%2Fap26334596576162.jpg"
     },
     {
@@ -231,55 +231,55 @@
     {
       "region": "Азия",
       "source": "Straits Times",
-      "title": "South Korea puts brakes on connected cars at military bases",
-      "link": "https://www.straitstimes.com/asia/east-asia/south-korea-puts-brakes-on-connected-cars-at-military-bases",
+      "title": "Charges in Muhyiddin’s $7.92 million graft trial defective and unsustainable, court told",
+      "link": "https://www.straitstimes.com/asia/se-asia/charges-in-muhyiddins-7-92-million-graft-trial-defective-and-unsustainable-court-told",
       "date": "Tue, 01 Dec 2026",
-      "description": "It will restrict connected cars from entering military bases and defence-related facilities.",
+      "description": "The former PM is accused of obtaining graft from three companies for his associate, Bersatu.",
       "image": ""
     },
     {
       "region": "Азия",
       "source": "Straits Times",
-      "title": "Skiing in luxury, Kim’s daughter highlights North Korean wealth divide",
-      "link": "https://www.straitstimes.com/asia/east-asia/skiing-in-luxury-kims-daughter-highlights-north-korean-wealth-divide",
+      "title": "South Korea pursues new Arctic shipping route as a hedge against Suez risks",
+      "link": "https://www.straitstimes.com/asia/east-asia/south-korea-pursues-new-arctic-shipping-route-as-a-hedge-against-suez-risks",
       "date": "Tue, 01 Dec 2026",
-      "description": "North Korea has long relied on sophisticated overseas procurement networks to acquire luxury goods despite UN sanctions.",
+      "description": "With 99.7% of its trade cargo travelling by sea, South Korea is wary of choke points hurting its economy.",
       "image": ""
     },
     {
       "region": "Азия",
       "source": "Straits Times",
-      "title": "Malaysia asks US for Nvidia chip buyer list to enforce curbs",
-      "link": "https://www.straitstimes.com/asia/se-asia/malaysia-asks-us-for-nvidia-chip-buyer-list-to-enforce-curbs",
+      "title": "South Korea pursues new Arctic shipping route as a hedge against Suez risks",
+      "link": "https://www.straitstimes.com/asia/south-korea-pursues-new-arctic-shipping-route-as-a-hedge-against-suez-risks",
       "date": "Tue, 01 Dec 2026",
-      "description": "Makaysia lacked basic information needed to enforce Washington’s tighter restrictions on advanced tech shipments.",
+      "description": "SEOUL, Dec 1 - South Korea will intensify testing of a new Arctic shipping highway to Europe as the export-driven economy readies",
       "image": ""
     },
     {
       "region": "Азия",
       "source": "Straits Times",
-      "title": "Fatal South Korea school stabbing renews calls for tighter security",
-      "link": "https://www.straitstimes.com/asia/east-asia/fatal-south-korea-school-stabbing-renews-calls-for-tighter-security",
+      "title": "Sovereign fund Danantara Indonesia's chief investment officer steps down",
+      "link": "https://www.straitstimes.com/asia/se-asia/sovereign-fund-danantara-indonesias-chief-investment-officer-steps-down",
       "date": "Tue, 01 Dec 2026",
-      "description": "Teachers’ groups urged authorities to tighten restrictions on outside visitors to schools.",
+      "description": "The resignation is the latest in a string of sudden exits by key financial leaders after a year of turmoil.",
       "image": ""
     },
     {
       "region": "Азия",
       "source": "Straits Times",
-      "title": "Judges postpone ruling on Jimmy Lai asset seizure for up to 6 months",
-      "link": "https://www.straitstimes.com/asia/east-asia/judges-postpone-ruling-on-jimmy-lai-asset-seizure-for-up-to-6-months",
+      "title": "Myanmar military strikes central heartland to crush resistance",
+      "link": "https://www.straitstimes.com/asia/se-asia/myanmar-military-strikes-central-heartland-to-crush-resistance",
       "date": "Tue, 01 Dec 2026",
-      "description": "Lai’s lawyer said the forfeiture bid went beyond the scope of the city’s national security law and other associated rules.",
+      "description": "Attacks across the country have killed nearly 80 people since Nov 26, including children.",
       "image": ""
     },
     {
       "region": "Азия",
       "source": "Straits Times",
-      "title": "Fires in Singapore-linked firm’s 3,500ha Borneo oil palm plantation hit orang utan refuge",
-      "link": "https://www.straitstimes.com/asia/se-asia/fires-in-singapore-linked-firms-3500ha-borneo-oil-palm-plantation-hit-orang-utan-refuge",
+      "title": "Malaysia’s Education Ministry cooperating fully with police over alleged national exam paper leaks",
+      "link": "https://www.straitstimes.com/asia/se-asia/malaysias-education-ministry-cooperating-fully-with-police-over-alleged-national-exam-leaks",
       "date": "Tue, 01 Dec 2026",
-      "description": "Two-thirds of the West Kalimantan plantation is home to critically endangered orang utans.",
+      "description": "The ministry said that exams will continue as scheduled in the meantime.",
       "image": ""
     },
     {
@@ -339,6 +339,51 @@
     {
       "region": "Таиланд",
       "source": "The Thaiger",
+      "title": "5 things to do in Bangkok this weekend (December 4 to 6)",
+      "link": "https://thethaiger.com/guides/best-of/things-to-do/things-to-do-bangkok-december-4-to-6",
+      "date": "Tue, 01 Dec 2026",
+      "description": "From riverside lights and a flower fair to a new exhibition and a free book pop-up, here are five things to do in Bangkok from Dec",
+      "image": "https://thethaiger.com/wp-content/uploads/2026/12/things-to-do-bangkok-cover.jpg"
+    },
+    {
+      "region": "Таиланд",
+      "source": "The Thaiger",
+      "title": "Don Mueang passenger caught with meth taped to ankles",
+      "link": "https://thethaiger.com/news/bangkok/don-mueang-airport-passenger-caught-with-meth-on-ankles",
+      "date": "Tue, 01 Dec 2026",
+      "description": "Screening staff found about 133 grammes of crystal methamphetamine taped to a domestic passenger's ankles before a Thai Lion Air f",
+      "image": "https://thethaiger.com/wp-content/uploads/2026/12/Thaiger-News-Cover-Picture-with-Template-2026-12-01T154841.803.jpg"
+    },
+    {
+      "region": "Таиланд",
+      "source": "The Thaiger",
+      "title": "Bangchak estimates 40 billion baht damage from Bangkok refinery fire",
+      "link": "https://thethaiger.com/news/bangkok/bangchak-refinery-fire-damage-40-billion-baht",
+      "date": "Tue, 01 Dec 2026",
+      "description": "Bangchak says a heat exchanger in its hydrocracking unit exploded during a restart at its Phra Khanong refinery. The company plans",
+      "image": "https://thethaiger.com/wp-content/uploads/2026/12/สำเนาของ-23-34-2026-12-01T154200.722.jpg"
+    },
+    {
+      "region": "Таиланд",
+      "source": "The Thaiger",
+      "title": "Thailand&#8217;s Immigration Bureau explains why Israeli traveller sent back",
+      "link": "https://thethaiger.com/news/bangkok/thailands-immigration-bureau-explains-why-israeli-traveller-sent-back",
+      "date": "Tue, 01 Dec 2026",
+      "description": "",
+      "image": "https://thethaiger.com/wp-content/uploads/2026/12/Thaiger-News-Cover-Picture-with-Template-2026-12-01T151556.871.jpg"
+    },
+    {
+      "region": "Таиланд",
+      "source": "The Thaiger",
+      "title": "BTS and Gold Line to accept EMV card fares from January 1",
+      "link": "https://thethaiger.com/news/bangkok/bts-gold-line-emv-card-fares-january-2027",
+      "date": "Tue, 01 Dec 2026",
+      "description": "BTSC will start testing contactless card payments with Krungthai Bank on December 15. Passengers can pay fares of 17 to 45 baht by",
+      "image": "https://thethaiger.com/wp-content/uploads/2026/12/สำเนาของ-23-34-2026-12-01T150432.144.jpg"
+    },
+    {
+      "region": "Таиланд",
+      "source": "The Thaiger",
       "title": "Indian man arrested over million baht hornbill smuggling network",
       "link": "https://thethaiger.com/news/bangkok/indian-man-arrested-hornbill-smuggling-network",
       "date": "Tue, 01 Dec 2026",
@@ -347,48 +392,21 @@
     },
     {
       "region": "Таиланд",
-      "source": "The Thaiger",
-      "title": "Thai man arrested in South Korea for making Yaba pills in rented room",
-      "link": "https://thethaiger.com/news/world/thai-man-arrested-making-yaba-pills-south-korea",
+      "source": "Khaosod English",
+      "title": "Cabinet extends duty-free imports from least developed countries for six years",
+      "link": "https://www.khaosodenglish.com/tech/2026/12/01/cabinet-extends-duty-free-imports-from-least-developed-countries-for-six-years/",
       "date": "Tue, 01 Dec 2026",
-      "description": "South Korea's coast guard says a Thai man in his 20s pressed yaba pills inside the country, its first such case, and it caught 16",
-      "image": "https://thethaiger.com/wp-content/uploads/2026/12/Thaiger-News-Cover-Picture-with-Template-2026-12-01T141451.609.jpg"
+      "description": "Thailand will continue allowing duty-free, quota-free imports of eligible goods from least developed countries for another six yea",
+      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/1380.jpg"
     },
     {
       "region": "Таиланд",
-      "source": "The Thaiger",
-      "title": "Officials clear rubbish from Ayutthaya ancient sites after Facebook post",
-      "link": "https://thethaiger.com/news/central-thailand/rubbish-cleared-ayutthaya-ancient-sites",
+      "source": "Khaosod English",
+      "title": "The real story behind China-ASEAN’s new trade pact isn’t tariffs. It’s rules.",
+      "link": "https://www.khaosodenglish.com/opinion/2026/12/01/the-real-story-behind-china-aseans-new-trade-pact-isnt-tariffs-its-rules/",
       "date": "Tue, 01 Dec 2026",
-      "description": "Fine Arts Department workers removed clothing, plastic and broken spirit houses from an old fort and an abandoned temple in Ayutth",
-      "image": "https://thethaiger.com/wp-content/uploads/2026/12/สำเนาของ-23-34-2026-12-01T141352.801.jpg"
-    },
-    {
-      "region": "Таиланд",
-      "source": "The Thaiger",
-      "title": "Thai immigration rejects Israeli tourist&#8217;s discrimination claims",
-      "link": "https://thethaiger.com/news/bangkok/thai-immigration-rejects-israeli-tourist-discrimination-claims",
-      "date": "Tue, 01 Dec 2026",
-      "description": "The Immigration Bureau says a 21 year old Israeli was turned away at Suvarnabhumi Airport because he travelled alone, had no lodgi",
-      "image": "https://thethaiger.com/wp-content/uploads/2026/12/สำเนาของ-23-34-2026-12-01T134011.671.jpg"
-    },
-    {
-      "region": "Таиланд",
-      "source": "The Thaiger",
-      "title": "Bangkok Airport Rail Link starts mobile fare payments via Google Wallet and Samsung Pay",
-      "link": "https://thethaiger.com/news/bangkok/airport-rail-link-adds-tap-to-pay-by-phone-from-december-1",
-      "date": "Tue, 01 Dec 2026",
-      "description": "Bangkok's Airport Rail Link now takes fares tapped from phones using Google Wallet or Samsung Wallet, but Apple Pay and TrueMoney",
-      "image": "https://thethaiger.com/wp-content/uploads/2026/12/Thaiger-News-Cover-Picture-with-Template-2026-12-01T134128.609.jpg"
-    },
-    {
-      "region": "Таиланд",
-      "source": "The Thaiger",
-      "title": "5 Japanese bakeries to check out in Bangkok",
-      "link": "https://thethaiger.com/guides/best-of/food/5-japanese-bakeries-bangkok",
-      "date": "Tue, 01 Dec 2026",
-      "description": "For centuries, Europe has dominated the bakery scene with fresh and flaky croissants from France, sticky sweet cardamom buns from",
-      "image": "https://thethaiger.com/wp-content/uploads/2026/11/japanese-bakeries-cover.jpg"
+      "description": "This op-ed was contributed by Quanbin Zheng, a journalist at China Global Television Network (CGTN). The China-ASEAN Free Trade Ar",
+      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/04f90f3e-3537-4ed5-8cdf-4c70b5015a63.jpg"
     },
     {
       "region": "Таиланд",
@@ -418,130 +436,112 @@
       "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/AP26334238674314.jpg"
     },
     {
-      "region": "Таиланд",
-      "source": "Khaosod English",
-      "title": "Nakhon Nayok’s Dong Lakhon traces human settlement back 5,000 years",
-      "link": "https://www.khaosodenglish.com/life/arts/2026/12/01/nakhon-nayoks-dong-lakhon-traces-human-settlement-back-5000-years/",
+      "region": "Россия",
+      "source": "Лента.ру",
+      "title": "Россиянин украл из библиотеки книг на шесть миллионов рублей",
+      "link": "https://lenta.ru/news/2026/12/01/rossiyanin-ukral-iz-biblioteki-knig-na-shest-millionov-rubley/",
       "date": "Tue, 01 Dec 2026",
-      "description": "Dong Lakhon, an ancient settlement in Nakhon Nayok province, was occupied as early as 5,000 to 3,000 years ago, according to Silpa",
-      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/95470-1.jpg"
-    },
-    {
-      "region": "Таиланд",
-      "source": "Khaosod English",
-      "title": "Thai immigration denies discrimination after Israeli tourist refused entry",
-      "link": "https://www.khaosodenglish.com/politics/2026/12/01/thai-immigration-denies-discrimination-after-israeli-tourist-refused-entry/",
-      "date": "Tue, 01 Dec 2026",
-      "description": "BANGKOK — 1 December 2026, Thailand&#8217;s Immigration Bureau has defended its decision to refuse entry to a 21-year-old Israeli",
-      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/Thai-immigration-denies-discrimination-after-Israeli-tourist-refused-entry.jpg"
+      "description": "",
+      "image": "https://icdn.lenta.ru/images/2026/12/01/12/20261201125206590/pic_cd223fe1e6fa1a86d9347e6e9a8c1738.jpeg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Многодетная россиянка сожгла новорожденного ребенка в печи",
-      "link": "https://lenta.ru/news/2026/12/01/mnogodetnaya-rossiyanka-sozhgla-novorozhdennogo-rebenka-v-bane/",
+      "title": "Кодзима раскрыл вырезанную концовку Death Stranding",
+      "link": "https://lenta.ru/news/2026/12/01/death-stranding-cut/",
       "date": "Tue, 01 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/01/10/20261201104732525/pic_b40c3af7ec6ae905559975e52cf16f06.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/01/12/20261201125818244/pic_21a72eba0065ad71c74090570c333147.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Китай представит новую версию «испытанного против Су-30» истребителя J-10",
-      "link": "https://lenta.ru/news/2026/12/01/kitay-predstavit-novuyu-versiyu-ispytannogo-protiv-su-30-istrebitelya-j-10/",
+      "title": "Выявлен скрытый фактор повышенного риска развития нескольких видов рака",
+      "link": "https://lenta.ru/news/2026/12/01/vyyavlen-skrytyy-faktor-povyshennogo-riska-razvitiya-neskolkih-vidov-raka/",
       "date": "Tue, 01 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/01/09/20261201091545151/pic_bd276a56e74ae5042bd1cf62a86542a3.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/01/10/20261201103736429/pic_c9e7fccded48e6ebfc3cf8e3a91e7873.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Россиян предупредили о наказании за одно действие с балконом",
-      "link": "https://lenta.ru/news/2026/12/01/rossiyan-predupredili-o-nakazanii-za-odno-deystvie-s-balkonom/",
+      "title": "Бывшие студентки обвинили народного артиста России в домогательствах",
+      "link": "https://lenta.ru/news/2026/12/01/byvshie-studentki-obvinili-narodnogo-artista-rossii-v-domogatelstvah/",
       "date": "Tue, 01 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/01/09/20261201094046750/pic_71c8e9052f8113e6aa645264fd5a922b.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/01/12/20261201125103055/pic_87cc645e5ed9e27b09156aa6569ce74f.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Нагиев 14 лет скрывал от публики тайную дочь",
-      "link": "https://lenta.ru/news/2026/12/01/nagiev-chetyrnadtsat-let-skryval-ot-publiki-taynuyu-doch/",
+      "title": "«Важно не перегибать». Буданов «открыл тайну» о Балтике и подробно объяснил провал плана Киева по завершению конфликта",
+      "link": "https://lenta.ru/news/2026/12/01/long-vazhno-ne-peregibat-budanov-otkryl-taynu-o-baltike-i-podrobno-ob-yasnil-proval-plana-kieva-po-zaversheniyu-konflikta/",
       "date": "Tue, 01 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/assets/webpack/images/lenta_og.8735b949.png"
+      "image": "https://icdn.lenta.ru/images/2026/12/01/12/20261201120331515/pic_edda76c2baf1ead0972b809bd433b394.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Россиянам назвали лучший момент для покупки авто зимой",
-      "link": "https://lenta.ru/news/2026/12/01/rossiyanam-nazvali-luchshiy-moment-pokupki-avto-zimoy/",
+      "title": "Стало известно о перспективах выхода Украины из СНГ",
+      "link": "https://lenta.ru/news/2026/12/01/stalo-izvestno-o-perspektivah-vyhoda-ukrainy-iz-sng/",
       "date": "Tue, 01 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/11/30/13/20261130135223029/pic_c9acb350d37db40455b1c080a4706d2c.jpg"
-    },
-    {
-      "region": "Россия",
-      "source": "Лента.ру",
-      "title": "Гандболистка сборной Косово погибла в ДТП в Болгарии",
-      "link": "https://lenta.ru/news/2026/12/01/gandbolistka-sbornoy-kosovo-pogibla-v-dtp-v-bolgarii/",
-      "date": "Tue, 01 Dec 2026",
-      "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/01/10/20261201105124258/pic_46bc4e883fb226526969b6d58ccb04e6.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/01/12/20261201125253643/pic_09508fd2cbb238e7dccdb3ae39c8555f.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "Манул Чип из барнаульского зоопарка стал самым \"зажированным\" в России",
-      "link": "https://www.amic.ru/news/manul-chip-iz-barnaulskogo-zooparka-stal-samym-zazhirovannym-v-rossii-597867",
+      "title": "В Омске завели дело о домогательствах народного артиста к студенткам",
+      "link": "https://www.amic.ru/news/v-omske-zaveli-delo-o-domogatelstvah-narodnogo-artista-k-studentkam-597882",
       "date": "Tue, 01 Dec 2026",
-      "description": "Почти десять килограмм обаяния",
-      "image": "https://www.amic.ru/images/news/news/597867_size2.jpg"
+      "description": "В преступлении подозревают Александра Гончарука",
+      "image": "https://www.amic.ru/images/news/news/556265_size2.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "ВТБ прогнозирует рост сбережений на накопительных счетах в 2027 году",
-      "link": "https://www.amic.ru/news/vtb-prognoziruet-rost-sberezheniy-na-nakopitelnyh-schetah-v-2027-godu-597865",
+      "title": "Россиянам напомнили, что за срубленную в лесу елку можно получить уголовное дело",
+      "link": "https://www.amic.ru/news/rossiyanam-napomnili-chto-za-srublennuyu-v-lesu-elku-mozhno-poluchit-ugolovnoe-delo-597879",
       "date": "Tue, 01 Dec 2026",
-      "description": "Объем средств на них может достигнуть 15 трлн рублей",
-      "image": "https://www.amic.ru/images/news/news/597865_size2.jpg"
+      "description": "Даже за единичный случай незаконной вырубки дерева может грозить наказание",
+      "image": "https://www.amic.ru/images/news/news/597879_size2.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "Жителю Алтая назначили наказание в виде принудительных работ за долги по алиментам",
-      "link": "https://www.amic.ru/news/zhitelyu-altaya-naznachili-nakazanie-v-vide-prinuditelnyh-rabot-za-dolgi-po-alimentam-597856",
+      "title": "На \"Госуслугах\" запустили поиск места на кладбище",
+      "link": "https://www.amic.ru/news/na-gosuslugah-zapustili-poisk-mesta-na-kladbische-597875",
       "date": "Tue, 01 Dec 2026",
-      "description": "Сотрудники службы судебных приставов неоднократно разъясняли должнику последствия уклонения от уплаты алиментов",
-      "image": "https://www.amic.ru/images/news/news/597856_size2.jpg"
+      "description": "Сервис будет функционировать в 21 российском регионе",
+      "image": "https://www.amic.ru/images/news/news/578914_size2.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "Одевайтесь теплее: в Алтайский край идут настоящие сибирские морозы",
-      "link": "https://www.amic.ru/news/odevaytes-teplee-v-altayskiy-kray-idut-nastoyaschie-sibirskie-morozy-597869",
+      "title": "Китай продлил безвизовый режим для россиян до конца 2028 года",
+      "link": "https://www.amic.ru/news/kitay-prodlil-bezvizovyy-rezhim-dlya-rossiyan-do-konca-2028-goda-597880",
       "date": "Tue, 01 Dec 2026",
-      "description": "После необычно теплого ноября погода меняется. Рассказываем, чего ждать в первые дни декабря",
-      "image": "https://www.amic.ru/images/news/news/453200_size2.jpg"
+      "description": "Изначально он должен был закончиться в конце 2027-го",
+      "image": "https://www.amic.ru/images/news/news/581366_size2.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "В России с 2028 года изменятся правила поступления олимпиадников в вузы",
-      "link": "https://www.amic.ru/news/v-rossii-s-2028-goda-izmenyatsya-pravila-postupleniya-olimpiadnikov-v-vuzy-597855",
+      "title": "В России зафиксировали почти двукратный рост заболеваемости гриппом",
+      "link": "https://www.amic.ru/news/v-rossii-zafiksirovali-pochti-dvukratnyy-rost-zabolevaemosti-grippom-597848",
       "date": "Tue, 01 Dec 2026",
-      "description": "Пересмотр условий приема позволит сделать систему поступления в российские университеты более справедливой и сбалансированной",
-      "image": "https://www.amic.ru/images/news/news/588470_size2.jpg"
+      "description": "При этом специалисты отмечают не только рост количества заболевших, но и увеличение доли госпитализированных пациентов",
+      "image": "https://www.amic.ru/images/news/news/592890_size2.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "Дорожная компания из Барнаула оказалась в \"черном списке\" из-за некачественных работ",
-      "link": "https://www.amic.ru/news/dorozhnaya-kompaniya-iz-barnaula-okazalas-v-chernom-spiske-iz-za-nekachestvennyh-rabot-597853",
+      "title": "Установлен максимум пособия по беременности и родам на 2027 год",
+      "link": "https://www.amic.ru/news/ustanovlen-maksimum-posobiya-po-beremennosti-i-rodam-na-2027-god-597873",
       "date": "Tue, 01 Dec 2026",
-      "description": "Позднее выяснилось, что к моменту рассмотрения обращения подрядчик уже находился в этом списке",
-      "image": "https://www.amic.ru/images/news/news/440971_size2.jpg"
+      "description": "По сравнению с 2026-м сумма выросла более чем на 15%",
+      "image": "https://www.amic.ru/images/news/news/477286_size2.jpg"
     }
   ]
 }
