@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01 07:01",
+  "updated": "2026-12-01 09:01",
   "categories": [
     "Мир",
     "Европа",
@@ -15,56 +15,65 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Посол Степанов заявил, что конфронтация с Россией подрывает безопасность Канады",
-      "link": "https://tass.ru/politika/28370691",
+      "title": "В Якутске потушили возгорание на мусорном полигоне",
+      "link": "https://tass.ru/proisshestviya/28370809",
       "date": "Tue, 01 Dec 2026",
-      "description": "Дипломат подчеркнул, что Москва никогда не рассматривала Оттаву как противника",
+      "description": "",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Боец Панда рассказал о расположении взлетных позиций дронов ВСУ",
-      "link": "https://tass.ru/armiya-i-opk/28370687",
+      "title": "На севере Якутии в декабре похолодает до минус 46 градусов",
+      "link": "https://tass.ru/obschestvo/28370783",
       "date": "Tue, 01 Dec 2026",
-      "description": "Они находятся за Дружковкой в ДНР, сообщил оператор-сапер 1465-го полка \"Юга\"",
+      "description": "Среднемесячная температура ожидается на один градус выше климатической нормы",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "В России запустили сервис по поиску места на кладбище через \"Госуслуги\"",
-      "link": "https://tass.ru/obschestvo/28370683",
+      "title": "Во Владивостоке запретили выходить на лед",
+      "link": "https://tass.ru/obschestvo/28370805",
       "date": "Tue, 01 Dec 2026",
-      "description": "Он будет работать в 21 регионе страны",
-      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20261201/9610371.jpg"
-    },
-    {
-      "region": "Мир",
-      "source": "ТАСС",
-      "title": "Трамп выступил за создание международных сил стабилизации в Газе",
-      "link": "https://tass.ru/mezhdunarodnaya-panorama/28370681",
-      "date": "Tue, 01 Dec 2026",
-      "description": "Президент США также поддержал предложение Совета мира по разоружению радикального палестинского движения ХАМАС, сообщил представит",
+      "description": "Постановление вступило в силу",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Суд в США отсрочил казнь психиатра, устроившего бойню на военной базе",
-      "link": "https://tass.ru/proisshestviya/28370679",
+      "title": "В Хабаровске впервые избрали мэра голосованием депутатов гордумы",
+      "link": "https://tass.ru/politika/28370801",
       "date": "Tue, 01 Dec 2026",
-      "description": "Нидал Хасан совершил нападение, из-за которого погибли 13 человек, еще 32 пострадали",
+      "description": "Им стал Дарий Тюрин",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Эксперт Савчина назвала квартиры, которые сложнее всего сдать в аренду",
-      "link": "https://tass.ru/nedvizhimost/28370619",
+      "title": "В ГД призвали проводить в школах уроки об опасности катания со стихийных горок",
+      "link": "https://tass.ru/obschestvo/28370797",
       "date": "Tue, 01 Dec 2026",
-      "description": "Это объекты по завышенной цене, с \"уставшим\" ремонтом и старой мебелью, а также те, что находятся в удаленных районах с плохой тра",
+      "description": "Это нужно для предотвращения тяжелых травм и трагедий на зимних каникулах, объяснил член комитета по физической культуре и спорту ",
       "image": ""
+    },
+    {
+      "region": "Мир",
+      "source": "ТАСС",
+      "title": "В США одобрили постройку первого в мире комплекса по обогащению урана лазером",
+      "link": "https://tass.ru/ekonomika/28370795",
+      "date": "Tue, 01 Dec 2026",
+      "description": "Комиссия по ядерному регулированию выдала компании Global Laser Enrichment лицензию",
+      "image": ""
+    },
+    {
+      "region": "Мир",
+      "source": "BBC World",
+      "title": "US judge pauses planned firing squad execution of Fort Hood attacker",
+      "link": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss",
+      "date": "Tue, 01 Dec 2026",
+      "description": "Nidal Hasan has admitted to the 2009 attack, during which he fatally shot 13 unarmed soldiers and injured dozens of others.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/925e/live/a14aee40-ed13-11f1-99a1-253766e7ad8b.jpg"
     },
     {
       "region": "Мир",
@@ -112,21 +121,21 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8d3e/live/87c0ff20-ecee-11f1-9371-396fb86471bd.jpg"
     },
     {
-      "region": "Мир",
-      "source": "BBC World",
-      "title": "Court rejects Sarkozy appeal in Libya campaign financing case",
-      "link": "https://www.bbc.co.uk/news/articles/cmp3vxqnk3p4o?at_medium=RSS&at_campaign=rss",
-      "date": "Mon, 30 Nov 2026",
-      "description": "The former French president was convicted of attempting to secure money from Libya for an election campaign.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e02e/live/cfe9fdc0-eccf-11f1-9bde-a990e3a760d4.jpg"
-    },
-    {
       "region": "Европа",
       "source": "DW Европа",
       "title": "DW",
       "link": "https://www.dw.com/russian/?maca=rus-rss-ru-eu-4384-rdf",
-      "date": "2026-11-30T21:59",
+      "date": "2026-12-01T00:32",
       "description": "News, Analysis and Service from Germany and Europe - in 30 Languages",
+      "image": ""
+    },
+    {
+      "region": "Европа",
+      "source": "DW Европа",
+      "title": "Эстония закрыла все сухопутные КПП на границе с РФ",
+      "link": "https://www.dw.com/ru/эстония-закрыла-все-сухопутные-кпп-на-границе-с-рф/a-80102512?maca=rus-rss-ru-eu-4384-rdf",
+      "date": "2026-11-30T21:59",
+      "description": "Ограничения на границе Эстонии и РФ затронули КПП Нарва-1, Нарва-2, Койдула, Лухамаа и Саатсе. Новый режим вводится на шесть месяц",
       "image": ""
     },
     {
@@ -166,13 +175,13 @@
       "image": ""
     },
     {
-      "region": "Европа",
-      "source": "DW Европа",
-      "title": "Посол Украины в ФРГ: Киев не будет атаковать суда РФ в водах партнеров",
-      "link": "https://www.dw.com/ru/посол-украины-в-фрг-киев-не-будет-атаковать-суда-рф-в-водах-партнеров/a-80098977?maca=rus-rss-ru-eu-4384-rdf",
-      "date": "2026-11-30T15:06",
-      "description": "Украина не будет наносить удары по российским судам в водах стран-партнеров, заявил посол в Германии Алексей Макеев. При этом Киев",
-      "image": ""
+      "region": "США",
+      "source": "NPR News",
+      "title": "North Korea&apos;s Kim Jong Un heads to China for first state visit",
+      "link": "https://www.npr.org/2026/11/30/g-s1-156285/north-koreas-kim-jong-un-heads-to-china-for-first-state-visit",
+      "date": "Mon, 30 Nov 2026",
+      "description": "It&apos;s Kim&apos;s second visit to China in a month. Observers say Kim&apos;s train was expected to arrive in Beijing on Tuesday",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6788x4525+0+0/resize/6788x4525!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F69%2Fa8%2F9453c2384a00b2321ca8b8705f3c%2Fap26334596576162.jpg"
     },
     {
       "region": "США",
@@ -220,21 +229,39 @@
       "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x2320+0+0/resize/3000x2320!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fee%2Fec%2Fd36858b449cca6b91d3a97fc60f6%2Fgettyimages-96577210.jpg"
     },
     {
-      "region": "США",
-      "source": "NPR News",
-      "title": "Prabowo alleges Indonesia&apos;s former police chief wanted to kill him in a treason plot",
-      "link": "https://www.npr.org/2026/11/30/g-s1-156174/prabowo-alleges-indonesias-former-police-chief-wanted-to-kill-him-in-a-treason-plot",
-      "date": "Mon, 30 Nov 2026",
-      "description": "In a televised speech, Prabowo claims police Gen. Listyo Sigit Prabowo and others sought to protect corrupt interests and prevent",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6977x4652+0+0/resize/6977x4652!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fbc%2Fea%2F0f7862d44168890dd977c64ea7a9%2Fap26330282228009.jpg"
+      "region": "Азия",
+      "source": "Straits Times",
+      "title": "New Zealand centre-left parties urged to assess alternative path to power",
+      "link": "https://www.straitstimes.com/asia/australianz/new-zealand-centre-left-parties-urged-to-assess-alternative-path-to-power",
+      "date": "Tue, 01 Dec 2026",
+      "description": "A group of Māori leaders is urging New Zealand’s Labour Party to join forces with the nationalist New Zealand First.",
+      "image": ""
     },
     {
       "region": "Азия",
       "source": "Straits Times",
-      "title": "China hosts Taiwan opposition after election setback, repeats call for 'reunification'",
-      "link": "https://www.straitstimes.com/asia/china-hosts-taiwan-opposition-after-election-setback-repeats-call-for-reunification",
+      "title": "Osaka’s iconic Glico Running Man sign goes dark prior to replacement",
+      "link": "https://www.straitstimes.com/asia/east-asia/osakas-iconic-glico-running-man-sign-goes-dark-prior-to-replacement",
       "date": "Tue, 01 Dec 2026",
-      "description": "BEIJING, Dec 1 - A senior Chinese official met a delegation from Taiwan's largest opposition party, the Kuomintang (KMT), after it",
+      "description": "Food maker Ezaki Glico decided to replace the sign due to the difficulty of procuring parts.",
+      "image": ""
+    },
+    {
+      "region": "Азия",
+      "source": "Straits Times",
+      "title": "Woman fatally hit by train in Tokyo; man arrested for pushing her onto tracks",
+      "link": "https://www.straitstimes.com/asia/east-asia/woman-fatally-hit-by-train-in-tokyo-man-arrested-for-pushing-her-on-tracks",
+      "date": "Tue, 01 Dec 2026",
+      "description": "The police plan to investigate whether he is mentally competent to be held criminally responsible.",
+      "image": ""
+    },
+    {
+      "region": "Азия",
+      "source": "Straits Times",
+      "title": "China hosts Taiwan opposition KMT after election setback, repeats call for ‘reunification’",
+      "link": "https://www.straitstimes.com/asia/east-asia/china-hosts-taiwan-opposition-after-election-setback-repeats-call-for-reunification",
+      "date": "Tue, 01 Dec 2026",
+      "description": "Song Tao, head of China’s Taiwan Affairs Office, met the delegation, headed by KMT vice-chairman Chang Jung-kung, in Beijing.",
       "image": ""
     },
     {
@@ -243,7 +270,7 @@
       "title": "North Korea’s Kim Jong Un leaves for China visit, KCNA reports",
       "link": "https://www.straitstimes.com/asia/east-asia/north-koreas-kim-jong-un-leaves-for-china-visit-kcna-reports",
       "date": "Tue, 01 Dec 2026",
-      "description": "Kim is accompanied by Foreign Minister Choe Son Hui and other senior party and government officials",
+      "description": "Kim is accompanied by Foreign Minister Choe Son Hui and other senior party and government officials.",
       "image": ""
     },
     {
@@ -253,33 +280,6 @@
       "link": "https://www.straitstimes.com/asia/se-asia/russia-delivers-t-90-battle-tanks-to-myanmar-defence-ministry-tv-reports",
       "date": "Mon, 30 Nov 2026",
       "description": "The shipment is the latest sign of deepening ties between Russia and Myanmar.",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Straits Times",
-      "title": "Bangladesh secured only $62.9 million in climate grants at COP31",
-      "link": "https://www.straitstimes.com/asia/bangladesh-secured-only-62-9-million-in-climate-grants-at-cop31",
-      "date": "Mon, 30 Nov 2026",
-      "description": "DHAKA, Nov 30 - Bangladesh secured commitments of about $62.9 million in climate funding at the COP31 climate summit, a minister s",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Straits Times",
-      "title": "Top Vietnam court commutes thousands of death sentences: State media",
-      "link": "https://www.straitstimes.com/asia/se-asia/top-vietnam-court-commutes-thousands-of-death-sentences-state-media",
-      "date": "Mon, 30 Nov 2026",
-      "description": "Vietnam has never made public the number of people it puts to death.",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Straits Times",
-      "title": "Xi-Kim summit: China stands to gain leverage in role as Trump-Kim intermediary",
-      "link": "https://www.straitstimes.com/asia/east-asia/xi-kim-summit-china-stands-to-gain-leverage-in-role-as-trump-kim-intermediary",
-      "date": "Mon, 30 Nov 2026",
-      "description": "Visit’s timing shows Beijing’s influence over Pyongyang and its ambition to shape US-North Korea ties.",
       "image": ""
     },
     {
@@ -438,110 +438,110 @@
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Молодой бегун умер после марафона",
-      "link": "https://lenta.ru/news/2026/12/01/molodoy-begun-umer-posle-marafona/",
+      "title": "Избран новый мэр Хабаровска",
+      "link": "https://lenta.ru/news/2026/12/01/izbran-novyy-mer-habarovska/",
       "date": "Tue, 01 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/assets/webpack/images/lenta_og.8735b949.png"
+      "image": "https://icdn.lenta.ru/images/2026/12/01/04/20261201045444033/pic_6a0d820e5b8835133c9373d81f24786a.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Названо число перешедших в ноябре под контроль ВС России населенных пунктов",
-      "link": "https://lenta.ru/news/2026/12/01/nazvano-chislo-pereshedshih-v-noyabre-pod-kontrol-vs-rossii-naselennyh-punktov/",
+      "title": "Песков ответил на вопрос об участии Путина в «Елке желаний»",
+      "link": "https://lenta.ru/news/2026/12/01/peskov-otvetil-na-vopros-ob-uchastii-putina-v-elke-zhelaniy/",
       "date": "Tue, 01 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/01/02/20261201024938497/pic_ce2c1dc5c1c2117a3eebd20020bbf7a7.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/01/04/20261201045353079/pic_2adffc719f386a25b07e880c419aa47e.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Парень расстался с возрастной поклонницей и на годы потерял покой",
-      "link": "https://lenta.ru/news/2026/12/01/paren-rasstalsya-s-vozrastnoy-poklonnitsey-i-na-gody-poteryal-pokoy/",
+      "title": "В США высказались о сближении с Украиной",
+      "link": "https://lenta.ru/news/2026/12/01/v-ssha-vyskazalis-o-sblizhenii-s-ukrainoy/",
       "date": "Tue, 01 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/11/30/17/20261130174948040/pic_d9326bafe84e24a78e42fb8b5df95d24.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/01/04/20261201044918743/pic_896a98bbf9ffc88f77bd9169ec079b0b.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Медведев назвал главные вызовы для России",
-      "link": "https://lenta.ru/news/2026/12/01/medvedev-nazval-glavnye-vyzovy-dlya-rossii/",
+      "title": "Оксфордский словарь выбрал слово года",
+      "link": "https://lenta.ru/news/2026/12/01/oksfordskiy-slovar-vybral-slovo-goda/",
       "date": "Tue, 01 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/assets/webpack/images/lenta_og.8735b949.png"
+      "image": "https://icdn.lenta.ru/images/2026/12/01/04/20261201045010535/pic_ddb586c896831c10793815dec534b45f.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Названо число въехавших в Россию в 2026 году граждан Эстонии",
-      "link": "https://lenta.ru/news/2026/12/01/nazvano-chislo-v-ehavshih-v-rossiyu-v-2026-godu-grazhdan-estonii/",
+      "title": "В Швейцарии закрыли дело убившего раненого российского солдата наемника ВСУ",
+      "link": "https://lenta.ru/news/2026/12/01/v-shveytsarii-zakryli-delo-ubivshego-ranenogo-rossiyskogo-soldata-naemnika-vsu/",
       "date": "Tue, 01 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/01/02/20261201021627766/pic_c8ab089afe476b5945c609b8081a1644.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/01/04/20261201043527754/pic_38d18f270e92edaf09a229ad7031560e.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Одна страна договорилась с Россией об увеличении поставок нефти и газа",
-      "link": "https://lenta.ru/news/2026/12/01/odna-strana-dogovorilas-s-rossiey-ob-uvelichenii-postavok-nefti-i-gaza/",
+      "title": "Историк уличила власти на Украине в одной хитрости",
+      "link": "https://lenta.ru/news/2026/12/01/istorik-ulichila-vlasti-na-ukraine-v-odnoy-hitrosti/",
       "date": "Tue, 01 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/01/02/20261201022535902/pic_092b15b87f016e3c746375374649b6f3.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/01/04/20261201042954551/pic_1d5bde90a75522cfbc4274067c9256ba.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "\"Юмор помогает в темных ситуациях\". История юмориста с Алтая, который 16 лет играет в КВН",
-      "link": "https://www.amic.ru/news/yumor-pomogaet-v-temnyh-situaciyah-istoriya-zhitelya-altaya-kotoryy-16-let-igraet-v-kvn-597646",
+      "title": "В Горно-Алтайске водитель с признаками опьянения устроил ДТП с тремя пострадавшими",
+      "link": "https://www.amic.ru/news/v-gorno-altayske-voditel-s-priznakami-opyaneniya-ustroil-dtp-s-tremya-postradavshimi-597829",
       "date": "Tue, 01 Dec 2026",
-      "description": "Ивану Цыбко 35 лет. Он играет в КВН со второго курса университета и не собирается переставать шутить",
-      "image": "https://www.amic.ru/images/news/news/597646_size2.jpg"
+      "description": "Водителя Infiniti привлекли к ответственности сразу за несколько нарушений",
+      "image": "https://www.amic.ru/images/news/news/597829_size2.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "В Барнауле изменилась схема движения автобусов № 10",
-      "link": "https://www.amic.ru/news/shema-dvizheniya-avtobusov--10-v-barnaule-izmenilas-s-1-dekabrya-597821",
+      "title": "После гибели россиянки в ЮАР туристам объяснили, можно ли убежать от бегемота",
+      "link": "https://www.amic.ru/news/posle-gibeli-rossiyanki-v-yuar-turistam-obyasnili-mozhno-li-ubezhat-ot-begemota-597828",
       "date": "Tue, 01 Dec 2026",
-      "description": "Это сделали для обеспечения транспортной доступности предприятий оборонно-промышленного комплекса",
-      "image": "https://www.amic.ru/images/news/news/543125_size2.jpg"
+      "description": "После происшествия представители национального парка рассказали, как следует вести себя при встрече с агрессивным животным",
+      "image": "https://www.amic.ru/images/news/news/597828_size2.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "Встряхнитесь от привычного. Астрологический прогноз для каждого знака зодиака на 1 декабря",
-      "link": "https://www.amic.ru/news/vstryahnites-ot-privychnogo-astrologicheskiy-prognoz-dlya-kazhdogo-znaka-zodiaka-na-1-dekabrya-597599",
+      "title": "Автокредиты, ЭКО и технологический сбор. Что изменится в жизни россиян с декабря 2026 года",
+      "link": "https://www.amic.ru/news/avtokredity-eko-i-tehnologicheskiy-sbor-chto-izmenitsya-v-zhizni-rossiyan-s-dekabrya-2026-goda-597659",
       "date": "Tue, 01 Dec 2026",
-      "description": "Новые впечатления подарят вам столь необходимый заряд энергии",
-      "image": "https://www.amic.ru/images/news/news/597599_size2.jpg"
+      "description": "За ноутбуки и смартфоны будут взимать налог, а за ж/д билеты вернут меньше денег",
+      "image": "https://www.amic.ru/images/news/news/597659_size2.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "Будет иначе. Эксперт оценил слова Лаврова о \"полном безумии\" военной политики НАТО",
-      "link": "https://www.amic.ru/news/budet-inache-ekspert-ocenil-slova-lavrova-o-polnom-bezumii-voennoy-politiki-nato-597825",
+      "title": "Лекция в доме купца Сухова и концерт. Куда сходить в Барнауле на этой неделе",
+      "link": "https://www.amic.ru/news/lekciya-v-dome-kupca-suhova-i-koncert-kuda-shodit-v-barnaule-na-etoy-nedele-597823",
       "date": "Tue, 01 Dec 2026",
-      "description": "Неадекватные и безответственные европейские лидеры толкают Европу к большому конфликту, заявил amic.ru военный специалист",
-      "image": "https://www.amic.ru/images/news/news/583119_size2.jpg"
+      "description": "Публикуем афишу самых ярких событий на ближайшие дни",
+      "image": "https://www.amic.ru/images/news/news/597823_size2.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "До -9. Какую погоду ждать в Алтайском крае 1 декабря",
-      "link": "https://www.amic.ru/news/do--9-kakuyu-pogodu-zhdat-v-altayskom-krae-1-dekabrya-597819",
+      "title": "В Барнауле с 1 декабря можно оплачивать проезд виртуальной картой",
+      "link": "https://www.amic.ru/news/v-barnaule-s-1-dekabrya-mozhno-oplachivat-proezd-virtualnoy-kartoy-597820",
       "date": "Tue, 01 Dec 2026",
-      "description": "В регионе пройдет небольшой снег",
-      "image": "https://www.amic.ru/images/news/news/550550_size2.jpg"
+      "description": "Стоимость ее подключения к городской электронной системе учета и оплаты проезда составляет 150 рублей",
+      "image": "https://www.amic.ru/images/news/news/542614_size2.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "Такой день. Новый закон о МРОТ и выплаты для пострадавших от взрыва газа в Кулунде",
-      "link": "https://www.amic.ru/news/takoy-den-novyy-zakon-o-mrot-i-vyplaty-dlya-postradavshih-ot-vzryva-gaza-v-kulunde-597818",
-      "date": "Mon, 30 Nov 2026",
-      "description": "О главных событиях России и Алтайского края за 30 ноября",
-      "image": "https://www.amic.ru/images/news/news/554276_size2.jpg"
+      "title": "В Бийске спасли 22-летнего парня, который полчаса плыл по ледяной реке",
+      "link": "https://www.amic.ru/news/v-biyske-spasli-22-letnego-parnya-kotoryy-polchasa-plyl-po-ledyanoy-reke-597827",
+      "date": "Tue, 01 Dec 2026",
+      "description": "После спасения пострадавшего передали медикам",
+      "image": "https://www.amic.ru/images/news/news/590810_size2.jpg"
     }
   ]
 }
