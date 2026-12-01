@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01 19:01",
+  "updated": "2026-12-01 21:01",
   "categories": [
     "Мир",
     "Европа",
@@ -15,74 +15,83 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Путин: Россия долго находится под санкциями, но сбалансированно развивается",
-      "link": "https://tass.ru/ekonomika/28372921",
+      "title": "В РФ число неработающих членов семей трудовых мигрантов сократилось на 20%",
+      "link": "https://tass.ru/obschestvo/28373531",
       "date": "Tue, 01 Dec 2026",
       "description": "",
-      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20250115/8009207.jpg"
-    },
-    {
-      "region": "Мир",
-      "source": "ТАСС",
-      "title": "Поврежденный мост в Черкассах является самой длинной переправой на Украине",
-      "link": "https://tass.ru/proisshestviya/28372831",
-      "date": "Tue, 01 Dec 2026",
-      "description": "Длина Черкасской дамбы вместе с мостом достигает 13 км",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "ТАСС: транспортный самолет ВСУ снова вылетел с закрытого аэродрома во Львове",
-      "link": "https://tass.ru/mezhdunarodnaya-panorama/28372877",
-      "date": "Tue, 01 Dec 2026",
-      "description": "Источник в авиадиспетчерских рассказал, что Ил-76 направился в южном направлении",
-      "image": ""
-    },
-    {
-      "region": "Мир",
-      "source": "ТАСС",
-      "title": "Мендель указала на возможные последствия утраты моста через Днепр",
-      "link": "https://tass.ru/ekonomika/28372899",
-      "date": "Tue, 01 Dec 2026",
-      "description": "Это окажет серьезное влияние на региональный транспорт и логистику, заявила бывший пресс-секретарь Владимира Зеленского",
-      "image": ""
-    },
-    {
-      "region": "Мир",
-      "source": "ТАСС",
-      "title": "В Саратове рассказали о состоянии отравившейся угарным газом семьи",
-      "link": "https://tass.ru/obschestvo/28372885",
-      "date": "Tue, 01 Dec 2026",
-      "description": "Его оценивают как средней тяжести",
-      "image": ""
-    },
-    {
-      "region": "Мир",
-      "source": "ТАСС",
-      "title": "Путин: инвестиции в ИИ в мире могут превысить в 2027 году $4 трлн",
-      "link": "https://tass.ru/ekonomika/28372913",
+      "title": "В аэропортах Волгограда и Сочи сняли ограничения",
+      "link": "https://tass.ru/obschestvo/28373543",
       "date": "Tue, 01 Dec 2026",
       "description": "",
-      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20261201/9611875.png"
+      "image": ""
+    },
+    {
+      "region": "Мир",
+      "source": "ТАСС",
+      "title": "В Курске разыскивают женщину и двух детей",
+      "link": "https://tass.ru/proisshestviya/28373517",
+      "date": "Tue, 01 Dec 2026",
+      "description": "В поисковом отряде \"ЛизаАлерт\" заявили, что для поисков необходима помощь добровольцев",
+      "image": ""
+    },
+    {
+      "region": "Мир",
+      "source": "ТАСС",
+      "title": "Названа причина сбоя авиасообщения в США в ноябре",
+      "link": "https://tass.ru/ekonomika/28373519",
+      "date": "Tue, 01 Dec 2026",
+      "description": "Ею стала несовместимость двух видов сетевых маршрутизаторов, заявили в компании L3 Harris",
+      "image": ""
+    },
+    {
+      "region": "Мир",
+      "source": "ТАСС",
+      "title": "Минприроды обновило правила подготовки проектных документов для геологоразведки",
+      "link": "https://tass.ru/ekonomika/28373523",
+      "date": "Tue, 01 Dec 2026",
+      "description": "Нововведения вступят в силу с 1 марта 2027 года и будут действовать до конца февраля 2033 года",
+      "image": ""
+    },
+    {
+      "region": "Мир",
+      "source": "ТАСС",
+      "title": "Над Псковской областью нейтрализовали два БПЛА",
+      "link": "https://tass.ru/proisshestviya/28373525",
+      "date": "Tue, 01 Dec 2026",
+      "description": "Жителей попросили не приближаться к обломкам",
+      "image": ""
     },
     {
       "region": "Мир",
       "source": "BBC World",
-      "title": "Israeli extremists set fire to churches in West Bank, drawing outrage",
+      "title": "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'",
       "link": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss",
       "date": "Tue, 01 Dec 2026",
       "description": "Two churches are damaged, one heavily, with attackers leaving graffiti saying \"holy war\".",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d75b/live/21dcfb50-ed6b-11f1-a094-5fdc692f3e33.jpg"
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a97/live/6a8e8c40-ed8b-11f1-97fd-45a1fb62e199.png"
     },
     {
       "region": "Мир",
       "source": "BBC World",
-      "title": "North Korea's Kim Jong Un meets Xi Jinping on state visit to Beijing",
+      "title": "China's Xi vows 'firm support' to Kim on first day of North Korean leader's state visit",
       "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
       "date": "Tue, 01 Dec 2026",
       "description": "This marks Kim's second meeting with Xi Jinping this year, after Xi's trip to Pyongyang in June.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fa53/live/1919c120-ed79-11f1-99a1-253766e7ad8b.jpg"
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c27d/live/aaed6370-ed8a-11f1-97fd-45a1fb62e199.jpg"
+    },
+    {
+      "region": "Мир",
+      "source": "BBC World",
+      "title": "Ex-president Duterte defence dismiss death squad accusations as 'folklore'",
+      "link": "https://www.bbc.co.uk/news/articles/ckjwjy312ql3o?at_medium=RSS&at_campaign=rss",
+      "date": "Tue, 01 Dec 2026",
+      "description": "Defence lawyers for the former Philippine president question the existence of a death squad in the city where he was once mayor.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e83f/live/809daa20-ed7c-11f1-a094-5fdc692f3e33.jpg"
     },
     {
       "region": "Мир",
@@ -112,21 +121,21 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9abf/live/6727fe60-eceb-11f1-bea7-dbdff43ac2cf.jpg"
     },
     {
-      "region": "Мир",
-      "source": "BBC World",
-      "title": "US judge pauses planned firing squad execution of Fort Hood attacker",
-      "link": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss",
-      "date": "Tue, 01 Dec 2026",
-      "description": "Nidal Hasan was scheduled to be executed Thursday for the 2009 attack in which he killed 13 unarmed soldiers.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/925e/live/a14aee40-ed13-11f1-99a1-253766e7ad8b.jpg"
-    },
-    {
       "region": "Европа",
       "source": "DW Европа",
       "title": "DW",
       "link": "https://www.dw.com/russian/?maca=rus-rss-ru-eu-4384-rdf",
-      "date": "2026-12-01T10:32",
+      "date": "2026-12-01T13:23",
       "description": "News, Analysis and Service from Germany and Europe - in 30 Languages",
+      "image": ""
+    },
+    {
+      "region": "Европа",
+      "source": "DW Европа",
+      "title": "ЕСПЧ обязал Россию ответить за исчезновение украинских детей",
+      "link": "https://www.dw.com/ru/еспч-обязал-россию-ответить-за-исчезновение-украинских-детей/a-80100940?maca=rus-rss-ru-eu-4384-rdf",
+      "date": "2026-12-01T10:32",
+      "description": "РФ скрывала информацию о судьбе десяти детей из Крыма, изменила их гражданство и лишила украинской идентичности, установил ЕСПЧ. Р",
       "image": ""
     },
     {
@@ -166,13 +175,22 @@
       "image": ""
     },
     {
-      "region": "Европа",
-      "source": "DW Европа",
-      "title": "Мерц и Мелони призвали Украину не расширять географию войны",
-      "link": "https://www.dw.com/ru/мерц-и-мелони-призвали-украину-не-расширять-географию-войны/a-80101221?maca=rus-rss-ru-eu-4384-rdf",
-      "date": "2026-11-30T18:47",
-      "description": "После украинских атак на российские суда в Средиземном море и на Балтике канцлер Германии Фридрих Мерц и премьер Италии Джорджа Ме",
-      "image": ""
+      "region": "США",
+      "source": "NPR News",
+      "title": "Senate Dems to pick majority leader. And, SCOTUS to weigh gun law case",
+      "link": "https://www.npr.org/2026/12/01/g-s1-156305/up-first-newsletter-senate-democrats-schumer-van-hollen-jensen-huang-faa-gun-control",
+      "date": "Tue, 01 Dec 2026",
+      "description": "Sen. Chuck Schumer has more public support than Sen. Chris Van Hollen ahead of today&apos;s secret ballot vote. And, SCOTUS weighs",
+      "image": "undefined"
+    },
+    {
+      "region": "США",
+      "source": "NPR News",
+      "title": "How NPR&apos;s journalism sparked real-world impact in 2026",
+      "link": "https://www.npr.org/2026/12/01/nx-s1-6054057/npr-journalism-impact-stories",
+      "date": "Tue, 01 Dec 2026",
+      "description": "NPR reporting sparked congressional probes, exposed predatory companies and preserved history as it&apos;s being erased. Here is h",
+      "image": "undefined"
     },
     {
       "region": "США",
@@ -195,11 +213,11 @@
     {
       "region": "США",
       "source": "NPR News",
-      "title": "How the Trump administration is using a post-9/11 counterterrorism tool at home",
-      "link": "https://www.npr.org/2026/12/01/nx-s1-6032881/trump-administration-counterterrorism-tool",
+      "title": "Senate Democrats to pick between Schumer and Van Hollen for their majority leader",
+      "link": "https://www.npr.org/2026/12/01/nx-s1-6058069/democrats-majority-leader-vote-chuck-schumer-chris-van-hollen",
       "date": "Tue, 01 Dec 2026",
-      "description": "Twenty-five years after the Sept. 11 attacks, there&apos;s growing evidence that the nation&apos;s counterterrorism playbook is in",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8256x5504+0+0/resize/8256x5504!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F21%2F13%2Fffbfeb0f48dc8fa2454e3de1dda9%2Fgettyimages-1246358690.jpg"
+      "description": "Maryland Sen. Chris Van Hollen is challenging current minority leader, Sen. Chuck Schumer of New York, for the top job in the uppe",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x1688+0+0/resize/3000x1688!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F51%2F2f%2F704ef30b4a9391e93196200c8258%2Fhollen-schumer.jpg"
     },
     {
       "region": "США",
@@ -211,30 +229,21 @@
       "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5902x3966+0+0/resize/5902x3966!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F25%2F66%2F0351a804483885f736a5852264d0%2Fgettyimages-2301328017.jpg"
     },
     {
-      "region": "США",
-      "source": "NPR News",
-      "title": "Fewer customers, fewer jobs: the economic price of Trump&apos;s mass deportations",
-      "link": "https://www.npr.org/2026/12/01/nx-s1-6054157/trump-immigration-ice-raids-economy-costs",
+      "region": "Азия",
+      "source": "Straits Times",
+      "title": "Explainer-Why has Modi's push to redraw India's electoral map faced opposition?",
+      "link": "https://www.straitstimes.com/asia/explainer-why-has-modis-push-to-redraw-indias-electoral-map-faced-opposition",
       "date": "Tue, 01 Dec 2026",
-      "description": "Economists are getting a clearer picture of the cost that Trump&apos;s historic immigration crackdown is having.",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x3000+0+0/resize/4500x3000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F37%2F8c%2Fddca40344d0691cad0cc6c09d812%2Faune-111826-70.jpg"
-    },
-    {
-      "region": "США",
-      "source": "NPR News",
-      "title": "Senate Democrats to pick between Schumer and Van Hollen for their majority leader",
-      "link": "https://www.npr.org/2026/12/01/nx-s1-6058069/democrats-majority-leader-vote-chuck-schumer-chris-van-hollen",
-      "date": "Tue, 01 Dec 2026",
-      "description": "Maryland Sen. Chris Van Hollen is challenging current minority leader, Sen. Chuck Schumer of New York, for the top job in the uppe",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x1688+0+0/resize/3000x1688!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F51%2F2f%2F704ef30b4a9391e93196200c8258%2Fhollen-schumer.jpg"
+      "description": "NEW DELHI, Dec 1 - The lower house of India's parliament approved bills on Tuesday to advance delimitation — the process of redraw",
+      "image": ""
     },
     {
       "region": "Азия",
       "source": "Straits Times",
       "title": "Philippines working with Russia to repatriate Filipinos recruited into its military",
-      "link": "https://www.straitstimes.com/asia/philippines-working-with-russia-to-repatriate-filipinos-recruited-into-its-military",
+      "link": "https://www.straitstimes.com/asia/se-asia/philippines-working-with-russia-to-repatriate-filipinos-recruited-into-its-military",
       "date": "Tue, 01 Dec 2026",
-      "description": "MANILA, Dec 1 - The Philippines is working with Moscow to repatriate dozens of Filipinos who may have been recruited into the Russ",
+      "description": "The government had identified 36 Filipinos who may have been misled into joining the Russian military.",
       "image": ""
     },
     {
@@ -249,10 +258,10 @@
     {
       "region": "Азия",
       "source": "Straits Times",
-      "title": "South Korean Mounjaro rush strains parcel services on Japan's remote island",
-      "link": "https://www.straitstimes.com/asia/south-korean-mounjaro-rush-strains-parcel-services-on-japans-remote-island",
+      "title": "South Korean Mounjaro drug rush strains parcel services on Japan’s remote island",
+      "link": "https://www.straitstimes.com/asia/east-asia/south-korean-mounjaro-rush-strains-parcel-services-on-japans-remote-island",
       "date": "Tue, 01 Dec 2026",
-      "description": "TOKYO, Dec 1 - Japan Post has joined rival Yamato Holdings in suspending parcel collection services on Japan's island of Tsushima",
+      "description": "Mounjaro is approved in Japan for treatment of type 2 diabetes, meaning its use for weight loss is off-label.",
       "image": ""
     },
     {
@@ -271,15 +280,6 @@
       "link": "https://www.straitstimes.com/asia/duterte-made-philippine-population-safer-defence-lawyer-tells-icc-trial",
       "date": "Tue, 01 Dec 2026",
       "description": "THE HAGUE, Dec 1 - Ex-Philippine leader Rodrigo Duterte did not carry out a widespread attack on the Philippine population but ins",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Straits Times",
-      "title": "Indian home minister says government will not influence redrawing of constituencies",
-      "link": "https://www.straitstimes.com/asia/indian-home-minister-says-government-will-not-influence-redrawing-of-constituencies",
-      "date": "Tue, 01 Dec 2026",
-      "description": "NEW DELHI, Dec 1 - India's government will not influence the redrawing of the boundaries of legislative constituencies, Home Minis",
       "image": ""
     },
     {
@@ -438,56 +438,83 @@
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Найден способ восстановления поврежденных хрящей в суставах",
-      "link": "https://lenta.ru/news/2026/12/01/nayden-sposob-vosstanovleniya-povrezhdennyh-hryaschey-v-sustavah/",
+      "title": "Вручение повесток россиянам в посольствах за рубежом опровергли",
+      "link": "https://lenta.ru/news/2026/12/01/vruchenie-povestok-rossiyanam-v-posolstvah-za-rubezhom-oprovergli/",
       "date": "Tue, 01 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/01/12/20261201120002189/pic_91c7fb563563633386c441f88f55894a.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/01/16/20261201160850150/pic_207d4b176969855b19bb9f9fee773962.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Зависимые от ИИ начали собираться на встречи анонимных нейроголиков",
-      "link": "https://lenta.ru/news/2026/12/01/zavisimye-ot-ii-nachali-sobiratsya-na-vstrechi-anonimnyh-neyrogolikov/",
+      "title": "Краснеющий «от смущения» мухомор нашли в России",
+      "link": "https://lenta.ru/news/2026/12/01/krasneyuschiy-ot-smuscheniya-muhomor-nashli-v-rossii/",
       "date": "Tue, 01 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/01/14/20261201142259605/pic_d992bc390274f5663e343d1ccb9e61b1.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/01/16/20261201165240207/pic_3f45ba1256327b8dbca4f0d4572d1ad3.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Состояние богатейших россиян уменьшилось на десятки миллиардов долларов",
-      "link": "https://lenta.ru/news/2026/12/01/sostoyanie-bogateyshih-rossiyan-umenshilos-na-desyatki-milliardov-dollarov/",
+      "title": "В Нарве решили добиться особого режима на границе с Россией",
+      "link": "https://lenta.ru/news/2026/12/01/v-narve-reshili-dobitsya-osobogo-rezhima-na-granitse-s-rossiey/",
       "date": "Tue, 01 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/01/14/20261201143457503/pic_6664e216f70b24d1390d6af04ece9eeb.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/01/16/20261201165447430/pic_1297150ce78ee9a78e624452a683f7e4.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Король Испании прекратил полномочия премьера Санчеса после выборов",
-      "link": "https://lenta.ru/news/2026/12/01/korol-ispanii-prekratil-polnomochiya-premiera-sanchesa-posle-vyborov/",
+      "title": "Путин разрешил Набиуллиной не напрягаться",
+      "link": "https://lenta.ru/news/2026/12/01/putin-razreshil-nabiullinoy-ne-napryagatsya/",
       "date": "Tue, 01 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/01/14/20261201141344027/pic_496421bb07c5ca6efa16dea857bf0ea4.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/01/16/20261201164020488/pic_f847eeaf3d3fcfde1ec03b89607b7ae2.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "В регионе России внедрили новый способ оповещения об атаках ВСУ",
-      "link": "https://lenta.ru/news/2026/12/01/v-regione-rossii-vnedrili-novyy-sposob-opovescheniya-ob-atakah-vsu/",
+      "title": "Лариса Долина отказалась слушать свои песни",
+      "link": "https://lenta.ru/news/2026/12/01/larisa-dolina-otkazalas-slushat-svoi-pesni/",
       "date": "Tue, 01 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/01/14/20261201145018269/pic_9913f93fcd1cd4cd4e872b7623f24f60.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/01/13/20261201134226078/pic_81626a9f90214e365d4d3a81775a063e.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Россиянам напомнили про советский суперфуд",
-      "link": "https://lenta.ru/news/2026/12/01/rossiyanam-napomnili-pro-sovetskiy-superfud-kontsentrat-vitamina-d-i-omegi-3/",
+      "title": "История с заказом на убийство российской блогерши получила неожиданную развязку",
+      "link": "https://lenta.ru/news/2026/12/01/istoriya-s-zakazom-na-ubiystvo-rossiyskoy-blogershi-poluchila-neozhidannuyu-razvyazku/",
       "date": "Tue, 01 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/01/14/20261201144355651/pic_57b259131f664b211ddcda625d219f8b.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/01/16/20261201165018564/pic_abcd2a43adaca911400bfce8c0aa866d.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "Нутрициолог назвала продукты, из-за которых ухудшается сон",
+      "link": "https://www.amic.ru/news/nutriciolog-nazvala-produkty-iz-za-kotoryh-uhudshaetsya-son-597894",
+      "date": "Tue, 01 Dec 2026",
+      "description": "В список также вошел чай",
+      "image": "https://www.amic.ru/images/news/news/578916_size2.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "Размер маткапитала на второго ребенка превысит миллион рублей в 2027 году",
+      "link": "https://www.amic.ru/news/razmer-matkapitala-na-vtorogo-rebenka-prevysit-million-rubley-v-2027-godu-597893",
+      "date": "Tue, 01 Dec 2026",
+      "description": "Такую сумму в России назначат впервые",
+      "image": "https://www.amic.ru/images/news/news/549209_size2.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "Демография, безработица и инфляция. Главные заявления Путина с форума \"Россия зовет!\"",
+      "link": "https://www.amic.ru/news/demografiya-bezrabotica-i-inflyaciya-glavnye-zayavleniya-putina-s-foruma-rossiya-zovet-597892",
+      "date": "Tue, 01 Dec 2026",
+      "description": "Глава государства открыл пленарную сессию инвестиционного форума ВТБ",
+      "image": "https://www.amic.ru/images/news/news/597892_size2.jpg"
     },
     {
       "region": "Барнаул",
@@ -515,33 +542,6 @@
       "date": "Tue, 01 Dec 2026",
       "description": "В 2027 году объем средств в российских банках может увеличиться на 10,6%",
       "image": "https://www.amic.ru/images/news/news/559772_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "Наставничество, патриотизм и память. Спикер АКЗС поддержал проекты общественников",
-      "link": "https://www.amic.ru/news/nastavnichestvo-patriotizm-i-pamyat-spiker-akzs-podderzhal-proekty-obschestvennikov-597885",
-      "date": "Tue, 01 Dec 2026",
-      "description": "Александр Романенко выслушал руководителей трех организаций Алтайского края",
-      "image": "https://www.amic.ru/images/news/news/597885_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "Актриса Светлана Иванова побывала в родном селе прапрадеда недалеко от Барнаула",
-      "link": "https://www.amic.ru/news/aktrisa-svetlana-ivanova-pobyvala-v-sele-bobrovka-nedaleko-ot-barnaula-597888",
-      "date": "Tue, 01 Dec 2026",
-      "description": "Актриса воспользовалась гастролями в Сибири и решила приехать в Бобровку",
-      "image": "https://www.amic.ru/images/news/news/597888_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "Андрей Турчак анонсировал кадровые перестановки и изменения в правительстве Алтая",
-      "link": "https://www.amic.ru/news/andrey-turchak-anonsiroval-kadrovye-perestanovki-i-izmeneniya-v-pravitelstve-altaya-597886",
-      "date": "Tue, 01 Dec 2026",
-      "description": "Нововведения связаны с поручением президента России",
-      "image": "https://www.amic.ru/images/news/news/597886_size2.jpg"
     }
   ]
 }
