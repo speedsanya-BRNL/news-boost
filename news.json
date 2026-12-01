@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01 17:01",
+  "updated": "2026-12-01 19:01",
   "categories": [
     "Мир",
     "Европа",
@@ -15,56 +15,83 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "N-TV: Ford впервые почти за 100 лет прекратит выпуск автомобилей в Германии",
-      "link": "https://tass.ru/ekonomika/28372353",
-      "date": "Tue, 01 Dec 2026",
-      "description": "По данным телеканала, компания сохранит производство запчастей в Кёльне",
-      "image": ""
-    },
-    {
-      "region": "Мир",
-      "source": "ТАСС",
-      "title": "В Пятигорске выявили загрязнение почвы битумом",
-      "link": "https://tass.ru/obschestvo/28372307",
-      "date": "Tue, 01 Dec 2026",
-      "description": "Муниципалитет обязали устранить очаги загрязнения",
-      "image": ""
-    },
-    {
-      "region": "Мир",
-      "source": "ТАСС",
-      "title": "В Черкассах произошло несколько серий взрывов",
-      "link": "https://tass.ru/proisshestviya/28372327",
-      "date": "Tue, 01 Dec 2026",
-      "description": "На большей части территории Украины объявлена воздушная тревога",
-      "image": ""
-    },
-    {
-      "region": "Мир",
-      "source": "ТАСС",
-      "title": "Алекперов оценил стоимость международных активов \"Лукойла\"",
-      "link": "https://tass.ru/ekonomika/28372323",
+      "title": "Путин: Россия долго находится под санкциями, но сбалансированно развивается",
+      "link": "https://tass.ru/ekonomika/28372921",
       "date": "Tue, 01 Dec 2026",
       "description": "",
+      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20250115/8009207.jpg"
+    },
+    {
+      "region": "Мир",
+      "source": "ТАСС",
+      "title": "Поврежденный мост в Черкассах является самой длинной переправой на Украине",
+      "link": "https://tass.ru/proisshestviya/28372831",
+      "date": "Tue, 01 Dec 2026",
+      "description": "Длина Черкасской дамбы вместе с мостом достигает 13 км",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "В России более 400 тыс. многодетных матерей получили повышенные пенсии",
-      "link": "https://tass.ru/obschestvo/28372251",
+      "title": "ТАСС: транспортный самолет ВСУ снова вылетел с закрытого аэродрома во Львове",
+      "link": "https://tass.ru/mezhdunarodnaya-panorama/28372877",
       "date": "Tue, 01 Dec 2026",
-      "description": "В 2026 году сняли ограничение по максимальному числу учитываемых детей",
+      "description": "Источник в авиадиспетчерских рассказал, что Ил-76 направился в южном направлении",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Жительницу Верхнеуральска будут судить за убийство новорожденного сына",
-      "link": "https://tass.ru/proisshestviya/28372305",
+      "title": "Мендель указала на возможные последствия утраты моста через Днепр",
+      "link": "https://tass.ru/ekonomika/28372899",
       "date": "Tue, 01 Dec 2026",
-      "description": "По версии следствия, после домашних родов она сожгла ребенка в печи",
+      "description": "Это окажет серьезное влияние на региональный транспорт и логистику, заявила бывший пресс-секретарь Владимира Зеленского",
       "image": ""
+    },
+    {
+      "region": "Мир",
+      "source": "ТАСС",
+      "title": "В Саратове рассказали о состоянии отравившейся угарным газом семьи",
+      "link": "https://tass.ru/obschestvo/28372885",
+      "date": "Tue, 01 Dec 2026",
+      "description": "Его оценивают как средней тяжести",
+      "image": ""
+    },
+    {
+      "region": "Мир",
+      "source": "ТАСС",
+      "title": "Путин: инвестиции в ИИ в мире могут превысить в 2027 году $4 трлн",
+      "link": "https://tass.ru/ekonomika/28372913",
+      "date": "Tue, 01 Dec 2026",
+      "description": "",
+      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20261201/9611875.png"
+    },
+    {
+      "region": "Мир",
+      "source": "BBC World",
+      "title": "Israeli extremists set fire to churches in West Bank, drawing outrage",
+      "link": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss",
+      "date": "Tue, 01 Dec 2026",
+      "description": "Two churches are damaged, one heavily, with attackers leaving graffiti saying \"holy war\".",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d75b/live/21dcfb50-ed6b-11f1-a094-5fdc692f3e33.jpg"
+    },
+    {
+      "region": "Мир",
+      "source": "BBC World",
+      "title": "North Korea's Kim Jong Un meets Xi Jinping on state visit to Beijing",
+      "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+      "date": "Tue, 01 Dec 2026",
+      "description": "This marks Kim's second meeting with Xi Jinping this year, after Xi's trip to Pyongyang in June.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fa53/live/1919c120-ed79-11f1-99a1-253766e7ad8b.jpg"
+    },
+    {
+      "region": "Мир",
+      "source": "BBC World",
+      "title": "French mother sentenced to 16 years for role as IS propagandist",
+      "link": "https://www.bbc.co.uk/news/articles/cj04wgw4z6zno?at_medium=RSS&at_campaign=rss",
+      "date": "Tue, 01 Dec 2026",
+      "description": "Émilie König admitted joining the armed group in Syria and her role in radicalising others at a trial in Paris.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c9c6/live/2a02a2b0-ed6d-11f1-ae3c-8f16736f1535.jpg"
     },
     {
       "region": "Мир",
@@ -94,39 +121,21 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/925e/live/a14aee40-ed13-11f1-99a1-253766e7ad8b.jpg"
     },
     {
-      "region": "Мир",
-      "source": "BBC World",
-      "title": "Anthropic says it has found theoretical weaknesses in encryption technology",
-      "link": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
-      "date": "Tue, 01 Dec 2026",
-      "description": "It says the results do not have consequences for today’s security systems but raise questions about the future of online security.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7586/live/0cd05a20-ed4a-11f1-a094-5fdc692f3e33.jpg"
-    },
-    {
-      "region": "Мир",
-      "source": "BBC World",
-      "title": "Pakistan asks Netflix to block Indian content in tit-for-tat move",
-      "link": "https://www.bbc.co.uk/news/articles/c9n70e4g3r7yo?at_medium=RSS&at_campaign=rss",
-      "date": "Tue, 01 Dec 2026",
-      "description": "The move comes days after a controversy in India over Netflix's first Pakistani original series Jo Bachay Hain Sang Samait Lo.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ab0f/live/27105c30-ed56-11f1-9331-5f10f19f68d9.jpg"
-    },
-    {
-      "region": "Мир",
-      "source": "BBC World",
-      "title": "Estonia's border shutdown with Russia poses dilemma for families",
-      "link": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss",
-      "date": "Mon, 30 Nov 2026",
-      "description": "Estonia has shut its road and pedestrian border crossings with Russia for at least six months over national security concerns.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/77d6/live/6ab4ede0-ed68-11f1-99b6-a35a62fa4264.jpg"
-    },
-    {
       "region": "Европа",
       "source": "DW Европа",
       "title": "DW",
       "link": "https://www.dw.com/russian/?maca=rus-rss-ru-eu-4384-rdf",
-      "date": "2026-12-01T03:19",
+      "date": "2026-12-01T10:32",
       "description": "News, Analysis and Service from Germany and Europe - in 30 Languages",
+      "image": ""
+    },
+    {
+      "region": "Европа",
+      "source": "DW Европа",
+      "title": "Президент Польши заветировал либерализацию абортов",
+      "link": "https://www.dw.com/ru/президент-польши-заветировал-либерализацию-абортов/a-80102647?maca=rus-rss-ru-eu-4384-rdf",
+      "date": "2026-12-01T03:19",
+      "description": "Навроцкий, представляющий национально-консервативное крыло, наложил вето на инициированное правящей коалицией Польши смягчение зак",
       "image": ""
     },
     {
@@ -166,120 +175,111 @@
       "image": ""
     },
     {
-      "region": "Европа",
-      "source": "DW Европа",
-      "title": "Армения без военной базы РФ? С чем Пашинян едет в Москву",
-      "link": "https://www.dw.com/ru/армения-без-военной-базы-рф-с-чем-пашинян-едет-в-москву/a-80101349?maca=rus-rss-ru-eu-4384-rdf",
-      "date": "2026-11-30T18:38",
-      "description": "Удастся ли Москве и Еревану перейти от военно-политического союза к преимущественно экономическому партнерству? Таков главный вопр",
-      "image": ""
-    },
-    {
       "region": "США",
       "source": "NPR News",
-      "title": "Haloti Ngata, Super Bowl champion for the Ravens, dies at 42",
-      "link": "https://www.npr.org/2026/12/01/nx-s1-6059957/haloti-ngata-ravens-dies",
+      "title": "AI is coming for Santa&apos;s job. How much is a human ho-ho-ho really worth?",
+      "link": "https://www.npr.org/sections/planet-money/2026/12/01/g-s1-155890/ai-is-coming-for-santas-job-how-much-is-a-human-ho-ho-ho-really-worth",
       "date": "Tue, 01 Dec 2026",
-      "description": "The Ravens announced Ngata&apos;s death Monday night. The defensive tackle who made two All-Pro teams and helped the 2012 Ravens t",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3951x2664+0+0/resize/3951x2664!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Feb%2Fcf%2F4103fa0c42b89acaf6981bf05e00%2Fap26335195868057.jpg"
+      "description": "\"Elf Annie\" built a business selling live phone calls with Santa. Now she&apos;s facing a question familiar to workers far beyond",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5616x3744+0+0/resize/5616x3744!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F57%2Fb3%2F7283d118415aa101f8d389e623eb%2Fgettyimages-155375790.jpg"
     },
     {
       "region": "США",
       "source": "NPR News",
-      "title": "Canadian government detects suspected AI-assisted cyberattack",
-      "link": "https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack",
+      "title": "U.N. says it believes Israel may have committed crimes against humanity in Lebanon",
+      "link": "https://www.npr.org/2026/12/01/g-s1-156302/un-report-israel-lebanon",
       "date": "Tue, 01 Dec 2026",
-      "description": "The Canadian government said it had detected unauthorized activity in its networks apparently involving artificial intelligence to",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5616x3744+0+0/resize/5616x3744!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa2%2F6b%2F228d1da5469cad025bd031961158%2Fap26334807333462.jpg"
+      "description": "The U.N. human rights office says it has turned up \"reasonable grounds to believe\" that Israel committed war crimes and crimes aga",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6509x4340+0+0/resize/6509x4340!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fcd%2F5f%2F871d8db3441da01c5f5137fe9b3d%2Fap26323409011472.jpg"
     },
     {
       "region": "США",
       "source": "NPR News",
-      "title": "North Korean leader Kim Jong Un arrives in Beijing for his first state visit to China",
-      "link": "https://www.npr.org/2026/11/30/g-s1-156285/north-koreas-kim-jong-un-heads-to-china-for-first-state-visit",
-      "date": "Mon, 30 Nov 2026",
-      "description": "China has long been North Korea&apos;s main diplomatic backer and economic pipeline. But there have been questions about the count",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6788x4525+0+0/resize/6788x4525!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F69%2Fa8%2F9453c2384a00b2321ca8b8705f3c%2Fap26334596576162.jpg"
+      "title": "How the Trump administration is using a post-9/11 counterterrorism tool at home",
+      "link": "https://www.npr.org/2026/12/01/nx-s1-6032881/trump-administration-counterterrorism-tool",
+      "date": "Tue, 01 Dec 2026",
+      "description": "Twenty-five years after the Sept. 11 attacks, there&apos;s growing evidence that the nation&apos;s counterterrorism playbook is in",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8256x5504+0+0/resize/8256x5504!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F21%2F13%2Fffbfeb0f48dc8fa2454e3de1dda9%2Fgettyimages-1246358690.jpg"
     },
     {
       "region": "США",
       "source": "NPR News",
-      "title": "School buses, hazmats wouldn&apos;t have to stop at many rail crossings under DOT plan",
-      "link": "https://www.npr.org/2026/11/30/nx-s1-6051020-e1/school-buses-hazmats-wouldnt-have-to-stop-at-many-rail-crossings-under-dot-plan",
-      "date": "Mon, 30 Nov 2026",
-      "description": "The U.S. Department of Transportation is considering removing a requirement that school buses and trucks hauling hazardous materia",
-      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6051020-e1"
+      "title": "Nvidia CEO Jensen Huang&apos;s week on Capitol Hill kicks off with closed-door hearing",
+      "link": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings",
+      "date": "Tue, 01 Dec 2026",
+      "description": "The newly reinstated Nvidia CEO is set to testify to House and Senate committees this week, setting up a likely lengthy series of",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5902x3966+0+0/resize/5902x3966!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F25%2F66%2F0351a804483885f736a5852264d0%2Fgettyimages-2301328017.jpg"
     },
     {
       "region": "США",
       "source": "NPR News",
-      "title": "Former Syrian general wanted for crimes against humanity arrested in Lebanon",
-      "link": "https://www.npr.org/2026/11/30/nx-s1-6058220/syria-general-hassan-arrest-austin-tice",
-      "date": "Mon, 30 Nov 2026",
-      "description": "Bassam al-Hassan, a former Syrian general wanted for crimes against humanity and involved in the kidnapping of missing American jo",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6276x3942+0+0/resize/6276x3942!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fad%2F33%2Fd7e5bc5646e0bd0322bac6e3c769%2Fbassam.jpg"
+      "title": "Fewer customers, fewer jobs: the economic price of Trump&apos;s mass deportations",
+      "link": "https://www.npr.org/2026/12/01/nx-s1-6054157/trump-immigration-ice-raids-economy-costs",
+      "date": "Tue, 01 Dec 2026",
+      "description": "Economists are getting a clearer picture of the cost that Trump&apos;s historic immigration crackdown is having.",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x3000+0+0/resize/4500x3000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F37%2F8c%2Fddca40344d0691cad0cc6c09d812%2Faune-111826-70.jpg"
     },
     {
       "region": "США",
       "source": "NPR News",
-      "title": "These identical twins are making history, with one replacing the other in Congress",
-      "link": "https://www.npr.org/2026/11/30/nx-s1-6043189/trever-nehls-troy-nehls-congress-twins",
-      "date": "Mon, 30 Nov 2026",
-      "description": "In January, Texas GOP Rep.-elect Trever Nehls will be sworn into the seat now held by his identical twin brother, Republican Rep.",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4002x3001+255+0/resize/4002x3001!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F30%2F5e%2Fd059eb4e4ad0bf1c7d8563839855%2F20261117-dctwincongress-aschukar-032.JPG"
+      "title": "Senate Democrats to pick between Schumer and Van Hollen for their majority leader",
+      "link": "https://www.npr.org/2026/12/01/nx-s1-6058069/democrats-majority-leader-vote-chuck-schumer-chris-van-hollen",
+      "date": "Tue, 01 Dec 2026",
+      "description": "Maryland Sen. Chris Van Hollen is challenging current minority leader, Sen. Chuck Schumer of New York, for the top job in the uppe",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x1688+0+0/resize/3000x1688!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F51%2F2f%2F704ef30b4a9391e93196200c8258%2Fhollen-schumer.jpg"
     },
     {
       "region": "Азия",
       "source": "Straits Times",
-      "title": "Charges in Muhyiddin’s $7.92 million graft trial defective and unsustainable, court told",
-      "link": "https://www.straitstimes.com/asia/se-asia/charges-in-muhyiddins-7-92-million-graft-trial-defective-and-unsustainable-court-told",
+      "title": "Philippines working with Russia to repatriate Filipinos recruited into its military",
+      "link": "https://www.straitstimes.com/asia/philippines-working-with-russia-to-repatriate-filipinos-recruited-into-its-military",
       "date": "Tue, 01 Dec 2026",
-      "description": "The former PM is accused of obtaining graft from three companies for his associate, Bersatu.",
+      "description": "MANILA, Dec 1 - The Philippines is working with Moscow to repatriate dozens of Filipinos who may have been recruited into the Russ",
       "image": ""
     },
     {
       "region": "Азия",
       "source": "Straits Times",
-      "title": "South Korea pursues new Arctic shipping route as a hedge against Suez risks",
-      "link": "https://www.straitstimes.com/asia/east-asia/south-korea-pursues-new-arctic-shipping-route-as-a-hedge-against-suez-risks",
+      "title": "Thailand readies glittering crematorium for former queen",
+      "link": "https://www.straitstimes.com/asia/se-asia/thailand-readies-glittering-crematorium-for-former-queen",
       "date": "Tue, 01 Dec 2026",
-      "description": "With 99.7% of its trade cargo travelling by sea, South Korea is wary of choke points hurting its economy.",
+      "description": "Thailand’s beloved queen mother, Sirikit, died in October 2025, aged 93.",
       "image": ""
     },
     {
       "region": "Азия",
       "source": "Straits Times",
-      "title": "South Korea pursues new Arctic shipping route as a hedge against Suez risks",
-      "link": "https://www.straitstimes.com/asia/south-korea-pursues-new-arctic-shipping-route-as-a-hedge-against-suez-risks",
+      "title": "South Korean Mounjaro rush strains parcel services on Japan's remote island",
+      "link": "https://www.straitstimes.com/asia/south-korean-mounjaro-rush-strains-parcel-services-on-japans-remote-island",
       "date": "Tue, 01 Dec 2026",
-      "description": "SEOUL, Dec 1 - South Korea will intensify testing of a new Arctic shipping highway to Europe as the export-driven economy readies",
+      "description": "TOKYO, Dec 1 - Japan Post has joined rival Yamato Holdings in suspending parcel collection services on Japan's island of Tsushima",
       "image": ""
     },
     {
       "region": "Азия",
       "source": "Straits Times",
-      "title": "Sovereign fund Danantara Indonesia's chief investment officer steps down",
-      "link": "https://www.straitstimes.com/asia/se-asia/sovereign-fund-danantara-indonesias-chief-investment-officer-steps-down",
+      "title": "Philippines, not ICC, should try Duterte for his ‘crimes’, defence argues",
+      "link": "https://www.straitstimes.com/asia/se-asia/philippines-not-icc-should-try-duterte-for-his-crimes-defence-argues",
       "date": "Tue, 01 Dec 2026",
-      "description": "The resignation is the latest in a string of sudden exits by key financial leaders after a year of turmoil.",
+      "description": "The defence argued that the murders of which Duterte is accused do not reach the threshold of crimes against humanity.",
       "image": ""
     },
     {
       "region": "Азия",
       "source": "Straits Times",
-      "title": "Myanmar military strikes central heartland to crush resistance",
-      "link": "https://www.straitstimes.com/asia/se-asia/myanmar-military-strikes-central-heartland-to-crush-resistance",
+      "title": "Duterte made Philippine population safer, defence lawyer tells ICC trial",
+      "link": "https://www.straitstimes.com/asia/duterte-made-philippine-population-safer-defence-lawyer-tells-icc-trial",
       "date": "Tue, 01 Dec 2026",
-      "description": "Attacks across the country have killed nearly 80 people since Nov 26, including children.",
+      "description": "THE HAGUE, Dec 1 - Ex-Philippine leader Rodrigo Duterte did not carry out a widespread attack on the Philippine population but ins",
       "image": ""
     },
     {
       "region": "Азия",
       "source": "Straits Times",
-      "title": "Malaysia’s Education Ministry cooperating fully with police over alleged national exam paper leaks",
-      "link": "https://www.straitstimes.com/asia/se-asia/malaysias-education-ministry-cooperating-fully-with-police-over-alleged-national-exam-leaks",
+      "title": "Indian home minister says government will not influence redrawing of constituencies",
+      "link": "https://www.straitstimes.com/asia/indian-home-minister-says-government-will-not-influence-redrawing-of-constituencies",
       "date": "Tue, 01 Dec 2026",
-      "description": "The ministry said that exams will continue as scheduled in the meantime.",
+      "description": "NEW DELHI, Dec 1 - India's government will not influence the redrawing of the boundaries of legislative constituencies, Home Minis",
       "image": ""
     },
     {
@@ -339,6 +339,33 @@
     {
       "region": "Таиланд",
       "source": "The Thaiger",
+      "title": "GOT7&#8217;s Park Jinyoung funds musical instruments for Khlong Toei youth in Bangkok",
+      "link": "https://thethaiger.com/news/bangkok/got7s-jinyoung-funds-music-space-for-bangkok-children",
+      "date": "Tue, 01 Dec 2026",
+      "description": "Save the Children and Khlong Toey Dee Jung have delivered two sets of instruments, paid for by Jinyoung's May donation, to about 1",
+      "image": "https://thethaiger.com/wp-content/uploads/2026/12/Thaiger-News-Cover-Picture-with-Template-2026-12-01T173650.949.jpg"
+    },
+    {
+      "region": "Таиланд",
+      "source": "The Thaiger",
+      "title": "Lululemon founder faces backlash over &#8216;import Thai brides&#8217; remark",
+      "link": "https://thethaiger.com/news/national/lululemon-founder-chip-wilson-import-thai-brides-backlash",
+      "date": "Tue, 01 Dec 2026",
+      "description": "Canadian billionaire Chip Wilson, founder of sportswear brand Lululemon, has faced criticism after commenting that men could impor",
+      "image": "https://thethaiger.com/wp-content/uploads/2026/12/สำเนาของ-23-34-2026-12-01T171801.304.jpg"
+    },
+    {
+      "region": "Таиланд",
+      "source": "The Thaiger",
+      "title": "Foreign festivalgoers report Tomorrowland ticket scams by Thai sellers",
+      "link": "https://thethaiger.com/news/pattaya/thailand-faces-ticket-fraud-concerns-ahead-of-tomorrowland",
+      "date": "Tue, 01 Dec 2026",
+      "description": "Thai and foreign buyers reported a Tomorrowland ticket scam, claiming they transferred money to sellers but never received their t",
+      "image": "https://thethaiger.com/wp-content/uploads/2026/12/Thaiger-News-Cover-Picture-with-Template-2026-12-01T165920.120.jpg"
+    },
+    {
+      "region": "Таиланд",
+      "source": "The Thaiger",
       "title": "5 things to do in Bangkok this weekend (December 4 to 6)",
       "link": "https://thethaiger.com/guides/best-of/things-to-do/things-to-do-bangkok-december-4-to-6",
       "date": "Tue, 01 Dec 2026",
@@ -365,30 +392,39 @@
     },
     {
       "region": "Таиланд",
-      "source": "The Thaiger",
-      "title": "Thailand&#8217;s Immigration Bureau explains why Israeli traveller sent back",
-      "link": "https://thethaiger.com/news/bangkok/thailands-immigration-bureau-explains-why-israeli-traveller-sent-back",
+      "source": "Khaosod English",
+      "title": "Inside Central&#8217;s 600 million baht New Year countdown plan",
+      "link": "https://www.khaosodenglish.com/life/events/2026/12/01/inside-centrals-600-million-baht-new-year-countdown-plan/",
       "date": "Tue, 01 Dec 2026",
-      "description": "",
-      "image": "https://thethaiger.com/wp-content/uploads/2026/12/Thaiger-News-Cover-Picture-with-Template-2026-12-01T151556.871.jpg"
+      "description": "BANGKOK — 1 December 2026, CentralWorld will welcome the New Year with fireworks, concerts and a confetti display as part of a nat",
+      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/web-Centralworld.jpg"
     },
     {
       "region": "Таиланд",
-      "source": "The Thaiger",
-      "title": "BTS and Gold Line to accept EMV card fares from January 1",
-      "link": "https://thethaiger.com/news/bangkok/bts-gold-line-emv-card-fares-january-2027",
+      "source": "Khaosod English",
+      "title": "Chud Thai rentals surge in Korat ahead of UNESCO decision",
+      "link": "https://www.khaosodenglish.com/life/2026/12/01/chud-thai-rentals-surge-in-korat-ahead-of-unesco-decision/",
       "date": "Tue, 01 Dec 2026",
-      "description": "BTSC will start testing contactless card payments with Krungthai Bank on December 15. Passengers can pay fares of 17 to 45 baht by",
-      "image": "https://thethaiger.com/wp-content/uploads/2026/12/สำเนาของ-23-34-2026-12-01T150432.144.jpg"
+      "description": "Chud Thai rental shops in Nakhon Ratchasima have been busy as government agencies, schools and students prepare to wear the tradit",
+      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/news177694_Q0GSFVQPb31796120428.jpg"
     },
     {
       "region": "Таиланд",
-      "source": "The Thaiger",
-      "title": "Indian man arrested over million baht hornbill smuggling network",
-      "link": "https://thethaiger.com/news/bangkok/indian-man-arrested-hornbill-smuggling-network",
+      "source": "Khaosod English",
+      "title": "Thailand urged to halt mining chemical exports amid cross-border river pollution",
+      "link": "https://www.khaosodenglish.com/news/international/2026/12/01/thailand-urged-to-halt-mining-chemical-exports-amid-cross-border-river-pollution/",
       "date": "Tue, 01 Dec 2026",
-      "description": "Thai police arrested an Indian man accused of playing a key role in a wildlife trafficking network that smuggled endangered helmet",
-      "image": "https://thethaiger.com/wp-content/uploads/2026/12/สำเนาของ-23-34-2026-12-01T143452.996.jpg"
+      "description": "BANGKOK — 1 December 2026, academics and environmental groups have urged Prime Minister Anutin Charnvirakul to suspend exports of",
+      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/Thailand-urged-to-halt-mining-chemical-exports-amid-cross-border-river-pollution.jpg"
+    },
+    {
+      "region": "Таиланд",
+      "source": "Khaosod English",
+      "title": "Nephew accused of killing aunt and staging fatal fall to pay gambling debts",
+      "link": "https://www.khaosodenglish.com/news/crimecourtscalamity/crime-crime/2026/12/01/nephew-accused-of-killing-aunt-and-staging-fatal-fall-to-pay-gambling-debts/",
+      "date": "Tue, 01 Dec 2026",
+      "description": "RATCHABURI — 1 December 2026, Police have arrested a man accused of killing his 69-year-old aunt, staging her death as a fall down",
+      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/0-feat-2.jpg"
     },
     {
       "region": "Таиланд",
@@ -400,148 +436,112 @@
       "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/1380.jpg"
     },
     {
-      "region": "Таиланд",
-      "source": "Khaosod English",
-      "title": "The real story behind China-ASEAN’s new trade pact isn’t tariffs. It’s rules.",
-      "link": "https://www.khaosodenglish.com/opinion/2026/12/01/the-real-story-behind-china-aseans-new-trade-pact-isnt-tariffs-its-rules/",
+      "region": "Россия",
+      "source": "Лента.ру",
+      "title": "Найден способ восстановления поврежденных хрящей в суставах",
+      "link": "https://lenta.ru/news/2026/12/01/nayden-sposob-vosstanovleniya-povrezhdennyh-hryaschey-v-sustavah/",
       "date": "Tue, 01 Dec 2026",
-      "description": "This op-ed was contributed by Quanbin Zheng, a journalist at China Global Television Network (CGTN). The China-ASEAN Free Trade Ar",
-      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/04f90f3e-3537-4ed5-8cdf-4c70b5015a63.jpg"
-    },
-    {
-      "region": "Таиланд",
-      "source": "Khaosod English",
-      "title": "Israel plans campaign to improve tourist behaviour in Thailand",
-      "link": "https://www.khaosodenglish.com/news/international/2026/12/01/israel-plans-campaign-to-improve-tourist-behaviour-in-thailand/",
-      "date": "Tue, 01 Dec 2026",
-      "description": "JERUSALEM — Israel’s Foreign Ministry is preparing a 150,000-shekel campaign to encourage Israeli tourists to respect Thai laws an",
-      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/0-0-feat.jpg"
-    },
-    {
-      "region": "Таиланд",
-      "source": "Khaosod English",
-      "title": "Two-time Olympic champion Panipak named honorary adviser on Korean unification",
-      "link": "https://www.khaosodenglish.com/news/2026/12/01/two-time-olympic-champion-panipak-named-honorary-adviser-on-korean-unification/",
-      "date": "Tue, 01 Dec 2026",
-      "description": "Thai taekwondo star Panipak Wongpattanakit has been appointed an honorary advisory member of the Southwest Asia regional branch of",
-      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/page300.jpg"
-    },
-    {
-      "region": "Таиланд",
-      "source": "Khaosod English",
-      "title": "Bus on a school trip crashes in Myanmar ravine, killing 24 students and staff",
-      "link": "https://www.khaosodenglish.com/news/international/2026/12/01/bus-on-a-school-trip-crashes-in-myanmar-ravine-killing-24-students-and-staff/",
-      "date": "Tue, 01 Dec 2026",
-      "description": "MANDALAY, Myanmar (AP) — A bus carrying students and staff from a private school veered off a mountain road and plunged into a rav",
-      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/AP26334238674314.jpg"
+      "description": "",
+      "image": "https://icdn.lenta.ru/images/2026/12/01/12/20261201120002189/pic_91c7fb563563633386c441f88f55894a.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Россиянин украл из библиотеки книг на шесть миллионов рублей",
-      "link": "https://lenta.ru/news/2026/12/01/rossiyanin-ukral-iz-biblioteki-knig-na-shest-millionov-rubley/",
+      "title": "Зависимые от ИИ начали собираться на встречи анонимных нейроголиков",
+      "link": "https://lenta.ru/news/2026/12/01/zavisimye-ot-ii-nachali-sobiratsya-na-vstrechi-anonimnyh-neyrogolikov/",
       "date": "Tue, 01 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/01/12/20261201125206590/pic_cd223fe1e6fa1a86d9347e6e9a8c1738.jpeg"
+      "image": "https://icdn.lenta.ru/images/2026/12/01/14/20261201142259605/pic_d992bc390274f5663e343d1ccb9e61b1.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Кодзима раскрыл вырезанную концовку Death Stranding",
-      "link": "https://lenta.ru/news/2026/12/01/death-stranding-cut/",
+      "title": "Состояние богатейших россиян уменьшилось на десятки миллиардов долларов",
+      "link": "https://lenta.ru/news/2026/12/01/sostoyanie-bogateyshih-rossiyan-umenshilos-na-desyatki-milliardov-dollarov/",
       "date": "Tue, 01 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/01/12/20261201125818244/pic_21a72eba0065ad71c74090570c333147.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/01/14/20261201143457503/pic_6664e216f70b24d1390d6af04ece9eeb.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Выявлен скрытый фактор повышенного риска развития нескольких видов рака",
-      "link": "https://lenta.ru/news/2026/12/01/vyyavlen-skrytyy-faktor-povyshennogo-riska-razvitiya-neskolkih-vidov-raka/",
+      "title": "Король Испании прекратил полномочия премьера Санчеса после выборов",
+      "link": "https://lenta.ru/news/2026/12/01/korol-ispanii-prekratil-polnomochiya-premiera-sanchesa-posle-vyborov/",
       "date": "Tue, 01 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/01/10/20261201103736429/pic_c9e7fccded48e6ebfc3cf8e3a91e7873.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/01/14/20261201141344027/pic_496421bb07c5ca6efa16dea857bf0ea4.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Бывшие студентки обвинили народного артиста России в домогательствах",
-      "link": "https://lenta.ru/news/2026/12/01/byvshie-studentki-obvinili-narodnogo-artista-rossii-v-domogatelstvah/",
+      "title": "В регионе России внедрили новый способ оповещения об атаках ВСУ",
+      "link": "https://lenta.ru/news/2026/12/01/v-regione-rossii-vnedrili-novyy-sposob-opovescheniya-ob-atakah-vsu/",
       "date": "Tue, 01 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/01/12/20261201125103055/pic_87cc645e5ed9e27b09156aa6569ce74f.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/01/14/20261201145018269/pic_9913f93fcd1cd4cd4e872b7623f24f60.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "«Важно не перегибать». Буданов «открыл тайну» о Балтике и подробно объяснил провал плана Киева по завершению конфликта",
-      "link": "https://lenta.ru/news/2026/12/01/long-vazhno-ne-peregibat-budanov-otkryl-taynu-o-baltike-i-podrobno-ob-yasnil-proval-plana-kieva-po-zaversheniyu-konflikta/",
+      "title": "Россиянам напомнили про советский суперфуд",
+      "link": "https://lenta.ru/news/2026/12/01/rossiyanam-napomnili-pro-sovetskiy-superfud-kontsentrat-vitamina-d-i-omegi-3/",
       "date": "Tue, 01 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/01/12/20261201120331515/pic_edda76c2baf1ead0972b809bd433b394.jpg"
-    },
-    {
-      "region": "Россия",
-      "source": "Лента.ру",
-      "title": "Стало известно о перспективах выхода Украины из СНГ",
-      "link": "https://lenta.ru/news/2026/12/01/stalo-izvestno-o-perspektivah-vyhoda-ukrainy-iz-sng/",
-      "date": "Tue, 01 Dec 2026",
-      "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/01/12/20261201125253643/pic_09508fd2cbb238e7dccdb3ae39c8555f.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/01/14/20261201144355651/pic_57b259131f664b211ddcda625d219f8b.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "В Омске завели дело о домогательствах народного артиста к студенткам",
-      "link": "https://www.amic.ru/news/v-omske-zaveli-delo-o-domogatelstvah-narodnogo-artista-k-studentkam-597882",
+      "title": "Барнаульцы рассказали, когда и как закупаются подарками к Новому году",
+      "link": "https://www.amic.ru/news/barnaulcy-rasskazali-kogda-i-kak-zakupayutsya-podarkami-k-novomu-godu-597891",
       "date": "Tue, 01 Dec 2026",
-      "description": "В преступлении подозревают Александра Гончарука",
-      "image": "https://www.amic.ru/images/news/news/556265_size2.jpg"
+      "description": "За несколько месяцев до праздника за покупками отправляются 12% горожан",
+      "image": "https://www.amic.ru/images/news/news/452964_size2.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "Россиянам напомнили, что за срубленную в лесу елку можно получить уголовное дело",
-      "link": "https://www.amic.ru/news/rossiyanam-napomnili-chto-za-srublennuyu-v-lesu-elku-mozhno-poluchit-ugolovnoe-delo-597879",
+      "title": "\"Редкий и завораживающий\". Солнечный столб увидели в небе над Барнаулом",
+      "link": "https://www.amic.ru/news/redkiy-i-zavorazhivayuschiy-solnechnyy-stolb-uvideli-v-nebe-nad-barnaulom-597890",
       "date": "Tue, 01 Dec 2026",
-      "description": "Даже за единичный случай незаконной вырубки дерева может грозить наказание",
-      "image": "https://www.amic.ru/images/news/news/597879_size2.jpg"
+      "description": "Снимки природного явления опубликовали в соцсетях",
+      "image": "https://www.amic.ru/images/news/news/597890_size2.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "На \"Госуслугах\" запустили поиск места на кладбище",
-      "link": "https://www.amic.ru/news/na-gosuslugah-zapustili-poisk-mesta-na-kladbische-597875",
+      "title": "Эксперты ожидают роста рынка сбережений россиян до 78,4 трлн рублей",
+      "link": "https://www.amic.ru/news/eksperty-ozhidayut-rosta-rynka-sberezheniy-rossiyan-do-784-trln-rubley-597881",
       "date": "Tue, 01 Dec 2026",
-      "description": "Сервис будет функционировать в 21 российском регионе",
-      "image": "https://www.amic.ru/images/news/news/578914_size2.jpg"
+      "description": "В 2027 году объем средств в российских банках может увеличиться на 10,6%",
+      "image": "https://www.amic.ru/images/news/news/559772_size2.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "Китай продлил безвизовый режим для россиян до конца 2028 года",
-      "link": "https://www.amic.ru/news/kitay-prodlil-bezvizovyy-rezhim-dlya-rossiyan-do-konca-2028-goda-597880",
+      "title": "Наставничество, патриотизм и память. Спикер АКЗС поддержал проекты общественников",
+      "link": "https://www.amic.ru/news/nastavnichestvo-patriotizm-i-pamyat-spiker-akzs-podderzhal-proekty-obschestvennikov-597885",
       "date": "Tue, 01 Dec 2026",
-      "description": "Изначально он должен был закончиться в конце 2027-го",
-      "image": "https://www.amic.ru/images/news/news/581366_size2.jpg"
+      "description": "Александр Романенко выслушал руководителей трех организаций Алтайского края",
+      "image": "https://www.amic.ru/images/news/news/597885_size2.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "В России зафиксировали почти двукратный рост заболеваемости гриппом",
-      "link": "https://www.amic.ru/news/v-rossii-zafiksirovali-pochti-dvukratnyy-rost-zabolevaemosti-grippom-597848",
+      "title": "Актриса Светлана Иванова побывала в родном селе прапрадеда недалеко от Барнаула",
+      "link": "https://www.amic.ru/news/aktrisa-svetlana-ivanova-pobyvala-v-sele-bobrovka-nedaleko-ot-barnaula-597888",
       "date": "Tue, 01 Dec 2026",
-      "description": "При этом специалисты отмечают не только рост количества заболевших, но и увеличение доли госпитализированных пациентов",
-      "image": "https://www.amic.ru/images/news/news/592890_size2.jpg"
+      "description": "Актриса воспользовалась гастролями в Сибири и решила приехать в Бобровку",
+      "image": "https://www.amic.ru/images/news/news/597888_size2.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "Установлен максимум пособия по беременности и родам на 2027 год",
-      "link": "https://www.amic.ru/news/ustanovlen-maksimum-posobiya-po-beremennosti-i-rodam-na-2027-god-597873",
+      "title": "Андрей Турчак анонсировал кадровые перестановки и изменения в правительстве Алтая",
+      "link": "https://www.amic.ru/news/andrey-turchak-anonsiroval-kadrovye-perestanovki-i-izmeneniya-v-pravitelstve-altaya-597886",
       "date": "Tue, 01 Dec 2026",
-      "description": "По сравнению с 2026-м сумма выросла более чем на 15%",
-      "image": "https://www.amic.ru/images/news/news/477286_size2.jpg"
+      "description": "Нововведения связаны с поручением президента России",
+      "image": "https://www.amic.ru/images/news/news/597886_size2.jpg"
     }
   ]
 }
