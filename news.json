@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01 05:01",
+  "updated": "2026-12-01 07:01",
   "categories": [
     "Мир",
     "Европа",
@@ -15,56 +15,56 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "В декабре россиян ожидает самый короткий световой день в 2026 году",
-      "link": "https://tass.ru/obschestvo/28370603",
+      "title": "Посол Степанов заявил, что конфронтация с Россией подрывает безопасность Канады",
+      "link": "https://tass.ru/politika/28370691",
       "date": "Tue, 01 Dec 2026",
-      "description": "Это произойдет 21 числа, сообщили в Московском планетарии",
+      "description": "Дипломат подчеркнул, что Москва никогда не рассматривала Оттаву как противника",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "В Киеве произошли взрывы",
-      "link": "https://tass.ru/proisshestviya/28370599",
+      "title": "Боец Панда рассказал о расположении взлетных позиций дронов ВСУ",
+      "link": "https://tass.ru/armiya-i-opk/28370687",
       "date": "Tue, 01 Dec 2026",
-      "description": "В городе объявлена воздушная тревога",
+      "description": "Они находятся за Дружковкой в ДНР, сообщил оператор-сапер 1465-го полка \"Юга\"",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Эксперт Белецкий назвал ставки техсбора невеликими в сравнении с ценой устройств",
-      "link": "https://tass.ru/ekonomika/28370475",
+      "title": "В России запустили сервис по поиску места на кладбище через \"Госуслуги\"",
+      "link": "https://tass.ru/obschestvo/28370683",
       "date": "Tue, 01 Dec 2026",
-      "description": "При этом поступления от него могут стать дополнительным источником финансирования отечественного производства электронной продукци",
+      "description": "Он будет работать в 21 регионе страны",
+      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20261201/9610371.jpg"
+    },
+    {
+      "region": "Мир",
+      "source": "ТАСС",
+      "title": "Трамп выступил за создание международных сил стабилизации в Газе",
+      "link": "https://tass.ru/mezhdunarodnaya-panorama/28370681",
+      "date": "Tue, 01 Dec 2026",
+      "description": "Президент США также поддержал предложение Совета мира по разоружению радикального палестинского движения ХАМАС, сообщил представит",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "ТАСС: цена газа в Европе осенью выросла в 2,5 раза, до $967 за 1 тыс. куб. м",
-      "link": "https://tass.ru/ekonomika/28370595",
+      "title": "Суд в США отсрочил казнь психиатра, устроившего бойню на военной базе",
+      "link": "https://tass.ru/proisshestviya/28370679",
       "date": "Tue, 01 Dec 2026",
-      "description": "",
+      "description": "Нидал Хасан совершил нападение, из-за которого погибли 13 человек, еще 32 пострадали",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Боец Панда рассказал о минировании ВСУ эвакуационных дорог в Костантиновке",
-      "link": "https://tass.ru/armiya-i-opk/28370589",
+      "title": "Эксперт Савчина назвала квартиры, которые сложнее всего сдать в аренду",
+      "link": "https://tass.ru/nedvizhimost/28370619",
       "date": "Tue, 01 Dec 2026",
-      "description": "Украинская армия применяет для этого дроны и самодельные взрывные устройства, сообщил оператор-сапер 1465-го полка \"Юга\"",
+      "description": "Это объекты по завышенной цене, с \"уставшим\" ремонтом и старой мебелью, а также те, что находятся в удаленных районах с плохой тра",
       "image": ""
-    },
-    {
-      "region": "Мир",
-      "source": "ТАСС",
-      "title": "Власти Канады разочарованы решением World Aquatics лишить страну двух турниров",
-      "link": "https://tass.ru/sport/28370593",
-      "date": "Tue, 01 Dec 2026",
-      "description": "Международная федерация плавания перенесла из Канады этапы Кубка мира по прыжкам в воду и синхронному плаванию",
-      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20261201/9610167.jpg"
     },
     {
       "region": "Мир",
@@ -87,20 +87,29 @@
     {
       "region": "Мир",
       "source": "BBC World",
+      "title": "Ex-president Duterte pleads not guilty as his crimes against humanity trial opens",
+      "link": "https://www.bbc.co.uk/news/articles/ckjre0jn2y9zo?at_medium=RSS&at_campaign=rss",
+      "date": "Mon, 30 Nov 2026",
+      "description": "The Philippines ex-president is charged with three counts of murder and attempted murder allegedly committed during his anti-drug",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ad74/live/e29948d0-ed02-11f1-99a1-253766e7ad8b.jpg"
+    },
+    {
+      "region": "Мир",
+      "source": "BBC World",
+      "title": "Estonia's border shutdown with Russia poses dilemma for families",
+      "link": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss",
+      "date": "Mon, 30 Nov 2026",
+      "description": "Estonia has shut its road and pedestrian border crossings with Russia for at least six months over national security concerns.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/464b/live/0cef0450-ed0b-11f1-80a2-134e283dd7fd.jpg"
+    },
+    {
+      "region": "Мир",
+      "source": "BBC World",
       "title": "New Israeli government is opportunity for reset, Unrwa chief tells BBC",
       "link": "https://www.bbc.co.uk/news/articles/cm2l5pxvw0xlo?at_medium=RSS&at_campaign=rss",
       "date": "Mon, 30 Nov 2026",
       "description": "Christian Saunders also says that a pilot project to allow a so-called International Stabilisation Force into Gaza could work if d",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8d3e/live/87c0ff20-ecee-11f1-9371-396fb86471bd.jpg"
-    },
-    {
-      "region": "Мир",
-      "source": "BBC World",
-      "title": "Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks",
-      "link": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&at_campaign=rss",
-      "date": "Mon, 30 Nov 2026",
-      "description": "Bassam al-Hassan oversaw Syria's chemical weapons programme and was a senior adviser to ousted President Bashar al-Assad.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4f58/live/1f2919a0-ece1-11f1-bea7-dbdff43ac2cf.jpg"
     },
     {
       "region": "Мир",
@@ -112,21 +121,21 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e02e/live/cfe9fdc0-eccf-11f1-9bde-a990e3a760d4.jpg"
     },
     {
-      "region": "Мир",
-      "source": "BBC World",
-      "title": "Rihanna speaks about 'terrifying' drive-by shooting at her home for first time",
-      "link": "https://www.bbc.co.uk/news/articles/cr0jxd6w5zevo?at_medium=RSS&at_campaign=rss",
-      "date": "Mon, 30 Nov 2026",
-      "description": "A 36-year-old woman has been charged with attempted murder for the shooting in March.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7842/live/e3bf6860-ecf9-11f1-acab-11ae6ecdc5c2.jpg"
-    },
-    {
       "region": "Европа",
       "source": "DW Европа",
       "title": "DW",
       "link": "https://www.dw.com/russian/?maca=rus-rss-ru-eu-4384-rdf",
-      "date": "2026-11-30T20:02",
+      "date": "2026-11-30T21:59",
       "description": "News, Analysis and Service from Germany and Europe - in 30 Languages",
+      "image": ""
+    },
+    {
+      "region": "Европа",
+      "source": "DW Европа",
+      "title": "Делегация ЕС и главком НАТО в Европе посетили Киев",
+      "link": "https://www.dw.com/ru/делегация-ес-и-главком-нато-в-европе-посетили-киев/a-80101687?maca=rus-rss-ru-eu-4384-rdf",
+      "date": "2026-11-30T20:02",
+      "description": "В Киеве прошли переговоры с представителями Евросоюза и командующим силами НАТО в Европе Алексусом Гринкевичем. В центре внимания ",
       "image": ""
     },
     {
@@ -166,13 +175,13 @@
       "image": ""
     },
     {
-      "region": "Европа",
-      "source": "DW Европа",
-      "title": "\"Эскалация\" Зеленского, страх Путина и интересы Европы",
-      "link": "https://www.dw.com/ru/эскалация-зеленского-страх-путина-и-интересы-европы/a-80099063?maca=rus-rss-ru-eu-4384-rdf",
-      "date": "2026-11-30T15:00",
-      "description": "Европейцы должны понять: Путину очень нравится, когда они впадают в панику. Не нужно давать Кремлю поводов для радости, пишет Конс",
-      "image": ""
+      "region": "США",
+      "source": "NPR News",
+      "title": "School buses, hazmats wouldn&apos;t have to stop at many rail crossings under DOT plan",
+      "link": "https://www.npr.org/2026/11/30/nx-s1-6051020-e1/school-buses-hazmats-wouldnt-have-to-stop-at-many-rail-crossings-under-dot-plan",
+      "date": "Mon, 30 Nov 2026",
+      "description": "The U.S. Department of Transportation is considering removing a requirement that school buses and trucks hauling hazardous materia",
+      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6051020-e1"
     },
     {
       "region": "США",
@@ -220,21 +229,21 @@
       "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6977x4652+0+0/resize/6977x4652!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fbc%2Fea%2F0f7862d44168890dd977c64ea7a9%2Fap26330282228009.jpg"
     },
     {
-      "region": "США",
-      "source": "NPR News",
-      "title": "The Supreme Court case that could change America&apos;s gun laws",
-      "link": "https://www.npr.org/2026/11/30/g-s1-155272/supreme-court-gun-laws",
-      "date": "Mon, 30 Nov 2026",
-      "description": "The Supreme Court this week is hearing arguments testing what — if any — power states have to make their own judgments about semi-",
-      "image": "undefined"
+      "region": "Азия",
+      "source": "Straits Times",
+      "title": "China hosts Taiwan opposition after election setback, repeats call for 'reunification'",
+      "link": "https://www.straitstimes.com/asia/china-hosts-taiwan-opposition-after-election-setback-repeats-call-for-reunification",
+      "date": "Tue, 01 Dec 2026",
+      "description": "BEIJING, Dec 1 - A senior Chinese official met a delegation from Taiwan's largest opposition party, the Kuomintang (KMT), after it",
+      "image": ""
     },
     {
       "region": "Азия",
       "source": "Straits Times",
-      "title": "North Korea's Kim Jong Un leaves for China visit, KCNA reports",
-      "link": "https://www.straitstimes.com/asia/north-koreas-kim-jong-un-leaves-for-china-visit-kcna-reports",
+      "title": "North Korea’s Kim Jong Un leaves for China visit, KCNA reports",
+      "link": "https://www.straitstimes.com/asia/east-asia/north-koreas-kim-jong-un-leaves-for-china-visit-kcna-reports",
       "date": "Tue, 01 Dec 2026",
-      "description": "SEOUL, Dec 1 - North Korean leader Kim Jong Un departed Pyongyang by private train on Monday evening for a visit to China at the i",
+      "description": "Kim is accompanied by Foreign Minister Choe Son Hui and other senior party and government officials",
       "image": ""
     },
     {
@@ -271,15 +280,6 @@
       "link": "https://www.straitstimes.com/asia/east-asia/xi-kim-summit-china-stands-to-gain-leverage-in-role-as-trump-kim-intermediary",
       "date": "Mon, 30 Nov 2026",
       "description": "Visit’s timing shows Beijing’s influence over Pyongyang and its ambition to shape US-North Korea ties.",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Straits Times",
-      "title": "‘He’s a liar!’: Grief turns to fury as Rodrigo Duterte pleads not guilty in landmark trial",
-      "link": "https://www.straitstimes.com/asia/se-asia/hes-a-liar-grief-turns-to-fury-as-duterte-pleads-not-guilty-in-landmark-trial",
-      "date": "Mon, 30 Nov 2026",
-      "description": "Boos erupted and bells rang in the Philippines as the former president pleaded not guilty.",
       "image": ""
     },
     {
@@ -339,6 +339,15 @@
     {
       "region": "Таиланд",
       "source": "The Thaiger",
+      "title": "Thailand weather today, 1 December: heavy rain in 5 provinces, Bangkok a few showers",
+      "link": "https://thethaiger.com/hot-news/weather/thailand-weather-today-1-december-2026",
+      "date": "Mon, 30 Nov 2026",
+      "description": "Heavy rain hits 5 provinces today, with Chumphon, Surat Thani, Nakhon Si Thammarat, Phatthalung and Songkhla worst affected, while",
+      "image": "https://thethaiger.com/wp-content/uploads/2026/09/weather-today-storm.jpg"
+    },
+    {
+      "region": "Таиланд",
+      "source": "The Thaiger",
       "title": "Pattaya condo guard rescues abandoned puppy, adopters sought",
       "link": "https://thethaiger.com/news/pattaya/pattaya-condo-guard-rescues-abandoned-puppy-adopters-sought",
       "date": "Mon, 30 Nov 2026",
@@ -380,15 +389,6 @@
       "date": "Mon, 30 Nov 2026",
       "description": "Police charged a classmate with assault causing serious injury after a 14 year old boy was left on a ventilator following a fight",
       "image": "https://thethaiger.com/wp-content/uploads/2026/11/Thaiger-News-Cover-Picture-with-Template-2026-11-30T164618.026.jpg"
-    },
-    {
-      "region": "Таиланд",
-      "source": "The Thaiger",
-      "title": "Expat&#8217;s guide to choosing a car or motorcycle repair shop in Thailand",
-      "link": "https://thethaiger.com/guides/automotive/choose-car-motorcycle-repair-shop-thailand-expats",
-      "date": "Mon, 30 Nov 2026",
-      "description": "Five checks to help expats find a trustworthy car or motorcycle garage in Thailand, from reading reviews to asking about warrantie",
-      "image": "https://thethaiger.com/wp-content/uploads/2026/11/image-2-web-18.jpg"
     },
     {
       "region": "Таиланд",
@@ -438,56 +438,101 @@
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Россияне смогут выбрать место на кладбище через «Госуслуги»",
-      "link": "https://lenta.ru/news/2026/12/01/rossiyane-smogut-vybrat-mesto-na-kladbische-cherez-gosuslugi/",
+      "title": "Молодой бегун умер после марафона",
+      "link": "https://lenta.ru/news/2026/12/01/molodoy-begun-umer-posle-marafona/",
       "date": "Tue, 01 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/01/00/20261201005049415/pic_d2d1e98497abb5b092c5d5f270844e36.jpg"
+      "image": "https://icdn.lenta.ru/assets/webpack/images/lenta_og.8735b949.png"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Европу накрыл тройной кризис",
-      "link": "https://lenta.ru/news/2026/11/30/evropu-nakryl-troynoy-krizis/",
+      "title": "Названо число перешедших в ноябре под контроль ВС России населенных пунктов",
+      "link": "https://lenta.ru/news/2026/12/01/nazvano-chislo-pereshedshih-v-noyabre-pod-kontrol-vs-rossii-naselennyh-punktov/",
       "date": "Tue, 01 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/01/00/20261201004511258/pic_5d0e274de4bc7150c6af93ca21e62ff0.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/01/02/20261201024938497/pic_ce2c1dc5c1c2117a3eebd20020bbf7a7.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Популярному российскому рэперу аннулировали шенгенскую визу перед евротуром",
-      "link": "https://lenta.ru/news/2026/12/01/populyarnomu-rossiyskomu-reperu-annulirovali-shengen-pered-evroturom/",
+      "title": "Парень расстался с возрастной поклонницей и на годы потерял покой",
+      "link": "https://lenta.ru/news/2026/12/01/paren-rasstalsya-s-vozrastnoy-poklonnitsey-i-na-gody-poteryal-pokoy/",
       "date": "Tue, 01 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/01/00/20261201004553363/pic_c7dd8c28263c924df0380f29e0764e5a.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/11/30/17/20261130174948040/pic_d9326bafe84e24a78e42fb8b5df95d24.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Медведев назвал последствия победы России в СВО",
-      "link": "https://lenta.ru/news/2026/12/01/medvedev-nazval-posledstviya-pobedy-rossii-v-svo/",
+      "title": "Медведев назвал главные вызовы для России",
+      "link": "https://lenta.ru/news/2026/12/01/medvedev-nazval-glavnye-vyzovy-dlya-rossii/",
       "date": "Tue, 01 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/01/00/20261201003204322/pic_566fbe84683bcc09b58c4ecae066e686.jpg"
+      "image": "https://icdn.lenta.ru/assets/webpack/images/lenta_og.8735b949.png"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Слава лишила знаменитую певицу секса",
-      "link": "https://lenta.ru/news/2026/12/01/slava-lishila-znamenituyu-pevitsu-seksa/",
+      "title": "Названо число въехавших в Россию в 2026 году граждан Эстонии",
+      "link": "https://lenta.ru/news/2026/12/01/nazvano-chislo-v-ehavshih-v-rossiyu-v-2026-godu-grazhdan-estonii/",
       "date": "Tue, 01 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/11/30/14/20261130141052580/pic_21722031a895e230515d47b06fc6ee0d.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/01/02/20261201021627766/pic_c8ab089afe476b5945c609b8081a1644.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Представлен первый M-346 пилотажной группы ВВС Италии",
-      "link": "https://lenta.ru/news/2026/12/01/predstavlen-pervyy-m-346-pilotazhnoy-gruppy-vvs-italii/",
+      "title": "Одна страна договорилась с Россией об увеличении поставок нефти и газа",
+      "link": "https://lenta.ru/news/2026/12/01/odna-strana-dogovorilas-s-rossiey-ob-uvelichenii-postavok-nefti-i-gaza/",
       "date": "Tue, 01 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/11/30/10/20261130101032513/pic_fdba6463bec96c0e3683cc07f059fc3b.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/01/02/20261201022535902/pic_092b15b87f016e3c746375374649b6f3.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "\"Юмор помогает в темных ситуациях\". История юмориста с Алтая, который 16 лет играет в КВН",
+      "link": "https://www.amic.ru/news/yumor-pomogaet-v-temnyh-situaciyah-istoriya-zhitelya-altaya-kotoryy-16-let-igraet-v-kvn-597646",
+      "date": "Tue, 01 Dec 2026",
+      "description": "Ивану Цыбко 35 лет. Он играет в КВН со второго курса университета и не собирается переставать шутить",
+      "image": "https://www.amic.ru/images/news/news/597646_size2.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "В Барнауле изменилась схема движения автобусов № 10",
+      "link": "https://www.amic.ru/news/shema-dvizheniya-avtobusov--10-v-barnaule-izmenilas-s-1-dekabrya-597821",
+      "date": "Tue, 01 Dec 2026",
+      "description": "Это сделали для обеспечения транспортной доступности предприятий оборонно-промышленного комплекса",
+      "image": "https://www.amic.ru/images/news/news/543125_size2.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "Встряхнитесь от привычного. Астрологический прогноз для каждого знака зодиака на 1 декабря",
+      "link": "https://www.amic.ru/news/vstryahnites-ot-privychnogo-astrologicheskiy-prognoz-dlya-kazhdogo-znaka-zodiaka-na-1-dekabrya-597599",
+      "date": "Tue, 01 Dec 2026",
+      "description": "Новые впечатления подарят вам столь необходимый заряд энергии",
+      "image": "https://www.amic.ru/images/news/news/597599_size2.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "Будет иначе. Эксперт оценил слова Лаврова о \"полном безумии\" военной политики НАТО",
+      "link": "https://www.amic.ru/news/budet-inache-ekspert-ocenil-slova-lavrova-o-polnom-bezumii-voennoy-politiki-nato-597825",
+      "date": "Tue, 01 Dec 2026",
+      "description": "Неадекватные и безответственные европейские лидеры толкают Европу к большому конфликту, заявил amic.ru военный специалист",
+      "image": "https://www.amic.ru/images/news/news/583119_size2.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "До -9. Какую погоду ждать в Алтайском крае 1 декабря",
+      "link": "https://www.amic.ru/news/do--9-kakuyu-pogodu-zhdat-v-altayskom-krae-1-dekabrya-597819",
+      "date": "Tue, 01 Dec 2026",
+      "description": "В регионе пройдет небольшой снег",
+      "image": "https://www.amic.ru/images/news/news/550550_size2.jpg"
     },
     {
       "region": "Барнаул",
@@ -497,51 +542,6 @@
       "date": "Mon, 30 Nov 2026",
       "description": "О главных событиях России и Алтайского края за 30 ноября",
       "image": "https://www.amic.ru/images/news/news/554276_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "Эстония призвала запретить участие россиян в спортивных соревнованиях Евросоюза",
-      "link": "https://www.amic.ru/news/estoniya-prizvala-zapretit-uchastie-rossiyan-v-sportivnyh-sorevnovaniyah-evrosoyuza-597816",
-      "date": "Mon, 30 Nov 2026",
-      "description": "Поводом стал проект 22-го пакета санкций",
-      "image": "https://www.amic.ru/images/news/news/571059_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "В Барнауле продают Дворец культуры моторостроителей за 228 млн рублей",
-      "link": "https://www.amic.ru/news/v-barnaule-prodayut-dvorec-kultury-motorostroiteley-za-228-mln-rubley-597815",
-      "date": "Mon, 30 Nov 2026",
-      "description": "Также в городе на продажу выставили спорткомплекс Motor",
-      "image": "https://www.amic.ru/images/news/news/597815_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "Владимир Путин подписал закон о повышении МРОТ",
-      "link": "https://www.amic.ru/news/putin-podpisal-zakon-o-povyshenii-mrot-597817",
-      "date": "Mon, 30 Nov 2026",
-      "description": "Минимальный размер оплаты труда с 2027 года составит 28 935 рублей",
-      "image": "https://www.amic.ru/images/news/news/509141_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "Выяснилось, как Бийск украсят к Новому году и когда начнут строить ледовый городок",
-      "link": "https://www.amic.ru/news/vyyasnilos-kak-biysk-ukrasyat-k-novomu-godu-i-kogda-nachnut-stroit-ledovyy-gorodok-597814",
-      "date": "Mon, 30 Nov 2026",
-      "description": "Глава города поделился эскизами праздничных украшений",
-      "image": "https://www.amic.ru/images/news/news/597814_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "В Алтайском крае оформили 348 тыс. заявлений на установление самозапрета на кредиты",
-      "link": "https://www.amic.ru/news/v-altayskom-krae-oformili-348-tys-zayavleniy-na-ustanovlenie-samozapreta-na-kredity-597813",
-      "date": "Mon, 30 Nov 2026",
-      "description": "Такое количество документов появилось к июлю 2026 года",
-      "image": "https://www.amic.ru/images/news/news/585709_size2.jpg"
     }
   ]
 }
