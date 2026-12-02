@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02 11:04",
+  "updated": "2026-12-02 13:01",
   "categories": [
     "Мир",
     "Европа",
@@ -15,35 +15,44 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "\"Известия\": банки стали чаще нарушать права потребителей",
-      "link": "https://tass.ru/ekonomika/28375133",
+      "title": "Игрок \"Миннесоты\" Капризов забросил победную шайбу в матче НХЛ с \"Анахаймом\"",
+      "link": "https://tass.ru/sport/28375427",
       "date": "Wed, 02 Dec 2026",
-      "description": "Количество нарушений 15 крупнейшими финансовыми организациями выросло более чем в два раза с 2024 года, сообщило издание",
+      "description": "Встреча завершилась со счетом 5:4 после овертайма",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "На Сахалине мошенники похитили у пенсионера более 26 млн рублей",
-      "link": "https://tass.ru/proisshestviya/28375135",
+      "title": "Хуситы сбили израильский разведывательный беспилотник над Йеменом",
+      "link": "https://tass.ru/mezhdunarodnaya-panorama/28375421",
       "date": "Wed, 02 Dec 2026",
-      "description": "К мужчине за деньгами приезжали разные курьеры",
+      "description": "Цель поразили в воздушном пространстве провинции Саада, уточнил военный представитель мятежников Яхья Сариа",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Ресторатора Дениса Иванова похоронят в Токио",
-      "link": "https://tass.ru/obschestvo/28375131",
+      "title": "В центре \"Воин\" введут специальность \"кибербезопасность\"",
+      "link": "https://tass.ru/obschestvo/28375379",
       "date": "Wed, 02 Dec 2026",
-      "description": "Информации о дате прощания пока нет",
+      "description": "По словам помощника президента Юрия Трутнева, обучение будет связано не только с обеспечением безопасности, но и с наблюдением за ",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "В Тункинском нацпарке заработали закрытые ранее из-за медведей тропы и маршруты",
-      "link": "https://tass.ru/obschestvo/28375127",
+      "title": "\"Альфа-деньги\": почти 20% россиян отказались от спонтанных покупок в 2026 году",
+      "link": "https://tass.ru/ekonomika/28375371",
+      "date": "Wed, 02 Dec 2026",
+      "description": "При этом финансовую подушку безопасности смогли сформировать 3%",
+      "image": ""
+    },
+    {
+      "region": "Мир",
+      "source": "ТАСС",
+      "title": "В Харьковской области произошел взрыв",
+      "link": "https://tass.ru/proisshestviya/28375419",
       "date": "Wed, 02 Dec 2026",
       "description": "",
       "image": ""
@@ -51,19 +60,10 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "В ГД призвали отменить домашние задания для школьников на выходные",
-      "link": "https://tass.ru/obschestvo/28375129",
+      "title": "Число жертв пожара на кондитерской фабрике в Индонезии выросло до 18",
+      "link": "https://tass.ru/proisshestviya/28375415",
       "date": "Wed, 02 Dec 2026",
-      "description": "Председатель партии \"Справедливая Россия\" Сергей Миронов отметил, что при нынешней нагрузке у учащихся не остается времени на отды",
-      "image": ""
-    },
-    {
-      "region": "Мир",
-      "source": "ТАСС",
-      "title": "Politico: конгрессвумен Прессли госпитализировали из Капитолия",
-      "link": "https://tass.ru/proisshestviya/28375123",
-      "date": "Wed, 02 Dec 2026",
-      "description": "Член Палаты представителей испытывала сильную головную боль во время вечернего голосования, сообщила газета",
+      "description": "Еще предстоит опознать девять тел погибших",
       "image": ""
     },
     {
@@ -71,7 +71,7 @@
       "source": "BBC World",
       "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
       "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
-      "date": "Tue, 01 Dec 2026",
+      "date": "Wed, 02 Dec 2026",
       "description": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7abe/live/8f4db840-eda8-11f1-99b6-a35a62fa4264.png"
     },
@@ -177,6 +177,15 @@
     {
       "region": "США",
       "source": "NPR News",
+      "title": "MLB locks out its players in salary cap fight that risks 2027 season",
+      "link": "https://www.npr.org/2026/12/02/g-s1-156560/mlb-lockout-salary-cap",
+      "date": "Wed, 02 Dec 2026",
+      "description": "Major League Baseball locked out its players in pursuit of a salary cap the union vows to fight, starting the sport&apos;s 10th wo",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5511x3674+0+0/resize/5511x3674!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F31%2F6e%2F9e5878fd4c23964f39cbec2ac5f2%2Fap26335685569451.jpg"
+    },
+    {
+      "region": "США",
+      "source": "NPR News",
       "title": "FAA head details causes behind November national ground stop",
       "link": "https://www.npr.org/2026/12/01/nx-s1-6060121/faa-administrator-bedford-house-committee-air-traffic-control",
       "date": "Tue, 01 Dec 2026",
@@ -220,66 +229,57 @@
       "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4096x2731+0+0/resize/4096x2731!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F86%2F19%2Fed3bceda4a54a5a251573b0a139e%2Fap26317837496308.jpg"
     },
     {
-      "region": "США",
-      "source": "NPR News",
-      "title": "Michael Caine has died at 93. The British star beguiled audiences for decades",
-      "link": "https://www.npr.org/2026/12/01/1112030692/michael-caine-dead",
-      "date": "Tue, 01 Dec 2026",
-      "description": "Michael Caine has died. He sprang to fame in Alfie in 1966, and went on to star in dozens and dozens of films.",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x2090+0+0/resize/3000x2090!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff1%2Fad%2F6b4839ab4b4fa1edb2eebc1a8c00%2Fgettyimages-101015587.jpg"
-    },
-    {
       "region": "Азия",
       "source": "Straits Times",
-      "title": "Indonesia’s former police chief says he is not a traitor despite treason charges, letter shows",
-      "link": "https://www.straitstimes.com/asia/se-asia/indonesias-former-police-chief-says-he-is-not-a-traitor-despite-treason-charges-letter-shows",
+      "title": "Chinese cuisine gains landmark UNESCO recognition",
+      "link": "https://www.straitstimes.com/asia/east-asia/chinese-cuisine-gains-landmark-unesco-recognition",
       "date": "Wed, 02 Dec 2026",
-      "description": "Listyo Sigit Prabowo was charged with treason after being accused of ordering illegal wiretaps.",
+      "description": "Other Chinese traditions on the list include Spring Festival celebrations and tea processing techniques.",
       "image": ""
     },
     {
       "region": "Азия",
       "source": "Straits Times",
-      "title": "Thai court upholds acquittal of ex-PM Thaksin Shinawatra in royal insult case",
-      "link": "https://www.straitstimes.com/asia/se-asia/thai-court-upholds-acquittal-of-ex-pm-thaksin-shinawatra-in-royal-insult-case",
+      "title": "Local leader of India’s opposition Congress party shot dead at tea stall in Haryana state",
+      "link": "https://www.straitstimes.com/asia/south-asia/indias-congress-party-leader-shot-dead-at-tea-stall-in-northern-haryana-state",
       "date": "Wed, 02 Dec 2026",
-      "description": "Thaksin has repeatedly pledged allegiance to the king.",
+      "description": "Majra was killed after an assailant opened fire at a tea shop in northern Haryana state on Dec 2.",
       "image": ""
     },
     {
       "region": "Азия",
       "source": "Straits Times",
-      "title": "Papua New Guinea parliament votes against Bougainville region's independence bid",
-      "link": "https://www.straitstimes.com/asia/papua-new-guinea-parliament-votes-against-bougainville-regions-independence-bid",
+      "title": "Malaysians find irony, anger in exhibition of Picasso, Miro pieces made possible by 1MDB scandal",
+      "link": "https://www.straitstimes.com/asia/se-asia/malaysians-find-irony-anger-in-exhibition-of-picasso-miro-pieces-made-possible-by-1mdb-scandal",
       "date": "Wed, 02 Dec 2026",
-      "description": "SYDNEY, Dec 2 - Papua New Guinea's parliament on Wednesday voted against Bougainville's independence bid, after the autonomous reg",
+      "description": "A curator said the exhibition is partly to remind the public of the government’s success in asset recovery.",
       "image": ""
     },
     {
       "region": "Азия",
       "source": "Straits Times",
-      "title": "Pacific Islands drought deepens as El Nino pushes island communities to the brink",
-      "link": "https://www.straitstimes.com/asia/pacific-islands-drought-deepens-as-el-nino-pushes-island-communities-to-the-brink",
+      "title": "One dead, two injured after Thailand-bound express bus crashes into drain in Perak",
+      "link": "https://www.straitstimes.com/asia/se-asia/one-dead-two-injured-after-thailand-bound-express-bus-crashes-into-drain-in-perak",
       "date": "Wed, 02 Dec 2026",
-      "description": "WELLINGTON, Dec 2 - On Fiji's Vatulele island, Vilisi Jackson's family is hauling water by wheelbarrow from another village about",
+      "description": "The bus was travelling from Kuala Lumpur to Hat Yai, Thailand, with 10 passengers on board.",
       "image": ""
     },
     {
       "region": "Азия",
       "source": "Straits Times",
-      "title": "Pentagon official indicates US hope for greater defence spending by Japan",
-      "link": "https://www.straitstimes.com/asia/east-asia/pentagon-official-indicates-us-hope-for-greater-defence-spending-by-japan",
+      "title": "A royal look for the perfect shot at Thailand’s Buddhist temples",
+      "link": "https://www.straitstimes.com/asia/se-asia/a-royal-look-for-the-perfect-shot-at-thailands-buddhist-temples",
       "date": "Wed, 02 Dec 2026",
-      "description": "The US would like its allies' defence spending to reach 3.5% of their GDP.",
+      "description": "Dozens of tourists are renting the outfits to take photos at Bangkok’s Buddhist temples.",
       "image": ""
     },
     {
       "region": "Азия",
       "source": "Straits Times",
-      "title": "On this Japanese island, even the cats are getting old",
-      "link": "https://www.straitstimes.com/asia/east-asia/on-this-japanese-island-even-the-cats-are-getting-old",
+      "title": "Japan enacts law allowing police to remotely access crime rings’ phones",
+      "link": "https://www.straitstimes.com/asia/east-asia/japan-enacts-law-allowing-police-to-remotely-access-crime-rings-phones",
       "date": "Wed, 02 Dec 2026",
-      "description": "No kittens have been born in Aoshima since the island’s cats were sterilised eight years ago.",
+      "description": "Police will be able to remotely monitor exchanges with people directed to carry out illegal acts.",
       "image": ""
     },
     {
@@ -339,56 +339,92 @@
     {
       "region": "Таиланд",
       "source": "The Thaiger",
-      "title": "Labubu scam suspect arrested over game card sales fraud",
-      "link": "https://thethaiger.com/news/central-thailand/labubu-scam-suspect-arrested-game-card-fraud",
+      "title": "Thai Clean Air Bill brings fines, vehicle bans and burning restrictions",
+      "link": "https://thethaiger.com/hot-news/law/thailand-clean-air-bill-heavy-fines-polluters",
       "date": "Wed, 02 Dec 2026",
-      "description": "Police arrested a Thai online seller at a Nonthaburi condo for allegedly keeping part of the money from game cards a customer gave",
-      "image": "https://thethaiger.com/wp-content/uploads/2026/12/สำเนาของ-23-34-2026-12-02T104252.336.jpg"
+      "description": "Thailand has approved its first dedicated Clean Air Bill, introducing tougher penalties for agricultural burning, vehicle emission",
+      "image": "https://thethaiger.com/wp-content/uploads/2026/12/สำเนาของ-23-34-2026-12-02T113751.662.jpg"
     },
     {
       "region": "Таиланд",
       "source": "The Thaiger",
-      "title": "Anutin says no year-end stimulus plan as Thailand economy performs better this year",
-      "link": "https://thethaiger.com/hot-news/economy/anutin-rules-out-new-year-shopping-and-tourism-stimulus",
+      "title": "Enquiries from the Netherlands for Hua Hin property up 110.5% in a year",
+      "link": "https://thethaiger.com/property/netherlands-hua-hin-property-enquiries-up",
       "date": "Wed, 02 Dec 2026",
-      "description": "Prime Minister Anutin Charnvirakul said the government has no new measures for tourism or shopping now that the Thais Help Thais P",
-      "image": "https://thethaiger.com/wp-content/uploads/2026/12/Thaiger-News-Cover-Picture-with-Template-2026-12-02T101814.813.jpg"
+      "description": "",
+      "image": "https://thethaiger.com/wp-content/uploads/2026/12/netherlands-hua-hin-property-enquiries-up-cover-hua-hin-sign.jpg"
     },
     {
       "region": "Таиланд",
       "source": "The Thaiger",
-      "title": "Thai official films herself drinking beer at work, gets suspended",
-      "link": "https://thethaiger.com/news/national/thai-official-drinking-beer-at-work-suspended",
+      "title": "Thaksin says receiving justice is greatest outcome after dismissal of lese majeste case",
+      "link": "https://thethaiger.com/hot-news/crime/thaksin-cleared-in-112-case-as-judges-find-evidence-insufficient",
       "date": "Wed, 02 Dec 2026",
-      "description": "Two local government officials in Ubon Ratchathani have been temporarily suspended from duty after videos emerged showing one of t",
-      "image": "https://thethaiger.com/wp-content/uploads/2026/12/สำเนาของ-23-34-2026-12-02T101624.802.jpg"
+      "description": "Former Thai Prime Minister Thaksin Shinawatra welcomed the court&#8217;s decision to dismiss his lese majeste case, saying he had",
+      "image": "https://thethaiger.com/wp-content/uploads/2026/12/Thaiger-News-Cover-Picture-with-Template-2026-12-02T112910.831.jpg"
     },
     {
       "region": "Таиланд",
       "source": "The Thaiger",
-      "title": "Justice minister denies political influence after DSI ends MP&#8217;s husband gambling site inquiry",
-      "link": "https://thethaiger.com/hot-news/crime/dsi-ends-investigation-into-gambling-site-linked-to-mps-husband",
+      "title": "Brazil’s FLUXO W7M wins Free Fire World Series finals 2026 in Bangkok",
+      "link": "https://thethaiger.com/hot-news/events/fluxo-w7m-wins-ffws-global-finals-2026-bangkok",
       "date": "Wed, 02 Dec 2026",
-      "description": "The DSI says the Shuffle.com gambling case does not qualify as a special case, so its files go to the cyber police, who are alread",
-      "image": "https://thethaiger.com/wp-content/uploads/2026/12/Thaiger-News-Cover-Picture-with-Template-2026-12-02T094901.558.jpg"
+      "description": "Brazil’s FLUXO W7M took the US$350,000 top prize at BITEC Live on November 28, while Thailand’s two teams finished fifth and ninth",
+      "image": "https://thethaiger.com/wp-content/uploads/2026/12/image-6-web-2.jpg"
     },
     {
       "region": "Таиланд",
       "source": "The Thaiger",
-      "title": "Thai AI teams win Sea and OpenAI Codex hackathon in Bangkok",
-      "link": "https://thethaiger.com/hot-news/technology/thai-ai-teams-win-sea-openai-codex-hackathon-bangkok",
+      "title": "UNESCO inscribes Chud Thai: Thailand&#8217;s 8 royal Thai dresses explained",
+      "link": "https://thethaiger.com/news/national/meet-thailands-8-royal-thai-dresses-as-unesco-weighs-heritage-status",
       "date": "Wed, 02 Dec 2026",
-      "description": "Three Thai teams won OpenAI API credits at the Bangkok edition of the Sea x OpenAI Regional Codex Hackathon Series on November 21.",
-      "image": "https://thethaiger.com/wp-content/uploads/2026/12/image-1-web-2.jpg"
+      "description": "Thailand has a new entry on the world stage. On Wednesday 2 December 2026, UNESCO inscribed the country&#8217;s national dress on",
+      "image": "https://thethaiger.com/wp-content/uploads/2026/12/chudthai-cover-en2.jpg"
     },
     {
       "region": "Таиланд",
       "source": "The Thaiger",
-      "title": "Canadian footballer dies after collapsing during Hua Hin match",
-      "link": "https://thethaiger.com/news/national/canadian-footballer-dies-hua-hin-match",
+      "title": "Thailand video news &#124; Lululemon founder under fire over comments about bringing Thai brides to Canada, Tomorrowland Thailand ticket scams leave festivalgoers out of pocket, Thai immigration denies Israeli tourist was refused entry because of nationality",
+      "link": "https://thethaiger.com/video-podcasts/thailand-video-news-02-12-2026",
       "date": "Wed, 02 Dec 2026",
-      "description": "A 72 year old Canadian footballer died after collapsing on the pitch during an international senior football tournament in Hua Hin",
-      "image": "https://thethaiger.com/wp-content/uploads/2026/12/สำเนาของ-23-34-2026-12-02T093129.822.jpg"
+      "description": "In Thailand video news, Lululemon&#8217;s founder faces backlash over controversial comments about importing Thai brides to Canada",
+      "image": "https://thethaiger.com/wp-content/uploads/2026/12/gmt-web-02122026.jpg"
+    },
+    {
+      "region": "Таиланд",
+      "source": "Khaosod English",
+      "title": "Thai troops tighten border security after gunfire from Myanmar damages four homes",
+      "link": "https://www.khaosodenglish.com/politics/2026/12/02/thai-troops-tighten-border-security-after-gunfire-from-myanmar-damages-four-homes/",
+      "date": "Wed, 02 Dec 2026",
+      "description": "TAK — 2 December 2026, Thai troops have reinforced security along the Thai–Myanmar border in Mae Sot district after stray bullets",
+      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/Thai-troops-tighten-border-security-after-gunfire-from-Myanmar-damages-four-homes.jpg"
+    },
+    {
+      "region": "Таиланд",
+      "source": "Khaosod English",
+      "title": "UNESCO officially recognises Chud Thai as intangible cultural heritage",
+      "link": "https://www.khaosodenglish.com/featured/2026/12/02/unesco-officially-recognises-chud-thai-as-intangible-cultural-heritage/",
+      "date": "Wed, 02 Dec 2026",
+      "description": "XIAMEN, China — UNESCO has officially inscribed Chud Thai, Thailand’s traditional national costume, on its Representative List of",
+      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/843591969_1637760411470570_873041607447453400_n-1-scaled.jpg"
+    },
+    {
+      "region": "Таиланд",
+      "source": "Khaosod English",
+      "title": "&#8220;I love Chud Thai” Ayutthaya school forms giant heart to back UNESCO listing",
+      "link": "https://www.khaosodenglish.com/life/arts/2026/12/02/i-love-chud-thai-ayutthaya-school-forms-giant-heart-to-back-unesco-listing/",
+      "date": "Wed, 02 Dec 2026",
+      "description": "PHRA NAKHON SI AYUTTHAYA — 2 December 2026, more than 4,000 students and teachers at Jirasartwitthaya School in Phra Nakhon Si Ayu",
+      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/ayutthaya-chud-thai-web-1.jpg"
+    },
+    {
+      "region": "Таиланд",
+      "source": "Khaosod English",
+      "title": "UNESCO recognises Myanmar’s Thanakha culture as intangible heritage",
+      "link": "https://www.khaosodenglish.com/news/international/2026/12/02/unesco-recognises-myanmars-thanakha-culture-as-intangible-heritage/",
+      "date": "Wed, 02 Dec 2026",
+      "description": "UNESCO has recognised Myanmar’s Thanakha culture as intangible cultural heritage, placing the tradition of making and wearing the",
+      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/0-feat-3.jpg"
     },
     {
       "region": "Таиланд",
@@ -400,94 +436,112 @@
       "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/web-41-y.o-ice.jpg"
     },
     {
-      "region": "Таиланд",
-      "source": "Khaosod English",
-      "title": "Anutin and wife arrive in Xiamen in Thai attire ahead of UNESCO heritage bid",
-      "link": "https://www.khaosodenglish.com/politics/2026/12/02/anutin-and-wife-arrive-in-xiamen-in-thai-attire-ahead-of-unesco-heritage-bid/",
+      "region": "Россия",
+      "source": "Лента.ру",
+      "title": "В российском регионе рассказали о последствиях атак ВСУ",
+      "link": "https://lenta.ru/news/2026/12/02/v-rossiyskom-regione-rasskazali-o-posledstviyah-atak-vsu/",
       "date": "Wed, 02 Dec 2026",
-      "description": "XIAMEN, China — 2 December 2026, Prime Minister Anutin Charnvirakul and his wife arrived in Xiamen, China, wearing Thai attire ahe",
-      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/Anutin-and-wife-arrive-in-Xiamen-in-Thai-attire-ahead-of-UNESCO-heritage-bid.jpg"
-    },
-    {
-      "region": "Таиланд",
-      "source": "Khaosod English",
-      "title": "Appeal Court upholds Thaksin&#8217;s acquittal in lese-majeste case",
-      "link": "https://www.khaosodenglish.com/politics/2026/12/02/appeal-court-upholds-thaksins-acquittal-in-lese-majeste-case/",
-      "date": "Wed, 02 Dec 2026",
-      "description": "BANGKOK — 2 December 2026, the Court of Appeal has upheld the acquittal of former Prime Minister Thaksin Shinawatra in a lese-maje",
-      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/Appeal-Court-upholds-Thaksins-acquittal-in-lese-majeste-case.jpg"
-    },
-    {
-      "region": "Таиланд",
-      "source": "Khaosod English",
-      "title": "Warren Buffett dies at 96, leaving his remaining fortune to charity",
-      "link": "https://www.khaosodenglish.com/tech/2026/12/02/warren-buffett-dies-at-96-leaving-his-remaining-fortune-to-charity/",
-      "date": "Wed, 02 Dec 2026",
-      "description": "Dec 1 (Reuters) &#8211; Warren Buffett, who built Berkshire Hathaway into an extraordinarily successful conglomerate from a middle",
-      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/Screenshot-2026-12-02-090205.png"
-    },
-    {
-      "region": "Таиланд",
-      "source": "Khaosod English",
-      "title": "Oscar-winning British actor Michael Caine dies aged 93",
-      "link": "https://www.khaosodenglish.com/life/2026/12/02/oscar-winning-british-actor-michael-caine-dies-aged-93/",
-      "date": "Wed, 02 Dec 2026",
-      "description": "1 December 2026 — Sir Michael Caine, the legendary British actor whose career spanned eight decades and more than 100 films, has d",
-      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/Oscar-winning-British-actor-Michael-Caine-dies-aged-93.jpg"
+      "description": "",
+      "image": "https://icdn.lenta.ru/assets/webpack/images/lenta_og.8735b949.png"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "В США заявили о высоких ставках в урегулировании на Украине",
-      "link": "https://lenta.ru/news/2026/12/02/v-ssha-zayavili-o-vysokih-stavkah-v-uregulirovanii-na-ukraine/",
+      "title": "«Чикаго» обыграл «Нью-Йорк» в матче НБА",
+      "link": "https://lenta.ru/news/2026/12/02/chikago-obygral-nyu-york-v-matche-nba/",
       "date": "Wed, 02 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/02/06/20261202065025087/pic_071172955c1b616287a062af2f009084.jpg"
+      "image": "https://icdn.lenta.ru/assets/webpack/images/lenta_og.8735b949.png"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "В России предложили удлинить майские праздники за счет новогодних",
-      "link": "https://lenta.ru/news/2026/12/02/v-rossii-predlozhili-udlinit-mayskie-prazdniki-za-schet-novogodnih/",
+      "title": "Козловский рассказал о планах на будущее в фигурном катании",
+      "link": "https://lenta.ru/news/2026/12/02/kozlovskiy-rasskazal-o-planah-na-buduschee-v-figurnom-katanii/",
       "date": "Wed, 02 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/02/06/20261202063409215/pic_aab5cf2bb4e1a3235d9b7f43a9d65b49.jpg"
+      "image": "https://icdn.lenta.ru/assets/webpack/images/lenta_og.8735b949.png"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Spotify сохранил права на свой бренд на российском рынке",
-      "link": "https://lenta.ru/news/2026/12/02/spotify-sohranil-prava-na-svoy-brend-na-rossiyskom-rynke/",
+      "title": "В МИД России посоветовали Туску обратиться к врачам из-за слов о Балтике",
+      "link": "https://lenta.ru/news/2026/12/02/v-mid-rf-posovetovali-tusku-obratitsya-k-vracham-iz-za-slov-o-baltike/",
       "date": "Wed, 02 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/02/06/20261202063556165/pic_22e15b460017b2ddb48d929a27744ac3.jpg"
+      "image": "https://icdn.lenta.ru/assets/webpack/images/lenta_og.8735b949.png"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Зеленского назвали поставщиком «пушечного мяса»",
-      "link": "https://lenta.ru/news/2026/12/02/zelenskogo-nazvali-postavschikom-pushechnogo-myasa/",
+      "title": "Закавказская страна и США договорились о многомиллиардных инвестициях",
+      "link": "https://lenta.ru/news/2026/12/02/zakavkazskaya-strana-i-ssha-dogovorilis-o-mnogomilliardnyh-investitsiyah/",
       "date": "Wed, 02 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/02/06/20261202063400461/pic_4112f7236f49115e1b5d57dd91ce1eb5.jpg"
+      "image": "https://icdn.lenta.ru/assets/webpack/images/lenta_og.8735b949.png"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Раскрыта опасность длительного хранения данных на флешках",
-      "link": "https://lenta.ru/news/2026/12/02/flash-cards/",
+      "title": "Канцеров признан лучшим новичком ноября в НХЛ",
+      "link": "https://lenta.ru/news/2026/12/02/kantserov-priznan-luchshim-novichkom-noyabrya-v-nhl/",
       "date": "Wed, 02 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/01/16/20261201164350567/pic_fc23fba5d23ef679aea2ffa984d4b6fb.jpg"
+      "image": "https://icdn.lenta.ru/assets/webpack/images/lenta_og.8735b949.png"
     },
     {
-      "region": "Россия",
-      "source": "Лента.ру",
-      "title": "Спрогнозировано будущее ключевой ставки в 2027 году",
-      "link": "https://lenta.ru/news/2026/12/01/sprognozirovano-buduschee-klyuchevoy-stavki-v-2027-godu/",
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "Слово \"робот-пухосос\" пополнит словарь неологизмов",
+      "link": "https://www.amic.ru/news/slovo-robot-puhosos-popolnit-slovar-neologizmov-597941",
       "date": "Wed, 02 Dec 2026",
-      "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/01/18/20261201180604408/pic_59bf54ac93b64c6c1bdf20dde894f699.jpg"
+      "description": "Слово, родившееся как мем об уборке тополиного пуха, стало достаточно частым, чтобы заинтересовать лингвистов",
+      "image": "https://www.amic.ru/images/news/news/597941_size2.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "Стоимость новогоднего стола для россиян оценили в 11,6 тысячи рублей",
+      "link": "https://www.amic.ru/news/stoimost-novogodnego-stola-dlya-rossiyan-ocenili-v-116-tysyachi-rubley-597924",
+      "date": "Wed, 02 Dec 2026",
+      "description": "Отдельную часть расходов составят праздничные напитки",
+      "image": "https://www.amic.ru/images/news/news/574390_size2.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "В Барнауле мужчина обворовывал чужие стройки, чтобы построить собственный дом",
+      "link": "https://www.amic.ru/news/v-barnaule-muzhchina-obvorovyval-chuzhie-stroyki-chtoby-postroit-sobstvennyy-dom-597926",
+      "date": "Wed, 02 Dec 2026",
+      "description": "Проникая на объекты, горожанин похищал различные строительные материалы и электрические инструменты",
+      "image": "https://www.amic.ru/images/news/news/573961_size2.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "Умер миллиардер Уоррен Баффетт — восьмой в списке богатейших",
+      "link": "https://www.amic.ru/news/umer-milliarder-uorren-baffett---vosmoy-v-spiske-bogateyshih-597939",
+      "date": "Wed, 02 Dec 2026",
+      "description": "Бизнесмену было 96 лет, у него было 158 млрд долларов",
+      "image": "https://www.amic.ru/images/news/news/597939_size2.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "Россиянам рассказали о допустимой порции мандаринов",
+      "link": "https://www.amic.ru/news/rossiyanam-rasskazali-o-dopustimoy-porcii-mandarinov-597940",
+      "date": "Wed, 02 Dec 2026",
+      "description": "Мандарины богаты витамином С, который играет важную роль в поддержании иммунитета",
+      "image": "https://www.amic.ru/images/news/news/597940_size2.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "Более 76 тысяч алтайских семей получили государственную помощь на оплату ЖКУ",
+      "link": "https://www.amic.ru/news/bolee-76-tysyach-altayskih-semey-poluchili-gosudarstvennuyu-pomosch-na-oplatu-zhku-597913",
+      "date": "Wed, 02 Dec 2026",
+      "description": "Оформить субсидию могут как семьи, так и граждане, проживающие в одиночку",
+      "image": "https://www.amic.ru/images/news/news/565314_size2.jpg"
     }
   ]
 }
