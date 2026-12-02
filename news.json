@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02 21:01",
+  "updated": "2026-12-02 23:01",
   "categories": [
     "Мир",
     "Европа",
@@ -15,35 +15,44 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "В Новой Каховке при атаке дрона ВСУ поврежден магазин",
-      "link": "https://tass.ru/proisshestviya/28377449",
+      "title": "Пашинян надеется, что в ходе переговоров с Путиным удастся преодолеть разногласия",
+      "link": "https://tass.ru/mezhdunarodnaya-panorama/28378159",
       "date": "Wed, 02 Dec 2026",
-      "description": "Также повреждения получили здания нефункционирующих детского сада и административного здания",
-      "image": ""
+      "description": "",
+      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20261202/9615885.jpg"
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Путин перенес начало рассмотрения дел с присяжными в Донбассе и Новороссии",
-      "link": "https://tass.ru/obschestvo/28377451",
+      "title": "Пашинян считает отношения Армении с РФ стратегическим направлением",
+      "link": "https://tass.ru/mezhdunarodnaya-panorama/28378151",
       "date": "Wed, 02 Dec 2026",
-      "description": "Срок передвинулся на 1 января 2030 года",
-      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20260709/9210733.jpg"
+      "description": "",
+      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20251211/8668439.jpg"
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "На Херсонщине повысили выплаты за утраченное при ударах ВСУ жилье и имущество",
-      "link": "https://tass.ru/obschestvo/28377453",
+      "title": "Белоусов: задачами нового совета станут определение технологических приоритетов",
+      "link": "https://tass.ru/armiya-i-opk/28378121",
       "date": "Wed, 02 Dec 2026",
-      "description": "Гражданам, получившим выплаты после 8 августа произведут перерасчет, уточнили в Минтруда Херсонщины",
-      "image": ""
+      "description": "",
+      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20250731/8373781.jpg"
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Российские аграрии с начала года собрали порядка 144 млн тонн зерна",
-      "link": "https://tass.ru/ekonomika/28377467",
+      "title": "Новый совет при МО займется определением технологических приоритетов",
+      "link": "https://tass.ru/armiya-i-opk/28378133",
+      "date": "Wed, 02 Dec 2026",
+      "description": "",
+      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20250731/8373787.jpg"
+    },
+    {
+      "region": "Мир",
+      "source": "ТАСС",
+      "title": "МО РФ: при выработке направлений работы нового совета учтен опыт СВО",
+      "link": "https://tass.ru/armiya-i-opk/28378145",
       "date": "Wed, 02 Dec 2026",
       "description": "",
       "image": ""
@@ -51,38 +60,29 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Шнайдер предпочла бы Олимпиаде победу на турнире Большого шлема",
-      "link": "https://tass.ru/sport/28377447",
+      "title": "Белоусов: СВО показала, что война",
+      "link": "https://tass.ru/armiya-i-opk/28378117",
       "date": "Wed, 02 Dec 2026",
-      "description": "Теннисистка призналась, что выиграть турнир Большого шлема сложнее",
-      "image": ""
-    },
-    {
-      "region": "Мир",
-      "source": "ТАСС",
-      "title": "Президентский фонд природы выбрал 110 стипендиатов из 40 регионов",
-      "link": "https://tass.ru/obschestvo/28377443",
-      "date": "Wed, 02 Dec 2026",
-      "description": "В открытом отборе стипендиальной программы участвовали 1 175 студентов из 343 российских вузов",
-      "image": ""
+      "description": "",
+      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20250731/8373779.jpg"
     },
     {
       "region": "Мир",
       "source": "BBC World",
-      "title": "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
-      "link": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss",
+      "title": "Rubio warns Ukraine war risks spreading into other countries",
+      "link": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
       "date": "Wed, 02 Dec 2026",
-      "description": "Buffett was the world's seventh-richest man, according to Forbes – and was well known for promising to give most of it away.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6371/live/ac15eec0-ee57-11f1-99a1-253766e7ad8b.jpg"
+      "description": "The US Secretary of State was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8744/live/e5c79fb0-ee52-11f1-99a1-253766e7ad8b.jpg"
     },
     {
       "region": "Мир",
       "source": "BBC World",
-      "title": "Asbestos in the air: Russian strikes spark fears of hidden health crisis in Ukraine",
-      "link": "https://www.bbc.co.uk/news/articles/cmedqgwegjzqo?at_medium=RSS&at_campaign=rss",
+      "title": "South Africa police investigate funeral parlour fraud after 122 bodies found in Cape Town",
+      "link": "https://www.bbc.co.uk/news/articles/ck7v2mqd93mgo?at_medium=RSS&at_campaign=rss",
       "date": "Wed, 02 Dec 2026",
-      "description": "The UN estimates that some 70% of Ukraine's roofs contain asbestos, a deadly carcinogenic material.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0c4b/live/0c58a390-e8e0-11f1-a3b9-79c60ec9ab33.jpg"
+      "description": "Investigators believe some of the bodies had been cremated two years ago, but were subsequently discovered at the facility.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ff63/live/46050140-ee55-11f1-b874-cd6f22e3a956.jpg"
     },
     {
       "region": "Мир",
@@ -96,11 +96,11 @@
     {
       "region": "Мир",
       "source": "BBC World",
-      "title": "China tested a new space-based weapon, Pentagon says",
-      "link": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&at_campaign=rss",
+      "title": "EU force boards suspected Russian 'shadow fleet' ship in Arabian Sea",
+      "link": "https://www.bbc.co.uk/news/articles/ckvg2j1ze5xzo?at_medium=RSS&at_campaign=rss",
       "date": "Wed, 02 Dec 2026",
-      "description": "The US, which has also tested weapons in space, said China is developing weapons that threaten national security interests.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ae7e/live/b483fd50-edf7-11f1-a33e-c34faf513a6e.jpg"
+      "description": "Analysis of shipping data by BBC Verify shows the tanker also has longstanding links with Iran.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f12e/live/0e0882c0-ee4c-11f1-99a1-253766e7ad8b.jpg"
     },
     {
       "region": "Мир",
@@ -114,19 +114,37 @@
     {
       "region": "Мир",
       "source": "BBC World",
-      "title": "Several injured in fire at Central African Republic facility housing US-deported migrants",
-      "link": "https://www.bbc.co.uk/news/articles/cme8766k31l5o?at_medium=RSS&at_campaign=rss",
+      "title": "Two children and police officer killed by man in New Jersey",
+      "link": "https://www.bbc.co.uk/news/articles/c8qlqkpr4n0wo?at_medium=RSS&at_campaign=rss",
       "date": "Wed, 02 Dec 2026",
-      "description": "Hundreds of migrants have been deported from the US to third-party African countries they have no ties to.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3663/live/e4d5da90-ee2f-11f1-9d3a-1beaa81e5006.jpg"
+      "description": "The suspect, Landy Acevedo-Rodriguez, was later killed after he fired at police, the authorities say.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/64d1/live/b3d49d50-ee61-11f1-b48a-a788ca38e8ae.jpg"
     },
     {
       "region": "Европа",
       "source": "DW Европа",
       "title": "DW",
       "link": "https://www.dw.com/russian/?maca=rus-rss-ru-eu-4384-rdf",
-      "date": "2026-12-02T13:43",
+      "date": "2026-12-02T15:46",
       "description": "News, Analysis and Service from Germany and Europe - in 30 Languages",
+      "image": ""
+    },
+    {
+      "region": "Европа",
+      "source": "DW Европа",
+      "title": "Сибига об ударах Украины за рубежом: У нас своя логика",
+      "link": "https://www.dw.com/ru/сибига-об-ударах-украины-за-рубежом-у-нас-своя-логика/a-80120169?maca=rus-rss-ru-eu-4384-rdf",
+      "date": "2026-12-02T14:57",
+      "description": "Киев слышит опасения партнеров, но руководствуется собственной логикой военных действий, заявил глава МИД Украины в ответ на вопро",
+      "image": ""
+    },
+    {
+      "region": "Европа",
+      "source": "DW Европа",
+      "title": "Совет Европы обнародовал отчет о коррупционных рисках в Украине",
+      "link": "https://www.dw.com/ru/совет-европы-обнародовал-отчет-о-коррупционных-рисках-в-украине/a-80118282?maca=rus-rss-ru-eu-4384-rdf",
+      "date": "2026-12-02T13:43",
+      "description": "Украина полностью выполнила 19 из 31 рекомендации Совета Европы по предотвращению коррупции среди депутатов, судей и прокуроров. С",
       "image": ""
     },
     {
@@ -154,24 +172,6 @@
       "link": "https://www.dw.com/ru/на-заводе-threod-systems-в-эстонии-произошла-новая-попытка-диверсии/a-80115261?maca=rus-rss-ru-eu-4384-rdf",
       "date": "2026-12-02T10:24",
       "description": "По сообщению эстонской прокуратуры, в ночь на 30 ноября была предпринята новая попытка нанести ущерб предприятию оборонной промышл",
-      "image": ""
-    },
-    {
-      "region": "Европа",
-      "source": "DW Европа",
-      "title": "Великобритания объявила 17 новых санкций против РФ и \"Рассвета\"",
-      "link": "https://www.dw.com/ru/великобритания-объявила-17-новых-санкций-против-рф-и-рассвета/a-80114754?maca=rus-rss-ru-eu-4384-rdf",
-      "date": "2026-12-02T09:52",
-      "description": "Великобритания объявила о 17 новых санкциях против России. Под ограничения попали компании, связанные со спутниковой системой \"Рас",
-      "image": ""
-    },
-    {
-      "region": "Европа",
-      "source": "DW Европа",
-      "title": "Бундесвер вновь возглавил охрану воздушного пространства Балтии",
-      "link": "https://www.dw.com/ru/бундесвер-вновь-возглавил-охрану-воздушного-пространства-балтии/a-80113176?maca=rus-rss-ru-eu-4384-rdf",
-      "date": "2026-12-02T06:59",
-      "description": "",
       "image": ""
     },
     {
@@ -204,15 +204,6 @@
     {
       "region": "США",
       "source": "NPR News",
-      "title": "Job hunting? Employers prefer critical-thinking skills to AI chops",
-      "link": "https://www.npr.org/2026/12/02/nx-s1-6058061/jobs-hiring-ai-communication-critical-thinking",
-      "date": "Wed, 02 Dec 2026",
-      "description": "With technology changing so rapidly, it turns out it&apos;s the old-fashioned soft skills that employers think will help new hires",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5509x3886+0+0/resize/5509x3886!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F2b%2F19%2F8ce326794ea6b6e3a32d1812ca4b%2Fgettyimages-2284068789.jpg"
-    },
-    {
-      "region": "США",
-      "source": "NPR News",
       "title": "A proposed rule to cut 6 million people off SNAP stems from this yearslong debate",
       "link": "https://www.npr.org/2026/12/02/nx-s1-6051338/snap-food-cuts-usda-broad-based-categorical-eligibility",
       "date": "Wed, 02 Dec 2026",
@@ -229,12 +220,39 @@
       "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4800x3200+0+0/resize/4800x3200!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F13%2F3c%2F8af79a9546f190a4ef86383e7dc7%2Fap25168852704305.jpg"
     },
     {
+      "region": "США",
+      "source": "NPR News",
+      "title": "Job hunting? Employers prefer critical-thinking skills to AI chops",
+      "link": "https://www.npr.org/2026/12/02/nx-s1-6058061/jobs-hiring-ai-communication-critical-thinking",
+      "date": "Wed, 02 Dec 2026",
+      "description": "With technology changing so rapidly, it turns out it&apos;s the old-fashioned soft skills that employers think will help new hires",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5509x3886+0+0/resize/5509x3886!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F2b%2F19%2F8ce326794ea6b6e3a32d1812ca4b%2Fgettyimages-2284068789.jpg"
+    },
+    {
+      "region": "Азия",
+      "source": "Straits Times",
+      "title": "China seeks influence over North Korea while sidestepping nuclear issue",
+      "link": "https://www.straitstimes.com/asia/east-asia/china-seeks-influence-over-north-korea-while-sidestepping-nuclear-issue",
+      "date": "Wed, 02 Dec 2026",
+      "description": "But it does not mean Beijing has abandoned hopes that Pyongyang will give up nuclear weapons.",
+      "image": ""
+    },
+    {
+      "region": "Азия",
+      "source": "Straits Times",
+      "title": "US Treasury moves to block UAE branches of Pakistan's United Bank Limited over Iran transactions",
+      "link": "https://www.straitstimes.com/asia/us-treasury-moves-to-block-uae-branches-of-pakistans-united-bank-limited-over-iran-transactions",
+      "date": "Wed, 02 Dec 2026",
+      "description": "WASHINGTON/DUBAI, Dec 2 - The US Treasury Department said on Wednesday it had moved to cut off United Bank Limited's United Arab E",
+      "image": ""
+    },
+    {
       "region": "Азия",
       "source": "Straits Times",
       "title": "Prosecutors seek death for ‘Luffy’ ringleader over Japan robbery spree",
       "link": "https://www.straitstimes.com/asia/east-asia/prosecutors-seek-death-for-luffy-ringleader-over-japan-robbery-spree",
       "date": "Wed, 02 Dec 2026",
-      "description": "Prosecutors say Watanabe’s plans led to the fatal raid, but his defence disputes the extent of his role.",
+      "description": "Prosecutors say his plans led to the fatal raid, but his defence disputes the extent of his role.",
       "image": ""
     },
     {
@@ -262,24 +280,6 @@
       "link": "https://www.straitstimes.com/asia/three-children-killed-in-blast-in-pakistan-authorities-say",
       "date": "Wed, 02 Dec 2026",
       "description": "ISLAMABAD, Dec 2 - Three children were killed and 17 people, most of them children, injured in a blast caused by an improvised exp",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Straits Times",
-      "title": "Russia says arrested Japanese reporter was engaged in non-journalistic activity",
-      "link": "https://www.straitstimes.com/asia/russia-says-arrested-japanese-reporter-was-engaged-in-non-journalistic-activity",
-      "date": "Wed, 02 Dec 2026",
-      "description": "MOSCOW, Dec 2 - Russia said on Wednesday that a Japanese reporter arrested in October had been engaged in non-journalistic activit",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Straits Times",
-      "title": "Indian opposition youth wing protest against parliament expansion bills",
-      "link": "https://www.straitstimes.com/asia/indian-opposition-youth-wing-protest-against-parliament-expansion-bills",
-      "date": "Wed, 02 Dec 2026",
-      "description": "NEW DELHI, Dec 2 - Dozens of members of the youth wing of India's opposition Congress party marched in Delhi on Wednesday, protest",
       "image": ""
     },
     {
@@ -438,17 +438,17 @@
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Стало известно о десятке раненых после оставившего российский город без света удара ВСУ",
-      "link": "https://lenta.ru/news/2026/12/02/stalo-izvestno-o-desyatke-ranenyh-posle-ostavivshego-rossiyskiy-gorod-bez-sveta-udara-vsu/",
+      "title": "Найден скрытый признак развития заболеваний сердца и почек",
+      "link": "https://lenta.ru/news/2026/12/02/nayden-skrytyy-priznak-razvitiya-zabolevaniy-serdtsa-i-pochek/",
       "date": "Wed, 02 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/02/16/20261202165501192/pic_efc5a1c3ff6253aa694607e27c361b0a.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/02/14/20261202143330893/pic_00fa3fbe03d208dd535780d02b3edcfa.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "В ГИСП появилось изображение российского внедорожника Votour R700",
-      "link": "https://lenta.ru/news/2026/12/02/v-gisp-poyavilos-izobrazhenie-rossiyskogo-vnedorozhnika-votour-r700/",
+      "title": "Путин сделал одно предложение Пашиняну по поводу планов присоединения к ЕС",
+      "link": "https://lenta.ru/news/2026/12/02/putin-sdelal-odno-predlozhenie-pashinyanu-po-povodu-planov-prisoedineniya-k-es/",
       "date": "Wed, 02 Dec 2026",
       "description": "",
       "image": "https://icdn.lenta.ru/assets/webpack/images/lenta_og.8735b949.png"
@@ -456,38 +456,74 @@
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Россиянам дали совет по защите загородного дома от зимних отключений света",
-      "link": "https://lenta.ru/news/2026/12/02/rossiyanam-dali-sovet-po-zaschite-zagorodnogo-doma-ot-zimnih-otklyucheniy-sveta/",
+      "title": "Путин и Пашинян начали переговоры в Кремле",
+      "link": "https://lenta.ru/news/2026/12/02/putin-i-pashinyan-nachali-peregovory-v-kremle/",
       "date": "Wed, 02 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/02/16/20261202163009393/pic_d73a37a4615b69ac2209d2a1cc6bce38.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/02/18/20261202185714015/pic_a2b88bf60e98a3d688561a25309c3bcb.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Стало известно о дебоше кравшего, грабившего и мошенничавшего российского депутата",
-      "link": "https://lenta.ru/news/2026/12/02/stalo-izvestno-o-deboshe-kravshego-grabivshego-i-moshennichavshego-rossiyskogo-deputata/",
+      "title": "Киргизия построит дороги в Китай на заработок от антироссийских санкций",
+      "link": "https://lenta.ru/news/2026/12/02/stroechka/",
       "date": "Wed, 02 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/02/16/20261202165054873/pic_845b0b209065bbc7a217896f258d0656.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/02/18/20261202184731445/pic_b55eb519fa7e96e93c30bd1273159fbb.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Россиян предупредили об аномальном количестве осадков",
-      "link": "https://lenta.ru/news/2026/12/02/rossiyan-predupredili-ob-anomalnom-kolichestve-osadkov/",
+      "title": "Внук Пугачевой резко поднял цену на ее дачу",
+      "link": "https://lenta.ru/news/2026/12/02/vnuk-pugachevoy-rezko-podnyal-tsenu-na-ee-dachu/",
       "date": "Wed, 02 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/02/16/20261202160240465/pic_975d2f53cfcf0570413ba13fe50199b0.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/02/18/20261202184337546/pic_698316d74dd27a5d4da65caab2a8dd1e.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Испытанный на СВО «КУБ-10МЭ» впервые покажут в Индокитае",
-      "link": "https://lenta.ru/news/2026/12/02/ispytannyy-na-svo-kub-10me-vpervye-pokazhut-v-indokitae/",
+      "title": "Бывшая жена Михаила Галустяна показала внешность их 16-летней дочери",
+      "link": "https://lenta.ru/news/2026/12/02/byvshaya-zhena-mihaila-galustyana-pokazala-vneshnost-ih-16-letney-docheri/",
       "date": "Wed, 02 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/02/13/20261202132149576/pic_c05ea33193725b93d620671d4c61a771.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/01/14/20261201142823888/pic_f56e7b3c7bee3296d4088318ab1ceddb.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "Путин поручил развивать турмаршруты для сохранения исторической памяти",
+      "link": "https://www.amic.ru/news/putin-poruchil-razvivat-turmarshruty-dlya-sohraneniya-istoricheskoy-pamyati-597989",
+      "date": "Wed, 02 Dec 2026",
+      "description": "Глава государства также распорядился о создании единого информационного ресурса о таких маршрутах",
+      "image": "https://www.amic.ru/images/news/news/597989_size2.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "Путин подписал закон об особом праве поступления в вузы для победителей олимпиад",
+      "link": "https://www.amic.ru/news/putin-podpisal-zakon-ob-osobom-prave-postupleniya-v-vuzy-dlya-pobediteley-olimpiad-597988",
+      "date": "Wed, 02 Dec 2026",
+      "description": "Согласно документу, они могут не сдавать вступительные испытания",
+      "image": "https://www.amic.ru/images/news/news/577187_size2.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "\"Подонок и мразь\". Джарахова обвинили в изнасиловании пьяной фанатки",
+      "link": "https://www.amic.ru/news/podonok-i-mraz-dzharahova-obvinili-v-iznasilovanii-pyanoy-fanatki-597987",
+      "date": "Wed, 02 Dec 2026",
+      "description": "Телеведущая Маша Малиновская призвала возбудить в отношении блогера уголовное дело",
+      "image": "https://www.amic.ru/images/news/news/597987_size2.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "Дуров* анонсировал появление ленты новостей в Telegram",
+      "link": "https://www.amic.ru/news/osnovatel-telegram-anonsiroval-poyavlenie-lenty-novostey-597986",
+      "date": "Wed, 02 Dec 2026",
+      "description": "Он также сообщил и о других новых функциях в приложении",
+      "image": "https://www.amic.ru/images/news/news/545421_size2.jpg"
     },
     {
       "region": "Барнаул",
@@ -495,53 +531,17 @@
       "title": "В 29 домах Барнаула восстанавливается подача горячей воды и отопления после аварии",
       "link": "https://www.amic.ru/news/v-29-domah-barnaula-vosstanavlivaetsya-podacha-goryachey-vody-i-otopleniya-posle-avarii-597985",
       "date": "Wed, 02 Dec 2026",
-      "description": "Но под отключения все еще находятся 16 домов",
+      "description": "Но под отключением все еще находятся 16 домов",
       "image": "https://www.amic.ru/images/news/news/597985_size2.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "Врачи сообщили о состоянии брата умершей от истощения девочки в Вологде",
+      "title": "Врачи сообщили о состоянии брата девочки, умершей от истощения в Вологде",
       "link": "https://www.amic.ru/news/vrachi-soobschili-o-sostoyanii-brata-umershey-ot-istoscheniya-devochki-v-vologde-597983",
       "date": "Wed, 02 Dec 2026",
       "description": "Мальчик все еще находится в реанимации",
       "image": "https://www.amic.ru/images/news/news/570143_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "В Кремле заявили об ускоряющейся милитаризации в Европе",
-      "link": "https://www.amic.ru/news/v-kremle-zayavili-ob-uskoryayuscheysya-militarizacii-v-evrope-597981",
-      "date": "Wed, 02 Dec 2026",
-      "description": "Этот процесс \"носит достаточно конфронтационный характер\" по отношению к России, заявили там",
-      "image": "https://www.amic.ru/images/news/news/597981_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "В Камне-на-Оби устранили коммунальную аварию, оставившую 11 домов без отопления",
-      "link": "https://www.amic.ru/news/v-kamne-na-obi-ustranili-kommunalnuyu-avariyu-ostavivshuyu-11-domov-bez-otopleniya-597982",
-      "date": "Wed, 02 Dec 2026",
-      "description": "Сейчас ведется заполнение теплосети",
-      "image": "https://www.amic.ru/images/news/news/542480_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "Составители Оксфордского словаря назвали \"слопаганду\" словом года",
-      "link": "https://www.amic.ru/news/sostaviteli-oksfordskogo-slovarya-nazvali-slopagandu-slovom-goda-597980",
-      "date": "Wed, 02 Dec 2026",
-      "description": "Значение термина определили как \"низкокачественная пропаганда\"",
-      "image": "https://www.amic.ru/images/news/news/555314_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "Уоррен Баффетт оставил своих детей без многомиллиардного наследства",
-      "link": "https://www.amic.ru/news/uorren-baffett-ostavil-svoih-detey-bez-mnogomilliadrnogo-nasledstva-597978",
-      "date": "Wed, 02 Dec 2026",
-      "description": "Его состояние оценивается в 158 млрд долларов",
-      "image": "https://www.amic.ru/images/news/news/597978_size2.jpg"
     }
   ]
 }
