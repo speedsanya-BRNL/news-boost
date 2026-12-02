@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02 09:01",
+  "updated": "2026-12-02 11:04",
   "categories": [
     "Мир",
     "Европа",
@@ -15,8 +15,35 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "В Забайкалье на четырех человек завели дело за добычу краснокнижных кречетов",
-      "link": "https://tass.ru/proisshestviya/28374947",
+      "title": "\"Известия\": банки стали чаще нарушать права потребителей",
+      "link": "https://tass.ru/ekonomika/28375133",
+      "date": "Wed, 02 Dec 2026",
+      "description": "Количество нарушений 15 крупнейшими финансовыми организациями выросло более чем в два раза с 2024 года, сообщило издание",
+      "image": ""
+    },
+    {
+      "region": "Мир",
+      "source": "ТАСС",
+      "title": "На Сахалине мошенники похитили у пенсионера более 26 млн рублей",
+      "link": "https://tass.ru/proisshestviya/28375135",
+      "date": "Wed, 02 Dec 2026",
+      "description": "К мужчине за деньгами приезжали разные курьеры",
+      "image": ""
+    },
+    {
+      "region": "Мир",
+      "source": "ТАСС",
+      "title": "Ресторатора Дениса Иванова похоронят в Токио",
+      "link": "https://tass.ru/obschestvo/28375131",
+      "date": "Wed, 02 Dec 2026",
+      "description": "Информации о дате прощания пока нет",
+      "image": ""
+    },
+    {
+      "region": "Мир",
+      "source": "ТАСС",
+      "title": "В Тункинском нацпарке заработали закрытые ранее из-за медведей тропы и маршруты",
+      "link": "https://tass.ru/obschestvo/28375127",
       "date": "Wed, 02 Dec 2026",
       "description": "",
       "image": ""
@@ -24,109 +51,82 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "В Калифорнии предупреждение о наводнениях затронуло почти 8 млн человек",
-      "link": "https://tass.ru/proisshestviya/28374943",
+      "title": "В ГД призвали отменить домашние задания для школьников на выходные",
+      "link": "https://tass.ru/obschestvo/28375129",
       "date": "Wed, 02 Dec 2026",
-      "description": "В районе возможного стихийного бедствия располагаются 1 713 школ и 109 больниц",
+      "description": "Председатель партии \"Справедливая Россия\" Сергей Миронов отметил, что при нынешней нагрузке у учащихся не остается времени на отды",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "В ЕАО произошло землетрясение магнитудой 4,8",
-      "link": "https://tass.ru/proisshestviya/28374945",
+      "title": "Politico: конгрессвумен Прессли госпитализировали из Капитолия",
+      "link": "https://tass.ru/proisshestviya/28375123",
       "date": "Wed, 02 Dec 2026",
-      "description": "",
-      "image": ""
-    },
-    {
-      "region": "Мир",
-      "source": "ТАСС",
-      "title": "Вертолет МЧС спас хабаровских охотников, которые провели 10 дней в тайге",
-      "link": "https://tass.ru/proisshestviya/28374941",
-      "date": "Wed, 02 Dec 2026",
-      "description": "Выбраться из тайги им мешали почти двухметровые сугробы",
-      "image": ""
-    },
-    {
-      "region": "Мир",
-      "source": "ТАСС",
-      "title": "В ГД рассказали, как вернуть часть денег за оплату коммунальных услуг",
-      "link": "https://tass.ru/obschestvo/28374937",
-      "date": "Wed, 02 Dec 2026",
-      "description": "Председатель комиссии Госдумы по обеспечению жилищных прав граждан Дмитрий Свищев рассказал, что для получения субсидии нужно пода",
-      "image": ""
-    },
-    {
-      "region": "Мир",
-      "source": "ТАСС",
-      "title": "На Чукотке в 2027 году увеличат размер регионального материнского капитала",
-      "link": "https://tass.ru/obschestvo/28374939",
-      "date": "Wed, 02 Dec 2026",
-      "description": "Выплата составит 209 тыс. рублей",
+      "description": "Член Палаты представителей испытывала сильную головную боль во время вечернего голосования, сообщила газета",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "BBC World",
-      "title": "Дженсен Хуанг сообщил Конгрессу США, что не верит в то, что передал конфиденциальную информацию предполагаемому китайскому шпиону",
+      "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
       "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
       "date": "Tue, 01 Dec 2026",
-      "description": "Генеральному директору Nvidia отвечают на вопросы члены двух комитетов Конгресса на Капитолийском холме.",
+      "description": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7abe/live/8f4db840-eda8-11f1-99b6-a35a62fa4264.png"
     },
     {
       "region": "Мир",
       "source": "BBC World",
-      "title": "Израильские экстремисты подожгли церкви на Западном Берегу, поскольку посланник США осуждает «отвратительные действия»",
+      "title": "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'",
       "link": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss",
       "date": "Tue, 01 Dec 2026",
-      "description": "Две церкви повреждены, одна серьезно, нападавшие оставили граффити с надписью «священная война».",
+      "description": "Two churches are damaged, one heavily, with attackers leaving graffiti saying \"holy war\".",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a97/live/6a8e8c40-ed8b-11f1-97fd-45a1fb62e199.png"
     },
     {
       "region": "Мир",
       "source": "BBC World",
-      "title": "Победитель голосования в Испании обещает управлять, но не цепляться за власть любой ценой",
+      "title": "Spain's vote-winner vows to govern but not cling to power at all costs",
       "link": "https://www.bbc.co.uk/news/articles/cm1ew48pzg1jo?at_medium=RSS&at_campaign=rss",
       "date": "Tue, 01 Dec 2026",
-      "description": "Консерваторы выиграли воскресные выборы, но не смогут сформировать большинство без поддержки антииммиграционной партии Vox.",
+      "description": "The conservatives won Sunday's elections but cannot form a majority without the support of anti-immigration party Vox.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e5ac/live/a76eb870-ed94-11f1-ab94-57f965707d21.jpg"
     },
     {
       "region": "Мир",
       "source": "BBC World",
-      "title": "ООН заявляет, что Израиль и «Хезболла» могли совершить военные преступления в конфликте в Ливане",
+      "title": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
       "link": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&at_campaign=rss",
       "date": "Tue, 01 Dec 2026",
-      "description": "Израиль отвергает этот доклад как предвзятый, заявляя, что послание Управления ООН по правам человека заключается в том, что «терроризм окупается».",
+      "description": "Israel rejects the report as biased, saying the message from the UN human rights office is that “terrorism pays”.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e1e/live/9ff28f20-eda0-11f1-a094-5fdc692f3e33.jpg"
     },
     {
       "region": "Мир",
       "source": "BBC World",
-      "title": "В Сальвадоре начался массовый суд над более чем 560 предполагаемыми членами банды",
+      "title": "Mass trial of more than 560 alleged gang members begins in El Salvador",
       "link": "https://www.bbc.co.uk/news/articles/cmn50lx161g2o?at_medium=RSS&at_campaign=rss",
       "date": "Tue, 01 Dec 2026",
-      "description": "Многие из обвиняемых годами содержатся в тюрьме без предъявления обвинений и без предъявления против них доказательств.",
+      "description": "Many of the defendants have been held for years in prison without charge and without evidence being presented against them.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d63c/live/9012aec0-edd0-11f1-99a1-253766e7ad8b.jpg"
     },
     {
       "region": "Мир",
       "source": "BBC World",
-      "title": "Более 220 мигрантов погибли после опрокидывания лодки у берегов Мавритании, сообщил чиновник",
+      "title": "More than 220 migrants die after boat capsizes off Mauritania, official says",
       "link": "https://www.bbc.co.uk/news/articles/cqkg7d1z4yv1o?at_medium=RSS&at_campaign=rss",
       "date": "Tue, 01 Dec 2026",
-      "description": "Это последняя из серии трагедий на опасном миграционном пути на испанские Канарские острова.",
+      "description": "It is the latest in a series of tragedies along the dangerous migration route to Spain's Canary Islands.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2513/live/d73a67d0-eda2-11f1-99b6-a35a62fa4264.jpg"
     },
     {
       "region": "Европа",
       "source": "DW Европа",
-      "title": "ДВ",
+      "title": "DW",
       "link": "https://www.dw.com/russian/?maca=rus-rss-ru-eu-4384-rdf",
       "date": "2026-12-01T23:58",
-      "description": "Новости, аналитика и услуги из Германии и Европы – на 30 языках",
+      "description": "News, Analysis and Service from Germany and Europe - in 30 Languages",
       "image": ""
     },
     {
@@ -177,371 +177,317 @@
     {
       "region": "США",
       "source": "NPR News",
-      "title": "Глава ФАУ подробно рассказал о причинах остановки наземного транспорта в ноябре",
+      "title": "FAA head details causes behind November national ground stop",
       "link": "https://www.npr.org/2026/12/01/nx-s1-6060121/faa-administrator-bedford-house-committee-air-traffic-control",
       "date": "Tue, 01 Dec 2026",
-      "description": "Глава ФАУ проинформировал законодателей Палаты представителей о состоянии необходимой модернизации национальной системы управления воздушным движением. Т",
+      "description": "The head of the FAA briefed House lawmakers on the state of needed upgrades to the nation&apos;s air traffic control system. The t",
       "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8256x5504+0+0/resize/8256x5504!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fdb%2F93%2Fd31a29294475aa386c813d81bd48%2Fgettyimages-2307202028.jpg"
     },
     {
       "region": "США",
       "source": "NPR News",
-      "title": "Судьи Верховного суда, похоже, разделились во мнениях по поводу штрафа за самолет с пивом на Аляске",
+      "title": "Supreme Court justices seem split over fine for a beer-carrying plane in Alaska",
       "link": "https://www.npr.org/2026/12/01/nx-s1-6060224/supreme-court-alaska-beer-plane-fine",
       "date": "Tue, 01 Dec 2026",
-      "description": "Во вторник Верховный суд заслушал споры о том, является ли конфискация самолета чрезмерным штрафом за пронос алкоголя в сухой салон",
+      "description": "The Supreme Court heard arguments Tuesday over whether confiscating a plane was an excessive fine for bringing alcohol to a dry vi",
       "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1024x683+0+0/resize/1024x683!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd5%2F6a%2F0ca9aacc4b9cb62c504e638288f2%2Fgettyimages-2295418561.jpg"
     },
     {
       "region": "США",
       "source": "NPR News",
-      "title": "Умер легендарный инвестор Уоррен Баффет",
+      "title": "Legendary investor Warren Buffett dies",
       "link": "https://www.npr.org/2026/12/01/nx-s1-1001421/warren-buffett-investor-obituary-berkshire-hathaway",
       "date": "Tue, 01 Dec 2026",
-      "description": "Баффет считался одним из величайших инвесторов в мире. И все же, несмотря на похвалы, он оставался неприхотливым",
+      "description": "Buffett was widely considered one of the world&apos;s greatest investors. Yet despite the accolades, he remained an unpretentious",
       "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x1992+0+0/resize/3000x1992!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2F6c%2F31%2F9497163d4db6b188223ee3819795%2Fgettyimages-475794436.jpg"
     },
     {
       "region": "США",
       "source": "NPR News",
-      "title": "Законопроект, позволяющий выжившим после Эпштейна подавать в суд на Министерство юстиции, проходит в Палате представителей",
+      "title": "Bill allowing Epstein survivors to sue the Justice Department passes in the House",
       "link": "https://www.npr.org/2026/12/01/nx-s1-6060151/jeffrey-epstein-files-transparency-survivors",
       "date": "Tue, 01 Dec 2026",
-      "description": "Спустя год после того, как закон обязал опубликовать миллионы файлов, связанных с Джеффри Эпштейном, появился второй законопроект, направленный на решение проблемы",
+      "description": "A year after a law compelled the release of millions of files related to Jeffrey Epstein, a second bill that aims to address probl",
       "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5616x3744+0+0/resize/5616x3744!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fab%2F2e%2F7e23ba8649e3a4b59a73f733dfa1%2Fgettyimages-2278036448.jpg"
     },
     {
       "region": "США",
       "source": "NPR News",
-      "title": "Палата представителей направляет на стол Трампа масштабный законопроект о разрешениях, который разделил защитников окружающей среды",
+      "title": "House sends sweeping permitting bill that&apos;s split environmentalists to Trump&apos;s desk",
       "link": "https://www.npr.org/2026/12/01/nx-s1-6060144/house-permitting-reform-bill-baaja",
       "date": "Tue, 01 Dec 2026",
-      "description": "Законопроект направлен на сокращение бюрократической волокиты, чтобы ускорить строительство проектов в области чистой энергетики и ископаемого топлива. Для этого он ослабляет s",
+      "description": "The bill sets out to cut red tape to help speed construction of both clean energy and fossil fuel projects. To do so, it weakens s",
       "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4096x2731+0+0/resize/4096x2731!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F86%2F19%2Fed3bceda4a54a5a251573b0a139e%2Fap26317837496308.jpg"
     },
     {
       "region": "США",
       "source": "NPR News",
-      "title": "Майкл Кейн умер в возрасте 93 лет. Британская звезда десятилетиями будоражила публику.",
+      "title": "Michael Caine has died at 93. The British star beguiled audiences for decades",
       "link": "https://www.npr.org/2026/12/01/1112030692/michael-caine-dead",
       "date": "Tue, 01 Dec 2026",
-      "description": "Майкл Кейн умер. Он прославился благодаря фильму «Алфи» в 1966 году и впоследствии снялся в десятках и десятках фильмов.",
+      "description": "Michael Caine has died. He sprang to fame in Alfie in 1966, and went on to star in dozens and dozens of films.",
       "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x2090+0+0/resize/3000x2090!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff1%2Fad%2F6b4839ab4b4fa1edb2eebc1a8c00%2Fgettyimages-101015587.jpg"
     },
     {
       "region": "Азия",
       "source": "Straits Times",
-      "title": "Представитель Пентагона выразил надежду США на увеличение расходов Японии на оборону",
+      "title": "Indonesia’s former police chief says he is not a traitor despite treason charges, letter shows",
+      "link": "https://www.straitstimes.com/asia/se-asia/indonesias-former-police-chief-says-he-is-not-a-traitor-despite-treason-charges-letter-shows",
+      "date": "Wed, 02 Dec 2026",
+      "description": "Listyo Sigit Prabowo was charged with treason after being accused of ordering illegal wiretaps.",
+      "image": ""
+    },
+    {
+      "region": "Азия",
+      "source": "Straits Times",
+      "title": "Thai court upholds acquittal of ex-PM Thaksin Shinawatra in royal insult case",
+      "link": "https://www.straitstimes.com/asia/se-asia/thai-court-upholds-acquittal-of-ex-pm-thaksin-shinawatra-in-royal-insult-case",
+      "date": "Wed, 02 Dec 2026",
+      "description": "Thaksin has repeatedly pledged allegiance to the king.",
+      "image": ""
+    },
+    {
+      "region": "Азия",
+      "source": "Straits Times",
+      "title": "Papua New Guinea parliament votes against Bougainville region's independence bid",
+      "link": "https://www.straitstimes.com/asia/papua-new-guinea-parliament-votes-against-bougainville-regions-independence-bid",
+      "date": "Wed, 02 Dec 2026",
+      "description": "SYDNEY, Dec 2 - Papua New Guinea's parliament on Wednesday voted against Bougainville's independence bid, after the autonomous reg",
+      "image": ""
+    },
+    {
+      "region": "Азия",
+      "source": "Straits Times",
+      "title": "Pacific Islands drought deepens as El Nino pushes island communities to the brink",
+      "link": "https://www.straitstimes.com/asia/pacific-islands-drought-deepens-as-el-nino-pushes-island-communities-to-the-brink",
+      "date": "Wed, 02 Dec 2026",
+      "description": "WELLINGTON, Dec 2 - On Fiji's Vatulele island, Vilisi Jackson's family is hauling water by wheelbarrow from another village about",
+      "image": ""
+    },
+    {
+      "region": "Азия",
+      "source": "Straits Times",
+      "title": "Pentagon official indicates US hope for greater defence spending by Japan",
       "link": "https://www.straitstimes.com/asia/east-asia/pentagon-official-indicates-us-hope-for-greater-defence-spending-by-japan",
       "date": "Wed, 02 Dec 2026",
-      "description": "США хотели бы, чтобы оборонные расходы их союзников достигли 3,5% их ВВП.",
+      "description": "The US would like its allies' defence spending to reach 3.5% of their GDP.",
       "image": ""
     },
     {
       "region": "Азия",
       "source": "Straits Times",
-      "title": "На этом японском острове стареют даже кошки",
+      "title": "On this Japanese island, even the cats are getting old",
       "link": "https://www.straitstimes.com/asia/east-asia/on-this-japanese-island-even-the-cats-are-getting-old",
       "date": "Wed, 02 Dec 2026",
-      "description": "На Аосиме не рождалось ни одного котенка с тех пор, как кошки на острове были стерилизованы восемь лет назад.",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Straits Times",
-      "title": "«Даже оракулы смертны»: инвесторы отмечают наследие Баффета",
-      "link": "https://www.straitstimes.com/asia/even-oracles-are-mortal-investors-celebrate-buffetts-legacy",
-      "date": "Wed, 02 Dec 2026",
-      "description": "1 декабря – Berkshire Hathaway заявила во вторник Уоррену Баффету, инвестору-миллиардеру, чей выдающийся инвестиционный опыт сделал его",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Straits Times",
-      "title": "США заявляют, что Тайвань должен иметь возможность осуществлять свою демократию без китайского запугивания",
-      "link": "https://www.straitstimes.com/asia/east-asia/us-says-taiwan-must-be-able-to-exercise-its-democracy-free-from-chinese-intimidation",
-      "date": "Wed, 02 Dec 2026",
-      "description": "Китай заявляет, что Тайвань является его собственной территорией, и отреагировал на результаты выборов новым призывом к «воссоединению».",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Straits Times",
-      "title": "Национальная партия Новой Зеландии требует пересчета голосов в двух избирательных округах",
-      "link": "https://www.straitstimes.com/asia/new-zealand-national-seeks-recounts-in-two-electorates",
-      "date": "Wed, 02 Dec 2026",
-      "description": "ВЕЛЛИНГТОН, 2 декабря – Национальная партия Новой Зеландии заявила в среду, что добивалась судебного пересчета голосов на двух ожесточенных выборах",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Straits Times",
-      "title": "Правительства Багдада и Курдистана достигли соглашения по трем из четырех вопросов",
-      "link": "https://www.straitstimes.com/asia/baghdad-kurdistan-governments-reach-agreement-on-three-of-four-issues",
-      "date": "Wed, 02 Dec 2026",
-      "description": "БАГДАД, 1 декабря – Федеральное правительство Ирака и региональное правительство Северного Курдистана достигли соглашения по урегулированию трех",
+      "description": "No kittens have been born in Aoshima since the island’s cats were sterilised eight years ago.",
       "image": ""
     },
     {
       "region": "Китай",
       "source": "CGTN Китай",
-      "title": "Китай обрисовал планы предстоящего государственного визита лидера КНДР",
-      "link": "https://news.cgtn.com/news/2026-11-30/China-outlines-arrangements-for-DPRK-leader-s-upcoming-state-visit-1SuKHgLI8bC/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
-      "date": "Mon, 30 Nov 2026",
-      "description": "Министерство иностранных дел Китая в понедельник изложило приготовления к предстоящему государственному визиту в Китай генерального секретаря ООН Ким Чен Ына",
-      "image": "https://news.cgtn.com/news/2026-11-30/China-outlines-arrangements-for-DPRK-leader-s-upcoming-state-visit-1SuKHgLI8bC/img/1af1fcca6d984144b3ce8bc12a99dd9d/1af1fcca6d984144b3ce8bc12a99dd9d-1920.jpeg"
+      "title": "CPC marks 140th birth anniversary of veteran leader Zhu De",
+      "link": "https://news.cgtn.com/news/2026-12-01/CPC-marks-140th-birth-anniversary-of-veteran-leader-Zhu-De-1SwilZmQt4Q/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+      "date": "Tue, 01 Dec 2026",
+      "description": "Chinese President Xi Jinping on Tuesday called for efforts to carry forward the legacy of veteran leader Zhu De and strive to buil",
+      "image": "https://news.cgtn.com/news/2026-12-01/CPC-marks-140th-birth-anniversary-of-veteran-leader-Zhu-De-1SwilZmQt4Q/img/85d453b2311447d28f9f10c7cda9357e/85d453b2311447d28f9f10c7cda9357e-750.png"
     },
     {
       "region": "Китай",
       "source": "CGTN Китай",
-      "title": "Си Цзиньпин направил поздравительное письмо участникам встречи ЮНЕСКО по культурному наследию",
-      "link": "https://news.cgtn.com/news/2026-11-30/Xi-sends-congratulatory-letter-to-UNESCO-meeting-on-cultural-heritage-1Sueq6kzobe/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
-      "date": "Mon, 30 Nov 2026",
-      "description": "",
-      "image": "https://news.cgtn.com/news/2026-11-30/Xi-sends-congratulatory-letter-to-UNESCO-meeting-on-cultural-heritage-1Sueq6kzobe/img/4c397d2a9a394aef97d98597bd39c562/4c397d2a9a394aef97d98597bd39c562-750.png"
-    },
-    {
-      "region": "Китай",
-      "source": "CGTN Китай",
-      "title": "Всемирная конференция по наукам о жизни 2026 года: Гуанчжоу приветствует гостей со всего мира",
-      "link": "https://news.cgtn.com/news/2026-11-30/2026-World-Life-Science-Conference-Guangzhou-welcomes-global-guests--1Suj1QdV4Na/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
-      "date": "Mon, 30 Nov 2026",
-      "description": "",
-      "image": "https://news.cgtn.com/news/2026-11-30/2026-World-Life-Science-Conference-Guangzhou-welcomes-global-guests--1Suj1QdV4Na/img/c5c5589e0aec4337af1471ba98eebedb/c5c5589e0aec4337af1471ba98eebedb-1280.jpeg"
-    },
-    {
-      "region": "Китай",
-      "source": "CGTN Китай",
-      "title": "Материковая часть: Люди по всему Тайваньскому проливу разделяют стремление к обменам",
-      "link": "https://news.cgtn.com/news/2026-11-29/Mainland-People-across-Taiwan-Strait-share-aspiration-for-exchanges-1Sstn9Hsu7C/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+      "title": "China conducts military, law-enforcement patrols around Huangyan Dao",
+      "link": "https://news.cgtn.com/news/2026-11-29/China-conducts-military-law-enforcement-patrols-around-Huangyan-Dao-1StaAMKpO8M/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
       "date": "Sun, 29 Nov 2026",
-      "description": "Люди по обе стороны Тайваньского пролива разделяют стремление укреплять обмены и сотрудничество между двумя сторонами Тайваньского пролива, а также защищать",
-      "image": "https://news.cgtn.com/news/2026-11-29/Mainland-People-across-Taiwan-Strait-share-aspiration-for-exchanges-1Sstn9Hsu7C/img/18be6cc914be45d0937a8b9a41ce18cc/18be6cc914be45d0937a8b9a41ce18cc-750.png"
+      "description": "The Chinese military and the China Coast Guard (CCG) conducted combat readiness patrols and law-enforcement patrols, respectively,",
+      "image": "https://news.cgtn.com/news/2026-11-29/China-conducts-military-law-enforcement-patrols-around-Huangyan-Dao-1StaAMKpO8M/img/699ed13da85c49dba17ce5eb7c7dd57c/699ed13da85c49dba17ce5eb7c7dd57c-1280.jpeg"
     },
     {
       "region": "Китай",
       "source": "CGTN Китай",
-      "title": "Решение палестинского вопроса на основе двух государств и мир на Ближнем Востоке",
-      "link": "https://news.cgtn.com/news/2026-11-29/Two-state-solution-to-Palestinian-question-peace-in-the-Middle-East-1SswSTjHExG/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+      "title": "The first words awaiting astronauts back on Earth",
+      "link": "https://news.cgtn.com/news/2026-11-29/The-first-words-awaiting-astronauts-back-on-Earth-1StbCvzawrS/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
       "date": "Sun, 29 Nov 2026",
-      "description": "29 ноября ежегодно отмечается как Международный день солидарности с палестинским народом. Это событие не только отражает",
-      "image": "https://news.cgtn.com/news/2026-11-29/Two-state-solution-to-Palestinian-question-peace-in-the-Middle-East-1SswSTjHExG/img/d8a3381a303248d68b4bc71716b1f0a2/d8a3381a303248d68b4bc71716b1f0a2-750.png"
+      "description": "",
+      "image": "https://news.cgtn.com/news/2026-11-29/The-first-words-awaiting-astronauts-back-on-Earth-1StbCvzawrS/img/762fb08e7a3a4c898d34677a29063feb/762fb08e7a3a4c898d34677a29063feb-1280.png"
     },
     {
       "region": "Китай",
       "source": "CGTN Китай",
-      "title": "Как водород Китая обеспечивает зеленое будущее",
-      "link": "https://news.cgtn.com/news/2026-11-27/How-China-s-hydrogen-is-powering-a-green-future-1SpN8VIH90k/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
-      "date": "Fri, 27 Nov 2026",
+      "title": "Medical journey to China: Eva's fight for a brighter childhood",
+      "link": "https://news.cgtn.com/news/2026-11-29/Why-are-more-overseas-patients-coming-to-China-for-treatment--1SsOUapsju0/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+      "date": "Sun, 29 Nov 2026",
       "description": "",
-      "image": "https://video.cgtn.com/news/2026-11-27/How-China-s-hydrogen-is-powering-a-green-future-1SpN8VIH90k/video/wu_1k8doo1sk1caq2ei1vrp1d8u186t1q/wu_1k8doo1sk1caq2ei1vrp1d8u186t1q-1280.jpg"
+      "image": "https://video.cgtn.com/news/2026-11-29/Why-are-more-overseas-patients-coming-to-China-for-treatment--1SsOUapsju0/video/wu_1k8isqes8d67v41rmrrlatsmbe8/wu_1k8isqes8d67v41rmrrlatsmbe8-1280.jpg"
+    },
+    {
+      "region": "Китай",
+      "source": "CGTN Китай",
+      "title": "Lasting China-Africa ties lie in mutual respect, shared development",
+      "link": "https://news.cgtn.com/news/2026-11-29/Lasting-China-Africa-ties-lie-in-mutual-respect-shared-development-1StbKtcsw24/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+      "date": "Sun, 29 Nov 2026",
+      "description": "From infrastructure development and market opening to people-to-people exchanges, China-Africa cooperation reflects a commitment t",
+      "image": "https://news.cgtn.com/news/2026-11-29/Lasting-China-Africa-ties-lie-in-mutual-respect-shared-development-1StbKtcsw24/img/ba1b66c4d994425f82ae5702a1debefa/ba1b66c4d994425f82ae5702a1debefa-1920.png"
+    },
+    {
+      "region": "Китай",
+      "source": "CGTN Китай",
+      "title": "Life after surgery: Why recovery takes more than an operation",
+      "link": "https://news.cgtn.com/news/2026-12-02/Life-after-surgery-Why-recovery-takes-more-than-an-operation-1SxpLJsXXeE/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+      "date": "Wed, 02 Dec 2026",
+      "description": "",
+      "image": "https://news.cgtn.com/news/2026-12-02/Life-after-surgery-Why-recovery-takes-more-than-an-operation-1SxpLJsXXeE/img/c1443c13a22b434daf3f10f216f20b7f/c1443c13a22b434daf3f10f216f20b7f-750.png"
     },
     {
       "region": "Таиланд",
       "source": "The Thaiger",
-      "title": "Погода в Таиланде сегодня, 2 декабря: сильный дождь в 5 провинциях, в Бангкоке небольшие ливни",
-      "link": "https://thethaiger.com/hot-news/weather/thailand-weather-today-2-december-2026",
-      "date": "Tue, 01 Dec 2026",
-      "description": "Сильный дождь прогнозируется сегодня в 5 провинциях южного побережья Персидского залива, при этом больше всего пострадают Сурат Тани и Сонгкхла, а Ба",
-      "image": "https://thethaiger.com/wp-content/uploads/2026/09/weather-today-storm.jpg"
+      "title": "Labubu scam suspect arrested over game card sales fraud",
+      "link": "https://thethaiger.com/news/central-thailand/labubu-scam-suspect-arrested-game-card-fraud",
+      "date": "Wed, 02 Dec 2026",
+      "description": "Police arrested a Thai online seller at a Nonthaburi condo for allegedly keeping part of the money from game cards a customer gave",
+      "image": "https://thethaiger.com/wp-content/uploads/2026/12/สำเนาของ-23-34-2026-12-02T104252.336.jpg"
     },
     {
       "region": "Таиланд",
       "source": "The Thaiger",
-      "title": "Пак Джинён из GOT7 финансирует музыкальные инструменты для молодежи Клонг Той в Бангкоке",
-      "link": "https://thethaiger.com/news/bangkok/got7s-jinyoung-funds-music-space-for-bangkok-children",
-      "date": "Tue, 01 Dec 2026",
-      "description": "Save the Children и Khlong Toey Dee Jung передали два набора инструментов, оплаченных майским пожертвованием Джинёна, примерно 1",
-      "image": "https://thethaiger.com/wp-content/uploads/2026/12/Thaiger-News-Cover-Picture-with-Template-2026-12-01T173650.949.jpg"
+      "title": "Anutin says no year-end stimulus plan as Thailand economy performs better this year",
+      "link": "https://thethaiger.com/hot-news/economy/anutin-rules-out-new-year-shopping-and-tourism-stimulus",
+      "date": "Wed, 02 Dec 2026",
+      "description": "Prime Minister Anutin Charnvirakul said the government has no new measures for tourism or shopping now that the Thais Help Thais P",
+      "image": "https://thethaiger.com/wp-content/uploads/2026/12/Thaiger-News-Cover-Picture-with-Template-2026-12-02T101814.813.jpg"
     },
     {
       "region": "Таиланд",
       "source": "The Thaiger",
-      "title": "Основатель Lululemon сталкивается с негативной реакцией из-за высказывания об «импорте тайских невест»",
-      "link": "https://thethaiger.com/news/national/lululemon-founder-chip-wilson-import-thai-brides-backlash",
-      "date": "Tue, 01 Dec 2026",
-      "description": "Канадский миллиардер Чип Уилсон, основатель бренда спортивной одежды Lululemon, подвергся критике после того, как заявил, что мужчины могут импортировать",
-      "image": "https://thethaiger.com/wp-content/uploads/2026/12/สำเนาของ-23-34-2026-12-01T171801.304.jpg"
+      "title": "Thai official films herself drinking beer at work, gets suspended",
+      "link": "https://thethaiger.com/news/national/thai-official-drinking-beer-at-work-suspended",
+      "date": "Wed, 02 Dec 2026",
+      "description": "Two local government officials in Ubon Ratchathani have been temporarily suspended from duty after videos emerged showing one of t",
+      "image": "https://thethaiger.com/wp-content/uploads/2026/12/สำเนาของ-23-34-2026-12-02T101624.802.jpg"
     },
     {
       "region": "Таиланд",
       "source": "The Thaiger",
-      "title": "Иностранные посетители фестивалей сообщают о мошенничестве с билетами Tomorrowland тайскими продавцами",
-      "link": "https://thethaiger.com/news/pattaya/thailand-faces-ticket-fraud-concerns-ahead-of-tomorrowland",
-      "date": "Tue, 01 Dec 2026",
-      "description": "Тайские и иностранные покупатели сообщили о мошенничестве с билетами Tomorrowland, утверждая, что они переводили деньги продавцам, но так и не получили свои билеты",
-      "image": "https://thethaiger.com/wp-content/uploads/2026/12/Thaiger-News-Cover-Picture-with-Template-2026-12-01T165920.120.jpg"
+      "title": "Justice minister denies political influence after DSI ends MP&#8217;s husband gambling site inquiry",
+      "link": "https://thethaiger.com/hot-news/crime/dsi-ends-investigation-into-gambling-site-linked-to-mps-husband",
+      "date": "Wed, 02 Dec 2026",
+      "description": "The DSI says the Shuffle.com gambling case does not qualify as a special case, so its files go to the cyber police, who are alread",
+      "image": "https://thethaiger.com/wp-content/uploads/2026/12/Thaiger-News-Cover-Picture-with-Template-2026-12-02T094901.558.jpg"
     },
     {
       "region": "Таиланд",
       "source": "The Thaiger",
-      "title": "5 вещей, которые стоит сделать в Бангкоке на этих выходных (с 4 по 6 декабря)",
-      "link": "https://thethaiger.com/guides/best-of/things-to-do/things-to-do-bangkok-december-4-to-6",
-      "date": "Tue, 01 Dec 2026",
-      "description": "От фонарей на берегу реки и цветочной ярмарки до новой выставки и всплывающего окна с бесплатными книгами — вот пять вещей, которыми можно заняться в Бангкоке с декабря",
-      "image": "https://thethaiger.com/wp-content/uploads/2026/12/things-to-do-bangkok-cover.jpg"
+      "title": "Thai AI teams win Sea and OpenAI Codex hackathon in Bangkok",
+      "link": "https://thethaiger.com/hot-news/technology/thai-ai-teams-win-sea-openai-codex-hackathon-bangkok",
+      "date": "Wed, 02 Dec 2026",
+      "description": "Three Thai teams won OpenAI API credits at the Bangkok edition of the Sea x OpenAI Regional Codex Hackathon Series on November 21.",
+      "image": "https://thethaiger.com/wp-content/uploads/2026/12/image-1-web-2.jpg"
     },
     {
       "region": "Таиланд",
       "source": "The Thaiger",
-      "title": "Пассажира Дон Муанга поймали с метамфетамином, приклеенным к лодыжкам",
-      "link": "https://thethaiger.com/news/bangkok/don-mueang-airport-passenger-caught-with-meth-on-ankles",
-      "date": "Tue, 01 Dec 2026",
-      "description": "Сотрудники досмотра обнаружили около 133 граммов кристаллического метамфетамина, приклеенных к лодыжкам пассажира внутренних рейсов перед рейсом Thai Lion Air.",
-      "image": "https://thethaiger.com/wp-content/uploads/2026/12/Thaiger-News-Cover-Picture-with-Template-2026-12-01T154841.803.jpg"
+      "title": "Canadian footballer dies after collapsing during Hua Hin match",
+      "link": "https://thethaiger.com/news/national/canadian-footballer-dies-hua-hin-match",
+      "date": "Wed, 02 Dec 2026",
+      "description": "A 72 year old Canadian footballer died after collapsing on the pitch during an international senior football tournament in Hua Hin",
+      "image": "https://thethaiger.com/wp-content/uploads/2026/12/สำเนาของ-23-34-2026-12-02T093129.822.jpg"
     },
     {
       "region": "Таиланд",
       "source": "Khaosod English",
-      "title": "В плане обратного отсчета до Нового года Central стоимостью 600 миллионов бат",
-      "link": "https://www.khaosodenglish.com/life/events/2026/12/01/inside-centrals-600-million-baht-new-year-countdown-plan/",
-      "date": "Tue, 01 Dec 2026",
-      "description": "БАНГКОК — 1 декабря 2026 года CentralWorld встретит Новый год фейерверками, концертами и шоу конфетти в рамках национального праздника",
-      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/web-Centralworld.jpg"
+      "title": "Drug dealer arrested for selling saline-mixed crystal meth via delivery drivers",
+      "link": "https://www.khaosodenglish.com/news/2026/12/02/drug-dealer-arrested-for-selling-saline-mixed-crystal-meth-via-delivery-drivers/",
+      "date": "Wed, 02 Dec 2026",
+      "description": "BANGKOK — 1 December 2026, Bang Khun Thian Police Station arrests drug distributor for selling a new crystal meth formula mixed wi",
+      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/web-41-y.o-ice.jpg"
     },
     {
       "region": "Таиланд",
       "source": "Khaosod English",
-      "title": "Арендная плата в Чуд Тай выросла в Корате в преддверии решения ЮНЕСКО",
-      "link": "https://www.khaosodenglish.com/life/2026/12/01/chud-thai-rentals-surge-in-korat-ahead-of-unesco-decision/",
-      "date": "Tue, 01 Dec 2026",
-      "description": "Пункты проката чуд тай в Накхонратчасиме были заняты, поскольку правительственные учреждения, школы и студенты готовятся носить эту традицию",
-      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/news177694_Q0GSFVQPb31796120428.jpg"
+      "title": "Anutin and wife arrive in Xiamen in Thai attire ahead of UNESCO heritage bid",
+      "link": "https://www.khaosodenglish.com/politics/2026/12/02/anutin-and-wife-arrive-in-xiamen-in-thai-attire-ahead-of-unesco-heritage-bid/",
+      "date": "Wed, 02 Dec 2026",
+      "description": "XIAMEN, China — 2 December 2026, Prime Minister Anutin Charnvirakul and his wife arrived in Xiamen, China, wearing Thai attire ahe",
+      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/Anutin-and-wife-arrive-in-Xiamen-in-Thai-attire-ahead-of-UNESCO-heritage-bid.jpg"
     },
     {
       "region": "Таиланд",
       "source": "Khaosod English",
-      "title": "Таиланд призвал остановить экспорт горнодобывающей химии из-за загрязнения трансграничных рек",
-      "link": "https://www.khaosodenglish.com/news/international/2026/12/01/thailand-urged-to-halt-mining-chemical-exports-amid-cross-border-river-pollution/",
-      "date": "Tue, 01 Dec 2026",
-      "description": "БАНГКОК — 1 декабря 2026 года ученые и экологические группы призвали премьер-министра Анутина Чарнвиракула приостановить экспорт",
-      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/Thailand-urged-to-halt-mining-chemical-exports-amid-cross-border-river-pollution.jpg"
+      "title": "Appeal Court upholds Thaksin&#8217;s acquittal in lese-majeste case",
+      "link": "https://www.khaosodenglish.com/politics/2026/12/02/appeal-court-upholds-thaksins-acquittal-in-lese-majeste-case/",
+      "date": "Wed, 02 Dec 2026",
+      "description": "BANGKOK — 2 December 2026, the Court of Appeal has upheld the acquittal of former Prime Minister Thaksin Shinawatra in a lese-maje",
+      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/Appeal-Court-upholds-Thaksins-acquittal-in-lese-majeste-case.jpg"
     },
     {
       "region": "Таиланд",
       "source": "Khaosod English",
-      "title": "Племянник обвиняется в убийстве тети и инсценировке падения со смертельным исходом, чтобы выплатить игровые долги",
-      "link": "https://www.khaosodenglish.com/news/crimecourtscalamity/crime-crime/2026/12/01/nephew-accused-of-killing-aunt-and-staging-fatal-fall-to-pay-gambling-debts/",
-      "date": "Tue, 01 Dec 2026",
-      "description": "РАЧАБУРИ — 1 декабря 2026 г. Полиция арестовала мужчину, обвиняемого в убийстве своей 69-летней тети, инсценировав ее смерть как падение",
-      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/0-feat-2.jpg"
+      "title": "Warren Buffett dies at 96, leaving his remaining fortune to charity",
+      "link": "https://www.khaosodenglish.com/tech/2026/12/02/warren-buffett-dies-at-96-leaving-his-remaining-fortune-to-charity/",
+      "date": "Wed, 02 Dec 2026",
+      "description": "Dec 1 (Reuters) &#8211; Warren Buffett, who built Berkshire Hathaway into an extraordinarily successful conglomerate from a middle",
+      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/Screenshot-2026-12-02-090205.png"
     },
     {
       "region": "Таиланд",
       "source": "Khaosod English",
-      "title": "Кабмин продлил беспошлинный импорт из наименее развитых стран на шесть лет",
-      "link": "https://www.khaosodenglish.com/tech/2026/12/01/cabinet-extends-duty-free-imports-from-least-developed-countries-for-six-years/",
-      "date": "Tue, 01 Dec 2026",
-      "description": "Таиланд продолжит разрешать беспошлинный и неквотируемый импорт соответствующих товаров из наименее развитых стран еще в течение шести лет.",
-      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/1380.jpg"
+      "title": "Oscar-winning British actor Michael Caine dies aged 93",
+      "link": "https://www.khaosodenglish.com/life/2026/12/02/oscar-winning-british-actor-michael-caine-dies-aged-93/",
+      "date": "Wed, 02 Dec 2026",
+      "description": "1 December 2026 — Sir Michael Caine, the legendary British actor whose career spanned eight decades and more than 100 films, has d",
+      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/Oscar-winning-British-actor-Michael-Caine-dies-aged-93.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Россиян предупредили об опасных разрешениях приложений на смартфонах",
-      "link": "https://lenta.ru/news/2026/12/02/rossiyan-predupredili-ob-opasnyh-razresheniyah-prilozheniy-na-smartfonah/",
+      "title": "В США заявили о высоких ставках в урегулировании на Украине",
+      "link": "https://lenta.ru/news/2026/12/02/v-ssha-zayavili-o-vysokih-stavkah-v-uregulirovanii-na-ukraine/",
       "date": "Wed, 02 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/11/26/16/20261126162520534/pic_b7a856f5c634be6343d341bc3ad6ad6d.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/02/06/20261202065025087/pic_071172955c1b616287a062af2f009084.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Уролог рассказал о связанных с «зимним синдромом» болезнях",
-      "link": "https://lenta.ru/news/2026/12/02/urolog-rasskazal-o-svyazannyh-s-zimnim-sindromom-boleznyah/",
+      "title": "В России предложили удлинить майские праздники за счет новогодних",
+      "link": "https://lenta.ru/news/2026/12/02/v-rossii-predlozhili-udlinit-mayskie-prazdniki-za-schet-novogodnih/",
       "date": "Wed, 02 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/01/18/20261201182241490/pic_bacda1b948c4c7000eb562d582c624e0.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/02/06/20261202063409215/pic_aab5cf2bb4e1a3235d9b7f43a9d65b49.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Разведчик раскрыл замысел украинской ДРГ в Красноармейске",
-      "link": "https://lenta.ru/news/2026/12/02/razvedchik-raskryl-zamysel-ukrainskoy-drg-v-krasnoarmeyske/",
+      "title": "Spotify сохранил права на свой бренд на российском рынке",
+      "link": "https://lenta.ru/news/2026/12/02/spotify-sohranil-prava-na-svoy-brend-na-rossiyskom-rynke/",
       "date": "Wed, 02 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/02/04/20261202045502617/pic_e049335ae32381947671abcb684acc4e.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/02/06/20261202063556165/pic_22e15b460017b2ddb48d929a27744ac3.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Врач посоветовала отказаться от гаджетов за полчаса-час до сна",
-      "link": "https://lenta.ru/news/2026/12/02/vrach-posovetovala-otkazatsya-ot-gadzhetov-za-polchasa-chas-do-sna/",
+      "title": "Зеленского назвали поставщиком «пушечного мяса»",
+      "link": "https://lenta.ru/news/2026/12/02/zelenskogo-nazvali-postavschikom-pushechnogo-myasa/",
       "date": "Wed, 02 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/02/04/20261202042539407/pic_281ab2c6cc4375ccc95fc53226b8c16b.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/02/06/20261202063400461/pic_4112f7236f49115e1b5d57dd91ce1eb5.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "В ОП предложили закрепить выплату 13-й зарплаты врачам и учителям",
-      "link": "https://lenta.ru/news/2026/12/02/v-op-predlozhili-zakrepit-vyplatu-13-zarplaty-vracham-i-uchitelyam/",
+      "title": "Раскрыта опасность длительного хранения данных на флешках",
+      "link": "https://lenta.ru/news/2026/12/02/flash-cards/",
       "date": "Wed, 02 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/02/04/20261202042907821/pic_cdeb7dd09575ba72dc190e71b2d89897.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/01/16/20261201164350567/pic_fc23fba5d23ef679aea2ffa984d4b6fb.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Назван срок службы важного компонента ноутбука",
-      "link": "https://lenta.ru/news/2026/12/02/display-resource/",
+      "title": "Спрогнозировано будущее ключевой ставки в 2027 году",
+      "link": "https://lenta.ru/news/2026/12/01/sprognozirovano-buduschee-klyuchevoy-stavki-v-2027-godu/",
       "date": "Wed, 02 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/01/15/20261201151056140/pic_cc3f24693dac33cef480eb6ad9ed7b7f.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "Добро с хвостиком. \"Росводоканал Барнаул\" приглашает помочь приютам для животных",
-      "link": "https://www.amic.ru/news/dobro-s-hvostikom-rosvodokanal-barnaul-priglashaet-pomoch-priyutam-dlya-zhivotnyh-597877",
-      "date": "Wed, 02 Dec 2026",
-      "description": "Учреждения нуждаются в кормах, лекарствах и средствах для ухода за кошками и собаками",
-      "image": "https://www.amic.ru/images/news/news/597877_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "В Алтайском крае участнику СВО помогли получить три миллиона рублей за ранение",
-      "link": "https://www.amic.ru/news/v-altayskom-krae-uchastniku-svo-pomogli-poluchit-tri-milliona-rubley-za-ranenie-597909",
-      "date": "Wed, 02 Dec 2026",
-      "description": "Для выяснения обстоятельств прокуратура Центрального района Барнаула организовала проверку",
-      "image": "https://www.amic.ru/images/news/news/596040_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "Семибалльные пробки сковали Барнаул. Где автомобилисты застряли в заторах",
-      "link": "https://www.amic.ru/news/semiballnye-probki-skovali-barnaul-gde-avtomobilisty-zastryali-v-zatorah-597911",
-      "date": "Wed, 02 Dec 2026",
-      "description": "Водителям, которые собираются выезжать в город, стоит учитывать загруженность дорог",
-      "image": "https://www.amic.ru/images/news/news/597911_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "Алтайский самбист Жданов вошел в тройку лучших на Кубке России",
-      "link": "https://www.amic.ru/news/altayskiy-sambist-zhdanov-voshel-v-troyku-luchshih-na-kubke-rossii-597906",
-      "date": "Wed, 02 Dec 2026",
-      "description": "Спортсмен представлял Алтайский край в категории свыше 98 килограммов, где за медали боролись 16 участников",
-      "image": "https://www.amic.ru/images/news/news/597906_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "Умер британский актер Майкл Кейн, известный по \"Интерстеллару\" и \"Темному рыцарю\"",
-      "link": "https://www.amic.ru/news/umer-britanskiy-akter-maykl-keyn-izvestnyy-po-interstellaru-i-temnomu-rycaryu-597908",
-      "date": "Wed, 02 Dec 2026",
-      "description": "Всего фильмография актера насчитывает более 170 работ в кино и на телевидении",
-      "image": "https://www.amic.ru/images/news/news/597908_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "Житель Алтая бросил банку в голову приятеля во время застолья и оказался под следствием",
-      "link": "https://www.amic.ru/news/zhitel-altaya-brosil-banku-v-golovu-priyatelya-vo-vremya-zastolya-i-okazalsya-pod-sledstviem-597904",
-      "date": "Wed, 02 Dec 2026",
-      "description": "Стеклянная емкость угодила потерпевшему прямо в лоб, причинив резаную рану",
-      "image": "https://www.amic.ru/images/news/news/584180_size2.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/01/18/20261201180604408/pic_59bf54ac93b64c6c1bdf20dde894f699.jpg"
     }
   ]
 }
