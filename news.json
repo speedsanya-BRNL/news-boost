@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03 11:01",
+  "updated": "2026-12-03 13:01",
   "categories": [
     "Мир",
     "Европа",
@@ -15,55 +15,55 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "OneTwoTrip назвал города, где сильнее всего подешевело проживание в отелях",
-      "link": "https://tass.ru/ekonomika/28379161",
+      "title": "Володин отметил вклад юристов в совершенствование законодательства РФ",
+      "link": "https://tass.ru/obschestvo/28379405",
       "date": "Thu, 03 Dec 2026",
-      "description": "В тройку лидеров вошли Владивосток, Кисловодск и Выборг",
+      "description": "Председатель Госдумы отметил, что они многое делают для развития правоприменительной практики",
+      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20250409/8163443.jpg"
+    },
+    {
+      "region": "Мир",
+      "source": "ТАСС",
+      "title": "Трутнев: украинские кол-центры ежедневно совершают 5 млн звонков в РФ",
+      "link": "https://tass.ru/obschestvo/28379401",
+      "date": "Thu, 03 Dec 2026",
+      "description": "На территории Украины работают 600 кол-центров, отметил помощник президента России",
+      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20261202/9613883.jpg"
+    },
+    {
+      "region": "Мир",
+      "source": "ТАСС",
+      "title": "ТАСС: при пожаре в Саратовской области погибла семья",
+      "link": "https://tass.ru/proisshestviya/28379409",
+      "date": "Thu, 03 Dec 2026",
+      "description": "Умерли мать, пятилетняя девочка, бабушка и дедушка",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "В Якутске открыли V Федеральный форум \"Цифровой алмаз\"",
-      "link": "https://tass.ru/obschestvo/28379167",
+      "title": "Опрошенные подростки защищают данные о передвижениях реже паспортных",
+      "link": "https://tass.ru/obschestvo/28379317",
       "date": "Thu, 03 Dec 2026",
-      "description": "",
+      "description": "Недопустимым размещение в открытом доступе данных банковской карты считают 76,4% подростков, сообщили в Альянсе по защите детей в ",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Космические войска запустили ракету-носитель \"Союз-2.1б\"",
-      "link": "https://tass.ru/armiya-i-opk/28379163",
+      "title": "В Петербурге мужчина убил и расчленил мать",
+      "link": "https://tass.ru/proisshestviya/28379407",
       "date": "Thu, 03 Dec 2026",
-      "description": "Пуск произвели с космодрома \"Плесецк\"",
-      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20261203/9616647.jpg"
-    },
-    {
-      "region": "Мир",
-      "source": "ТАСС",
-      "title": "Суд запретил эксплуатацию собранного хабаровчанином вертолета",
-      "link": "https://tass.ru/obschestvo/28379155",
-      "date": "Thu, 03 Dec 2026",
-      "description": "",
+      "description": "Задержанный совершил убийство на почве личной неприязни",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "В Ульяновской области сбили 10 БПЛА",
-      "link": "https://tass.ru/proisshestviya/28379157",
+      "title": "Rzeczpospolita: польский политик Браун переименовал партию в честь себя",
+      "link": "https://tass.ru/mezhdunarodnaya-panorama/28379395",
       "date": "Thu, 03 Dec 2026",
-      "description": "Пострадавших и разрушений нет",
-      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20261203/9616643.jpg"
-    },
-    {
-      "region": "Мир",
-      "source": "ТАСС",
-      "title": "В Крыму и на Кубани в декабре ожидаются заморозки до минус 5 градусов",
-      "link": "https://tass.ru/obschestvo/28379145",
-      "date": "Thu, 03 Dec 2026",
-      "description": "",
+      "description": "Гжегож Браун ранее заявлял, что часть избирателей путает его партию \"Конфедерация польской короны\" с партией \"Конфедерация\", лидер",
       "image": ""
     },
     {
@@ -177,6 +177,15 @@
     {
       "region": "США",
       "source": "NPR News",
+      "title": "Trump administration proposes new school lunch rules and a definition of ultraprocessed food",
+      "link": "https://www.npr.org/2026/12/02/nx-s1-6062911/trump-administration-proposes-new-school-lunch-rules-and-a-definition-of-ultraprocessed-food",
+      "date": "Wed, 02 Dec 2026",
+      "description": "The Trump administration proposal calls for cutting sugar levels and boosting protein in student meals.",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7716x4340+0+0/resize/7716x4340!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fb8%2F1a%2Fa69f25be460aba4c65b1d9ee4ca8%2Fap26336807366852.jpg"
+    },
+    {
+      "region": "США",
+      "source": "NPR News",
       "title": "In Supreme Court gun case arguments, no slam dunk for either side",
       "link": "https://www.npr.org/2026/12/02/nx-s1-6061846/supreme-court-gun-case-ar15-connecticut-illinois",
       "date": "Wed, 02 Dec 2026",
@@ -220,66 +229,57 @@
       "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8640x5760+0+0/resize/8640x5760!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F0a%2F2a%2F387c145e4596a462079ff63ac669%2Fap26335729731163.jpg"
     },
     {
-      "region": "США",
-      "source": "NPR News",
-      "title": "A bigger Parliament, redrawn districts: What Modi&apos;s plan could mean for India",
-      "link": "https://www.npr.org/2026/12/02/g-s1-156571/a-bigger-parliament-redrawn-districts-what-modis-plan-could-mean-for-india",
-      "date": "Wed, 02 Dec 2026",
-      "description": "The expansion could further shift political influence toward populous northern states, raising concerns about unequal representati",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1532x1023+0+0/resize/1532x1023!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ffc%2Fd9%2F55328a42423992731dcb5f326af2%2Fap26334177195920.jpg"
-    },
-    {
       "region": "Азия",
       "source": "Straits Times",
-      "title": "South Korea says China is unlikely to have accepted North Korea’s nuclear status after summit: Yonhap",
-      "link": "https://www.straitstimes.com/asia/east-asia/south-korea-says-china-is-unlikely-to-have-accepted-north-koreas-nuclear-status-after-summit-yonhap",
+      "title": "Former Malaysian PM Muhyiddin acquitted of sedition charge following Pahang Sultan’s pardon",
+      "link": "https://www.straitstimes.com/asia/se-asia/former-malaysian-pm-muhyiddin-acquitted-of-sedition-charge-following-pahang-sultans-pardon",
       "date": "Thu, 03 Dec 2026",
-      "description": "Accepting North Korea's nuclear arsenal will be against China's national interest, an official said.",
+      "description": "The judge then made the order of acquittal after hearing both parties.",
       "image": ""
     },
     {
       "region": "Азия",
       "source": "Straits Times",
-      "title": "US snubs IMF, World Bank chiefs from Trump’s G-20 leaders summit",
-      "link": "https://www.straitstimes.com/asia/east-asia/us-snubs-imf-world-bank-chiefs-from-trumps-g-20-leaders-summit",
+      "title": "South Korea says China has not accepted North Korea as nuclear weapons state, Yonhap reports",
+      "link": "https://www.straitstimes.com/asia/south-korea-says-china-has-not-accepted-north-korea-as-nuclear-weapons-state-yonhap-reports",
       "date": "Thu, 03 Dec 2026",
-      "description": "The US is breaking a longstanding practice of inviting leaders of the two Washington-based multilateral lenders to that forum.",
+      "description": "SEOUL, Dec 3 - South Korea said on Thursday that China’s omission of the issue of denuclearisation after this week's summit of Chi",
       "image": ""
     },
     {
       "region": "Азия",
       "source": "Straits Times",
-      "title": "Japan says it will stay alert after China cites 'provocations' for air patrols",
-      "link": "https://www.straitstimes.com/asia/japan-says-it-will-stay-alert-after-china-cites-provocations-for-air-patrols",
+      "title": "Indonesia discovers rare earth reserves worth over $260 billion: President",
+      "link": "https://www.straitstimes.com/asia/se-asia/indonesia-discovers-rare-earth-reserves-worth-over-260-billion-president",
       "date": "Thu, 03 Dec 2026",
-      "description": "TOKYO, Dec 3 - Japan said on Thursday it would remain alert to ensure the nation's safety after Beijing said it had conducted comb",
+      "description": "Jakarta is a major exporter of minerals such as nickel and copper, but only a minor producer of rare earths as a by-product.",
       "image": ""
     },
     {
       "region": "Азия",
       "source": "Straits Times",
-      "title": "Myanmar's ruler is courted abroad. His air force is leveling hospitals at home",
-      "link": "https://www.straitstimes.com/asia/se-asia/myanmars-ruler-is-courted-abroad-his-air-force-is-leveling-hospitals-at-home",
+      "title": "Indonesia’s Bahlil proposes price of 27 US cents per kWh for electricity exports to Singapore",
+      "link": "https://www.straitstimes.com/asia/se-asia/indonesias-bahlil-proposes-price-of-27-us-cents-per-kwh-for-electricity-exports-to-singapore",
       "date": "Thu, 03 Dec 2026",
-      "description": "U MI HTA, Myanmar, Dec 3 - As Myanmar’s air force escalated strikes on hospitals in rebel-held territory over the past two years,",
+      "description": "Bahlil also described a recent cut in piped gas supplies as a deliberate test of its recipient.",
       "image": ""
     },
     {
       "region": "Азия",
       "source": "Straits Times",
-      "title": "Retail therapy? South Koreans embrace imaginary ‘dopamine shopping’",
-      "link": "https://www.straitstimes.com/asia/east-asia/retail-therapy-south-koreans-embrace-imaginary-dopamine-shopping",
+      "title": "Nepal death toll jumps to 5,366 in August flood: Disaster authority",
+      "link": "https://www.straitstimes.com/asia/nepal-death-toll-jumps-to-5366-in-august-flood-disaster-authority",
       "date": "Thu, 03 Dec 2026",
-      "description": "The trend began in 2026 when a South Korean student created a fake food delivery site to quell her late-night cravings.",
+      "description": "It said that the 3,915 missing people from the August glacial flood have been declared dead.",
       "image": ""
     },
     {
       "region": "Азия",
       "source": "Straits Times",
-      "title": "Japan police find 10 more departments mishandled expired driver’s licences",
-      "link": "https://www.straitstimes.com/asia/east-asia/japan-police-find-10-more-departments-mishandled-expired-drivers-licences",
+      "title": "Cheap GLP-1s in Japan lead to crackdown after South Koreans rush in",
+      "link": "https://www.straitstimes.com/asia/east-asia/cheap-glp-1s-in-japan-lead-to-crackdown-after-south-koreans-rush-in",
       "date": "Thu, 03 Dec 2026",
-      "description": "The practise came to light in August.",
+      "description": "Many South Korean buyers have flocked to Japan to buy cheaper supplies of Eli Lilly’s weight-loss drug, Mounjaro.",
       "image": ""
     },
     {
@@ -339,6 +339,51 @@
     {
       "region": "Таиланд",
       "source": "The Thaiger",
+      "title": "Financial struggles drive 15,013 Thai students to quit university",
+      "link": "https://thethaiger.com/news/national/financial-struggles-drive-15013-thai-students-to-quit-university",
+      "date": "Thu, 03 Dec 2026",
+      "description": "A demographer citing ministry data says university enrolment fell by 226,000 in a year as births drop and families struggle to cov",
+      "image": "https://thethaiger.com/wp-content/uploads/2026/12/Made-by-Studio-Thailand-with-AI-2.jpg"
+    },
+    {
+      "region": "Таиланд",
+      "source": "The Thaiger",
+      "title": "Roads around Bangkok&#8217;s Victory Monument to close for charity run on December 6",
+      "link": "https://thethaiger.com/news/bangkok/victory-monument-road-to-be-closed-for-charity-run-on-december-6",
+      "date": "Thu, 03 Dec 2026",
+      "description": "Ratchawithi, Phaya Thai, Rama IV and other main roads will close for three hours on Sunday morning while Rajavithi Hospital raises",
+      "image": "https://thethaiger.com/wp-content/uploads/2026/12/Thaiger-News-Cover-Picture-with-Template-2026-12-03T113240.364.jpg"
+    },
+    {
+      "region": "Таиланд",
+      "source": "The Thaiger",
+      "title": "Thailand video news &#124; Thai businesses challenge proposed 22.5% electricity price increase, Gen z protesters plan parliament rally during no-confidence debate, Thailand considers increasing government lottery jackpot",
+      "link": "https://thethaiger.com/video-podcasts/thailand-video-news-03-12-2026",
+      "date": "Thu, 03 Dec 2026",
+      "description": "In Thailand video news, businesses are challenging a proposed 22.5% electricity price increase, while Gen Z activists prepare to r",
+      "image": "https://thethaiger.com/wp-content/uploads/2026/12/gmt-web-03122026.jpg"
+    },
+    {
+      "region": "Таиланд",
+      "source": "The Thaiger",
+      "title": "Thai woman&#8217;s giant centipede business attracts international buyers",
+      "link": "https://thethaiger.com/news/national/thai-giant-centipede-business-international-buyers",
+      "date": "Thu, 03 Dec 2026",
+      "description": "A woman in Maha Sarakham has turned unused space around her home into a centipede business attracting buyers from six countries, w",
+      "image": "https://thethaiger.com/wp-content/uploads/2026/12/สำเนาของ-23-34-2026-12-03T111615.000.jpg"
+    },
+    {
+      "region": "Таиланд",
+      "source": "The Thaiger",
+      "title": "DSI trace Gun Jompalang foundation money through claw machine business",
+      "link": "https://thethaiger.com/hot-news/crime/dsi-trace-gun-jompalang-foundation-money-through-claw-machine-business",
+      "date": "Thu, 03 Dec 2026",
+      "description": "Thailand’s Department of Special Investigation (DSI) reported that a Thai woman had admitted to operating a mule account on behalf",
+      "image": "https://thethaiger.com/wp-content/uploads/2026/12/Thaiger-News-Cover-Picture-with-Template-2026-12-03T110628.051.jpg"
+    },
+    {
+      "region": "Таиланд",
+      "source": "The Thaiger",
       "title": "Thailand promises Christmas finish for notorious Rama 2 roadworks",
       "link": "https://thethaiger.com/hot-news/transport/rama-2-road-construction-end-december-25-christmas",
       "date": "Thu, 03 Dec 2026",
@@ -347,201 +392,156 @@
     },
     {
       "region": "Таиланд",
-      "source": "The Thaiger",
-      "title": "Bangkok&#8217;s Blue by Alain Ducasse wins its first Two MICHELIN Stars",
-      "link": "https://thethaiger.com/guides/best-of/food/blue-by-alain-ducasse-two-michelin-stars",
+      "source": "Khaosod English",
+      "title": "66-year-old man found dead at foot of cliff after missing for 7 nights",
+      "link": "https://www.khaosodenglish.com/news/2026/12/03/66-year-old-man-found-dead-at-foot-of-cliff-after-missing-for-7-nights/",
       "date": "Thu, 03 Dec 2026",
-      "description": "Blue by Alain Ducasse at ICONSIAM has been awarded its first Two MICHELIN Stars in the MICHELIN Guide Thailand 2027, having held O",
-      "image": "https://thethaiger.com/wp-content/uploads/2026/12/2.-Alain-Ducasse-with-Siam-Piwat-Managament-and-VIP-guests.jpg"
-    },
-    {
-      "region": "Таиланд",
-      "source": "The Thaiger",
-      "title": "BTS concerts in Bangkok: police say avoid Rajamangala, 65,000 fans a night",
-      "link": "https://thethaiger.com/news/bangkok/bts-concert-traffic-rajamangala-bangkok",
-      "date": "Thu, 03 Dec 2026",
-      "description": "Hua Mak police expect up to 65,000 fans at each of the three BTS concerts on December 3, 5 and 6. Here is how to get there, where",
-      "image": "https://thethaiger.com/wp-content/uploads/2026/12/cover-bts-bangkok-traffic.jpg"
-    },
-    {
-      "region": "Таиланд",
-      "source": "The Thaiger",
-      "title": "Japanese family return to Thailand seeking justice for 2007 murder",
-      "link": "https://thethaiger.com/news/national/tomoko-kawashita-murder-japanese-family-seek-justice",
-      "date": "Thu, 03 Dec 2026",
-      "description": "The parents of Tomoko Kawashita, a Japanese tourist murdered in Sukhothai nearly 19 years ago, have returned to Thailand to seek p",
-      "image": "https://thethaiger.com/wp-content/uploads/2026/12/สำเนาของ-23-34-2026-12-03T100324.090.jpg"
-    },
-    {
-      "region": "Таиланд",
-      "source": "The Thaiger",
-      "title": "UNESCO recognition of Chud Thai drives demand for Thai traditional dress",
-      "link": "https://thethaiger.com/news/business/chud-thai-unesco-listing-boosts-dress-rental-and-fabric-trade",
-      "date": "Thu, 03 Dec 2026",
-      "description": "Thai dress rental shops and studios report bookings up 20% to 100% in some areas, as UNESCO adds Chud Thai to its intangible cultu",
-      "image": "https://thethaiger.com/wp-content/uploads/2026/12/Thaiger-News-Cover-Picture-with-Template-2026-12-03T095659.451.jpg"
-    },
-    {
-      "region": "Таиланд",
-      "source": "The Thaiger",
-      "title": "2 men held over armed robbery of Chinese man in Bangkok",
-      "link": "https://thethaiger.com/news/bangkok/2-men-held-over-armed-robbery-of-chinese-man-in-bangkok",
-      "date": "Thu, 03 Dec 2026",
-      "description": "Two men posing as police allegedly took about 160,000 baht from a Chinese man at his Bang Khun Thian home, then told police they w",
-      "image": "https://thethaiger.com/wp-content/uploads/2026/12/Thaiger-News-Cover-Picture-with-Template-2026-12-03T092857.945.jpg"
+      "description": "UTHAI THANI — 3 December 2026, the body of a 66-year-old man who went up Khao Plara to look for mushrooms and went missing on 24 N",
+      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/man-fell-web-1_0.jpg"
     },
     {
       "region": "Таиланд",
       "source": "Khaosod English",
-      "title": "Turkish man arrested after overstaying 2,440 days and asking tourists for money",
-      "link": "https://www.khaosodenglish.com/news/2026/12/03/turkish-man-arrested-after-overstaying-2440-days-and-asking-tourists-for-money/",
+      "title": "Nong Khai villagers relieved as lab tests find no arsenic in vegetables grown along the Mekong",
+      "link": "https://www.khaosodenglish.com/news/environment/2026/12/03/nong-khai-villagers-relieved-as-lab-tests-find-no-arsenic-in-vegetables-grown-along-the-mekong/",
       "date": "Thu, 03 Dec 2026",
-      "description": "SURAT THANI — 2 December 2026, Tourist police on Ko Pha-Ngan arrested a 49-year-old Turkish man on a charge of overstaying his per",
-      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/turkish-man-web-1_0.jpg"
+      "description": "NONG KHAI — 3 December 2026, Villagers in Nong Khai can breathe a sigh of relief after laboratory tests found no arsenic in vegeta",
+      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/web-Nong-Khai-2.jpg"
     },
     {
       "region": "Таиланд",
       "source": "Khaosod English",
-      "title": "Chinese student to be charged with murder after pushing 19-year-old woman onto Tokyo railway tracks",
-      "link": "https://www.khaosodenglish.com/news/international/2026/12/03/chinese-student-to-be-charged-with-murder-after-pushing-19-year-old-woman-onto-tokyo-railway-tracks/",
+      "title": "Anutin invites Chinese battery maker Hithium to invest in Thailand",
+      "link": "https://www.khaosodenglish.com/tech/2026/12/03/anutin-invites-chinese-battery-maker-hithium-to-invest-in-thailand/",
       "date": "Thu, 03 Dec 2026",
-      "description": "TOKYO — 2 December 2026, A 19-year-old university student was killed after she was pushed onto railway tracks and struck by an app",
-      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/0-0-feat-1.jpg"
+      "description": "XIAMEN, China — 3 December 2026, Prime Minister Anutin Charnvirakul has invited Chinese battery maker Hithium to invest in Thailan",
+      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/0-feat-6.jpg"
     },
     {
       "region": "Таиланд",
       "source": "Khaosod English",
-      "title": "Foreign tourist strikes boxing pose before brawl on Phuket&#8217;s Bangla Road",
-      "link": "https://www.khaosodenglish.com/news/2026/12/03/foreign-tourist-strikes-boxing-pose-before-brawl-on-phukets-bangla-road/",
+      "title": "Two held over alleged revenge plot against man who fired sister’s alleged attacker",
+      "link": "https://www.khaosodenglish.com/news/crimecourtscalamity/crime-crime/2026/12/03/two-held-over-alleged-revenge-plot-against-man-who-fired-sisters-alleged-attacker/",
       "date": "Thu, 03 Dec 2026",
-      "description": "PHUKET — 3 December 2026, a video showing a foreign female tourist adopting a boxing stance before getting into a physical alterca",
-      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/Foreign-tourist-strikes-boxing-pose-before-brawl-on-Phukets-Bangla-Road.jpg"
+      "description": "SA KAEO — 2 December 2026, Police have arrested two men accused of threatening a Chinese man and his family and taking more than 1",
+      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/web-facebookhire.jpg"
     },
     {
       "region": "Таиланд",
       "source": "Khaosod English",
-      "title": "Chiang Rai farmers say river pollution fears are driving down crop prices",
-      "link": "https://www.khaosodenglish.com/news/environment/2026/12/03/chiang-rai-farmers-say-river-pollution-fears-are-driving-down-crop-prices/",
+      "title": "AGT champion Nene Royal to receive Thailand&#8217;s Public Diplomacy Award",
+      "link": "https://www.khaosodenglish.com/featured/2026/12/03/agt-champion-nene-royal-to-receive-thailands-public-diplomacy-award/",
       "date": "Thu, 03 Dec 2026",
-      "description": "CHIANG RAI — 3 December 2026, Farmers in Chiang Rai say concerns over river contamination linked to cross-border mining are drivin",
-      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/0-feat-4.jpg"
-    },
-    {
-      "region": "Таиланд",
-      "source": "Khaosod English",
-      "title": "‘Thank you for standing by me’: Princess on Chud Thai UNESCO listing",
-      "link": "https://www.khaosodenglish.com/life/arts/2026/12/02/thank-you-for-standing-by-me-princess-on-chud-thai-unesco-listing/",
-      "date": "Wed, 02 Dec 2026",
-      "description": "Princess Sirivannavari Nariratana Rajakanya thanked her aunt, Princess Maha Chakri Sirindhorn, and those who helped preserve and p",
-      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/939602059_1476019557996408_1839783153850914908_n.jpg"
+      "description": "BANGKOK — 3 December 2026, Thailand&#8217;s Ministry of Foreign Affairs and the Thailand Foundation have announced that Nene Royal",
+      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/AGT-champion-Nene-Royal-to-receive-Thailands-Public-Diplomacy-Award.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Баффет отдал помогающему Украине сыну акции на рекордную сумму перед своей смертью. На что может рассчитывать Киев?",
-      "link": "https://lenta.ru/news/2026/12/03/long-baffet-otdal-pomogayuschemu-ukraine-synu-aktsii-na-rekordnuyu-summu-pered-svoey-smertyu-na-chto-mozhet-rasschityvat-kiev/",
+      "title": "Каллас сделала заявление о территориальных уступках Украины",
+      "link": "https://lenta.ru/news/2026/12/03/kallas-sdelala-zayavlenie-o-territorialnyh-ustupkah-ukrainy/",
       "date": "Thu, 03 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/03/06/20261203062756064/pic_c1dbf7c3f855796751ee51c79d8f34cd.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/03/08/20261203085722059/pic_0370af8ad1fca83efd4d38330a760ed6.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Оппонента Зеленского оценили фразой «такого Украина не выдержит»",
-      "link": "https://lenta.ru/news/2026/12/03/opponenta-zelenskogo-otsenili-frazoy-takogo-ukraina-ne-vyderzhit/",
+      "title": "Работодатели начали экономить на новогодних корпоративах",
+      "link": "https://lenta.ru/news/2026/12/03/rabotodateli-nachali-ekonomit-na-novogodnih-korporativah/",
       "date": "Thu, 03 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/03/06/20261203065143134/pic_ced30fcd65175051dc695bfc07113d4e.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/03/08/20261203085223701/pic_08112de581d612cc24da9697e3bedc5c.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Названы последствия от привычки «беречь» суставы",
-      "link": "https://lenta.ru/news/2026/12/03/nazvany-posledstviya-ot-privychki-berech-sustavy/",
+      "title": "Минобороны России запустило ракету «Союз-2.1б» с Плесецка",
+      "link": "https://lenta.ru/news/2026/12/03/minoborony-rossii-zapustilo-raketu-soyuz-2-1b-s-plesetska/",
       "date": "Thu, 03 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/03/06/20261203064008138/pic_c8104a50bc35a3277fff890246159b65.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/03/08/20261203085522727/pic_eb5dca01b9bcf23f1608f6dad6823c3b.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Батраков рассказал о своем прозвище в «Галатасарае»",
-      "link": "https://lenta.ru/news/2026/12/02/batrakov-rasskazal-o-svoem-prozvische-v-galatasarae/",
+      "title": "ВСУ выпустили по регионам России почти тысячу беспилотников. Зафиксированы масштабные повреждения",
+      "link": "https://lenta.ru/news/2026/12/03/long-nalet/",
       "date": "Thu, 03 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/02/19/20261202194036726/pic_ad0277dd78e2ebe15012fc75e59c61c9.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/03/08/20261203084037260/pic_63de4d2f5d5708262a574e94f592e802.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Онколог назвал схожие с гастритом симптомы рака желудка",
-      "link": "https://lenta.ru/news/2026/12/03/onkolog-nazval-shozhie-s-gastritom-simptomy-raka-zheludka/",
+      "title": "США не позвали на саммит G20 руководство МВФ и Всемирного банка",
+      "link": "https://lenta.ru/news/2026/12/03/ssha-ne-pozvali-na-sammit-g20-rukovodstvo-mvf-i-vsemirnogo-banka/",
       "date": "Thu, 03 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/02/19/20261202194824822/pic_a2d5ff6650f58e3930e3dbfad2681ecd.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/03/08/20261203085113272/pic_ac5b4d67ac4dc4f1088970d7b41c9a50.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "В Совфеде высказались о переговорах с Европой",
-      "link": "https://lenta.ru/news/2026/12/03/v-sovfede-vyskazalis-o-peregovorah-s-evropoy/",
+      "title": "Стало известно об отступлении ВСУ под Славянском",
+      "link": "https://lenta.ru/news/2026/12/03/stalo-izvestno-ob-otstuplenii-vsu-pod-slavyanskom/",
       "date": "Thu, 03 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/03/06/20261203063440080/pic_d427c793edb29c95f1c67901ff968e61.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/03/08/20261203084931975/pic_92fbc837d2a79d4603573eb633a02fbb.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "Как работает Барнаульская гордума и на что город потратит 35,6 млрд рублей?",
-      "link": "https://www.amic.ru/news/kak-rabotaet-barnaulskaya-gorduma-i-na-chto-gorod-potratit-356-mlrd-rubley-597932",
+      "title": "Земельный вопрос. Турчак высказался о передаче участков ТГУ в фонд республики",
+      "link": "https://www.amic.ru/news/zemelnyy-vopros-turchak-vyskazalsya-o-peredache-uchastkov-tgu-v-fond-respubliki-598030",
       "date": "Thu, 03 Dec 2026",
-      "description": "Председатель БГД Галина Буевич рассказала о главных задачах депутатов и планах на 2027 год",
-      "image": "https://www.amic.ru/images/news/news/597932_size2.jpg"
+      "description": "Передача университетских земель в собственность региона стала результатом работы, продолжавшейся несколько лет",
+      "image": "https://www.amic.ru/images/news/news/598030_size2.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "Россиянам рассказали, когда рефинансирование делает кредит дороже",
-      "link": "https://www.amic.ru/news/rossiyanam-rasskazali-kogda-refinansirovanie-delaet-kredit-dorozhe-597968",
+      "title": "В Республике Алтай женщина не справилась с управлением и перевернулась",
+      "link": "https://www.amic.ru/news/v-respublike-altay-zhenschina-ne-spravilas-s-upravleniem-i-perevernulas-na-inomarke-598013",
       "date": "Thu, 03 Dec 2026",
-      "description": "Попытка снизить нагрузку может обернуться дополнительной переплатой",
-      "image": "https://www.amic.ru/images/news/news/554627_size2.jpg"
+      "description": "На место происшествия вызвали бригаду скорой медицинской помощи",
+      "image": "https://www.amic.ru/images/news/news/598013_size2.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "Томенко и Романенко поздравили юристов Алтайского края с профессиональным праздником",
-      "link": "https://www.amic.ru/news/tomenko-i-romanenko-pozdravili-yuristov-altayskogo-kraya-s-professionalnym-prazdnikom-598010",
+      "title": "Фонд \"Новые решения\" направил 20 тонн гуманитарной помощи в зону СВО",
+      "link": "https://www.amic.ru/news/fond-novye-resheniya-napravil-20-tonn-gumanitarnoy-pomoschi-v-zonu-svo-598026",
       "date": "Thu, 03 Dec 2026",
-      "description": "Работа юристов имеет большое значение для жителей Алтайского края",
-      "image": "https://www.amic.ru/images/news/news/534737_size2.jpg"
+      "description": "В состав партии вошли строительные материалы, продукты питания, постельные принадлежности, оборудование для обогрева и электроснаб",
+      "image": "https://www.amic.ru/images/news/news/598026_size2.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "Глава Республики Алтай Андрей Турчак проведет прямую линию 3 декабря",
-      "link": "https://www.amic.ru/news/glava-respubliki-altay-andrey-turchak-provedet-pryamuyu-liniyu-3-dekabrya-598011",
+      "title": "Путин подписал пакет законов об ужесточении наказаний за экономические преступления",
+      "link": "https://www.amic.ru/news/putin-podpisal-paket-zakonov-ob-uzhestochenii-nakazaniy-za-ekonomicheskie-prestupleniya-598012",
       "date": "Thu, 03 Dec 2026",
-      "description": "Жители отправили главе региона более тысячи обращений",
-      "image": "https://www.amic.ru/images/news/news/598011_size2.jpg"
+      "description": "Максимальный штраф за незаконное предпринимательство увеличили с 300 тысяч до 1,5 миллиона рублей",
+      "image": "https://www.amic.ru/images/news/news/583964_size2.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "Стали известны самые бюджетные перелеты за границу на Новый год",
-      "link": "https://www.amic.ru/news/stali-izvestny-samye-byudzhetnye-perelety-za-granicu-na-novyy-god-598001",
+      "title": "Новая зеленая красавица. На площади Свободы в Барнауле начали устанавливать елку",
+      "link": "https://www.amic.ru/news/novaya-zelenaya-krasavica-na-ploschadi-svobody-v-barnaule-nachali-ustanavlivat-elku-598025",
       "date": "Thu, 03 Dec 2026",
-      "description": "Приведенные суммы рассчитаны на основе отдельных забронированных авиабилетов на период новогодних праздников",
-      "image": "https://www.amic.ru/images/news/news/580560_size2.jpg"
+      "description": "Рабочие собирают металлический каркас дерева и готовят праздничные украшения",
+      "image": "https://www.amic.ru/images/news/news/598025_size2.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "В России предложили прививать от ВПЧ не только девочек, но и мальчиков",
-      "link": "https://www.amic.ru/news/v-rossii-predlozhili-privivat-ot-vpch-ne-tolko-devochek-no-i-malchikov-597999",
+      "title": "\"Очень сказочные дела\". Каким вышел новый фильм ТНТ — главный новогодний проект года",
+      "link": "https://www.amic.ru/news/ochen-skazochnye-dela-kakim-vyshel-novyy-film-tnt--glavnyy-novogodniy-proekt-goda-598023",
       "date": "Thu, 03 Dec 2026",
-      "description": "Вопрос вакцинации мальчиков обсуждается в медицинском сообществе и находит поддержку среди инфекционистов и вирусологов",
-      "image": "https://www.amic.ru/images/news/news/547351_size2.jpg"
+      "description": "Да-да, это не шутка. Телеканал продолжает выпускать новогодние фильмы, у которых есть поклонники и хейтеры. В этот раз получилось ",
+      "image": "https://www.amic.ru/images/news/news/598023_size2.jpg"
     }
   ]
 }
