@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04 05:01",
+  "updated": "2026-12-04 07:01",
   "categories": [
     "Мир",
     "Европа",
@@ -15,8 +15,8 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Политик Гэллоуэй: стенограмма разговора Бернэма и Макрона похожа на правду",
-      "link": "https://tass.ru/mezhdunarodnaya-panorama/28382763",
+      "title": "Сняты ограничения работы аэропорта Саратова",
+      "link": "https://tass.ru/ekonomika/28382853",
       "date": "Fri, 04 Dec 2026",
       "description": "",
       "image": ""
@@ -24,35 +24,8 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "В МИД РФ заявили о разногласиях по декларации G20",
-      "link": "https://tass.ru/politika/28382761",
-      "date": "Fri, 04 Dec 2026",
-      "description": "Россия работает над их устранением, сообщил посол по особым поручениям российского внешнеполитического ведомства Марат Бердыев",
-      "image": ""
-    },
-    {
-      "region": "Мир",
-      "source": "ТАСС",
-      "title": "В Южной Осетии глава предприятия возместил государству ущерб в 18 млн рублей",
-      "link": "https://tass.ru/ekonomika/28382739",
-      "date": "Fri, 04 Dec 2026",
-      "description": "Директора госпредприятия обвинили в превышении должностных полномочий",
-      "image": ""
-    },
-    {
-      "region": "Мир",
-      "source": "ТАСС",
-      "title": "В ООН не стали комментировать задержание Акинченко",
-      "link": "https://tass.ru/obschestvo/28382757",
-      "date": "Fri, 04 Dec 2026",
-      "description": "Не на данном этапе, заявил представитель генсека организации Стефан Дюжаррик",
-      "image": ""
-    },
-    {
-      "region": "Мир",
-      "source": "ТАСС",
-      "title": "На Камчатке за неделю произошло 15 землетрясений",
-      "link": "https://tass.ru/proisshestviya/28382755",
+      "title": "В Южной группировке рассказали о практиках борьбы со стрессом в боевых действиях",
+      "link": "https://tass.ru/armiya-i-opk/28382851",
       "date": "Fri, 04 Dec 2026",
       "description": "",
       "image": ""
@@ -60,11 +33,38 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Захарова: НАТО тратит миллиарды на военные расходы из-за \"угрозы\" РФ",
-      "link": "https://tass.ru/politika/28382743",
+      "title": "ЛДПР попросит ФАС проверить, как формируются цены на новостройки",
+      "link": "https://tass.ru/ekonomika/28382849",
       "date": "Fri, 04 Dec 2026",
-      "description": "Действия альянса идут в ущерб решению проблем в экономике, социальной сфере и образовании, добавила официальный представитель МИД ",
-      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20261204/9618781.jpg"
+      "description": "Важно понимать, где расходы объективно выросли, а где спрятаны необоснованные наценки, отметила председатель комитета Госдумы по т",
+      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20261204/9618903.jpg"
+    },
+    {
+      "region": "Мир",
+      "source": "ТАСС",
+      "title": "Маск надеется, что КНР и ЕС в декабре одобрят систему автопилота Tesla",
+      "link": "https://tass.ru/ekonomika/28382847",
+      "date": "Fri, 04 Dec 2026",
+      "description": "В разработке используются нейросети для распознавания объектов и принятия решений",
+      "image": ""
+    },
+    {
+      "region": "Мир",
+      "source": "ТАСС",
+      "title": "Онищенко: выявленный в РФ вариант ковида не имеет новых симптомов",
+      "link": "https://tass.ru/obschestvo/28382843",
+      "date": "Fri, 04 Dec 2026",
+      "description": "Наблюдение за изменениями коронавируса осуществляется на глобальном уровне, отметил заместитель президента Российской академии обр",
+      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20261204/9618895.jpg"
+    },
+    {
+      "region": "Мир",
+      "source": "ТАСС",
+      "title": "ТАСС: в Запорожской области ВС РФ сформировали огневые карманы для ВСУ",
+      "link": "https://tass.ru/armiya-i-opk/28382845",
+      "date": "Fri, 04 Dec 2026",
+      "description": "Речь идет сразу о нескольких участках в регионе, отметили силовики",
+      "image": ""
     },
     {
       "region": "Мир",
@@ -78,11 +78,20 @@
     {
       "region": "Мир",
       "source": "BBC World",
-      "title": "Tech companies issue urgent call for advanced security over AI threat",
-      "link": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+      "title": "Carney abandons 2030 climate target as his major projects bill advances",
+      "link": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
       "date": "Thu, 03 Dec 2026",
-      "description": "Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6720/live/68e1be20-ef21-11f1-99a1-253766e7ad8b.jpg"
+      "description": "Carney says previous climate goals don't meet current challenges facing Canada, while Bill C-39, which speeds major projects appro",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/28e8/live/0562ea60-ef65-11f1-8d3a-df41663ad6e4.jpg"
+    },
+    {
+      "region": "Мир",
+      "source": "BBC World",
+      "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+      "link": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+      "date": "Thu, 03 Dec 2026",
+      "description": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/635a/live/60a3e8c0-eefc-11f1-a5b4-fff2d6983830.jpg"
     },
     {
       "region": "Мир",
@@ -112,21 +121,21 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/412f/live/58e4c990-ef35-11f1-a793-e34931e6e386.jpg"
     },
     {
-      "region": "Мир",
-      "source": "BBC World",
-      "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
-      "link": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
-      "date": "Thu, 03 Dec 2026",
-      "description": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/635a/live/60a3e8c0-eefc-11f1-a5b4-fff2d6983830.jpg"
-    },
-    {
       "region": "Европа",
       "source": "DW Европа",
       "title": "DW",
       "link": "https://www.dw.com/russian/?maca=rus-rss-ru-eu-4384-rdf",
-      "date": "2026-12-03T20:35",
+      "date": "2026-12-03T22:59",
       "description": "News, Analysis and Service from Germany and Europe - in 30 Languages",
+      "image": ""
+    },
+    {
+      "region": "Европа",
+      "source": "DW Европа",
+      "title": "Армения между ЕС и РФ: о чем договорились Путин и Пашинян в Кремле",
+      "link": "https://www.dw.com/ru/армения-между-ес-и-рф-о-чем-договорились-путин-и-пашинян-в-кремле/a-80136002?maca=rus-rss-ru-eu-4384-rdf",
+      "date": "2026-12-03T20:35",
+      "description": "На встрече Владимира Путина и Никола Пашиняна в Кремле обсуждался ряд вопросов: вывод российских пограничников, экономические прое",
       "image": ""
     },
     {
@@ -166,13 +175,13 @@
       "image": ""
     },
     {
-      "region": "Европа",
-      "source": "DW Европа",
-      "title": "Экспорт российского СПГ вырос на 12%, несмотря на санкции",
-      "link": "https://www.dw.com/ru/экспорт-российского-спг-вырос-на-12-несмотря-на-санкции/a-80132423?maca=rus-rss-ru-eu-4384-rdf",
-      "date": "2026-12-03T14:52",
-      "description": "Экспорт российского СПГ за январь - ноябрь вырос на 12,4% и достиг почти 32 млн тонн. Почти 44% поставок пришлись на страны ЕС, ко",
-      "image": ""
+      "region": "США",
+      "source": "NPR News",
+      "title": "Supreme Court rules against parent challenging state vaccine laws on religious grounds",
+      "link": "https://www.npr.org/2026/12/03/nx-s1-6051056/supreme-court-vaccines-maine-childs",
+      "date": "Thu, 03 Dec 2026",
+      "description": "The court denied a request from a Maine parent for his son to be exempted from state-mandated vaccines.",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1024x683+0+0/resize/1024x683!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F08%2F8e%2F9e93b4914865a7028a06138e0993%2Fgettyimages-2299615542-1.jpg"
     },
     {
       "region": "США",
@@ -220,13 +229,31 @@
       "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2100x1500+0+0/resize/2100x1500!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F19%2F50%2Fa5e26a194998bd10ffdddd2155c7%2Ffacetime-dreadful-final.jpg"
     },
     {
-      "region": "США",
-      "source": "NPR News",
-      "title": "India&apos;s parliament expansion draws scrutiny over gerrymandering, Modi gains",
-      "link": "https://www.npr.org/2026/12/03/g-s1-156762/indias-parliament-expansion-draws-scrutiny-over-gerrymandering-modi-gains",
-      "date": "Thu, 03 Dec 2026",
-      "description": "The expansion ties to delimitation, potentially affecting representation between northern and southern states. Critics fear it cou",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7688x5125+0+0/resize/7688x5125!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa4%2F83%2F3f4f13ff4bc0bc0e75c4c41eb23f%2Fap26337441754642.jpg"
+      "region": "Азия",
+      "source": "Straits Times",
+      "title": "Murdoch cousin resigns after degrading abuse survivor: Media",
+      "link": "https://www.straitstimes.com/asia/australianz/murdoch-cousin-resigns-after-degrading-abuse-survivor-media",
+      "date": "Fri, 04 Dec 2026",
+      "description": "Matt Handbury, a cousin of media mogul Rupert Murdoch, resigned as chair of the tech company Blueshyft.",
+      "image": ""
+    },
+    {
+      "region": "Азия",
+      "source": "Straits Times",
+      "title": "Philippine Vice-President Duterte set to take the stand at impeachment trial",
+      "link": "https://www.straitstimes.com/asia/se-asia/philippine-vice-president-duterte-set-to-take-the-stand-at-impeachment-trial",
+      "date": "Fri, 04 Dec 2026",
+      "description": "Sara Duterte, daughter of ex-president Rodrigo Duterte, has dismissed the impeachment trial as political harassment.",
+      "image": ""
+    },
+    {
+      "region": "Азия",
+      "source": "Straits Times",
+      "title": "North Korea’s Kim says China visit advanced ties to new stage, returns home",
+      "link": "https://www.straitstimes.com/asia/east-asia/north-koreas-kim-says-china-visit-advanced-ties-to-new-stage-returns-home",
+      "date": "Fri, 04 Dec 2026",
+      "description": "The visit was the first state visit to China by a North Korean leader in more than four decades.",
+      "image": ""
     },
     {
       "region": "Азия",
@@ -235,15 +262,6 @@
       "link": "https://www.straitstimes.com/asia/se-asia/cambodian-town-seeks-to-turn-french-connection-into-heritage-gold",
       "date": "Fri, 04 Dec 2026",
       "description": "Battambang hopes its unique buildings will help it get onto the UNESCO World Heritage List.",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Straits Times",
-      "title": "China moves US scholar Min Zin to criminal detention facility, State Department says",
-      "link": "https://www.straitstimes.com/asia/east-asia/china-moves-us-scholar-min-zin-to-criminal-detention-facility-state-dept-says",
-      "date": "Fri, 04 Dec 2026",
-      "description": "It comes ahead of a high-profile meeting between US President Donald Trump and Chinese President Xi Jinping.",
       "image": ""
     },
     {
@@ -262,24 +280,6 @@
       "link": "https://www.straitstimes.com/asia/south-asia/indias-spicejet-to-operate-no-more-than-two-flights-on-thursday-source-says",
       "date": "Fri, 04 Dec 2026",
       "description": "It's a sign the carrier is coming under increasing financial stress.",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Straits Times",
-      "title": "Malaysian students, parents upset as SPM leak forces resits and disrupts holiday plans",
-      "link": "https://www.straitstimes.com/asia/se-asia/students-parents-upset-as-spm-leak-forces-resits-and-disrupts-holiday-plans",
-      "date": "Thu, 03 Dec 2026",
-      "description": "More than 420,000 candidates are preparing to resit papers.",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Straits Times",
-      "title": "South Korea’s shipyards are booming. But where are the workers?",
-      "link": "https://www.straitstimes.com/asia/east-asia/s-koreas-shipyards-are-booming-but-where-are-the-workers",
-      "date": "Thu, 03 Dec 2026",
-      "description": "Training new workers and retaining talent are critical to South Korea's shipbuilding revival.",
       "image": ""
     },
     {
@@ -339,6 +339,15 @@
     {
       "region": "Таиланд",
       "source": "The Thaiger",
+      "title": "Thailand weather today, 4 December: heavy rain in 7 provinces, Bangkok a few showers",
+      "link": "https://thethaiger.com/hot-news/weather/thailand-weather-today-4-december-2026",
+      "date": "Thu, 03 Dec 2026",
+      "description": "Heavy rain hits 7 provinces across the South today, with Surat Thani, Songkhla and Narathiwat worst affected. Bangkok stays cloudy",
+      "image": "https://thethaiger.com/wp-content/uploads/2026/09/weather-today-storm.jpg"
+    },
+    {
+      "region": "Таиланд",
+      "source": "The Thaiger",
       "title": "Chinese Muay Thai trainer to be deported over anti-Thailand video",
       "link": "https://thethaiger.com/news/national/chinese-muay-thai-trainer-deported-video-thailand-dangerous",
       "date": "Thu, 03 Dec 2026",
@@ -380,15 +389,6 @@
       "date": "Thu, 03 Dec 2026",
       "description": "A Japanese passenger criticised Thai Airways, saying the airline took two months to respond to a compensation request following th",
       "image": "https://thethaiger.com/wp-content/uploads/2026/12/Thaiger-News-Cover-Picture-with-Template-2026-12-03T162622.861.jpg"
-    },
-    {
-      "region": "Таиланд",
-      "source": "The Thaiger",
-      "title": "Who is Nychaa Nuttanicha, the Thai actress linked to GOT7&#8217;s BamBam",
-      "link": "https://thethaiger.com/thai-life/entertainment/who-is-nychaa-nuttanicha-the-thai-actress-linked-to-got7s-bambam",
-      "date": "Thu, 03 Dec 2026",
-      "description": "If you found Nychaa Nuttanicha through BamBam&#8217;s WONDERING music video, or through the Paris photos now circulating among fan",
-      "image": "https://thethaiger.com/wp-content/uploads/2026/12/cover-nychaa-nuttanicha.jpg"
     },
     {
       "region": "Таиланд",
@@ -438,110 +438,110 @@
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Спецпредставитель Путина объяснил задержание журналиста Первого канала в США",
-      "link": "https://lenta.ru/news/2026/12/04/spetspredstavitel-putina-ob-yasnil-zaderzhanie-zhurnalista-pervogo-kanala-v-ssha/",
+      "title": "Сексолог дала советы для сохранения сексуальной жизни в пожилом возрасте",
+      "link": "https://lenta.ru/news/2026/12/04/seksolog-dala-sovety-dlya-sohraneniya-seksualnoy-zhizni-v-pozhilom-vozraste/",
       "date": "Fri, 04 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/04/00/20261204005437052/pic_fb2a2949c6bdf33cfd15a73370ddd5ff.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/02/12/20261202122853439/pic_7846bc3d12855b400dedf9c2cb53c7c8.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Психолог обратилась к российским родителям с важным советом",
-      "link": "https://lenta.ru/news/2026/12/04/psiholog/",
+      "title": "В ОП предложили ввести бесплатный проезд на Новый год",
+      "link": "https://lenta.ru/news/2026/12/04/v-op-predlozhili-vvesti-besplatnyy-proezd-na-novyy-god/",
       "date": "Fri, 04 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/04/00/20261204005226341/pic_6906d0b79520ba36b2be31f548542265.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/04/02/20261204025352030/pic_98ef0ad32052751b8229a71315b17def.jpeg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Губернатор российского региона рассказал о серьезных последствиях массированного удара ВСУ",
-      "link": "https://lenta.ru/news/2026/12/04/lyudi-pogibli-pri-massirovannoy-atake-bpla-na-rossiyskiy-region/",
+      "title": "Экс-боец ВСУ рассказал о причастной к пыткам российских пленных женщине-медике",
+      "link": "https://lenta.ru/news/2026/12/04/eks-boets-vsu-rasskazal-o-prichastnoy-k-pytkam-rossiyskih-plennyh-zhenschine-medike/",
       "date": "Fri, 04 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/04/00/20261204005026685/pic_014c69d69902bab2011d0abebee024bb.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/04/02/20261204025251103/pic_0a0fc9a0a7c32899924d5bf7a0690569.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Раскрыт виновный в краже колеса от лунохода",
-      "link": "https://lenta.ru/news/2026/12/04/raskryt-vinovnyy-v-krazhe-kolesa-ot-lunohoda/",
+      "title": "Рубио напугал министров стран НАТО российскими ракетами",
+      "link": "https://lenta.ru/news/2026/12/04/rubio-napugal-natovskih-ministrov-rossiyskimi-raketami/",
       "date": "Fri, 04 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/04/00/20261204004050960/pic_1eaba29d35985eef35b661988d84fb80.jpg"
+      "image": "https://icdn.lenta.ru/assets/webpack/images/lenta_og.8735b949.png"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "В России рассказали о прорывных технологиях в строительстве атомных ледоколов",
-      "link": "https://lenta.ru/news/2026/12/04/v-rossii-rasskazali-o-proryvnyh-tehnologiyah-v-stroitelstve-atomnyh-ledokolov/",
+      "title": "Во Франции пообещали призвать Зеленского к переговорам о мире",
+      "link": "https://lenta.ru/news/2026/12/04/vo-frantsii-poobeschali-prizvat-zelenskogo-k-peregovoram-o-mire/",
       "date": "Fri, 04 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/04/00/20261204003540540/pic_5e0a4730fc94a9368f877ceee421f503.jpg"
+      "image": "https://icdn.lenta.ru/assets/webpack/images/lenta_og.8735b949.png"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Захарова назвала поддержку Украины долгосрочной стратегией НАТО",
-      "link": "https://lenta.ru/news/2026/12/04/zaharova-nazvala-podderzhku-ukrainy-dolgosrochnoy-strategiey-nato/",
+      "title": "Страна ЕС оплатила исследование с выгодным для себя военным прогнозом",
+      "link": "https://lenta.ru/news/2026/12/04/odna-strana-evrosoyuza-oplatila-issledovanie-s-vygodnym-dlya-sebya-voennym-prognozom/",
       "date": "Fri, 04 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/04/00/20261204003245796/pic_4f081b84631abdceacc5227d8577ff6c.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/04/02/20261204023008728/pic_13096e2e5e1cb34a03c902b698d6dc4e.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "Такой день. Прямая линия с Виктором Томенко и повышение числа субсидированных авиарейсов",
-      "link": "https://www.amic.ru/news/takoy-den-pryamaya-liniya-s-viktorom-tomenko-i-povyshenie-chisla-subsidirovannyh-aviareysov-598099",
-      "date": "Thu, 03 Dec 2026",
-      "description": "О главных событиях России и Алтайского края за 3 декабря",
-      "image": "https://www.amic.ru/images/news/news/598099_size2.jpg"
+      "title": "Мороз и солнце. Как Барнаул встретил первые декабрьские холода",
+      "link": "https://www.amic.ru/news/moroz-i-solnce-kak-barnaul-vstretil-pervye-dekabrskie-holoda-598046",
+      "date": "Fri, 04 Dec 2026",
+      "description": "Судя по прогнозам синоптиков, морозы задержатся в краевой столице лишь до конца недели",
+      "image": "https://www.amic.ru/images/news/news/598046_size2.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "В Советском районе сняли режим повышенной готовности из-за медведей",
-      "link": "https://www.amic.ru/news/v-sovetskom-rayone-snyali-rezhim-povyshennoy-gotovnosti-iz-za-medvedey-598098",
-      "date": "Thu, 03 Dec 2026",
-      "description": "Появление хищников на территории района прекратилось",
-      "image": "https://www.amic.ru/images/news/news/598098_size2.jpg"
+      "title": "Как отмечают Введение во храм Пресвятой Богородицы и что нельзя делать в этот день?",
+      "link": "https://www.amic.ru/news/kak-otmechayut-vvedenie-vo-hram-presvyatoy-bogorodicy-i-chto-nelzya-delat-v-etot-den-473275",
+      "date": "Fri, 04 Dec 2026",
+      "description": "Предки считали, что с этого дня начиналась настоящая зима и отказывались от пышных застольев",
+      "image": "https://www.amic.ru/images/news/news/498119_size2.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "Нутрициолог назвала самые полезные новогодние блюда",
-      "link": "https://www.amic.ru/news/nutriciolog-nazvala-samye-poleznye-novogodnie-blyuda-598097",
-      "date": "Thu, 03 Dec 2026",
-      "description": "Специалист посоветовала включить в праздничное меню рыбу",
-      "image": "https://www.amic.ru/images/news/news/575167_size2.jpg"
+      "title": "Барнаульские модели взяли главные титулы на международном конкурсе в Петербурге",
+      "link": "https://www.amic.ru/news/barnaulskie-modeli-vzyali-glavnye-tituly-na-mezhdunarodnom-konkurse-v-peterburge-598061",
+      "date": "Fri, 04 Dec 2026",
+      "description": "Сергей Востриков и Виктория Житарчук заявили о себе на престижном конкурсе",
+      "image": "https://www.amic.ru/images/news/news/598061_size2.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "Как изменились цены в Республике Алтай прошедшей осенью, сообщили в Банке России",
-      "link": "https://www.amic.ru/news/kak-izmenilis-ceny-v-respublike-altay-proshedshey-osenyu-soobschili-v-banke-rossii-598096",
-      "date": "Thu, 03 Dec 2026",
-      "description": "В октябре цены выросли на 1,06% по сравнению с сентябрем",
-      "image": "https://www.amic.ru/images/news/news/498060_size2.jpg"
+      "title": "Барнаульские следж-хоккеисты завоевали серебро международного фестиваля",
+      "link": "https://www.amic.ru/news/barnaulskie-sledzh-hokkeisty-zavoevali-serebro-mezhdunarodnogo-festivalya-598066",
+      "date": "Fri, 04 Dec 2026",
+      "description": "Команда выиграла три матча группового этапа и лишь в финале уступила подмосковной \"Дружине\"",
+      "image": "https://www.amic.ru/images/news/news/598066_size2.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "Диетолог посоветовал россиянам не худеть зимой",
-      "link": "https://www.amic.ru/news/dietolog-posovetoval-rossiyanam-ne-hudet-zimoy-598094",
-      "date": "Thu, 03 Dec 2026",
-      "description": "По словам эксперта, риск для здоровья может создать зимний режим работы организма",
-      "image": "https://www.amic.ru/images/news/news/584517_size2.jpg"
+      "title": "Вам решать, куда двигаться. Астрологический прогноз для каждого знака зодиака на 4 декабря",
+      "link": "https://www.amic.ru/news/vam-reshat-kuda-dvigatsya-astrologicheskiy-prognoz-dlya-kazhdogo-znaka-zodiaka-na-4-dekabrya-598022",
+      "date": "Fri, 04 Dec 2026",
+      "description": "Не полагайтесь на идеи других — сегодня это не принесет вам пользы",
+      "image": "https://www.amic.ru/images/news/news/598022_size2.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "Пенсионерка, убившая топором дочь и внука, назвала причину своего поступка",
-      "link": "https://www.amic.ru/news/pensionerka-ubivshaya-toporom-doch-i-vnuka-nazvala-prichinu-svoego-postupka-598092",
-      "date": "Thu, 03 Dec 2026",
-      "description": "Женщина не хотела с ними жить",
-      "image": "https://www.amic.ru/images/news/news/559666_size2.jpg"
+      "title": "\"Этот спор вечен\". Почему сериал \"Сталин\" взбудоражил любителей кино и не только их",
+      "link": "https://www.amic.ru/news/etot-spor-vechen-pochemu-serial-stalin-vzbudorazhil-lyubiteley-kino-i-ne-tolko-ih-598102",
+      "date": "Fri, 04 Dec 2026",
+      "description": "Режиссерскую работу Бортко ругают левые, хвалят депутаты, а консультанты каются за свое участие в ней",
+      "image": "https://www.amic.ru/images/news/news/598102_size2.jpg"
     }
   ]
 }
