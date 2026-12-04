@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04 07:01",
+  "updated": "2026-12-04 09:01",
   "categories": [
     "Мир",
     "Европа",
@@ -15,8 +15,8 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Сняты ограничения работы аэропорта Саратова",
-      "link": "https://tass.ru/ekonomika/28382853",
+      "title": "В Приамурье врачи спасли пациентку, проглотившую гвозди из любопытства",
+      "link": "https://tass.ru/obschestvo/28382931",
       "date": "Fri, 04 Dec 2026",
       "description": "",
       "image": ""
@@ -24,8 +24,17 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "В Южной группировке рассказали о практиках борьбы со стрессом в боевых действиях",
-      "link": "https://tass.ru/armiya-i-opk/28382851",
+      "title": "CNN: Хуанга могли лишить доступа к секретной информации в марте 2026 года",
+      "link": "https://tass.ru/obschestvo/28382927",
+      "date": "Fri, 04 Dec 2026",
+      "description": "Гендиректор Nvidia обладал допуском к государственной тайне с 2019 года, сообщил телеканал",
+      "image": ""
+    },
+    {
+      "region": "Мир",
+      "source": "ТАСС",
+      "title": "В Хабаровске выявили мини-зоопарк без лицензии",
+      "link": "https://tass.ru/obschestvo/28382921",
       "date": "Fri, 04 Dec 2026",
       "description": "",
       "image": ""
@@ -33,37 +42,28 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "ЛДПР попросит ФАС проверить, как формируются цены на новостройки",
-      "link": "https://tass.ru/ekonomika/28382849",
+      "title": "ТАСС: Киев выбрал на обмен террористов под угрозами украинских националистов",
+      "link": "https://tass.ru/armiya-i-opk/28382925",
       "date": "Fri, 04 Dec 2026",
-      "description": "Важно понимать, где расходы объективно выросли, а где спрятаны необоснованные наценки, отметила председатель комитета Госдумы по т",
-      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20261204/9618903.jpg"
-    },
-    {
-      "region": "Мир",
-      "source": "ТАСС",
-      "title": "Маск надеется, что КНР и ЕС в декабре одобрят систему автопилота Tesla",
-      "link": "https://tass.ru/ekonomika/28382847",
-      "date": "Fri, 04 Dec 2026",
-      "description": "В разработке используются нейросети для распознавания объектов и принятия решений",
+      "description": "Киевский режим не может отказать экстремистам из-за страха расправы, сообщил источник агентства",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Онищенко: выявленный в РФ вариант ковида не имеет новых симптомов",
-      "link": "https://tass.ru/obschestvo/28382843",
+      "title": "В ГД сообщили, как не переплачивать за содержание общего имущества в жилом доме",
+      "link": "https://tass.ru/nedvizhimost/28382923",
       "date": "Fri, 04 Dec 2026",
-      "description": "Наблюдение за изменениями коронавируса осуществляется на глобальном уровне, отметил заместитель президента Российской академии обр",
-      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20261204/9618895.jpg"
+      "description": "",
+      "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "ТАСС: в Запорожской области ВС РФ сформировали огневые карманы для ВСУ",
-      "link": "https://tass.ru/armiya-i-opk/28382845",
+      "title": "На Запорожье считают, что заявления о блокаде Калининграда не спасут Киев",
+      "link": "https://tass.ru/politika/28382919",
       "date": "Fri, 04 Dec 2026",
-      "description": "Речь идет сразу о нескольких участках в регионе, отметили силовики",
+      "description": "Стремясь навредить России европейские лидеры делают заявления, которые граничат с провокацией, отметил заместитель председателя Об",
       "image": ""
     },
     {
@@ -80,7 +80,7 @@
       "source": "BBC World",
       "title": "Carney abandons 2030 climate target as his major projects bill advances",
       "link": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
-      "date": "Thu, 03 Dec 2026",
+      "date": "Fri, 04 Dec 2026",
       "description": "Carney says previous climate goals don't meet current challenges facing Canada, while Bill C-39, which speeds major projects appro",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/28e8/live/0562ea60-ef65-11f1-8d3a-df41663ad6e4.jpg"
     },
@@ -105,20 +105,20 @@
     {
       "region": "Мир",
       "source": "BBC World",
-      "title": "Ethiopia backs plans for Prime Minister Abiy to become president",
-      "link": "https://www.bbc.co.uk/news/articles/cwkgrj32pmm1o?at_medium=RSS&at_campaign=rss",
-      "date": "Thu, 03 Dec 2026",
-      "description": "Under the changes, he would be sworn in next April for a six-year term and could stand for re-election once.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/83ce/live/ff1c0300-ef3f-11f1-be65-512cd77945b3.jpg"
-    },
-    {
-      "region": "Мир",
-      "source": "BBC World",
       "title": "China seeks to regulate relationships between humans and robots",
       "link": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
       "date": "Thu, 03 Dec 2026",
       "description": "The proposed rules aim to stop people falling in love with robots and curb \"excessive emotional companionship\".",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/412f/live/58e4c990-ef35-11f1-a793-e34931e6e386.jpg"
+    },
+    {
+      "region": "Мир",
+      "source": "BBC World",
+      "title": "Race to form new Israeli governing coalition hit by ultimatum",
+      "link": "https://www.bbc.co.uk/news/articles/cxr5g723j55ro?at_medium=RSS&at_campaign=rss",
+      "date": "Thu, 03 Dec 2026",
+      "description": "Naftali Bennett says he will not join a government that relies on an Arab party's support and set tough conditions for ultra-Ortho",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/64df/live/76eea8e0-ef15-11f1-99b6-a35a62fa4264.jpg"
     },
     {
       "region": "Европа",
@@ -231,55 +231,55 @@
     {
       "region": "Азия",
       "source": "Straits Times",
-      "title": "Murdoch cousin resigns after degrading abuse survivor: Media",
-      "link": "https://www.straitstimes.com/asia/australianz/murdoch-cousin-resigns-after-degrading-abuse-survivor-media",
+      "title": "Congress embraces oversight of Nvidia after years of deference to Trump",
+      "link": "https://www.straitstimes.com/asia/congress-embraces-oversight-of-nvidia-after-years-of-deference-to-trump",
       "date": "Fri, 04 Dec 2026",
-      "description": "Matt Handbury, a cousin of media mogul Rupert Murdoch, resigned as chair of the tech company Blueshyft.",
+      "description": "WASHINGTON, Dec 3 - Democrats have promised the return of vigorous oversight of the federal government and corporate America when",
       "image": ""
     },
     {
       "region": "Азия",
       "source": "Straits Times",
-      "title": "Philippine Vice-President Duterte set to take the stand at impeachment trial",
-      "link": "https://www.straitstimes.com/asia/se-asia/philippine-vice-president-duterte-set-to-take-the-stand-at-impeachment-trial",
+      "title": "Bored crew on stranded cruise ship play waiting game off Singapore",
+      "link": "https://www.straitstimes.com/asia/se-asia/bored-crew-on-stranded-cruise-ship-play-waiting-game-off-singapore",
       "date": "Fri, 04 Dec 2026",
-      "description": "Sara Duterte, daughter of ex-president Rodrigo Duterte, has dismissed the impeachment trial as political harassment.",
+      "description": "Crew described a life that’s full of tedium, with wastewater problems forcing them to conserve water.",
       "image": ""
     },
     {
       "region": "Азия",
       "source": "Straits Times",
-      "title": "North Korea’s Kim says China visit advanced ties to new stage, returns home",
-      "link": "https://www.straitstimes.com/asia/east-asia/north-koreas-kim-says-china-visit-advanced-ties-to-new-stage-returns-home",
+      "title": "Germany's ties with Taiwan are not up to China, top diplomat in Taipei says",
+      "link": "https://www.straitstimes.com/asia/germanys-ties-with-taiwan-are-not-up-to-china-top-diplomat-in-taipei-says",
       "date": "Fri, 04 Dec 2026",
-      "description": "The visit was the first state visit to China by a North Korean leader in more than four decades.",
+      "description": "TAIPEI, Dec 4 - Berlin's deepening ties with Taiwan are in Germany's national interest given the need to prevent a devastating con",
       "image": ""
     },
     {
       "region": "Азия",
       "source": "Straits Times",
-      "title": "Cambodian city seeks to turn French connection into heritage gold",
-      "link": "https://www.straitstimes.com/asia/se-asia/cambodian-town-seeks-to-turn-french-connection-into-heritage-gold",
+      "title": "Japan’s Lawson tests robot-cooked ramen at 3 convenience stores",
+      "link": "https://www.straitstimes.com/asia/east-asia/japans-lawson-tests-robot-cooked-ramen-at-3-convenience-stores",
       "date": "Fri, 04 Dec 2026",
-      "description": "Battambang hopes its unique buildings will help it get onto the UNESCO World Heritage List.",
+      "description": "After an order is placed, a robot installed in the store’s kitchen cooks the noodles in a rotating pot.",
       "image": ""
     },
     {
       "region": "Азия",
       "source": "Straits Times",
-      "title": "China unveils humanoid military robot ahead of Zhuhai air show",
-      "link": "https://www.straitstimes.com/asia/east-asia/china-unveils-humanoid-military-robot-ahead-of-zhuhai-air-show",
+      "title": "Western Australia rejects data centre after local pushback",
+      "link": "https://www.straitstimes.com/asia/australianz/western-australia-rejects-data-centre-after-local-pushback",
       "date": "Fri, 04 Dec 2026",
-      "description": "BEIJING, Dec 4 - China on Thursday unveiled a life-size humanoid military robot for the first time, showcasing technology it says",
+      "description": "Canberra has bet heavily on a data centre boom but that ambition is increasingly clashing with growing community pushback.",
       "image": ""
     },
     {
       "region": "Азия",
       "source": "Straits Times",
-      "title": "India’s SpiceJet to operate no more than two flights on Thursday, source says",
-      "link": "https://www.straitstimes.com/asia/south-asia/indias-spicejet-to-operate-no-more-than-two-flights-on-thursday-source-says",
+      "title": "Sydney swelters as Australia's first major bushfire-season heatwave takes hold",
+      "link": "https://www.straitstimes.com/asia/sydney-swelters-as-australias-first-major-bushfire-season-heatwave-takes-hold",
       "date": "Fri, 04 Dec 2026",
-      "description": "It's a sign the carrier is coming under increasing financial stress.",
+      "description": "SYDNEY, Dec 4 - Large parts of Australia's southeast, including Sydney, baked in the first major heatwave of summer on Friday, dri",
       "image": ""
     },
     {
@@ -438,110 +438,110 @@
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Сексолог дала советы для сохранения сексуальной жизни в пожилом возрасте",
-      "link": "https://lenta.ru/news/2026/12/04/seksolog-dala-sovety-dlya-sohraneniya-seksualnoy-zhizni-v-pozhilom-vozraste/",
+      "title": "Россиянка проглотила гвозди из любопытства",
+      "link": "https://lenta.ru/news/2026/12/04/rossiyanka-proglotila-gvozdi-iz-lyubopytstva/",
       "date": "Fri, 04 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/02/12/20261202122853439/pic_7846bc3d12855b400dedf9c2cb53c7c8.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/04/04/20261204045029219/pic_9ed01ad9ae045533fdcc46ebfba368bd.jpeg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "В ОП предложили ввести бесплатный проезд на Новый год",
-      "link": "https://lenta.ru/news/2026/12/04/v-op-predlozhili-vvesti-besplatnyy-proezd-na-novyy-god/",
+      "title": "Маск выступил с неожиданным заявлением насчет ИИ",
+      "link": "https://lenta.ru/news/2026/12/04/mask-vystupil-s-neozhidannym-zayavleniem-naschet-ii/",
       "date": "Fri, 04 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/04/02/20261204025352030/pic_98ef0ad32052751b8229a71315b17def.jpeg"
+      "image": "https://icdn.lenta.ru/images/2026/12/04/04/20261204045019354/pic_0520035fd9c445881707836eed09a2a4.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Экс-боец ВСУ рассказал о причастной к пыткам российских пленных женщине-медике",
-      "link": "https://lenta.ru/news/2026/12/04/eks-boets-vsu-rasskazal-o-prichastnoy-k-pytkam-rossiyskih-plennyh-zhenschine-medike/",
+      "title": "Россияне поставили рекорд по количеству обращений на прямую линию с Путиным",
+      "link": "https://lenta.ru/news/2026/12/04/rossiyane-uzhe-postavili-rekord-po-kolichestvu-obrascheniy-na-pryamuyu-liniyu-s-putinym/",
       "date": "Fri, 04 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/04/02/20261204025251103/pic_0a0fc9a0a7c32899924d5bf7a0690569.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/04/04/20261204045133413/pic_d13120b01ae6492da2162ce973e2a6aa.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Рубио напугал министров стран НАТО российскими ракетами",
-      "link": "https://lenta.ru/news/2026/12/04/rubio-napugal-natovskih-ministrov-rossiyskimi-raketami/",
+      "title": "Стало известно о страхе НАТО перед войной с Россией",
+      "link": "https://lenta.ru/news/2026/12/04/stalo-izvestno-o-strahe-nato-pered-voynoy-s-rossiey/",
       "date": "Fri, 04 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/assets/webpack/images/lenta_og.8735b949.png"
+      "image": "https://icdn.lenta.ru/images/2026/12/04/04/20261204044716150/pic_c5e9e9e1425bc567d673fd0b464afa98.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Во Франции пообещали призвать Зеленского к переговорам о мире",
-      "link": "https://lenta.ru/news/2026/12/04/vo-frantsii-poobeschali-prizvat-zelenskogo-k-peregovoram-o-mire/",
+      "title": "Россиянам назвали способ встретить январь не без денег",
+      "link": "https://lenta.ru/news/2026/12/04/rossiyanam-nazvali-sposob-vstretit-yanvar-ne-bez-deneg/",
       "date": "Fri, 04 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/assets/webpack/images/lenta_og.8735b949.png"
+      "image": "https://icdn.lenta.ru/images/2026/12/04/04/20261204044559405/pic_cdeb7dd09575ba72dc190e71b2d89897.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Страна ЕС оплатила исследование с выгодным для себя военным прогнозом",
-      "link": "https://lenta.ru/news/2026/12/04/odna-strana-evrosoyuza-oplatila-issledovanie-s-vygodnym-dlya-sebya-voennym-prognozom/",
+      "title": "Сексолог назвала причины исчезновения возбуждения во время интима",
+      "link": "https://lenta.ru/news/2026/12/04/seksolog-nazvala-prichiny-ischeznoveniya-vozbuzhdeniya-vo-vremya-intima/",
       "date": "Fri, 04 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/04/02/20261204023008728/pic_13096e2e5e1cb34a03c902b698d6dc4e.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/03/11/20261203112711327/pic_efe2077feaaeaf7ac52961e8cda796a4.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "Мороз и солнце. Как Барнаул встретил первые декабрьские холода",
-      "link": "https://www.amic.ru/news/moroz-i-solnce-kak-barnaul-vstretil-pervye-dekabrskie-holoda-598046",
+      "title": "В селе на Алтае из-за нецелесообразности закрыли завод, на котором работало 80 человек",
+      "link": "https://www.amic.ru/news/v-sele-na-altae-iz-za-necelesoobraznosti-zakryli-zavod-na-kotorom-rabotalo-80-chelovek-598058",
       "date": "Fri, 04 Dec 2026",
-      "description": "Судя по прогнозам синоптиков, морозы задержатся в краевой столице лишь до конца недели",
-      "image": "https://www.amic.ru/images/news/news/598046_size2.jpg"
+      "description": "В райцентре Романово прекратил работу маслосырзавод, который входит в группу компаний \"Киприно\"",
+      "image": "https://www.amic.ru/images/news/news/598058_size2.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "Как отмечают Введение во храм Пресвятой Богородицы и что нельзя делать в этот день?",
-      "link": "https://www.amic.ru/news/kak-otmechayut-vvedenie-vo-hram-presvyatoy-bogorodicy-i-chto-nelzya-delat-v-etot-den-473275",
+      "title": "Ветераны исправительной колонии в Рубцовске передали одежду нуждающимся семьям",
+      "link": "https://www.amic.ru/news/veterany-ispravitelnoy-kolonii-v-rubcovske-peredali-odezhdu-nuzhdayuschimsya-semyam-598105",
       "date": "Fri, 04 Dec 2026",
-      "description": "Предки считали, что с этого дня начиналась настоящая зима и отказывались от пышных застольев",
-      "image": "https://www.amic.ru/images/news/news/498119_size2.jpg"
+      "description": "Все переданные вещи находятся в отличном состоянии, предварительно выстираны и аккуратно сложены",
+      "image": "https://www.amic.ru/images/news/news/598105_size2.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "Барнаульские модели взяли главные титулы на международном конкурсе в Петербурге",
-      "link": "https://www.amic.ru/news/barnaulskie-modeli-vzyali-glavnye-tituly-na-mezhdunarodnom-konkurse-v-peterburge-598061",
+      "title": "Три дня — и хватит. Врач назвала максимальный срок хранения холодца",
+      "link": "https://www.amic.ru/news/tri-dnya--i-hvatit-vrach-nazvala-maksimalnyy-srok-hraneniya-holodca-598104",
       "date": "Fri, 04 Dec 2026",
-      "description": "Сергей Востриков и Виктория Житарчук заявили о себе на престижном конкурсе",
-      "image": "https://www.amic.ru/images/news/news/598061_size2.jpg"
+      "description": "Продолжительность хранения холодца зависит от способа его приготовления и состояния упаковки",
+      "image": "https://www.amic.ru/images/news/news/597553_size2.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "Барнаульские следж-хоккеисты завоевали серебро международного фестиваля",
-      "link": "https://www.amic.ru/news/barnaulskie-sledzh-hokkeisty-zavoevali-serebro-mezhdunarodnogo-festivalya-598066",
+      "title": "\"Устали мы это все читать\". Самые острые вопросы прямой линии Андрея Турчака",
+      "link": "https://www.amic.ru/news/ustali-my-eto-vse-chitat-samye-ostrye-voprosy-pryamoy-linii-andreya-turchaka-598101",
       "date": "Fri, 04 Dec 2026",
-      "description": "Команда выиграла три матча группового этапа и лишь в финале уступила подмосковной \"Дружине\"",
-      "image": "https://www.amic.ru/images/news/news/598066_size2.jpg"
+      "description": "Самые острые вопросы прямой линии главы Республики Алтай — в материале amic.ru",
+      "image": "https://www.amic.ru/images/news/news/598101_size2.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "Вам решать, куда двигаться. Астрологический прогноз для каждого знака зодиака на 4 декабря",
-      "link": "https://www.amic.ru/news/vam-reshat-kuda-dvigatsya-astrologicheskiy-prognoz-dlya-kazhdogo-znaka-zodiaka-na-4-dekabrya-598022",
+      "title": "Робот, который боится высоты, и чай для ванны: что подарить на Новый год на любой кошелек",
+      "link": "https://www.amic.ru/news/robot-kotoryy-boitsya-vysoty-i-chay-dlya-vanny-chto-podarit-na-novyy-god-na-lyuboy-koshelek-598054",
       "date": "Fri, 04 Dec 2026",
-      "description": "Не полагайтесь на идеи других — сегодня это не принесет вам пользы",
-      "image": "https://www.amic.ru/images/news/news/598022_size2.jpg"
+      "description": "Нашли необычные варианты подарков на маркетплейсах",
+      "image": "https://www.amic.ru/images/news/news/598054_size2.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "\"Этот спор вечен\". Почему сериал \"Сталин\" взбудоражил любителей кино и не только их",
-      "link": "https://www.amic.ru/news/etot-spor-vechen-pochemu-serial-stalin-vzbudorazhil-lyubiteley-kino-i-ne-tolko-ih-598102",
+      "title": "Женщина за рулем BMW совершила наезд на подростка в Горно-Алтайске",
+      "link": "https://www.amic.ru/news/zhenschina-za-rulem-bmw-sovershila-naezd-na-podrostka-v-gorno-altayske-598103",
       "date": "Fri, 04 Dec 2026",
-      "description": "Режиссерскую работу Бортко ругают левые, хвалят депутаты, а консультанты каются за свое участие в ней",
-      "image": "https://www.amic.ru/images/news/news/598102_size2.jpg"
+      "description": "Материалы происшествия направили в подразделение по делам несовершеннолетних",
+      "image": "https://www.amic.ru/images/news/news/598103_size2.jpg"
     }
   ]
 }
