@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05 07:01",
+  "updated": "2026-12-05 09:01",
   "categories": [
     "Мир",
     "Европа",
@@ -15,17 +15,8 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Трамп ожидает встречи с Си Цзиньпином на саммите G20 в Майами",
-      "link": "https://tass.ru/mezhdunarodnaya-panorama/28386459",
-      "date": "Sat, 05 Dec 2026",
-      "description": "Президент США отметил, что в мероприятии примут участие порядка 35 лидеров",
-      "image": ""
-    },
-    {
-      "region": "Мир",
-      "source": "ТАСС",
-      "title": "Трамп: США ударят по Ирану, если не получится заключить долгосрочную сделку",
-      "link": "https://tass.ru/mezhdunarodnaya-panorama/28386457",
+      "title": "Семь регионов ДФО проявили интерес к проекту ЦОД в Якутии",
+      "link": "https://tass.ru/ekonomika/28386559",
       "date": "Sat, 05 Dec 2026",
       "description": "",
       "image": ""
@@ -33,37 +24,46 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Под Симферополем потушили открытый огонь на двух складах",
-      "link": "https://tass.ru/proisshestviya/28386453",
+      "title": "В Киеве произошли взрывы",
+      "link": "https://tass.ru/proisshestviya/28386557",
       "date": "Sat, 05 Dec 2026",
-      "description": "Площадь возгорания составила 3 тыс. кв. м",
-      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20261205/9621423.png"
-    },
-    {
-      "region": "Мир",
-      "source": "ТАСС",
-      "title": "Беженец из Константиновки рассказал, как называли местных жителей солдаты ВСУ",
-      "link": "https://tass.ru/obschestvo/28386449",
-      "date": "Sat, 05 Dec 2026",
-      "description": "Украинские военнослужащие интересовались только тем, почему гражданские не уезжают из города и называли таких людей ждунами, сообщ",
+      "description": "Действует воздушная тревога",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Волейболист Тупчий объяснил, почему украинская сборная проводит сборы за рубежом",
-      "link": "https://tass.ru/obschestvo/28386447",
+      "title": "В Киеве и девяти регионах Украины объявили воздушную тревогу",
+      "link": "https://tass.ru/proisshestviya/28386555",
       "date": "Sat, 05 Dec 2026",
-      "description": "Многие спортсмены находятся в розыске из-за проблем с документами, заявил член команды",
+      "description": "Речь идет о Киевской, Винницкой, Днепропетровской, Житомирской, Полтавской, Сумской, Черкасской, Черниговской и Харьковской област",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Трамп уверен, что война с Ираном завершится до окончания его срока",
-      "link": "https://tass.ru/mezhdunarodnaya-panorama/28386443",
+      "title": "Разведчики военной комендатуры ЛНР находят около 10 схронов оружия ВСУ в месяц",
+      "link": "https://tass.ru/armiya-i-opk/28386553",
       "date": "Sat, 05 Dec 2026",
-      "description": "Президент США также заявил, что Тегеран просит Вашингтон \"о всевозможных одолжениях\"",
+      "description": "",
+      "image": ""
+    },
+    {
+      "region": "Мир",
+      "source": "ТАСС",
+      "title": "Xinhua: в Китае из-за возгорания в туннеле погибли 22 человека",
+      "link": "https://tass.ru/proisshestviya/28386551",
+      "date": "Sat, 05 Dec 2026",
+      "description": "ЧП произошло в ночь с 4 на 5 декабря в городе Ниндэ",
+      "image": ""
+    },
+    {
+      "region": "Мир",
+      "source": "ТАСС",
+      "title": "Врач Девяткин рассказал, когда штамм ковида PJ.2.1 может стать доминирующим в РФ",
+      "link": "https://tass.ru/obschestvo/28386541",
+      "date": "Sat, 05 Dec 2026",
+      "description": "Это может произойти уже через несколько месяцев, сообщил вирусолог",
       "image": ""
     },
     {
@@ -125,8 +125,17 @@
       "source": "DW Европа",
       "title": "DW",
       "link": "https://www.dw.com/russian/?maca=rus-rss-ru-eu-4384-rdf",
-      "date": "2026-12-04T19:37",
+      "date": "2026-12-05T00:34",
       "description": "News, Analysis and Service from Germany and Europe - in 30 Languages",
+      "image": ""
+    },
+    {
+      "region": "Европа",
+      "source": "DW Европа",
+      "title": "ФРГ и другие страны договорились задерживать суда \"теневого флота\"",
+      "link": "https://www.dw.com/ru/фрг-и-другие-страны-договорились-задерживать-суда-теневого-флота/a-80146794?maca=rus-rss-ru-eu-4384-rdf",
+      "date": "2026-12-04T19:37",
+      "description": "Германия готова присоединиться к задержанию судов \"теневого флота\" РФ. В Париже 20 стран договорились усилить давление на Россию, ",
       "image": ""
     },
     {
@@ -163,15 +172,6 @@
       "link": "https://www.dw.com/ru/чп-в-ядерном-центре-сарова-фрг-требует-прозрачности-и-расследования/a-80143567?maca=rus-rss-ru-eu-4384-rdf",
       "date": "2026-12-04T14:59",
       "description": "После сообщений о гибели сотрудников в ядерном центре в Сарове власти Германии потребовали от России разъяснений. В Берлине заявил",
-      "image": ""
-    },
-    {
-      "region": "Европа",
-      "source": "DW Европа",
-      "title": "В ПАСЕ просят объявить ФСБ, СВР и ГРУ террористическими организациями",
-      "link": "https://www.dw.com/ru/в-пасе-просят-объявить-фсб-свр-и-гру-террористическими-организациями/a-80142576?maca=rus-rss-ru-eu-4384-rdf",
-      "date": "2026-12-04T13:48",
-      "description": "Группа депутатов ПАСЕ предложила признать ФСБ, СВР и ГРУ террористическими организациями. Авторы инициативы ссылаются на обвинения",
       "image": ""
     },
     {
@@ -231,6 +231,15 @@
     {
       "region": "Азия",
       "source": "Straits Times",
+      "title": "Malaysia border agency to enforce stringent security checks at RTS Link station",
+      "link": "https://www.straitstimes.com/asia/se-asia/malaysia-border-agency-to-enforce-stringent-security-checks-at-rts-link-station",
+      "date": "Sat, 05 Dec 2026",
+      "description": "Singapore-bound passengers will have their baggage screened at the Bukit Chagar RTS Link station.",
+      "image": ""
+    },
+    {
+      "region": "Азия",
+      "source": "Straits Times",
       "title": "Nvidia's Huang to appear before US House intelligence panel on December 10",
       "link": "https://www.straitstimes.com/asia/nvidias-huang-to-appear-before-us-house-intelligence-panel-on-december-10",
       "date": "Sat, 05 Dec 2026",
@@ -249,19 +258,10 @@
     {
       "region": "Азия",
       "source": "Straits Times",
-      "title": "Militants take hostages at Barrick mining project in Pakistan",
+      "title": "Militants attack Barrick gold mine in Pakistan, take foreign hostages",
       "link": "https://www.straitstimes.com/asia/militants-take-hostages-at-barrick-mining-project-in-pakistan",
       "date": "Sat, 05 Dec 2026",
       "description": "ISLAMABAD, Dec 5 - Militants attacked a camp at Barrick Mining's Reko Diq copper-gold project in Pakistan's Balochistan province a",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Straits Times",
-      "title": "As Huang falters before lawmakers, Nvidia board confronts governance test",
-      "link": "https://www.straitstimes.com/asia/as-huang-falters-before-lawmakers-nvidia-board-confronts-governance-test",
-      "date": "Sat, 05 Dec 2026",
-      "description": "Dec 4 - It was Nvidia's scandal-hit CEO Jensen Huang who bore the brunt of lawmakers' questions in Washington this week, but the p",
       "image": ""
     },
     {
@@ -276,7 +276,7 @@
     {
       "region": "Азия",
       "source": "Straits Times",
-      "title": "Unit of Singapore-listed firm cleared Kalimantan forest to feed US campervan supply chain",
+      "title": "Unit of Singapore-listed firm cleared Kalimantan forest to feed US camper van supply chain",
       "link": "https://www.straitstimes.com/asia/se-asia/unit-of-singapore-listed-firm-linked-to-indomie-cleared-kalimantan-forest-to-feed-us-campervan",
       "date": "Sat, 05 Dec 2026",
       "description": "The company cleared 503ha of forest that is largely orang utan habitat.",
@@ -438,56 +438,92 @@
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "НАТО запланировало развернуть «автономную зону» на границах России к 2027 году",
-      "link": "https://lenta.ru/news/2026/12/05/nato-zaplanirovalo-razvernut-avtonomnuyu-zonu-na-granitsah-rossii-k-2027-godu/",
+      "title": "На Украине захотели обложить пошлинами ближайшего соседа",
+      "link": "https://lenta.ru/news/2026/12/05/na-ukraine-zahoteli-oblozhit-poshlinami-blizhayshego-soseda/",
       "date": "Sat, 05 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/05/02/20261205025412085/pic_c5e9e9e1425bc567d673fd0b464afa98.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/05/04/20261205042719841/pic_cc530f27279d9bd20d84b88694500563.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Марочко назвал причину вынужденной эвакуации жителей Славянска",
-      "link": "https://lenta.ru/news/2026/12/05/marochko-nazval-prichinu-vynuzhdennoy-evakuatsii-zhiteley-slavyanska/",
+      "title": "Россиянок предупредили о новой схеме обмана с предоплатой в салонах красоты",
+      "link": "https://lenta.ru/news/2026/12/05/rossiyanok-predupredili-o-novoy-sheme-obmana-s-predoplatoy-v-salonah-krasoty/",
       "date": "Sat, 05 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/05/02/20261205025045327/pic_93a6c2a8aac4391bee664d51a9c7857e.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/05/04/20261205045726166/pic_f9f559042469fc6538de8c963d8da3b6.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Американский истребитель потерпел крушение в районе Ормузского пролива",
-      "link": "https://lenta.ru/news/2026/12/05/amerikanskiy-istrebitel-poterpel-krushenie-v-rayone-ormuzskogo-proliva/",
+      "title": "Россиян предупредили о ловушках украинских спецслужб",
+      "link": "https://lenta.ru/news/2026/12/05/rossiyan-predupredili-o-lovushkah-ukrainskih-spetssluzhb/",
       "date": "Sat, 05 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/05/02/20261205022639629/pic_a84f333430b242f2d6b253f0e1c82a40.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/05/04/20261205043329134/pic_326fe56a467828cbd221bd2981842a05.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Депутат ЕП раскрыла последствия займа Киеву для европейцев",
-      "link": "https://lenta.ru/news/2026/12/05/deputat-ep-raskryla-posledstviya-zayma-kievu-dlya-evropeytsev/",
+      "title": "В МИД предупредили россиян о попытках атак со стороны украинских спецслужб",
+      "link": "https://lenta.ru/news/2026/12/05/v-mid-predupredili-rossiyan-o-popytkah-atak-so-storony-ukrainskih-spetssluzhb/",
       "date": "Sat, 05 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/05/02/20261205021923237/pic_57026fa62b6047c4b6ccfa5521489ab3.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/05/04/20261205042723128/pic_030d0af48832a82fd9fd0021cf468457.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Лондон обратился к Москве на русском языке после утечки разговора Бернема и Макрона",
-      "link": "https://lenta.ru/news/2026/12/05/london-obratilsya-k-moskve-na-russkom-yazyke-posle-utechki-razgovora-bernema-i-makrona/",
+      "title": "Финских школьников предупредили о последствиях из-за стремления выучить русский язык",
+      "link": "https://lenta.ru/news/2026/12/04/finskih-shkolnikov-predupredili-o-posledstviyah-iz-za-stremleniya-vyuchit-russkiy-yazyk/",
       "date": "Sat, 05 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/05/02/20261205021834561/pic_f279de11d3e0d0614474c64d459350f3.jpg"
+      "image": "https://icdn.lenta.ru/assets/webpack/images/lenta_og.8735b949.png"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Куба отреагировала на инцидент с самолетом над Гаваной",
-      "link": "https://lenta.ru/news/2026/12/05/kuba-otreagirovala-na-intsident-s-samoletom-nad-gavanoy/",
+      "title": "Трамп анонсировал встречу с Си Цзиньпином",
+      "link": "https://lenta.ru/news/2026/12/05/tramp-anonsiroval-vstrechu/",
       "date": "Sat, 05 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/05/02/20261205021649802/pic_d988e0aea6e77a8f6ff54bad8c09614b.jpg"
+      "image": "https://icdn.lenta.ru/assets/webpack/images/lenta_og.8735b949.png"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "В России признали спортсменом года трехкратного чемпиона мира по плаванию Корнева",
+      "link": "https://www.amic.ru/news/v-rossii-priznali-sportsmenom-goda-trehkratnogo-chempiona-mira-po-plavaniyu-korneva-598192",
+      "date": "Sat, 05 Dec 2026",
+      "description": "Пловец завоевал три золотые медали на чемпионате мира в Пекине",
+      "image": "https://www.amic.ru/images/news/news/598192_size2.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "Российский пловец завоевал третью золотую медаль на чемпионате мира в Пекине",
+      "link": "https://www.amic.ru/news/rossiyskiy-plovec-zavoeval-tretyu-zolotuyu-medal-na-chempionate-mira-v-pekine-598189",
+      "date": "Sat, 05 Dec 2026",
+      "description": "Егор Корнев стал трехкратным чемпионом мира",
+      "image": "https://www.amic.ru/images/news/news/571311_size2.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "Новогодний костюм за вечер: шесть бюджетных идей для родителей, у которых нет времени",
+      "link": "https://www.amic.ru/news/kostyum-na-utrennik-za-vecher-shest-byudzhetnyh-idey-dlya-roditeley-u-kotoryh-net-vremeni-598161",
+      "date": "Sat, 05 Dec 2026",
+      "description": "Превращаем обычную футболку и цветную бумагу в карнавальный наряд",
+      "image": "https://www.amic.ru/images/news/news/598161_size2.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "\"Главное — привлечь внимание\". Как звучит современная реклама на радио в Барнауле",
+      "link": "https://www.amic.ru/news/glavnoe--privlech-vnimanie-kak-zvuchit-sovremennaya-reklama-na-radio-v-barnaule-598166",
+      "date": "Sat, 05 Dec 2026",
+      "description": "Катерина Шелягина рассказала о работе продакт-команды \"ФМ-Продакшн\"",
+      "image": "https://www.amic.ru/images/news/news/598166_size2.jpg"
     },
     {
       "region": "Барнаул",
@@ -506,42 +542,6 @@
       "date": "Sat, 05 Dec 2026",
       "description": "Ночью температура опустится еще ниже",
       "image": "https://www.amic.ru/images/news/news/433735_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "Такой день. Бюджет Барнаула на 2027 год и подготовка к запрету продажи вейпов",
-      "link": "https://www.amic.ru/news/takoy-den-byudzhet-barnaula-na-2027-god-i-podgotovka-k-zapretu-prodazhi-veypov-598186",
-      "date": "Fri, 04 Dec 2026",
-      "description": "О главных событиях России и Алтайского края за 4 декабря",
-      "image": "https://www.amic.ru/images/news/news/513418_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "Врач назвала причины ранней деменции",
-      "link": "https://www.amic.ru/news/vrach-nazvala-prichiny-ranney-demencii-598182",
-      "date": "Fri, 04 Dec 2026",
-      "description": "По словам эксперта, процессы, которые ведут к синдрому, начинаются за несколько десятилетий",
-      "image": "https://www.amic.ru/images/news/news/595598_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "Российским спортсменам запретили выступать на соревнованиях в Польше",
-      "link": "https://www.amic.ru/news/rossiyskim-sportsmenam-zapretili-vystupat-na-sorvenovaniyah-v-polshe-598180",
-      "date": "Fri, 04 Dec 2026",
-      "description": "Ранее допускалось участие россиян в нейтральном статусе",
-      "image": "https://www.amic.ru/images/news/news/571311_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "В России расширили список специальностей для получения образовательного кредита",
-      "link": "https://www.amic.ru/news/v-rossii-rasshirili-spisok-specialnostey-dlya-polucheniya-obrazovatelnogo-kredita-598175",
-      "date": "Fri, 04 Dec 2026",
-      "description": "В перечень вошли популярные гуманитарные направления",
-      "image": "https://www.amic.ru/images/news/news/555328_size2.jpg"
     }
   ]
 }
