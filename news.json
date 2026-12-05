@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06 01:01",
+  "updated": "2026-12-06 03:01",
   "categories": [
     "Мир",
     "Европа",
@@ -15,56 +15,74 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Пушилин заявил о развитии культуры взаимопомощи в ДНР",
-      "link": "https://tass.ru/obschestvo/28388099",
+      "title": "В Махачкале более 50 улиц остались без электричества",
+      "link": "https://tass.ru/obschestvo/28388231",
       "date": "Sat, 05 Dec 2026",
-      "description": "По словам главы региона, в республике действует множество успешных волонтерских проектов",
+      "description": "Отключение произошло из-за возгорания трансформатора",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Пушилин заявил, что в ДНР волонтерство стало нормой для всех поколений",
-      "link": "https://tass.ru/obschestvo/28388091",
+      "title": "RAEX: ответственный бизнес укрепляет кадровый потенциал Смоленской области",
+      "link": "https://tass.ru/ekonomika/28388225",
       "date": "Sat, 05 Dec 2026",
-      "description": "В частности, по словам главы региона, добровольчество становится популярным среди молодежи",
+      "description": "Также повышению привлекательности региона способствует внедрение корпоративных программ поддержки сотрудников и их семей, заявил г",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "В Полтаве произошел взрыв",
-      "link": "https://tass.ru/proisshestviya/28388097",
+      "title": "Шмелева предложила провести международный форум партнеров \"Сириуса\"",
+      "link": "https://tass.ru/obschestvo/28388213",
       "date": "Sat, 05 Dec 2026",
-      "description": "В Полтавской области объявили воздушную тревогу",
+      "description": "Центр получает много просьб о расширении сотрудничества, поскольку имеет сильную педагогическую школу, отметила председатель совет",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Путину показали систему анализа биомаркеров для выявления рака",
-      "link": "https://tass.ru/nauka/28388089",
+      "title": "Пригожин: ИИ-музыка не составит конкуренцию артистам",
+      "link": "https://tass.ru/kultura/28388217",
       "date": "Sat, 05 Dec 2026",
-      "description": "Благодаря разработке можно диагностировать онкологические заболевания на первых стадиях",
-      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20261105/9543583.jpg"
-    },
-    {
-      "region": "Мир",
-      "source": "ТАСС",
-      "title": "Долина готовит выступления в ДНР и ЛНР в 2027 году",
-      "link": "https://tass.ru/kultura/28388051",
-      "date": "Sat, 05 Dec 2026",
-      "description": "Концерты запланированы на август и сентябрь",
+      "description": "По мнению музыкального продюсера, со временем слушатели от нее устанут",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Bloomberg: треть лидеров на саммите G20 не станет жить в гольф-клубе Трампа",
-      "link": "https://tass.ru/mezhdunarodnaya-panorama/28388085",
+      "title": "Глушенков подарил шанс \"Динамо\". \"Зенит\" оступился перед зимней паузой",
+      "link": "https://tass.ru/sport/28388207",
       "date": "Sat, 05 Dec 2026",
-      "description": "Некоторые главы государств \"чувствуют потенциальные ловушки\" для своего политического образа из-за размещения в резиденции президе",
-      "image": ""
+      "description": "Петербургский клуб может упустить возможность уйти на перерыв в ранге лидера",
+      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20261205/9622731.jpg"
+    },
+    {
+      "region": "Мир",
+      "source": "ТАСС",
+      "title": "Путин не удивился сокращениям в Голливуде из-за ИИ",
+      "link": "https://tass.ru/ekonomika/28388215",
+      "date": "Sat, 05 Dec 2026",
+      "description": "Президент отметил, что производимое там кино - массовое",
+      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20260709/9211261.jpg"
+    },
+    {
+      "region": "Мир",
+      "source": "BBC World",
+      "title": "US military executes Fort Hood attacker by firing squad",
+      "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+      "date": "Sat, 05 Dec 2026",
+      "description": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/02a6/live/12b78e20-f008-11f1-8975-399a36592ce4.jpg"
+    },
+    {
+      "region": "Мир",
+      "source": "BBC World",
+      "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
+      "link": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
+      "date": "Sat, 05 Dec 2026",
+      "description": "The Fort Hood attacker's death by firing squad, scheduled for Saturday, will be the first military firing squad execution since 19",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4297/live/e9293c20-f011-11f1-b798-c3540079c0bd.png"
     },
     {
       "region": "Мир",
@@ -103,30 +121,21 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b9ca/live/5e135f40-f06f-11f1-b723-01dcedbb92b1.jpg"
     },
     {
-      "region": "Мир",
-      "source": "BBC World",
-      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
-      "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
-      "date": "Sat, 05 Dec 2026",
-      "description": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and me",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a14b/live/671b5ce0-f05c-11f1-9d29-6f315bc15854.jpg"
-    },
-    {
-      "region": "Мир",
-      "source": "BBC World",
-      "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
-      "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
-      "date": "Sat, 05 Dec 2026",
-      "description": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the nex",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/caf5/live/0e9cdfb0-f05e-11f1-99a1-253766e7ad8b.jpg"
-    },
-    {
       "region": "Европа",
       "source": "DW Европа",
       "title": "DW",
       "link": "https://www.dw.com/russian/?maca=rus-rss-ru-eu-4384-rdf",
-      "date": "2026-12-05T17:25",
+      "date": "2026-12-05T18:12",
       "description": "News, Analysis and Service from Germany and Europe - in 30 Languages",
+      "image": ""
+    },
+    {
+      "region": "Европа",
+      "source": "DW Европа",
+      "title": "Франция вдвое сократит число туристических виз для россиян",
+      "link": "https://www.dw.com/ru/франция-вдвое-сократит-число-туристических-виз-для-россиян/a-80150932?maca=rus-rss-ru-eu-4384-rdf",
+      "date": "2026-12-05T17:25",
+      "description": "Франция к 2027 году вдвое сократит число туристических виз для россиян по сравнению с 2025 годом и усилит контроль за российскими ",
       "image": ""
     },
     {
@@ -166,13 +175,22 @@
       "image": ""
     },
     {
-      "region": "Европа",
-      "source": "DW Европа",
-      "title": "ЕС резко осуждает продолжающиеся атаки РФ на мирное население Украины",
-      "link": "https://www.dw.com/ru/ес-резко-осуждает-продолжающиеся-атаки-рф-на-мирное-население-украины/a-80147241?maca=rus-rss-ru-eu-4384-rdf",
-      "date": "2026-12-05T02:40",
-      "description": "Неизбирательные атаки России направлены исключительно на то, чтобы причинить значительный ущерб гражданскому населению Украины, за",
-      "image": ""
+      "region": "США",
+      "source": "NPR News",
+      "title": "&apos;I am certainly not a hero.&apos; Luigi Mangione pens apology letter ahead of sentencing",
+      "link": "https://www.npr.org/2026/12/05/nx-s1-6066529/luigi-mangione-apology-letter",
+      "date": "Sat, 05 Dec 2026",
+      "description": "In a court filing Saturday, Mangione said any admiration toward him is \"unwarranted and misplaced.\" His lawyers are requesting a s",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1501x1000+0+0/resize/1501x1000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff6%2F26%2F2c3ec260469890d54df65771e9d1%2Fap25342542479378.jpg"
+    },
+    {
+      "region": "США",
+      "source": "NPR News",
+      "title": "Trump pardons jazz singer Billie Holiday, dozens of others",
+      "link": "https://www.npr.org/2026/12/05/nx-s1-6066474/trump-pardons-billie-holiday",
+      "date": "Sat, 05 Dec 2026",
+      "description": "The influential singer was sentenced in 1947 to a year and a day in prison for a federal drug conviction.",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2412x1809+0+597/resize/2412x1809!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fcb%2F8f%2F165548294af6a5e89a65519c3775%2Fgettyimages-50994149.jpg"
     },
     {
       "region": "США",
@@ -209,24 +227,6 @@
       "date": "Sat, 05 Dec 2026",
       "description": "Gunmen have attacked a mining camp in Balochistan, Pakistan, killing four civilians and a security force member. A top official sa",
       "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1200x792+0+0/resize/1200x792!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fcc%2F03%2Feccf3ad4432e80fa608e26efb1d1%2Fap26310488159492.jpg"
-    },
-    {
-      "region": "США",
-      "source": "NPR News",
-      "title": "What an expert in good neighboring wishes you&apos;d do for the folks next door",
-      "link": "https://www.npr.org/2026/12/05/nx-s1-6060574/what-an-expert-in-good-neighboring-wishes-youd-do-for-the-folks-next-door",
-      "date": "Sat, 05 Dec 2026",
-      "description": "David Burton started a program to help people become better neighbors. His hot take? We don&apos;t need more \"good\" neighbors. We",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1200x674+0+0/resize/1200x674!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F22%2Fd9%2F2e6bc0934b27867575a4afadf6a3%2F120426-quilt-gif-128.gif"
-    },
-    {
-      "region": "США",
-      "source": "NPR News",
-      "title": "The U.S. said it deported a Nicaraguan to Mexico. He actually ended up in Africa",
-      "link": "https://www.npr.org/2026/12/05/g-s1-156981/trump-administration-loses-immigrant-mexico-africa",
-      "date": "Sat, 05 Dec 2026",
-      "description": "Advocates say the case of Ruddy Centeno Morales highlights some of the pitfalls of the Trump administration&apos;s rapid deportati",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x3000+0+0/resize/4500x3000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fb3%2Ffb%2Fa417cafc4df09c52863cd847638b%2Fap26241829259454.jpg"
     },
     {
       "region": "Азия",
@@ -438,56 +438,56 @@
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Россияне смогут перевезти свой автомобиль в Крым и обратно поездом",
-      "link": "https://lenta.ru/news/2026/12/05/perevozku-legkovyh-mashin-na-poezde-zapustili-mezhdu-anapoy-i-kerchyu/",
+      "title": "В Раде назвали единственный способ достижения мира",
+      "link": "https://lenta.ru/news/2026/12/05/v-rade-nazvali-edinstvennyy-sposob-dostizheniya-mira/",
       "date": "Sat, 05 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/05/20/20261205205918187/pic_b184dce3f4607ed472ef9e44f28579e5.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/05/22/20261205225438829/pic_723bacca9dd83d3991960261402d8946.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Долина отправится в тур по ЛНР и ДНР",
-      "link": "https://lenta.ru/news/2026/12/05/dolina-otpravitsya-v-tur-po-lnr-i-dnr/",
+      "title": "Билан объяснил решение взять паузу в карьере",
+      "link": "https://lenta.ru/news/2026/12/05/bilan-ob-yasnil-reshenie-vzyat-pauzu-v-kariere/",
       "date": "Sat, 05 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/05/20/20261205205549226/pic_87eb940120b607e7b13386852662fcc2.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/05/22/20261205221252061/pic_359e952c183cb35b01f1ec9a5dd02cff.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Путин удивился выбору стакана и бутылки",
-      "link": "https://lenta.ru/news/2026/12/05/putin-udivilsya-vyboru-stakana-i-butylki/",
+      "title": "Путин заинтересовался тандемным трехквадрупольным масс-спектрометром",
+      "link": "https://lenta.ru/news/2026/12/05/putin-zainteresovalsya-tandemnym-trehkvadrupolnym-mass-spektrometrom/",
       "date": "Sat, 05 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/05/20/20261205204724097/pic_40b57fd4efffeac9645f484c31fc7dcb.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/05/22/20261205225002825/pic_22600358268825599c6f213ff667ecd6.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Минобороны отчиталось о сотнях сбитых БПЛА",
-      "link": "https://lenta.ru/news/2026/12/05/minoborony-otchitalos-o-sotnyah-sbityh-bpla/",
+      "title": "В Европе испугались разрушения из-за «безумцев» Макрона и Бернема",
+      "link": "https://lenta.ru/news/2026/12/05/v-evrope-ispugalis-razrusheniya-iz-za-bezumtsev-makrona-i-bernema/",
       "date": "Sat, 05 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/05/20/20261205203956455/pic_af91e171a526cb8e7a2e9033c8209ec5.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/05/22/20261205224812472/pic_dad5e5586f53030050394f8c02df52e5.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Трамп забрал себе золотую лопату с церемонии закладки завода",
-      "link": "https://lenta.ru/news/2026/12/05/tramp-zabral-sebe-zolotuyu-lopatu-s-tseremonii-zakladki-zavoda/",
+      "title": "Фицо раскрыл необычную причину помощи ЕС Украине",
+      "link": "https://lenta.ru/news/2026/12/05/fitso-raskryl-neobychnuyu-prichinu-pomoschi-es-ukraine/",
       "date": "Sat, 05 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/05/20/20261205203047433/pic_af55043b514a20e59005173ee94b97ee.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/05/22/20261205223853095/pic_558d2e49253bea42e315b68cf3689295.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Путин сделал заявление из-за запуска большого количества дронов ВСУ в сторону России",
-      "link": "https://lenta.ru/news/2026/12/05/putin-sdelal-zayavlenie-iz-za-zapuska-bolshogo-kolichestva-dronov-vsu-v-storonu-rossii/",
+      "title": "Путин раскрыл выгоду от взаимодействия вузов и колледжей",
+      "link": "https://lenta.ru/news/2026/12/05/putin-raskryl-vygodu-ot-vzaimodeystviya-vuzov-i-kolledzhey/",
       "date": "Sat, 05 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/05/20/20261205202603619/pic_3940bc096319694378cd0d6b9f2bb74a.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/05/22/20261205223844713/pic_a036ab8221ee4ab6f5d7e3477db8df85.jpg"
     },
     {
       "region": "Барнаул",
