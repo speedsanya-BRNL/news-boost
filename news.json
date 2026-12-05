@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05 05:01",
+  "updated": "2026-12-05 07:01",
   "categories": [
     "Мир",
     "Европа",
@@ -15,56 +15,56 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "В Китае открывается уличная программа мероприятий, посвященная Москве",
-      "link": "https://tass.ru/obschestvo/28386349",
+      "title": "Трамп ожидает встречи с Си Цзиньпином на саммите G20 в Майами",
+      "link": "https://tass.ru/mezhdunarodnaya-panorama/28386459",
       "date": "Sat, 05 Dec 2026",
-      "description": "Гостей туристического центра \"Москва\" ждет VR-экскурсия и консультации о том, как спланировать путешествия в столицу России",
+      "description": "Президент США отметил, что в мероприятии примут участие порядка 35 лидеров",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Сафонов пятый раз в сезоне не пропустил в матче чемпионата Франции",
-      "link": "https://tass.ru/sport/28386375",
+      "title": "Трамп: США ударят по Ирану, если не получится заключить долгосрочную сделку",
+      "link": "https://tass.ru/mezhdunarodnaya-panorama/28386457",
       "date": "Sat, 05 Dec 2026",
-      "description": "ПСЖ обыграл со счетом 2:0 \"Тулузу\"",
+      "description": "",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "\"Рома\" потерпела первое поражение в чемпионате Италии по футболу",
-      "link": "https://tass.ru/sport/28386373",
+      "title": "Под Симферополем потушили открытый огонь на двух складах",
+      "link": "https://tass.ru/proisshestviya/28386453",
       "date": "Sat, 05 Dec 2026",
-      "description": "Римляне в 13 стартовых турах одержали 10 побед и трижды сыграли вничью",
+      "description": "Площадь возгорания составила 3 тыс. кв. м",
+      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20261205/9621423.png"
+    },
+    {
+      "region": "Мир",
+      "source": "ТАСС",
+      "title": "Беженец из Константиновки рассказал, как называли местных жителей солдаты ВСУ",
+      "link": "https://tass.ru/obschestvo/28386449",
+      "date": "Sat, 05 Dec 2026",
+      "description": "Украинские военнослужащие интересовались только тем, почему гражданские не уезжают из города и называли таких людей ждунами, сообщ",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Беженец из Константиновки рассказал, что жил в подвале 14 месяцев",
-      "link": "https://tass.ru/obschestvo/28386371",
+      "title": "Волейболист Тупчий объяснил, почему украинская сборная проводит сборы за рубежом",
+      "link": "https://tass.ru/obschestvo/28386447",
       "date": "Sat, 05 Dec 2026",
-      "description": "Людям приходилось в день делить одну банку консервов на четверых, отметил Игорь Сергеевич",
+      "description": "Многие спортсмены находятся в розыске из-за проблем с документами, заявил член команды",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "В Пакистане освобождают заложников после нападения на предприятие",
-      "link": "https://tass.ru/proisshestviya/28386367",
+      "title": "Трамп уверен, что война с Ираном завершится до окончания его срока",
+      "link": "https://tass.ru/mezhdunarodnaya-panorama/28386443",
       "date": "Sat, 05 Dec 2026",
-      "description": "Министр Белуджистана Сарфраз Бугти пообещал, что нападавшие предстанут перед судом",
+      "description": "Президент США также заявил, что Тегеран просит Вашингтон \"о всевозможных одолжениях\"",
       "image": ""
-    },
-    {
-      "region": "Мир",
-      "source": "ТАСС",
-      "title": "В Стамбуле пройдут выборы президента Международной ассоциации бокса",
-      "link": "https://tass.ru/sport/28386369",
-      "date": "Sat, 05 Dec 2026",
-      "description": "Единственным кандидатом на пост главы организации стал ее действующий президент россиянин Умар Кремлев",
-      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20261205/9621297.jpg"
     },
     {
       "region": "Мир",
@@ -91,7 +91,7 @@
       "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
       "date": "Fri, 04 Dec 2026",
       "description": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and me",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6c25/live/524418d0-f015-11f1-99b6-a35a62fa4264.jpg"
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1b0b/live/6dbf5800-f037-11f1-a094-5fdc692f3e33.jpg"
     },
     {
       "region": "Мир",
@@ -231,19 +231,37 @@
     {
       "region": "Азия",
       "source": "Straits Times",
-      "title": "As Huang falters before lawmakers, Nvidia board confronts governance test",
-      "link": "https://www.straitstimes.com/asia/as-huang-falters-before-lawmakers-nvidia-board-confronts-governance-test",
+      "title": "Nvidia's Huang to appear before US House intelligence panel on December 10",
+      "link": "https://www.straitstimes.com/asia/nvidias-huang-to-appear-before-us-house-intelligence-panel-on-december-10",
       "date": "Sat, 05 Dec 2026",
-      "description": "Dec 4 - It was Nvidia's scandal-hit CEO Jensen Huang who bore the brunt of lawmakers' questions in Washington this week, but the p",
+      "description": "WASHINGTON, Dec 4 - Nvidia CEO Jensen Huang will appear before the US House Intelligence Committee for a classified hearing on Dec",
       "image": ""
     },
     {
       "region": "Азия",
       "source": "Straits Times",
-      "title": "Unit of Singapore-listed firm cleared Kalimantan forest to feed US campervan supply chain",
-      "link": "https://www.straitstimes.com/asia/se-asia/unit-of-singapore-listed-firm-linked-to-indomie-cleared-kalimantan-forest-to-feed-us-campervan",
+      "title": "Latin America, Caribbean bloc says 'we have the merit' to head UN",
+      "link": "https://www.straitstimes.com/asia/latin-america-caribbean-bloc-urges-un-to-pick-new-chief-quickly-says-we-have-the-merit",
       "date": "Sat, 05 Dec 2026",
-      "description": "The company cleared 503ha of forest that is largely orang utan habitat.",
+      "description": "Dec 4 - The Latin American and Caribbean group at the United Nations on Friday urged a quick decision on a new UN secretary-genera",
+      "image": ""
+    },
+    {
+      "region": "Азия",
+      "source": "Straits Times",
+      "title": "Militants take hostages at Barrick mining project in Pakistan",
+      "link": "https://www.straitstimes.com/asia/militants-take-hostages-at-barrick-mining-project-in-pakistan",
+      "date": "Sat, 05 Dec 2026",
+      "description": "ISLAMABAD, Dec 5 - Militants attacked a camp at Barrick Mining's Reko Diq copper-gold project in Pakistan's Balochistan province a",
+      "image": ""
+    },
+    {
+      "region": "Азия",
+      "source": "Straits Times",
+      "title": "As Huang falters before lawmakers, Nvidia board confronts governance test",
+      "link": "https://www.straitstimes.com/asia/as-huang-falters-before-lawmakers-nvidia-board-confronts-governance-test",
+      "date": "Sat, 05 Dec 2026",
+      "description": "Dec 4 - It was Nvidia's scandal-hit CEO Jensen Huang who bore the brunt of lawmakers' questions in Washington this week, but the p",
       "image": ""
     },
     {
@@ -258,28 +276,10 @@
     {
       "region": "Азия",
       "source": "Straits Times",
-      "title": "China fired satellite weapon at missile in unprecedented space test, sources say",
-      "link": "https://www.straitstimes.com/asia/east-asia/china-fired-satellite-weapon-at-missile-in-unprecedented-space-test-sources-say",
+      "title": "Unit of Singapore-listed firm cleared Kalimantan forest to feed US campervan supply chain",
+      "link": "https://www.straitstimes.com/asia/se-asia/unit-of-singapore-listed-firm-linked-to-indomie-cleared-kalimantan-forest-to-feed-us-campervan",
       "date": "Sat, 05 Dec 2026",
-      "description": "A successful interception would be akin to hitting a bullet with another bullet.",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Straits Times",
-      "title": "China closes military gap with US, reshaping balance of power in Asia",
-      "link": "https://www.straitstimes.com/asia/east-asia/china-closes-military-gap-with-us-upsetting-asias-power-balance-and-raising-anxiety",
-      "date": "Fri, 04 Dec 2026",
-      "description": "The shift could leave the region more uncertain as nations hedge against both superpowers.",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Straits Times",
-      "title": "Online travel agency AirAsia Move to cut up to 30% of staff, sources say",
-      "link": "https://www.straitstimes.com/asia/se-asia/online-travel-agency-airasia-move-to-cut-up-to-30-of-staff-sources-say",
-      "date": "Fri, 04 Dec 2026",
-      "description": "The job cuts would affect about 160 employees.",
+      "description": "The company cleared 503ha of forest that is largely orang utan habitat.",
       "image": ""
     },
     {
@@ -339,6 +339,15 @@
     {
       "region": "Таиланд",
       "source": "The Thaiger",
+      "title": "Thailand weather today, 5 December: heavy rain in 5 provinces, Bangkok a few showers",
+      "link": "https://thethaiger.com/hot-news/weather/thailand-weather-today-5-december-2026",
+      "date": "Fri, 04 Dec 2026",
+      "description": "Heavy rain is forecast in 5 provinces across the southern region today, with Narathiwat, Pattani, Phatthalung, Songkhla and Yala h",
+      "image": "https://thethaiger.com/wp-content/uploads/2026/09/weather-today-storm.jpg"
+    },
+    {
+      "region": "Таиланд",
+      "source": "The Thaiger",
       "title": "Thailand and China strengthen safety measures to restore Chinese tourist confidence",
       "link": "https://thethaiger.com/news/national/trusted-thailand-pushed-to-restore-chinese-tourist-confidence",
       "date": "Fri, 04 Dec 2026",
@@ -380,15 +389,6 @@
       "date": "Fri, 04 Dec 2026",
       "description": "A Ratchaburi restaurant owner faces up to five years in prison and a 500,000 baht fine for illegally possessing protected wildlife",
       "image": "https://thethaiger.com/wp-content/uploads/2026/12/สำเนาของ-23-34-2026-12-04T153922.054.jpg"
-    },
-    {
-      "region": "Таиланд",
-      "source": "The Thaiger",
-      "title": "French DJ arrested again on Koh Pha Ngan over cocaine sales",
-      "link": "https://thethaiger.com/news/south/french-dj-arrested-again-koh-pha-ngan-cocaine",
-      "date": "Fri, 04 Dec 2026",
-      "description": "Tourist police caught a 46 year old French DJ in a cocaine sting at the same rented house where they arrested him for drug possess",
-      "image": "https://thethaiger.com/wp-content/uploads/2026/12/Thaiger-News-Cover-Picture-with-Template-2026-12-04T152718.813.jpg"
     },
     {
       "region": "Таиланд",
@@ -438,56 +438,74 @@
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "В России высказались о контактах с Норвегией",
-      "link": "https://lenta.ru/news/2026/12/05/v-rossii-vyskazalis-o-kontaktah-s-norvegiey/",
+      "title": "НАТО запланировало развернуть «автономную зону» на границах России к 2027 году",
+      "link": "https://lenta.ru/news/2026/12/05/nato-zaplanirovalo-razvernut-avtonomnuyu-zonu-na-granitsah-rossii-k-2027-godu/",
       "date": "Sat, 05 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/assets/webpack/images/lenta_og.8735b949.png"
+      "image": "https://icdn.lenta.ru/images/2026/12/05/02/20261205025412085/pic_c5e9e9e1425bc567d673fd0b464afa98.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "В Совфеде раскрыли условие участия Евросоюза в переговорах по Украине",
-      "link": "https://lenta.ru/news/2026/12/05/v-sovfede-raskryli-uslovie-uchastiya-evrosoyuza-v-peregovorah-po-ukraine/",
+      "title": "Марочко назвал причину вынужденной эвакуации жителей Славянска",
+      "link": "https://lenta.ru/news/2026/12/05/marochko-nazval-prichinu-vynuzhdennoy-evakuatsii-zhiteley-slavyanska/",
       "date": "Sat, 05 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/05/00/20261205005615000/pic_1219af0ce7b38065e34ad012df7195e8.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/05/02/20261205025045327/pic_93a6c2a8aac4391bee664d51a9c7857e.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Стало известно о попытке Китая уничтожить запущенную с Земли ракету из космоса",
-      "link": "https://lenta.ru/news/2026/12/05/stalo-izvestno-o-popytke-kitaya-unichtozhit-zapuschennuyu-s-zemli-raketu-iz-kosmosa/",
+      "title": "Американский истребитель потерпел крушение в районе Ормузского пролива",
+      "link": "https://lenta.ru/news/2026/12/05/amerikanskiy-istrebitel-poterpel-krushenie-v-rayone-ormuzskogo-proliva/",
       "date": "Sat, 05 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/05/00/20261205005039177/pic_7da85d030f612739f706a2180c619932.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/05/02/20261205022639629/pic_a84f333430b242f2d6b253f0e1c82a40.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Госдуме предложили дать специальный статус военным волонтерам",
-      "link": "https://lenta.ru/news/2026/12/05/gosdume-predlozhili-dat-spetsialnyy-status-voennym-volonteram/",
+      "title": "Депутат ЕП раскрыла последствия займа Киеву для европейцев",
+      "link": "https://lenta.ru/news/2026/12/05/deputat-ep-raskryla-posledstviya-zayma-kievu-dlya-evropeytsev/",
       "date": "Sat, 05 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/05/00/20261205004252594/pic_8a3689e546e10f01b063465d9d4ce628.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/05/02/20261205021923237/pic_57026fa62b6047c4b6ccfa5521489ab3.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "В России объяснили усиление атак ВСУ на мирные города",
-      "link": "https://lenta.ru/news/2026/12/05/v-rossii-ob-yasnili-usilenie-atak-vsu-na-mirnye-goroda/",
+      "title": "Лондон обратился к Москве на русском языке после утечки разговора Бернема и Макрона",
+      "link": "https://lenta.ru/news/2026/12/05/london-obratilsya-k-moskve-na-russkom-yazyke-posle-utechki-razgovora-bernema-i-makrona/",
       "date": "Sat, 05 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/05/00/20261205005611955/pic_e241fe5be8c8975a6a4c5f675c5a9f0b.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/05/02/20261205021834561/pic_f279de11d3e0d0614474c64d459350f3.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Психолог сравнила бесконечную прокрутку социальных сетей с игрой в автоматах",
-      "link": "https://lenta.ru/news/2026/12/05/psiholog-sravnila-beskonechnuyu-prokrutku-sotsialnyh-setey-s-igroy-v-avtomatah/",
+      "title": "Куба отреагировала на инцидент с самолетом над Гаваной",
+      "link": "https://lenta.ru/news/2026/12/05/kuba-otreagirovala-na-intsident-s-samoletom-nad-gavanoy/",
       "date": "Sat, 05 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/05/00/20261205003008379/pic_e63c9072c9757415e8b84fc4479fc0ae.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/05/02/20261205021649802/pic_d988e0aea6e77a8f6ff54bad8c09614b.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "Выберите главную цель. Астрологический прогноз для каждого знака зодиака на 5 декабря",
+      "link": "https://www.amic.ru/news/vyberite-glavnuyu-cel-astrologicheskiy-prognoz-dlya-kazhdogo-znaka-zodiaka-na-5-dekabrya-598137",
+      "date": "Sat, 05 Dec 2026",
+      "description": "Сосредоточьтесь на одной задаче, а не распыляйтесь на все сразу",
+      "image": "https://www.amic.ru/images/news/news/598137_size2.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "Морозы до -20. Какую погоду ждать в Алтайском крае 5 декабря",
+      "link": "https://www.amic.ru/news/morozy-do--20-kakuyu-pogodu-zhdat-v-altayskom-krae-5-dekabrya-598187",
+      "date": "Sat, 05 Dec 2026",
+      "description": "Ночью температура опустится еще ниже",
+      "image": "https://www.amic.ru/images/news/news/433735_size2.jpg"
     },
     {
       "region": "Барнаул",
@@ -524,24 +542,6 @@
       "date": "Fri, 04 Dec 2026",
       "description": "В перечень вошли популярные гуманитарные направления",
       "image": "https://www.amic.ru/images/news/news/555328_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "В Барнауле нашли нарушения при проверке автобусных маршрутов на исполнение контрактов",
-      "link": "https://www.amic.ru/news/v-barnaule-nashli-narusheniya-pri-proverke-avtobusnyh-marshrutov-na-ispolnenie-kontraktov-598185",
-      "date": "Fri, 04 Dec 2026",
-      "description": "Перевозчикам предъявили претензии",
-      "image": "https://www.amic.ru/images/news/news/518955_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "В российских больницах вводят масочный режим из-за гриппа",
-      "link": "https://www.amic.ru/news/v-rossiyskih-bolnicah-vvodyat-masochnyy-rezhim-iz-za-grippa-598183",
-      "date": "Fri, 04 Dec 2026",
-      "description": "Причем заболеваемость гриппом выросла в два раза",
-      "image": "https://www.amic.ru/images/news/news/550261_size2.jpg"
     }
   ]
 }
