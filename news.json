@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06 07:01",
+  "updated": "2026-12-06 09:01",
   "categories": [
     "Мир",
     "Европа",
@@ -15,55 +15,55 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Глава ЦРУ заявил о поддержании контактов с коллегами из России",
-      "link": "https://tass.ru/mezhdunarodnaya-panorama/28388355",
+      "title": "NYT назвала возможную причину крушения F-16 на Ближнем Востоке",
+      "link": "https://tass.ru/mezhdunarodnaya-panorama/28388423",
       "date": "Sun, 06 Dec 2026",
-      "description": "Джон Рэтклифф отметил, что между Центральным разведывательным управлением и ФСБ \"всегда был канал связи\"",
+      "description": "Падение истребителя мог вызвать \"дружественный огонь\", сообщила газета",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Беженец из Константиновки рассказал, что нацбаты выгоняли людей из укрытий",
-      "link": "https://tass.ru/obschestvo/28388353",
+      "title": "Kyodo: в Японии арестовали морпеха из США за вождение в состоянии опьянения",
+      "link": "https://tass.ru/obschestvo/28388421",
       "date": "Sun, 06 Dec 2026",
-      "description": "Националисты оборудовали в подвалах пункты БПЛА, сообщил Игорь Сергеевич",
+      "description": "Задержание 24-летнего младшего капрала, который служит на базе Кэмп-Дзукэран, произошло на фоне ужесточения дисциплины среди амери",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Юрист Моисеев объяснил права заказчика в случае опоздания Деда Мороза",
-      "link": "https://tass.ru/obschestvo/28388341",
+      "title": "\"Автодор\" может распространить лазерную систему предупреждения ДТП на трассы кроме М-4",
+      "link": "https://tass.ru/obschestvo/28388417",
       "date": "Sun, 06 Dec 2026",
-      "description": "Кандидат юридических наук сообщил, что это может послужить поводом отказаться от услуги, человек имеет право потребовать возврат с",
+      "description": "",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Онищенко допустил ограничение посещений в больницах из-за гриппа",
-      "link": "https://tass.ru/obschestvo/28388349",
+      "title": "На Камчатке считают, что восстановление запаса горбуши может занять десятилетия",
+      "link": "https://tass.ru/ekonomika/28388413",
       "date": "Sun, 06 Dec 2026",
-      "description": "Объем и разнообразие профилактических мероприятий будут нарастать, отметил академик РАН",
-      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20261206/9622983.jpg"
-    },
-    {
-      "region": "Мир",
-      "source": "ТАСС",
-      "title": "Anthropic и OpenAI нашли уязвимости в защищающих интернет алгоритмах",
-      "link": "https://tass.ru/ekonomika/28388347",
-      "date": "Sun, 06 Dec 2026",
-      "description": "Компании уведомили об этом правительство США",
+      "description": "Заполнение нерестилищ на западном побережье региона крайне низкое, уточнили в краевом Минрыбхозе",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Психолог Лодзь объяснила, о чем говорит безответственное отношение к животным",
-      "link": "https://tass.ru/obschestvo/28388343",
+      "title": "Онищенко: новый вариант ковида не требует разработки отдельной вакцины",
+      "link": "https://tass.ru/obschestvo/28388415",
       "date": "Sun, 06 Dec 2026",
-      "description": "Психоаналитический психотерапевт отметила, что подобный признак может свидетельствовать о серьезных личных проблемах",
+      "description": "Эпидемиолог сообщил, что при появлении новый штаммов заболеваний будут проводиться организационные и содержательные мероприятия",
+      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20261206/9623045.jpg"
+    },
+    {
+      "region": "Мир",
+      "source": "ТАСС",
+      "title": "Стало известно, как влияет ГЭС на размножение деликатесной рыбы в Енисее",
+      "link": "https://tass.ru/nauka/28388411",
+      "date": "Sun, 06 Dec 2026",
+      "description": "После строительства Красноярской ГЭС молодь хариуса обнаружили не только в притоках, где он и должен размножаться, но и в русле ре",
       "image": ""
     },
     {
@@ -96,7 +96,7 @@
     {
       "region": "Мир",
       "source": "BBC World",
-      "title": "Luigi Mangione's lawyers ask for 25-year maximum sentence",
+      "title": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
       "link": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
       "date": "Sat, 05 Dec 2026",
       "description": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson.",
@@ -177,6 +177,15 @@
     {
       "region": "США",
       "source": "NPR News",
+      "title": "Trump renames 2 California landmarks in honor of John Wayne after airport name change",
+      "link": "https://www.npr.org/2026/12/05/nx-s1-6066541/trump-renames-2-california-landmarks-in-honor-of-john-wayne-after-airport-name-change",
+      "date": "Sat, 05 Dec 2026",
+      "description": "President Trump called the decision to remove the movie&apos;s star name from the Orange County airport \"terrible.\"",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3400x1727+0+0/resize/3400x1727!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F60%2F9d%2F36c9e8db44af8ae4dc9e9f61841a%2Fgettyimages-1033401748.jpg"
+    },
+    {
+      "region": "США",
+      "source": "NPR News",
       "title": "Young Nigerians going off campus and getting online as social media industry booms",
       "link": "https://www.npr.org/2026/12/05/nx-s1-6035811/young-nigerians-going-off-campus-and-getting-online-as-social-media-industry-booms",
       "date": "Sat, 05 Dec 2026",
@@ -220,66 +229,57 @@
       "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-5078415"
     },
     {
-      "region": "США",
-      "source": "NPR News",
-      "title": "Florida Commissioner George Kruse on how property tax cuts impact local budgets",
-      "link": "https://www.npr.org/2026/12/05/nx-s1-6063625/florida-commissioner-george-kruse-on-how-property-tax-cuts-impact-local-budgets",
-      "date": "Sat, 05 Dec 2026",
-      "description": "NPR&apos;s Eyder Peralta speaks with Manatee County Commissioner George Kruse about the budgetary impacts of a Florida constitutio",
-      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6063625"
-    },
-    {
       "region": "Азия",
       "source": "Straits Times",
-      "title": "Australia PM says more needed to fight anti-Semitism, a year after Bondi attack",
-      "link": "https://www.straitstimes.com/asia/australianz/australia-pm-says-more-needed-to-fight-anti-semitism-a-year-after-bondi-attack",
+      "title": "New Zealand's Labour wins second recount in setback for National",
+      "link": "https://www.straitstimes.com/asia/new-zealands-labour-wins-second-recount-in-setback-for-national",
       "date": "Sun, 06 Dec 2026",
-      "description": "The Dec 14 alleged attack on Bondi beach by a father and son was Australia’s deadliest mass shooting in decades.",
+      "description": "Dec 6 - The New Zealand Labour Party won a second recount in last month's general election, the Electoral Commission said on Satur",
       "image": ""
     },
     {
       "region": "Азия",
       "source": "Straits Times",
-      "title": "China’s ‘brazen’ weapon test lifts veil on space warfare, US admiral says",
-      "link": "https://www.straitstimes.com/asia/chinas-brazen-weapon-test-lifts-veil-on-space-warfare-us-admiral-says",
+      "title": "Japan government to use AI to train athletes chasing Olympic medals",
+      "link": "https://www.straitstimes.com/asia/east-asia/japan-government-to-use-ai-to-train-athletes-chasing-olympic-medals",
       "date": "Sun, 06 Dec 2026",
-      "description": "The test marked a potentially significant advance in China's ability to strike targets from space.",
+      "description": "Officials hope it will improve training methods, boost Japan’s medal haul and later support public health.",
       "image": ""
     },
     {
       "region": "Азия",
       "source": "Straits Times",
-      "title": "Malaysia seeks high-value digital nomads, but tighter rules raise bar to live and work there",
-      "link": "https://www.straitstimes.com/asia/se-asia/malaysia-seeks-to-attract-high-value-digital-nomads-but-they-are-facing-a-higher-bar-to-live-and",
+      "title": "Australia’s Victoria state reviews controversial $29 billion rail project",
+      "link": "https://www.straitstimes.com/asia/australianz/australias-victoria-state-reviews-controversial-29-billion-rail-project",
       "date": "Sun, 06 Dec 2026",
-      "description": "Some digital nomads in Malaysia face pass renewal hurdles despite qualifying on paper.",
+      "description": "The review of the Suburban Rail Loop will evaluate whether continuing the project is in the state’s best interest.",
       "image": ""
     },
     {
       "region": "Азия",
       "source": "Straits Times",
-      "title": "India deploys snipers, drones, goats as ‘man-eater’ tiger escapes zoo enclosure",
-      "link": "https://www.straitstimes.com/asia/south-asia/india-deploys-snipers-drones-goats-as-man-eater-tiger-escapes-zoo-enclosure",
+      "title": "Police looking for 4 suspects who allegedly set fire to a car in JB",
+      "link": "https://www.straitstimes.com/asia/se-asia/police-looking-for-4-suspects-who-allegedly-set-fire-to-a-car-in-jb",
       "date": "Sun, 06 Dec 2026",
-      "description": "Named T37, the tiger was reportedly captured in September amid reports that it had killed two people.",
+      "description": "The victim said the suspects asked for money, then poured petrol on his son’s parked car and burnt it.",
       "image": ""
     },
     {
       "region": "Азия",
       "source": "Straits Times",
-      "title": "China says it used water cannon against Philippine vessel in South China Sea",
-      "link": "https://www.straitstimes.com/asia/china-says-it-used-water-cannon-against-philippine-vessel-in-south-china-sea",
+      "title": "Thailand touts use of biofuels with vehicle trade-in incentives",
+      "link": "https://www.straitstimes.com/asia/se-asia/thailand-touts-use-of-biofuels-with-vehicle-trade-in-incentives",
       "date": "Sun, 06 Dec 2026",
-      "description": "BEIJING, Dec 6 - The China Coast Guard said on Saturday it had taken \\\"necessary measures\\\", including warnings, route control and",
+      "description": "The move comes as the government seeks to raise farmers’ incomes and reduce reliance on imported oil.",
       "image": ""
     },
     {
       "region": "Азия",
       "source": "Straits Times",
-      "title": "Thailand presses for December talks on joint river tests at six sites in Myanmar",
-      "link": "https://www.straitstimes.com/asia/se-asia/thailand-presses-for-december-talks-on-joint-river-tests-at-six-sites-in-myanmar",
+      "title": "Johor eateries struggle with foreign worker shortage",
+      "link": "https://www.straitstimes.com/asia/se-asia/johor-eateries-struggle-with-foreign-worker-shortage",
       "date": "Sun, 06 Dec 2026",
-      "description": "Four on Kok River and two on Sai River, meant to probe upstream mining linked to arsenic pollution.",
+      "description": "The 15,953 foreign worker quota places approved for the restaurant subsector by the government were insufficient.",
       "image": ""
     },
     {
@@ -438,56 +438,83 @@
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "В Иране объяснили причину непоявления нового руководителя страны на публике",
-      "link": "https://lenta.ru/news/2026/12/06/v-irane-ob-yasnili-prichinu-nepoyavleniya-novogo-rukovoditelya-strany-na-publike/",
+      "title": "В США раскрыли неприятное для России последствие поражения Украины",
+      "link": "https://lenta.ru/news/2026/12/06/v-ssha-raskryli-nepriyatnoe-dlya-rossii-posledstvie-porazheniya-ukrainy/",
       "date": "Sun, 06 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/06/02/20261206022130595/pic_8555ef44f8cdd5ab3ad18f000730496e.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/06/04/20261206044427800/pic_05f2a599a644438c03b60828c87e6d30.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Спецпредставитель Путина сделал резкое заявление о Маске и основателе Microsoft",
-      "link": "https://lenta.ru/news/2026/12/06/spetspredstavitel-putina-sdelal-rezkoe-zayavlenie-o-maske-i-osnovatele-microsoft/",
+      "title": "Названа версия крушения американского F-16 в Ормузском проливе",
+      "link": "https://lenta.ru/news/2026/12/06/nazvana-versiya-krusheniya-amerikanskogo-f-16-v-ormuzskom-prolive/",
       "date": "Sun, 06 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/06/02/20261206022713365/pic_ed0b33f9bf82eb0b1c405f0e4a93a28a.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/06/04/20261206041029049/pic_a4b55431a74293290f6980996d59500f.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Швейцария ввела ограничение для российских дипломатов",
-      "link": "https://lenta.ru/news/2026/12/06/shveytsariya-vvela-ogranichenie-dlya-rossiyskih-diplomatov/",
+      "title": "Россиянам назвали основания для отказа в выдаче загранпаспорта",
+      "link": "https://lenta.ru/news/2026/12/06/rossiyanam-nazvali-osnovaniya-dlya-otkaza-v-vydache-zagranpasporta/",
       "date": "Sun, 06 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/06/02/20261206022602541/pic_33cfc72f8e2f5b6e3ac726b3a4c21f61.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/06/03/20261206035300037/pic_f96dce217a3418b7ea04e6c0693ad100.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Овечкин забил 1008-й гол в НХЛ и прервал антирекордную серию",
-      "link": "https://lenta.ru/news/2026/12/06/ovechkin-zabil-1008-y-gol-v-nhl-i-prerval-antirekordnuyu-seriyu/",
+      "title": "В США неожиданно высказались о мире с Ираном",
+      "link": "https://lenta.ru/news/2026/12/06/v-ssha-neozhidanno-vyskazalis-o-mire-s-iranom/",
       "date": "Sun, 06 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/06/02/20261206021430418/pic_e56b9aff9fe8e6b550d0a3fe9ea8973d.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/06/04/20261206040242990/pic_bcbfb18ddd36e98ef83a4b8b17c372f8.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Россиянам рассказали о месяце с рекордным числом выходных",
-      "link": "https://lenta.ru/news/2026/12/06/rossiyanam-rasskazali-o-mesyatse-s-rekordnym-chislom-vyhodnyh/",
+      "title": "В МИД ответили на угрозу закрыть Балтийское море для России",
+      "link": "https://lenta.ru/news/2026/12/06/v-mid-otvetili-na-ugrozu-zakryt-baltiyskoe-more-dlya-rossii/",
       "date": "Sun, 06 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/06/02/20261206020608616/pic_ab8a3b695472afb66a74b8fa9000752b.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/06/03/20261206035416998/pic_d7df954d00fcdd56a190a5a814051d9a.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "В США удивились угрозам Эстонии в адрес России",
-      "link": "https://lenta.ru/news/2026/12/06/v-ssha-udivilis-ugrozam-estonii-v-adres-rossii/",
+      "title": "Украинские дроны атаковали российский регион",
+      "link": "https://lenta.ru/news/2026/12/06/ukrainskie-drony-atakovali-rossiyskiy-region/",
       "date": "Sun, 06 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/06/01/20261206015655113/pic_0579344b797cd5d8bece29db4bde4535.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/06/03/20261206034317544/pic_d4f27c2b430caba50c6a0ceaeffca8ee.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "Четыре человека пострадали при столкновении двух автомобилей в Республике Алтай",
+      "link": "https://www.amic.ru/news/chetyre-cheloveka-postradali-pri-stolknovenii-dvuh-avtomobiley-v-respublike-altay-598221",
+      "date": "Sun, 06 Dec 2026",
+      "description": "Для ликвидации последствий происшествия привлекли шесть сотрудников экстренных служб и одну единицу специальной техники",
+      "image": "https://www.amic.ru/images/news/news/538223_size2.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "Эксперт напомнил, какие жильцы могут рассчитывать на компенсацию за капремонт",
+      "link": "https://www.amic.ru/news/ekspert-napomnil-kakie-zhilcy-mogut-rasschityvat-na-kompensaciyu-za-kapremont-598218",
+      "date": "Sun, 06 Dec 2026",
+      "description": "Некоторые жильцы многоквартирных домов могут вернуть 100% или 50% от суммы",
+      "image": "https://www.amic.ru/images/news/news/474419_size2.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "Стало известно, во сколько россиянам обойдутся новогодние салаты",
+      "link": "https://www.amic.ru/news/stalo-izvestno-vo-skolko-rossiyanam-oboydutsya-novogodnie-salaty-598217",
+      "date": "Sun, 06 Dec 2026",
+      "description": "Сумма была рассчитана с учетом нового ГОСТа",
+      "image": "https://www.amic.ru/images/news/news/554166_size2.jpg"
     },
     {
       "region": "Барнаул",
@@ -515,33 +542,6 @@
       "date": "Sun, 06 Dec 2026",
       "description": "Будет преимущественно без осадков",
       "image": "https://www.amic.ru/images/news/news/494850_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "Такой день. Заселение жильцов в доме в Кулунде после взрыва газа и медведь на кладбище",
-      "link": "https://www.amic.ru/news/takoy-den-598215",
-      "date": "Sat, 05 Dec 2026",
-      "description": "О главных событиях России и Алтайского края за 5 декабря",
-      "image": "https://www.amic.ru/images/news/news/598215_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "Депутаты предложили запустить \"Добровольческий отпуск\" для работников-волонтеров",
-      "link": "https://www.amic.ru/news/deputaty-predlozhili-zapustit-dobrovolcheskiy-otpusk-dlya-rabotnikov-volonterov-598208",
-      "date": "Sat, 05 Dec 2026",
-      "description": "Программа поможет россиянам заниматься волонтерством без потери места работы и зарплаты",
-      "image": "https://www.amic.ru/images/news/news/517959_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "Три автомобиля за сутки сгорели в Республике Алтай",
-      "link": "https://www.amic.ru/news/tri-avtomobilya-za-sutki-sgoreli-v-altayskom-krae-598212",
-      "date": "Sat, 05 Dec 2026",
-      "description": "Жителей региона призвали не отогревать машины небезопасным способом",
-      "image": "https://www.amic.ru/images/news/news/598212_size2.jpg"
     }
   ]
 }
