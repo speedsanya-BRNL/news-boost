@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06 13:01",
+  "updated": "2026-12-06 15:00",
   "categories": [
     "Мир",
     "Европа",
@@ -15,56 +15,65 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "В Тамбовской области завели дело после гибели женщины и двух детей при пожаре",
-      "link": "https://tass.ru/proisshestviya/28388559",
+      "title": "Зеленский пожаловался на ограничения доступа ВСУ к Starshield",
+      "link": "https://tass.ru/mezhdunarodnaya-panorama/28388769",
       "date": "Sun, 06 Dec 2026",
-      "description": "Еще одного ребенка госпитализировали",
+      "description": "",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Команда Минобрнауки выиграла турнир Спартакиады органов власти по бильярду",
-      "link": "https://tass.ru/sport/28388591",
+      "title": "В Иране женщинам будут выдавать права на управление мотоциклом",
+      "link": "https://tass.ru/mezhdunarodnaya-panorama/28388767",
       "date": "Sun, 06 Dec 2026",
-      "description": "Второе место заняла команда Банка России, третьей стала команда Счетной палаты",
+      "description": "Специалисты учитывают, что мотоцикл не должен быть слишком большим, чтобы не создавать риска для женщин, сообщил глава иранской по",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "В Госдуме назвали законные способы обзавестись живой новогодней елкой",
-      "link": "https://tass.ru/obschestvo/28388587",
+      "title": "В некоторых районах ДНР сохраняются отключения энергоснабжения",
+      "link": "https://tass.ru/proisshestviya/28388765",
       "date": "Sun, 06 Dec 2026",
-      "description": "Купить ель можно на официальном елочном базаре, в лесничестве или самостоятельно срубить на территории специализированного питомни",
+      "description": "В течение дня вынужденные временные отключения электричества могут коснуться и других районов региона",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "В сторону Московского региона с 14:00 5 декабря летели 484 БПЛА",
-      "link": "https://tass.ru/proisshestviya/28388583",
+      "title": "FT: в США резко вырос спрос на оружие после успеха демократов на выборах",
+      "link": "https://tass.ru/mezhdunarodnaya-panorama/28388761",
       "date": "Sun, 06 Dec 2026",
-      "description": "Из них 91 был сбит на подлете",
+      "description": "Как пишет газета, обычно Демпартия выступает за ужесточение законодательства в этой сфере",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Над Белгородской областью уничтожили 259 БПЛА",
-      "link": "https://tass.ru/proisshestviya/28388565",
+      "title": "Лыжница Степанова выиграла масс-старт на 20 км на этапе Кубка России",
+      "link": "https://tass.ru/sport/28388763",
       "date": "Sun, 06 Dec 2026",
-      "description": "В отражении атаки задействовали ПВО Минобороны, \"БАРС-Брянск\" и Росгвардию",
-      "image": ""
+      "description": "Второй стала Екатерина Никитина, третьей - Алена Баранова",
+      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20261206/9623693.jpg"
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "\"Лос-Анджелес\" обыграл \"Юту\" в матче НХЛ. Панарин отдал голевой пас",
-      "link": "https://tass.ru/sport/28388581",
+      "title": "Зеленский не получил приглашение на саммит G20 в США",
+      "link": "https://tass.ru/mezhdunarodnaya-panorama/28388757",
       "date": "Sun, 06 Dec 2026",
-      "description": "Встреча завершилась со счетом 4:1",
+      "description": "При этом он отметил, что хотел бы присутствовать на встрече лидеров \"Большой двадцатки\"",
       "image": ""
+    },
+    {
+      "region": "Мир",
+      "source": "BBC World",
+      "title": "Israel says it targeted Hamas military chief in overnight Gaza strike",
+      "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+      "date": "Sun, 06 Dec 2026",
+      "description": "It is not clear if Nafiz Sabih, the fifth head of Hamas's military wing since the start of the Gaza war, was killed in the strike.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/097e/live/2a050c00-f144-11f1-a241-ff45795296e4.jpg"
     },
     {
       "region": "Мир",
@@ -112,15 +121,6 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/16da/live/a6fc9070-f0db-11f1-9e7a-2f3e6e7f1688.jpg"
     },
     {
-      "region": "Мир",
-      "source": "BBC World",
-      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-      "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-      "date": "Sat, 05 Dec 2026",
-      "description": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a48e/live/d8a47b20-f03f-11f1-a03b-e1b9e12fea38.jpg"
-    },
-    {
       "region": "Европа",
       "source": "DW Европа",
       "title": "DW",
@@ -150,8 +150,8 @@
     {
       "region": "Европа",
       "source": "DW Европа",
-      "title": "МI6: У Великобритании нет планов нанести РФ \"стратегическое поражение\"",
-      "link": "https://www.dw.com/ru/мi6-у-великобритании-нет-планов-нанести-рф-стратегическое-поражение/a-80150125?maca=rus-rss-ru-eu-4384-rdf",
+      "title": "MI6: У Великобритании нет планов нанести РФ \"стратегическое поражение\"",
+      "link": "https://www.dw.com/ru/mi6-у-великобритании-нет-планов-нанести-рф-стратегическое-поражение/a-80150125?maca=rus-rss-ru-eu-4384-rdf",
       "date": "2026-12-05T14:11",
       "description": "По словам главы МI6, Россия, видя, что наступление на фронте в Украине не работает, активизирует диверсии, покушения, шпионаж и ки",
       "image": ""
@@ -229,9 +229,108 @@
       "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-5078415"
     },
     {
+      "region": "США",
+      "source": "США (СМИ)",
+      "title": "ЕС, НАТО, Украина и США призвали Россию без промедлений начать мирные переговоры",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNV9Lc05CbmxZRmNIRE9SN19YcHdsLTI1REJFRmE0S2dCR3pnTEZ0c2NSZDM2WENiWTktdzYxZjNnTEN4Z2sydGRqR2lFal96SWc4M2pKaEMwMW1ObTdoOUJyMHBYRzUzOUdyRGdCai1WUnBBS1lNS2NVeEdYVl9ueTNIR3dnb1N1MUVXakRSbkFqb2QwTTVHenNLOTZ1MlpJZ3FWeW4yUXVXWDhkS3hmTGtOVjdfYXhKOXhPZW51OTdsSFEwS25EVw?oc=5",
+      "date": "Sat, 05 Dec 2026",
+      "description": "",
+      "image": ""
+    },
+    {
+      "region": "США",
+      "source": "США (СМИ)",
+      "title": "В США впервые с 1945 года провели казнь через расстрел",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE50NEFZSW5DRWZLNkRBN1hZb3Z0UXVENFFpMnhCZE9BVmVUSGZHUlpzWTNIZlhrdkJCbFZvU2tIcGx5VTQwZ1Z0ZW9B?oc=5",
+      "date": "Sun, 06 Dec 2026",
+      "description": "",
+      "image": ""
+    },
+    {
+      "region": "США",
+      "source": "США (СМИ)",
+      "title": "Военные США казнили Нидала Хасана, устроившего нападение на базе Форт-Худ",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1QYl9hbzhsaW1FUHZ5b3B4cllaMzN2Sjh3QUw4dlVkX0piOUhIZ0NHbDBWQTFXZTJtWWtWM3phSVp5V2hhWHQ2TGU3SDh2VkRMZFNQWjI1b05zV0pLWHB4ZjVwMU1QNG5Kb0I0WEJNNzNYcmpacGVueg?oc=5",
+      "date": "Sun, 06 Dec 2026",
+      "description": "",
+      "image": ""
+    },
+    {
+      "region": "США",
+      "source": "США (СМИ)",
+      "title": "В США впервые с 1945 года расстреляли приговорённого к смерти",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbm91NnNDU0UtODhjU3BNMXlmVmFlMTFRZ0VXU0t3WFRuVi1rMkNaNk1FMUdDNDZrRU9KR0tUUjZlYmJRaE9kTUUzN3BQckQybjViLV9EZ2xpdGFrN0ZyYUNIOWM0bW5xR1ZuekNQQXJSaEJaUmlnV3Z5NmdXbGlfOVlQU2NSMXJzMXQ0Z0xPOUVHSlRGZzdCc1hYY2FwQ0cwVUJES090QdIBqgFBVV95cUxQMkt2d29Udl9nV1Rkck9GaGstanN6czBJdXJGd3FmZzlBb21wLWJ3WUFUOHh2bDhlSDFyRkdjOU9VZmFaSFBlZ2xmbmNPQVZPNjNOaTlMWDZIcGF4UlBSM0FoM1lhZzFkd0VKbGlvMC1TVkpwZWU5bFctd29qSy0ydHRUMFY2VUlGUHRQMldwcFFHX2E1SEFIN3FNaU5WMEhTeHFTazNEVFIyQQ?oc=5",
+      "date": "Sat, 05 Dec 2026",
+      "description": "",
+      "image": ""
+    },
+    {
+      "region": "США",
+      "source": "США (СМИ)",
+      "title": "Алексей Лихачев допустил партнерство с США в сфере развития ледоколов",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPanR5WFdwZG1zRGFqdzRvS1lPc2JYTGduTmtwcnAxY3JYNHVoemRmdG9Gd3NUU1c5S2xyRTcyYlR1b3lsX0lHZEJ3S3ZvSExNUWFzNlpLa1k1WGtpdnFWTENxc1ZtOTE4dDM4cUlORTRxZmVoZFMtQV9feDl1S3ZfRVhQYUYtZ3UxRklDRUhFRDM2YWQ0b2dZRTdUSl8?oc=5",
+      "date": "Sat, 05 Dec 2026",
+      "description": "",
+      "image": ""
+    },
+    {
+      "region": "США",
+      "source": "США (СМИ)",
+      "title": "Власти США обвинили в мошенничестве казахстанского бизнесмена Тимура Турлова и его Freedom Holding",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQRmxiUXZWOHFYRWNpVEQ5U2FqX3VCQ1cxQ2w2UTdvckRWWi1PSkI2WkJyNXJGMGJKSmlSZjgyRjdWcUdNUHFWbnYzaTg2SU80VS1ZWTNmZk5TY2VxZ1JzNVdaTFFDZnlweW9Md0R0eXNsRVlVOVB0aERLWDJNS3hxWHhCZW1uZjYyQ2p2S3JVV2s1dmUzUF81ellFekRmYzdVZktwOTNRMjFYNWIwMFZteWs1Y2gwSUluSWh6LU52a0c5anBFckZoVEQzX1p5TWox0gHWAUFVX3lxTE9hY1diNml3bUJUU0t2MGliS250VlVDeFdOTzJNWnZzZmM3U2JkZzVGUGJhVi1WVVZEXzRnQ2tVQlJaRlk5X09sOE1LMTFIc2otMVJraW1SQ2NUY1U3b3BhbmkxcWkwdy1QS1FGTlRvYzNaUE9YYXBybjB1UUNqWS1wOGNESzhFd1BUV2ExaVcwWkk4bWZvTm83bmJZdTkxakotX18zUVk3a2lDY3RlVFVrVV9BX0hVMVlncEt5bTY2ejZRRVJKNXRUZnZIOVRqLWpEYTZPc0E?oc=5",
+      "date": "Fri, 04 Dec 2026",
+      "description": "",
+      "image": ""
+    },
+    {
       "region": "Азия",
       "source": "Straits Times",
-      "title": "Man arrested at Bondi beach ahead of event marking shooting anniversary: Police",
+      "title": "Cambodia welcomes 2027 with release of record-breaking 102kg giant barb into Tonle Sap",
+      "link": "https://www.straitstimes.com/asia/se-asia/cambodia-welcomes-2027-with-release-of-record-breaking-102kg-giant-barb-into-tonle-sap",
+      "date": "Sun, 06 Dec 2026",
+      "description": "A critically endangered frog-headed turtle weighing 15.3kg was also released into another lake.",
+      "image": ""
+    },
+    {
+      "region": "Азия",
+      "source": "Straits Times",
+      "title": "2 injured near Tokyo after attacks by bear spotted in underground waterway",
+      "link": "https://www.straitstimes.com/asia/east-asia/2-injured-near-tokyo-after-attacks-by-bear-spotted-in-underground-waterway",
+      "date": "Sun, 06 Dec 2026",
+      "description": "Maebashi city set a trap on Dec 3 and warned residents to avoid nonessential outings and stay safe.",
+      "image": ""
+    },
+    {
+      "region": "Азия",
+      "source": "Straits Times",
+      "title": "North Korea says China summit concludes most significant year in bilateral ties",
+      "link": "https://www.straitstimes.com/asia/north-korea-says-china-summit-concludes-most-significant-year-in-bilateral-ties",
+      "date": "Sun, 06 Dec 2026",
+      "description": "SEOUL, Dec 6 - Kim Jong Un's visit to China last week marked a historic event concluding the most significant year in ties between",
+      "image": ""
+    },
+    {
+      "region": "Азия",
+      "source": "Straits Times",
+      "title": "Search for missing MH370 plane resumes, families say",
+      "link": "https://www.straitstimes.com/asia/se-asia/search-for-missing-mh370-plane-resumes-families-say",
+      "date": "Sun, 06 Dec 2026",
+      "description": "Multiple searches for the Boeing 777 across vast stretches of the southern Indian Ocean have proved fruitless.",
+      "image": ""
+    },
+    {
+      "region": "Азия",
+      "source": "Straits Times",
+      "title": "Meta says Australia social media ban hit 1.5 million teen accounts in first year",
+      "link": "https://www.straitstimes.com/asia/australianz/meta-says-australia-social-media-ban-hit-1-5-million-teen-accounts-in-first-year",
+      "date": "Sun, 06 Dec 2026",
+      "description": "Australia became the first country to ban under-16s from social media in December 2025.",
+      "image": ""
+    },
+    {
+      "region": "Азия",
+      "source": "Straits Times",
+      "title": "Man arrested at Bondi beach as community gathers to remember attack",
       "link": "https://www.straitstimes.com/asia/australianz/man-arrested-at-bondi-beach-ahead-of-event-marking-shooting-anniversary-police",
       "date": "Sun, 06 Dec 2026",
       "description": "Police said an exclusion zone has been established.",
@@ -239,47 +338,56 @@
     },
     {
       "region": "Азия",
-      "source": "Straits Times",
-      "title": "Malaysia opens 626m elevated walkway connecting KL’s historic landmarks",
-      "link": "https://www.straitstimes.com/asia/se-asia/malaysia-opens-626m-elevated-walkway-connecting-kls-historic-landmarks",
+      "source": "Азия (СМИ)",
+      "title": "Д.Алтанхуяг установил новый рекорд Азии",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9UUnkwYlNWMGw5VWh0Mm4xZ0ZBYUVIek1sQU4xTFdaeTlsajlmR0swS2JUQnltRklOdExHNWEyVDAzSnpJNWFXSw?oc=5",
       "date": "Sun, 06 Dec 2026",
-      "description": "Rising up to 20m above the forest floor, the bridge takes 12 to 15 minutes to cross and features a gentle 1:15 gradient.",
+      "description": "",
       "image": ""
     },
     {
       "region": "Азия",
-      "source": "Straits Times",
-      "title": "Malaysian PM Anwar wants ministers to assess impact of US chip restrictions",
-      "link": "https://www.straitstimes.com/asia/se-asia/malaysian-pm-anwar-wants-ministers-to-assess-impact-of-us-chip-restrictions",
-      "date": "Sun, 06 Dec 2026",
-      "description": "He said the semiconductor and chip industries had become increasingly important to Malaysia’s economy, involving tens of billions",
+      "source": "Азия (СМИ)",
+      "title": "Уголь возвращается: Азия платит трёхлетний максимум за энергобезопасность",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVzlpOU44TlA1bVJsS1pBXzZJVktyU0JIRGJZT3phbFBWYkg4ejB6cWpyb1M2MXJwNmI3cVNYUVdfN3ZLWTNaajVMek9pTzZRN0pnY2FNN0NwZk1LRjhyWFhLZTBwTXlyMDFRQW8ySVVOcjJCUkpDTVNtR1JPMUVOYmFaTENfeUxveTlVZkFONFVvdVRmeTNXX19lQi1pMmVNU0w0ZnlSeUxzeEIyTUE?oc=5",
+      "date": "Fri, 04 Dec 2026",
+      "description": "",
       "image": ""
     },
     {
       "region": "Азия",
-      "source": "Straits Times",
-      "title": "Sri Lanka arrests 120 in Chinese-backed scam crackdown",
-      "link": "https://www.straitstimes.com/asia/south-asia/sri-lanka-arrests-120-in-chinese-backed-scam-crackdown",
-      "date": "Sun, 06 Dec 2026",
-      "description": "Those detained comprise 39 Chinese nationals, 79 Vietnamese nationals and two Cambodians.",
+      "source": "Азия (СМИ)",
+      "title": "Электричество без границ: зачем четыре страны Центральной Азии создают общий энергорынок",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOaTQ5cG9LM2JZZFBTMlJqMEF3RHJ4ekR3akRqMXNmNlk5WTFYTzk4cXNkeENneXFCUDladWxacnlHZ0ZyLU1QNFJMeW1SejZGeVZOZ0loVE82YVJQMEZjckVzU3JGcEplMDB6V2JkbTB0U084X2V1UkJRRktGMzlNbzMtVmlEN0lqTWJ6dzVsQXV1YkJFWlVqZC0yS3NCbjZCcm84dDAtLWJNR3NxRFdRSVlILU91VzI2MndJUXhB?oc=5",
+      "date": "Thu, 03 Dec 2026",
+      "description": "",
       "image": ""
     },
     {
       "region": "Азия",
-      "source": "Straits Times",
-      "title": "Market building collapses in Indonesia’s East Java, leaving 3 dead",
-      "link": "https://www.straitstimes.com/asia/se-asia/market-building-collapses-in-indonesias-east-java-leaving-3-dead",
-      "date": "Sun, 06 Dec 2026",
-      "description": "Rescuers are searching for more victims feared trapped under the rubble.",
+      "source": "Азия (СМИ)",
+      "title": "Саудовская Аравия снизила цены на нефть для Азии",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBIa0d0ZmtLbzNwVGV0ZEtEOGhKcUFfRkNEZ2xHeTkxd1JtX0dpVXQzUnBoZ0ExT1c5ZUdDcS13aEtLcUJyRHpwNlZHQWN5a3RVaDM5YWZicnd4T21qSFNObzBjZGM4Vm52R3c?oc=5",
+      "date": "Sat, 05 Dec 2026",
+      "description": "",
       "image": ""
     },
     {
       "region": "Азия",
-      "source": "Straits Times",
-      "title": "Bangladesh, India locked in stand-off over ex-PM Hasina’s return",
-      "link": "https://www.straitstimes.com/asia/bangladesh-india-locked-in-stand-off-over-ex-pm-hasinas-return",
-      "date": "Sun, 06 Dec 2026",
-      "description": "She has said that she will return to Bangladesh in December, even if it means death.",
+      "source": "Азия (СМИ)",
+      "title": "#AP30/Люди. Баха Назирбаев: «Я научился многому у «азиат» - Азия-Плюс",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWTNjeHRqWjBiMkt6OWd3dXh6ZU5NcUNJcWRkbXVmaUFJNzNmZ1RpLV95VkNodHluN0k5X1ZZcWh2QV9YUko4dUZTcmVPNUZiMWo5ekt2TDNyWmpfVkFoUkluRFQ5Y2R3SnVHMTBaRGh1dTZtSVQyaGZJYnp5UC15UU1Xbk9saF9GY3pCMXJ6QldXUQ?oc=5",
+      "date": "Sat, 05 Dec 2026",
+      "description": "",
+      "image": ""
+    },
+    {
+      "region": "Азия",
+      "source": "Азия (СМИ)",
+      "title": "Город на границе Европы и Азии - Екатеринбург",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUm91OFdMSkIwWTVQNFdQcUpsV2pPUGpMeTJOcnNUc3Q4NmNsc0FGSldrN0ZYWG1VUmEtXzMwU0FwSnRzbjhuUUtmN2tVOUZyajJ5YXhOS05jZFljck4yZGtzQV9WQnlnd2cybVpDei1fS2FIWDV1YkZOTmNQVlprOWI3YkJxZw?oc=5",
+      "date": "Thu, 03 Dec 2026",
+      "description": "",
       "image": ""
     },
     {
@@ -337,6 +445,105 @@
       "image": "https://news.cgtn.com/news/2026-12-05/The-young-entrepreneurs-making-waves-in-a-historic-Suzhou-water-town-1SDfCBaG0aA/img/7784fd5e19a641afa0b772389d539ee8/7784fd5e19a641afa0b772389d539ee8-1280.jpeg"
     },
     {
+      "region": "Китай",
+      "source": "Китай (СМИ)",
+      "title": "Китай во время испытаний нового космического оружия пытался сбить со спутника ракету, запущенную с Земли",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQbTR3UTZwUzVZR2JWeU1uM3RPd0lfWUZNZmo1eHEwSnFVZURsaG13LWpicUEtU1JDN2xncmk0WlhaUHZEQnhaRUdXOXFXbzFhbmlsaDZ4dVlfaFVTa1ROczROTFNGbjFpRzN6dTVwUWRUODdiNXJ2c3U3V1JQN3NiUnJPV0tJRThOSnE5ZGozRWRIUVl2NTl6WW8wZThqS055MDZpWDhsU0doV0F4bnEweFNMOG5aVnRaMG4ydXVEdm5PVzJyWnAtUHNZLXBjOGpfZi15N3RxeG9uRlRm0gHiAUFVX3lxTE5zOG5sOHhZVmtwYW5sTmtxZ0JkMG1DNEZEa1EzX3RGamFLRjlBei1GLUhWbDZmQ2tjUW1teUdXZDJxNENYbzliV3MzU2lYcnVjbGtFcVRqcDBLQUpJQnpIVEVSY3pJZ1E4RnE4a3dRVjNPMklXWm82WGNwZ0pUOGtZeUVQWm56UEtPY3I5S241WUFjbFl0cUZaLWxhU1ZQbWRZYkdnSTNrRVZfQmJya2RSWDdPazE3X1l0cVcwTWFLZXF5QnI3amU1RWx6aGZEcVN4c2dzU2dlMlV5M3ZUZnphSUE?oc=5",
+      "date": "Fri, 04 Dec 2026",
+      "description": "",
+      "image": ""
+    },
+    {
+      "region": "Китай",
+      "source": "Китай (СМИ)",
+      "title": "Китай испытал орбитальное оружие для перехвата ракет: появились снимки спутника Shiyan-33",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSFFSSFBaR2Y1NEpDdWEzRDZkaURIT0ZhLXppQWV1Y0RScHgyVGQwd212amhpRTVjc2lIWjVkY2J0LU9DLUNzQ2hGaE55dE5QWUE0dEU2b0M4bkhHRG1hWHo0RGVUVnFyRU9KNGxqZk9oUDJRckg4TTNrcG5GSEQ2Wl9nT08taGxwU0tVTWJZSl83akNWWTVKRkcxejcyVmktd3Z6N0ViSjgybGI5Z1pHTnZrMm9LRmc?oc=5",
+      "date": "Sat, 05 Dec 2026",
+      "description": "",
+      "image": ""
+    },
+    {
+      "region": "Китай",
+      "source": "Китай (СМИ)",
+      "title": "Адмирал ВМС США: Китай провел испытания космического оружия",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBsMk43TENTMUFsWGVOSzYxSEtiNUpTV0lVUkdJUDVfMVk0WGJkQkJuM0oxNmM2QWstVWljeHNjSEJqZDdQUGIyWEpOR3d4eG82Zlo1SHE4WDVkaFBtdW55LW1Uand0WFpLYVFYTVB5NlFfdUVKVE13Tg?oc=5",
+      "date": "Sun, 06 Dec 2026",
+      "description": "",
+      "image": ""
+    },
+    {
+      "region": "Китай",
+      "source": "Китай (СМИ)",
+      "title": "ЭКДайджест. Китай за неделю: продление безвиза для россиян, визит Ким Чен Ына, ограничение экспорта роботов",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8tSkpDeGUyVklaVjdrVTduX1BKaW5DM1l2bTFJR0hSYm41Ym53cjRVTHlIcXNPYi1GSmFyYzA1cUhPNjNTRkhXZHhzanludEE?oc=5",
+      "date": "Sun, 06 Dec 2026",
+      "description": "",
+      "image": ""
+    },
+    {
+      "region": "Китай",
+      "source": "Китай (СМИ)",
+      "title": "При пожаре в тоннеле в Китае погибли 26 человек",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9wTm5LWjQxSm0xeGJkYUo0cW1ZVjI3eERfM2Z1elUxTElMWXFKaTdSenlpbXl1WlhRRXFvRGdCa1lkUWt2MEpSdEZhSDZQUdIBS0FVX3lxTE52d0hPT1prOE5pQ1d0SWV0M0tiYTdQeC1iTEdTQVVRZEFqNGFOYWNONS12aEdaNnFCM0prdGViaWNKd0Q5Um80elloQQ?oc=5",
+      "date": "Sat, 05 Dec 2026",
+      "description": "",
+      "image": ""
+    },
+    {
+      "region": "Китай",
+      "source": "Китай (СМИ)",
+      "title": "В Китае 26 человек погибли в туннеле из-за загоревшегося грузовика",
+      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9JWnJVUWI0a3Ezd2xpZnN1LU5RejR1cVNXa0JYVjFEdkFCNHlkSHdVRi1DZE8xb3JrWHZXVkNuMGZ1Zmoz0gFKQVVfeXFMTXhXRHkyRjJMTG5TZ3czTk4zMW5CcTZNMDkwbE54dElVOGlzODgwRW8xajk2SW5fSDkwZzQ0WmwyTS1jV3VMd0dkWmc?oc=5",
+      "date": "Sat, 05 Dec 2026",
+      "description": "",
+      "image": ""
+    },
+    {
+      "region": "Таиланд",
+      "source": "The Thaiger",
+      "title": "Five Thai airports struggle with overcrowding as expansion plans stall",
+      "link": "https://thethaiger.com/news/world/aviation/thai-airports-overcrowding-expansion-delays",
+      "date": "Sun, 06 Dec 2026",
+      "description": "Five of the six airports managed by Airports of Thailand (AOT) are operating beyond passenger capacity, prompting the company to u",
+      "image": "https://thethaiger.com/wp-content/uploads/2026/12/สำเนาของ-23-34-84.jpg"
+    },
+    {
+      "region": "Таиланд",
+      "source": "The Thaiger",
+      "title": "Phu Kradueng in Loei steps up safety as 2,500 hikers expected",
+      "link": "https://thethaiger.com/hot-news/tourism/phu-kradueng-safety-measures-long-weekend",
+      "date": "Sun, 06 Dec 2026",
+      "description": "Phu Kradueng National Park has added drone patrols to track wild elephants, a queue system for porters and 24-hour medical cover a",
+      "image": "https://thethaiger.com/wp-content/uploads/2026/12/thaiger-Phu-Kradueng-2500-hikers-expected.jpg"
+    },
+    {
+      "region": "Таиланд",
+      "source": "The Thaiger",
+      "title": "Phuket battles crown-of-thorns starfish outbreak at Mai Khao Beach",
+      "link": "https://thethaiger.com/news/phuket/phuket-battles-crown-of-thorns-starfish-outbreak",
+      "date": "Sun, 06 Dec 2026",
+      "description": "Phuket officials are tackling an outbreak of coral-eating crown-of-thorns starfish off Mai Khao Beach, warning tourists against to",
+      "image": "https://thethaiger.com/wp-content/uploads/2026/12/สำเนาของ-23-34-77.jpg"
+    },
+    {
+      "region": "Таиланд",
+      "source": "The Thaiger",
+      "title": "Foreign tourists fuel holiday tourism boom on three Trat islands",
+      "link": "https://thethaiger.com/hot-news/tourism/foreign-tourists-holiday-tourism-boom-trat-islands",
+      "date": "Sun, 06 Dec 2026",
+      "description": "Trat is expected to generate 332 million baht in tourism revenue over the three-day National Father&#8217;s Day holiday from Decem",
+      "image": "https://thethaiger.com/wp-content/uploads/2026/12/สำเนาของ-23-34-73.jpg"
+    },
+    {
+      "region": "Таиланд",
+      "source": "The Thaiger",
+      "title": "Missing Chinese tourist found safe in Bangkok within an hour of alert",
+      "link": "https://thethaiger.com/news/bangkok/missing-chinese-tourist-found-safe-bangkok-within-hour",
+      "date": "Sun, 06 Dec 2026",
+      "description": "Thai immigration police traced a 33 year old Chinese man in Bangkok after his family feared scammers had taken him, and found no s",
+      "image": "https://thethaiger.com/wp-content/uploads/2026/12/thaiger-Missing-Chinese-tourist-found-safe.jpg"
+    },
+    {
       "region": "Таиланд",
       "source": "The Thaiger",
       "title": "Three foreigners held in Bangkok hotel raids over visa overstays",
@@ -347,48 +554,21 @@
     },
     {
       "region": "Таиланд",
-      "source": "The Thaiger",
-      "title": "Police bust Chinese surrogacy ring suspect fleeing to Singapore",
-      "link": "https://thethaiger.com/hot-news/crime/chinese-surrogacy-ring-suspect-arrested-fleeing-to-singapore",
+      "source": "Khaosod English",
+      "title": "YouTube reportedly plans to cut revenue for AI-generated music to protect artists",
+      "link": "https://www.khaosodenglish.com/life/2026/12/06/youtube-reportedly-plans-to-cut-revenue-for-ai-generated-music-to-protect-artists/",
       "date": "Sun, 06 Dec 2026",
-      "description": "Police arrested a Chinese woman suspected of running an illegal surrogacy ring at Suvarnabhumi Airport last night, December 5, as",
-      "image": "https://thethaiger.com/wp-content/uploads/2026/12/สำเนาของ-23-34-69.jpg"
+      "description": "YouTube is reportedly preparing to exclude AI-generated music from subscription revenue sharing in a move aimed at protecting arti",
+      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/YouTube-reportedly-plans-to-cut-revenue-for-AI-generated-music-to-protect-artists.jpg"
     },
     {
       "region": "Таиланд",
-      "source": "The Thaiger",
-      "title": "Myanmar motorcyclist dies after hanging internet cable catches his neck in Chumphon",
-      "link": "https://thethaiger.com/news/south/hanging-internet-cable-kills-myanmar-motorcyclist-chumphon",
+      "source": "Khaosod English",
+      "title": "Immigration police raid three suspected scam network sites in Chiang Mai",
+      "link": "https://www.khaosodenglish.com/news/2026/12/06/immigration-police-raid-three-suspected-scam-network-sites-in-chiang-mai/",
       "date": "Sun, 06 Dec 2026",
-      "description": "A 19 year old Myanmar ice factory worker died after a hanging internet cable caught his neck in Phato district and his motorcycle",
-      "image": "https://thethaiger.com/wp-content/uploads/2026/12/thaiger-Cable-kills-Chumphon-rider.jpg"
-    },
-    {
-      "region": "Таиланд",
-      "source": "The Thaiger",
-      "title": "Foreign tourists lose 48,000 baht in Pattaya hotel booking scam",
-      "link": "https://thethaiger.com/news/pattaya/foreign-tourists-pattaya-hotel-booking-scam",
-      "date": "Sun, 06 Dec 2026",
-      "description": "Two foreign tourists lost 48,000 baht in a Pattaya hotel scam after fraudsters impersonated the hotel by email and tricked them in",
-      "image": "https://thethaiger.com/wp-content/uploads/2026/12/สำเนาของ-23-34-66.jpg"
-    },
-    {
-      "region": "Таиланд",
-      "source": "The Thaiger",
-      "title": "Bangkok police hunt man after woman choked on crowded MRT",
-      "link": "https://thethaiger.com/news/bangkok/bangkok-police-hunt-man-after-woman-choked-mrt",
-      "date": "Sun, 06 Dec 2026",
-      "description": "Police are searching for a man who grabbed a female office worker by the throat during an altercation on the Bangkok MRT, leaving",
-      "image": "https://thethaiger.com/wp-content/uploads/2026/12/สำเนาของ-23-34-64.jpg"
-    },
-    {
-      "region": "Таиланд",
-      "source": "The Thaiger",
-      "title": "High tides could flood Bangkok riverside areas from December 8 to 17",
-      "link": "https://thethaiger.com/news/bangkok/bangkok-high-tide-flood-warning-december-8-17",
-      "date": "Sun, 06 Dec 2026",
-      "description": "The DDPM has warned Bangkok and six central provinces that high tides could push rivers and canals over their banks, with the high",
-      "image": "https://thethaiger.com/wp-content/uploads/2026/12/thaiger-High-Tides-Return-Tuesday.jpg"
+      "description": "CHIANG MAI — Immigration police have raided three properties in Chiang Mai linked to a suspected Chinese-led call centre scam netw",
+      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/Immigration-police-raid-three-suspected-scam-network-sites-in-Chiang-Mai.jpg"
     },
     {
       "region": "Таиланд",
@@ -419,75 +599,201 @@
     },
     {
       "region": "Таиланд",
-      "source": "Khaosod English",
-      "title": "Paper coating factory fire causes over 10 million baht in damage",
-      "link": "https://www.khaosodenglish.com/news/2026/12/06/paper-coating-factory-fire-causes-over-10-million-baht-in-damage/",
-      "date": "Sun, 06 Dec 2026",
-      "description": "SAMUT PRAKAN — 5 December 2026, a fire broke out at a paper coating and printing factory in Bang Phli district, causing an estimat",
-      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/Paper-coating-factory-fire-causes-over-10-million-baht-in-damage.jpg"
+      "source": "Таиланд (СМИ)",
+      "title": "Семья россиян с двумя маленькими детьми разбилась на скутере в Таиланде. Родителям плохо (обновлено)",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPR3RkcWpEb0ZEd040M2l4WWpHNTBnb25naFJ6VXRJd1RYQUVYTl90OWJ0elhGMEJrZnFZUGJNS09Lc1J2STFkcnhVSXdlOFFmYndaa2w4ZHlWaXI2ck1UMkNvTUJvVWNSUUthVXFLSkpKSXZUZHo4Y3g2a1lVaDVYaklfekU0eVpKaWVnbzZYVzRrMnl1YXdrTERuc0JWVkxFQ0R4dlY1TjFLN2poZEFGZ1psbFYwT053Tks4N19yYk4wSGt5?oc=5",
+      "date": "Sat, 05 Dec 2026",
+      "description": "",
+      "image": ""
     },
     {
       "region": "Таиланд",
-      "source": "Khaosod English",
-      "title": "Missing Chinese tourist found within an hour after dating app encounter in Bangkok",
-      "link": "https://www.khaosodenglish.com/featured/2026/12/06/missing-chinese-tourist-found-within-an-hour-after-dating-app-encounter-in-bangkok/",
-      "date": "Sun, 06 Dec 2026",
-      "description": "BANGKOK — 6 December 2026, Immigration police have located a 33-year-old Chinese tourist within an hour of receiving a request for",
-      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/Missing-Chinese-tourist-found-within-an-hour-after-dating-app-encounter-in-Bangkok.jpg"
+      "source": "Таиланд (СМИ)",
+      "title": "Семья с двумя детьми из Тулы разбилась на скутере в Таиланде",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1uWG9JUEpnSWhHTHA1Q2NwVTVGNkdQMlJRV2hCaGZtTnFhTXlyYnJSZDNlWHVnbmZpR25jWEdWbGdJb3UzWlZDREtqLVlZNFFGVTMyMDlPVEtWempBdjFCQUxaeHQwb2xZXzJVNmUyVVVLVnB3aFYyWkx1dXpqczA?oc=5",
+      "date": "Fri, 04 Dec 2026",
+      "description": "",
+      "image": ""
+    },
+    {
+      "region": "Таиланд",
+      "source": "Таиланд (СМИ)",
+      "title": "Дмитрий Миляев пообещал оказать помощь пострадавшей в Таиланде тульской семье",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1jNTZPV0JyZVM1MFdqSFlfZXB2bHFUdzN2OFItM2xBdWluSVliaENyOXVwVkVzSlg2ZzI0b1BYT250VUU1TWRpMGxsMA?oc=5",
+      "date": "Fri, 04 Dec 2026",
+      "description": "",
+      "image": ""
+    },
+    {
+      "region": "Таиланд",
+      "source": "Таиланд (СМИ)",
+      "title": "Стало известно о состоянии российской семьи после страшного ДТП в Таиланде",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYTNkTlNKVVExNFhuWnpER0ZKU04yU2tNajlJQzREZFdWMUVyeGNlUEdWZWRPY2VGekNyaXRNejFvSWRyWFNUV3paUk5kNFR2Q2FrZHFvRzFyTjFQTTNtU0p3RFA2cFNFU0p2TEVwVlE2cnRXUW9ZZE8wOW9CWlZqdXBoc0wwRktW0gGOAUFVX3lxTE5vYU9UT3RpcEcwLUl0eWNMYVU5aWJwWTJqZjFydXIxU3UtNUx4S3ZTRHQyMk5oUmY1SnEtNWRDTFIxQzVxVmYxLW4tUGJQd2w3ZlJuSEtZWTZlUDhrU1BkNmJiN1RVSkFmcWdRSlRoSmtna0hza1piWjd2ZzVKYXR0X1RaemViQWx5VF9VR0E?oc=5",
+      "date": "Fri, 04 Dec 2026",
+      "description": "",
+      "image": ""
+    },
+    {
+      "region": "Таиланд",
+      "source": "Таиланд (СМИ)",
+      "title": "Mash: cемья с двумя детьми из Тулы разбилась на скутере в Таиланде",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9UdFRPQTBnTk1sazVjR3ptZk9VS3VsQWZBbUZSc2JSQ2dhVi1SLXZPcU0yZTRucTlLbGVZYnRGZkxaQTZoTi1fQ1oxZw?oc=5",
+      "date": "Fri, 04 Dec 2026",
+      "description": "",
+      "image": ""
+    },
+    {
+      "region": "Таиланд",
+      "source": "Таиланд (СМИ)",
+      "title": "В Красноярск из Таиланда привезли более 11 тысяч аквариумных рыбок",
+      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE8yUF9jNFl3WEhieWp6TFlmR0pkelAtR0w4enROU0RRMmQwMVFvU2Z4Ui1UeDdBTXNQN1BFRXJVdi1LY0NKNUHSAVpBVV95cUxOQlJqVUVGeEs2MGUxZ2poajhpV2lTZmF4VEtvV2g5TzdvQnJRS3YyYy1oU05Wd1F5RG85M2dRTDNDVE9JNk1vZy1qaC1wd2hkbkZ4bEtXVHR0R2c?oc=5",
+      "date": "Fri, 04 Dec 2026",
+      "description": "",
+      "image": ""
+    },
+    {
+      "region": "Паттайя",
+      "source": "Паттайя (СМИ)",
+      "title": "Пхукет, Паттайя или Самуи: где выгоднее отдохнуть россиянину в Таиланде в декабре?",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9XaDM4TzBUd3p5cEZuenQ2OVVZZFg5WWtERW9sbTFFOVl5MHFxdkVJalJlSWgwUEJKdUozZ2Jfa09JS1Nlc2w3dUdDUQ?oc=5",
+      "date": "Thu, 03 Dec 2026",
+      "description": "",
+      "image": ""
+    },
+    {
+      "region": "Паттайя",
+      "source": "Паттайя (СМИ)",
+      "title": "Наводнения в Таиланде в октябре 2026: где затопило и можно ли ехать в ноябре",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMU1OMnRDNi11dTdXdXo5M1RjMUpvcTFTWWNCaEw4aUV0bnZSTEdnTjM2YnN3eEtxakNyMW5udTBlYk5hdnYybllRUDF1STQ5VE8zdkpTMXVVTjd5U0NSVlIwYTd1U2xNTHJPbVNJM2FHUDktalBxWS13a3pTSWhRMWoxcDhMdDZKWF80ZlJZdjladzhsekVHQTFvdkpkcHZoOXg4U1RQc2MwWnJmOVE?oc=5",
+      "date": "Wed, 02 Dec 2026",
+      "description": "",
+      "image": ""
+    },
+    {
+      "region": "Паттайя",
+      "source": "Паттайя (СМИ)",
+      "title": "Шторм в Таиланде: что происходит на курортах",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMG12T21Fb0pEX0toRnJ2NUUxbk1mUWdHYUxSZXdpcXlDUmxLSVUxakZSb2l0TFNtdXdBNUVmUzR4LXdQamZhSTZBaHd3dEt0aE5LY21sOVlfNnFXMHZZXy1hc1VJNEI0RWtyQm95Z2lQZjF3NThkblc1dkFXR2tDbGpxV0VGRHVSR3JV0gGQAUFVX3lxTE1TSDNYMF9UbU1TdktXek15bm1PcjdyU2lUTFlSUFExTFFmRldkRjNORmRYRVlMVElsZHJrZ081ZVZ4U2U0eVlPeXdHZHpiWkhUb1FDZXNuTE54d3NCdkNkWTBzcXllX25rc3BPQXlkZ05DMmEtMkRuNVdXb2hDWC1vTE5FbU9HWnVtb2UtOVA1Zw?oc=5",
+      "date": "Tue, 01 Dec 2026",
+      "description": "",
+      "image": ""
+    },
+    {
+      "region": "Паттайя",
+      "source": "Паттайя (СМИ)",
+      "title": "Мальдивы по цене Паттайи: куда ехать за райскими пляжами, пока массовый туризм не добрался до этого места",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE92WndtelQ3UnZJNDlxckpqTWFNQk5OekxmaUtBME1tenA5UG85V1h3bkR4YlE0Um5rajVkbkVIQUdTbmJkcWp1MTdXSnNEQUE?oc=5",
+      "date": "Fri, 04 Dec 2026",
+      "description": "",
+      "image": ""
+    },
+    {
+      "region": "Паттайя",
+      "source": "Паттайя (СМИ)",
+      "title": "Диджей из Воронежа исчез в Паттайе за день до своего 37-летия",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZDF5bmZoODlQMTZxM3FOeDRfZHJENWJEV3hOVWJpZDh0STcxOUEzdmJfU0tQSWlWWHFDVVJ4b0tNVzVmNHFiWWVlUGJta28tMXp0WHg2VkFsaVVJbHU0Q25qM3g1aFRrb0ZLSGJmdTd2YU1HZ1dTcWVWVWxWRVltWnlzZTBUWXJ4T1RjYXpycWlLQWFxX0E?oc=5",
+      "date": "Sat, 28 Nov 2026",
+      "description": "",
+      "image": ""
+    },
+    {
+      "region": "Паттайя",
+      "source": "Паттайя (СМИ)",
+      "title": "Власти Паттайи в Таиланде усилили борьбу с проституцией перед визитом авианосца США",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVlRST0xnWkVxV2hrODBvX0RNZ2IwS0Y4dmh4T0paZUpPOFZxTDdSRlhySjlFdVlfdnJGV1FrREtScFRBVFMydWgyTkRNN2RZZ1lBWE1aUGRnRVFjRGFvQjNnOUgwYmZRTTU2dDRWQ3lRWWlwZC03aGJYRkhEWjUtQmJZUzM2UGxmQXhpdzlCWUtMQTgtYkZyRW1JZzZzR3Z0bVVLYTBkVDJacUtwODIzYk5fTkNTdGNFTnRsYWdBeC14cUpHNnJKb3VXWjNlLUtPQTZN?oc=5",
+      "date": "Wed, 02 Sep 2026",
+      "description": "",
+      "image": ""
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "В США указали на растущее недовольство европейцев помощью Украине",
-      "link": "https://lenta.ru/news/2026/12/06/v-ssha-ukazali-na-rastuschee-nedovolstvo-evropeytsev-pomoschyu-ukraine/",
+      "title": "Во Владимирской области загорелось предприятие по обработке дерева",
+      "link": "https://lenta.ru/news/2026/12/06/vo-vladimirskoy-oblasti-zagorelos-predpriyatie-po-obrabotke-dereva/",
       "date": "Sun, 06 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/06/08/20261206085739484/pic_b4308a96067e8aca546b04b9384cc781.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/06/10/20261206105306158/pic_6997463d66bf663e6c1d7a668a532b0a.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Минобороны России отчиталось о сбитых за ночь беспилотниках ВСУ",
-      "link": "https://lenta.ru/news/2026/12/06/minoborony-rossii-otchitalos-o-sbityh-za-noch-bespilotnikah-vsu/",
+      "title": "Зеленский ответил на вопрос об участии в саммите G20 в США",
+      "link": "https://lenta.ru/news/2026/12/06/zelenskiy-otvetil-na-vopros-ob-uchastii-v-sammite-g20-v-ssha/",
       "date": "Sun, 06 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/06/08/20261206085221125/pic_3a6891ce2b9f1c4d5702515ece384b71.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/06/10/20261206104721055/pic_c0e1a3ae73f80ced4d15c5d2907faf46.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "В США оценили перспективы соглашения с Россией о безопасности Европы",
-      "link": "https://lenta.ru/news/2026/12/06/v-ssha-otsenili-perspektivy-soglasheniya-s-rossiey-o-bezopasnosti-evropy/",
+      "title": "В Британии испугались победы Ле Пен на выборах",
+      "link": "https://lenta.ru/news/2026/12/06/v-britanii-ispugalis-pobedy-le-pen-na-vyborah/",
       "date": "Sun, 06 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/06/08/20261206084326577/pic_bb00e444d2c8de523c2f6054a6ec5f4d.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/06/10/20261206104045776/pic_ec8aa92e26ba2078bb56f411f0207068.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "ВСУ угрозами заставляли вернуться на службу побывавших в плену",
-      "link": "https://lenta.ru/news/2026/12/06/vsu-nachali-ugrozami-zastavlyat-vernutsya-na-sluzhbu-pobyvavshih-v-plenu/",
+      "title": "В Иране пообещали потопить американский флот",
+      "link": "https://lenta.ru/news/2026/12/06/v-irane-poobeschali-potopit-amerikanskiy-flot/",
       "date": "Sun, 06 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/06/08/20261206081107696/pic_fe55502ec0cacc44caea6fbc54d51811.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/06/10/20261206101046797/pic_1617e2552076e868ef1b639adf707276.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Описана «новая прошивка» бойцов ВСУ",
-      "link": "https://lenta.ru/news/2026/12/06/opisana-novaya-proshivka-boytsov-vsu/",
+      "title": "Раскрыты планы россиян на отпуск в 2027 году",
+      "link": "https://lenta.ru/news/2026/12/06/raskryty-plany-rossiyan-na-otpusk-v-2027-godu/",
       "date": "Sun, 06 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/06/08/20261206081406994/pic_66206855754327e1ec2038e0481ea678.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/03/18/20261203180947593/pic_3caaf51b787737247f40fedd1078f0f6.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Пушилин высказался о нехватке питьевой воды в ДНР",
-      "link": "https://lenta.ru/news/2026/12/06/pushilin-vyskazalsya-o-nehvatke-pitievoy-vody-v-dnr/",
+      "title": "В Тверской области после атаки БПЛА загорелся завод",
+      "link": "https://lenta.ru/news/2026/12/06/v-tverskoy-oblasti-posle-ataki-bpla-zagorelsya-zavod/",
       "date": "Sun, 06 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/06/08/20261206081441332/pic_cc424ccfd6250613e9be626f593e277c.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/06/10/20261206102459466/pic_bf2117924e39827738f902225db8dcfe.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "В Алтайском крае на детский отдых в 2027 году направят 1,3 миллиарда рублей",
+      "link": "https://www.amic.ru/news/v-altayskom-krae-na-detskiy-otdyh-v-2027-godu-napravyat-13-milliarda-rubley-598233",
+      "date": "Sun, 06 Dec 2026",
+      "description": "При организации детского отдыха в 2027 году власти намерены особо контролировать расходование выделенного финансирования",
+      "image": "https://www.amic.ru/images/news/news/543400_size2.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "На сайте Социального фонда России можно рассчитать размер будущей пенсии",
+      "link": "https://www.amic.ru/news/na-sayte-socialnogo-fonda-rossii-mozhno-rasschitat-razmer-buduschey-pensii-598226",
+      "date": "Sun, 06 Dec 2026",
+      "description": "Размер страховой пенсии зависит прежде всего от количества индивидуальных пенсионных коэффициентов, которые человек накопил за сво",
+      "image": "https://www.amic.ru/images/news/news/579633_size2.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "В алтайском райцентре при пожаре в сарае погибли пять свиней и две коровы",
+      "link": "https://www.amic.ru/news/v-altayskom-raycentre-pri-pozhare-v-sarae-pogibli-pyat-sviney-i-dve-korovy-598231",
+      "date": "Sun, 06 Dec 2026",
+      "description": "Причиной возгорания могло стать нарушение требований безопасности при монтаже электрооборудования",
+      "image": "https://www.amic.ru/images/news/news/591712_size2.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "В январе 2027 года некоторым категориям бюджетников проиндексируют зарплаты",
+      "link": "https://www.amic.ru/news/v-yanvare-2027-goda-nekotorym-kategoriyam-byudzhetnikov-proindeksiruyut-zarplaty-598230",
+      "date": "Sun, 06 Dec 2026",
+      "description": "Индексация направлена не только на поддержание доходов работников, но и на повышение привлекательности профессий в социально значи",
+      "image": "https://www.amic.ru/images/news/news/598039_size2.jpg"
     },
     {
       "region": "Барнаул",
@@ -509,39 +815,165 @@
     },
     {
       "region": "Барнаул",
-      "source": "Амител",
-      "title": "Барнаульский зоопарк объявил сбор корма для животных, оставшихся без хозяев в зоне СВО",
-      "link": "https://www.amic.ru/news/barnaulskiy-zoopark-obyavil-sbor-korma-dlya-zhivotnyh-ostavshihsya-bez-hozyaev-v-zone-svo-598227",
+      "source": "Катунь 24",
+      "title": "«Сообщество семей слепоглухих»",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1fSHV3a3Z5Tkp2ckhPT2NuZl9xaFBRSnhXVy1uQ3lUR0VaNW5yWEFCZnNQd3hnVGx3WFZpaUxqcFNIX3BuRWNTWmxKdGRxZ0Rac2FsZ0x6WHFaNTI4akFsSk9zLTNaN3lj?oc=5",
       "date": "Sun, 06 Dec 2026",
-      "description": "Подобные благотворительные мероприятия учреждение проводит не впервые",
-      "image": "https://www.amic.ru/images/news/news/551888_size2.jpg"
+      "description": "",
+      "image": ""
     },
     {
       "region": "Барнаул",
-      "source": "Амител",
-      "title": "В Курской области два ребенка пострадали в результате взрыва найденного устройства",
-      "link": "https://www.amic.ru/news/v-kurskoy-oblasti-dva-rebenka-postradali-v-rezultate-vzryva-naydennogo-ustroystva-598232",
-      "date": "Sun, 06 Dec 2026",
-      "description": "Братья нашли на улице взрывное устройство и решили забрать его с собой",
-      "image": "https://www.amic.ru/images/news/news/554669_size2.jpg"
+      "source": "Катунь 24",
+      "title": "Овен может демонстрировать бескомпромиссность, а Льву следует быть осторожным в общении. Гороскоп на 6 декабря",
+      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9FR1dtcmNGWGFiclJPaFF0czA4c3haOHYwaGVkSEJuX1pJQkVVUVNnUFNKYlNVMVpyVzdDRVVMUWlzbDVu?oc=5",
+      "date": "Sat, 05 Dec 2026",
+      "description": "",
+      "image": ""
     },
     {
       "region": "Барнаул",
-      "source": "Амител",
-      "title": "Сначала найти, потом уйти. Большинство барнаульцев одобряют поиск работы до увольнения",
-      "link": "https://www.amic.ru/news/snachala-nayti-potom-uyti-bolshinstvo-barnaulcev-odobryayut-poisk-raboty-do-uvolneniya-598229",
+      "source": "Катунь 24",
+      "title": "150 частных домов остались без воды в Барнауле",
+      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1lNk5veE80eHFmd2FUb3hIZy0ySzFRNHlvMDd2R0wzQ2FFMkJreWxwWDB1blo3V0NzX3RxOTdKNXNRSTZs?oc=5",
       "date": "Sun, 06 Dec 2026",
-      "description": "Большинство работодателей также с пониманием относятся к стремлению сотрудников найти новое место трудоустройства заранее",
-      "image": "https://www.amic.ru/images/news/news/572484_size2.jpg"
+      "description": "",
+      "image": ""
     },
     {
       "region": "Барнаул",
-      "source": "Амител",
-      "title": "Россиянам перечислили причины, по которым могут не выдать загранпаспорт",
-      "link": "https://www.amic.ru/news/rossiyanam-perechislili-prichiny-po-kotorym-mogut-ne-vydat-zagranpasport-598224",
+      "source": "Катунь 24",
+      "title": "Лев способен проникнуть в суть вещей, а Рыбы не будут склонны к компромиссам. Гороскоп на 4 декабря",
+      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBlVmtrSGxBa3V6eVFWLV93UHJRS2ZJSUQ3czNGSXV5OGNHa0s0c055T295OVpKQjhVTjByWVdXYmFuNFAy?oc=5",
+      "date": "Thu, 03 Dec 2026",
+      "description": "",
+      "image": ""
+    },
+    {
+      "region": "Барнаул",
+      "source": "Катунь 24",
+      "title": "Сарай с домашними животными сгорел в селе Советское",
+      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9OSWw3VzF6bnR6NlM4aDJMal9MS1ZoX0ZHcHo4bThDWVlkcEdiS3BrSF9mNXBFQkJLaWltczlmRDRVSVM0?oc=5",
       "date": "Sun, 06 Dec 2026",
-      "description": "Отдельно назвали основания, по которым документы на заграничный паспорт могут не принять еще на этапе подачи заявления",
-      "image": "https://www.amic.ru/images/news/news/581079_size2.jpg"
+      "description": "",
+      "image": ""
+    },
+    {
+      "region": "Барнаул",
+      "source": "Катунь 24",
+      "title": "Выпуск новостей в 13:00, 4 декабря 2026 года",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5xdFhGQldUSUFEVXB5Nmw0Z1Y2Wk9jbTFETktHWDl4X0h3bFI0TUFUN3VoYmZKZXFtZmhIb0lMMTJ5XzVldTl6Vno5NmlSNGZtb2FMWEs4aFoxVVA4dGRF?oc=5",
+      "date": "Fri, 04 Dec 2026",
+      "description": "",
+      "image": ""
+    },
+    {
+      "region": "Барнаул",
+      "source": "Алтапресс",
+      "title": "Не надевайте а этот день новую обувь",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbVktRGNQVlZQWFM5SEEyZEhnOFlnc2oxR0JzUndKMl9kMm5LUjFTam5OUmtTdk5DcGtoVWhHSk83b2FrY1dwdmZyMGRFeXR1MUVUaWNFN2RiZ3d2WkMtTFY0RnhEM1h5R05VYXlIRk5LdEdWMjIyb3RvNXgyZnQ1bV81a2RXcXJCMlE?oc=5",
+      "date": "Sun, 06 Dec 2026",
+      "description": "",
+      "image": ""
+    },
+    {
+      "region": "Барнаул",
+      "source": "Алтапресс",
+      "title": "Кому и когда выплатят «двойные» пенсии в декабре",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZXEzVUlzTDctZFRXeXhqNTl3NmYwZ2o4M0Z2Qk1QRnpoMUpkeXk3QUl1WHQyTnN4Z0FPSTIxUk85ckdNd2trbS1nbFlrNGh6VjBLRmxCQksxT3lJUUM0R0dPUFQzRDZMOGVMcXZuQVRQZGhRUG1mc2Q2eVVoYTdsS3plb0NPRnh6?oc=5",
+      "date": "Sat, 05 Dec 2026",
+      "description": "",
+      "image": ""
+    },
+    {
+      "region": "Барнаул",
+      "source": "Алтапресс",
+      "title": "Что произошло на Алтае 5 декабря",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5GVi0xanMzSXZqWDZ1M3hZaDBQVXdEc0FPWkU5T1RKTXJISjZBdHJhZ0poQ2M4ODdVNkdVLWQ5VHRpM0l4WDBTVFRUUWN0bTdJZnV3VlBEZHR3OEF0ZTZObjhMUVJDU1lYM3drdUxrLVBZWDNSRXc?oc=5",
+      "date": "Sat, 05 Dec 2026",
+      "description": "",
+      "image": ""
+    },
+    {
+      "region": "Барнаул",
+      "source": "Алтапресс",
+      "title": "День 1745-й. Самое важное к 5 декабря",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9kelRXSGd0ZUxMczByU2VEU1dFS1dZQW1mYUJnTGN5T0FOWnFySGNnSkJlSWxJdU45V0dLUFotTDliSmdFb2JpMTRwalBnZFA4Sm9hMGNwNzFzeE8ySmxZUGFkNW5LdklCZDlHSHFrU0NsQQ?oc=5",
+      "date": "Sat, 05 Dec 2026",
+      "description": "",
+      "image": ""
+    },
+    {
+      "region": "Барнаул",
+      "source": "Алтапресс",
+      "title": "Ушла из жизни актриса Татьяна Ионас. Артистке было 94 года.",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYUZsd2t0U0otVGctYXcwT3JveXN0WklzbDQ3YkptbXdyVVh2QXhVd2xETTRmMnRNLTQ0TGN6STNYYjlVYmlhWG5hdnNOZVpralhEaFFjTVdSai02MnhtM21ITDcyNjZoektaZkFXVjFrcXNIQlBYYS1SUENEUXZmS3dVaGZmb3lrck4xU1F3NXo4d2hCOVhteGxMbWZrSUVfVlk2SjRGLTB2WUZMdXdzbEF3?oc=5",
+      "date": "Sat, 05 Dec 2026",
+      "description": "",
+      "image": ""
+    },
+    {
+      "region": "Барнаул",
+      "source": "Алтапресс",
+      "title": "Юго-западный ветер смягчит суровые морозы на Алтае. Переломный момент",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSU04dUZmNDhMNUs1TWtzbWhKVTNEenNKaTYzc3pzOEk3ZXF3dm52SC1jblFiaGljblBVR2dOQkg0WUM1b3d0UHJWQUh5MXRfWmZGZTlhMHk2UVJqVG1KcEJ2emt0UXk5WUs1TGxoSm5Qc2VrbENwSnlqUnRwVEhsOWpRU1JXNnlmSmViMHhOX0VUamptbFNfakZfWWR5azhfWDVzN01iYzI?oc=5",
+      "date": "Sun, 06 Dec 2026",
+      "description": "",
+      "image": ""
+    },
+    {
+      "region": "Барнаул",
+      "source": "Барнаул (СМИ)",
+      "title": "Видеотрансляция. 6 декабря. Барнаул. ФОК «Виктория». Чемпионат России. Женщины. Высшая лига «Б». 6-й тур. Повторная встреча. «Алтай» (Барнаул) – «Амурские тигрицы-ДВГАФК» (Хабаровский край)",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBHd184MWxqQ29MYnVac1BZVkY2OGVPdmdRdy05eGYyRk53ODhEcVlfR0JDUUtxWkFHRDJJUENVeGl3c0RWOHRF?oc=5",
+      "date": "Sun, 06 Dec 2026",
+      "description": "",
+      "image": ""
+    },
+    {
+      "region": "Барнаул",
+      "source": "Барнаул (СМИ)",
+      "title": "Рондат-фляк-сальто: тренер из Барнаула в 80 лет шесть дней в неделю ходит на работу",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbUVabk5rclJTazBWYXJRbWZfdzJiTGt0Y0Y3Y0JwNThyNlh3NnE0SzA5SUluVGQ1bGFncUV1RmxTRlh2TXEzWlJmUjhrYU9jdWQxQTNkZlNPSW51N2JfaG5ScWk4cGJFSTNRT1RxM1RPemMxZEN1eXhKRlN1RFB5ejJHbkotVmRROUNoM0xLLWNwcVYxQXQ2NjFKQUVjZDdyNmdTRU04RkVzRzcyc0pSX2czb3Y1eGc?oc=5",
+      "date": "Sun, 06 Dec 2026",
+      "description": "",
+      "image": ""
+    },
+    {
+      "region": "Барнаул",
+      "source": "Барнаул (СМИ)",
+      "title": "Садись и делай: барнаульская мастерица творит чудеса из подручных материалов",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOOWRnSEktVVViZ0NmLXNVTHZFaU4tOEFvWlNjYWs0MFFYT1hEazV4T1pFNFQxMHVPVHc0UGtrRWZSaHdGaGdKZ3V6SURzLXpqeV9XYkZwSGhWTm9yVnJKaGhzWDBsZ21Gd1o3T3Q4QnlaN2t3NDFDZlFnQjhJeEtjUUNyVGJVYktxNUp5SWxrWDVJXzZrZHEyNUtRazh4ZGx3SlBLbll3ZnBYcTJzRlE?oc=5",
+      "date": "Sun, 06 Dec 2026",
+      "description": "",
+      "image": ""
+    },
+    {
+      "region": "Барнаул",
+      "source": "Барнаул (СМИ)",
+      "title": "В Барнауле каждая вторая опрошенная компания планирует новогодний корпоратив",
+      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1vaC1DVlA2U09nOGwtLTlxTGFjVGxYaWhGeVBSNXNwYWxXZlNaMDZUVXkwTnM4S3JWSndEZXd0YnVNUjYy?oc=5",
+      "date": "Fri, 04 Dec 2026",
+      "description": "",
+      "image": ""
+    },
+    {
+      "region": "Барнаул",
+      "source": "Барнаул (СМИ)",
+      "title": "Как барнаульцы проведут новогодние корпоративы в 2026 году?",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORzAzNktVemQ3LXNPLW5takxMeE1ra0NVbFlYd1RrUUpMZG5QdmxiZWhjWmVpTVZiRmwxMzliek85ZDhBZG80VlFLZldHQ1g0eC1yTlVSRGNmQkdiUXY0Mm1nOWhPV0hNTXl0OVVpR2RSN3MzSGFTRlpsUnlLYkVTd29McU1EWmdTc1VrVlBLOUdha3PSAUtBVV95cUxQeUkydkJmdXpOMFR4V2ptcFNTdU81U0RTTm1xN1ZHVk0tTzdrRnZ6WHdwbmtWQ1VSdmtDZmJ5TGtQOS0wQjdPMlROY0E?oc=5",
+      "date": "Sat, 05 Dec 2026",
+      "description": "",
+      "image": ""
+    },
+    {
+      "region": "Барнаул",
+      "source": "Барнаул (СМИ)",
+      "title": "Барнаульские фирмы отказываются от новогодних корпоративов из-за сложной экономической ситуации",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9wVFhhV2lzbnNRMUVjUHhzQXBpbHhGYmlnY1ltaGF6T09wNnpSQWd2THlXa2FKUFRYbHBrbTFEY01qd0FIQ1NOWnZTOA?oc=5",
+      "date": "Fri, 04 Dec 2026",
+      "description": "",
+      "image": ""
     }
   ]
 }
