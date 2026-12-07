@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07 07:01",
+  "updated": "2026-12-07 09:01",
   "categories": [
     "Мир",
     "Европа",
@@ -15,8 +15,17 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "В Хабаровске в ДТП погибла 15-летняя девочка",
-      "link": "https://tass.ru/proisshestviya/28389941",
+      "title": "Умер композитор Лоуренс Розенталь",
+      "link": "https://tass.ru/kultura/28390005",
+      "date": "Mon, 07 Dec 2026",
+      "description": "Ему было 100 лет",
+      "image": ""
+    },
+    {
+      "region": "Мир",
+      "source": "ТАСС",
+      "title": "Эксперт Бьянки назвал разговор Макрона и Бернэма частью дискуссии НАТО о войне с РФ",
+      "link": "https://tass.ru/mezhdunarodnaya-panorama/28389971",
       "date": "Mon, 07 Dec 2026",
       "description": "",
       "image": ""
@@ -24,56 +33,65 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "В Партии пенсионеров предложили эксперимент по обучению без домашних заданий",
-      "link": "https://tass.ru/obschestvo/28389937",
-      "date": "Mon, 07 Dec 2026",
-      "description": "Участие школ и семей должно быть добровольным, отметил вице-президент Общества врачей России Эрик Праздников",
-      "image": ""
-    },
-    {
-      "region": "Мир",
-      "source": "ТАСС",
-      "title": "Аэропорты Бугульмы и Уфы приостановили прием и выпуск самолетов",
-      "link": "https://tass.ru/ekonomika/28389939",
+      "title": "Дмитриев: документы USAID раскрывают схемы финансирования пропаганды",
+      "link": "https://tass.ru/politika/28390001",
       "date": "Mon, 07 Dec 2026",
       "description": "",
+      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20260418/8984209.jpg"
+    },
+    {
+      "region": "Мир",
+      "source": "ТАСС",
+      "title": "Онищенко: подъем заболеваемости гриппом в РФ соответствует прогнозам",
+      "link": "https://tass.ru/obschestvo/28389997",
+      "date": "Mon, 07 Dec 2026",
+      "description": "Он обусловлен циркуляциец вирусов A(H1N1) и A(H3N2), отметил эпидемиолог",
+      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20261207/9624709.jpg"
+    },
+    {
+      "region": "Мир",
+      "source": "ТАСС",
+      "title": "Аэропорт Оренбурга приостановил прием и выпуск самолетов",
+      "link": "https://tass.ru/ekonomika/28389995",
+      "date": "Mon, 07 Dec 2026",
+      "description": "Меры необходимы для обеспечения безопасности полетов",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Чекунков рассказал о рекордном грузопотоке по СМП в 2026 году",
-      "link": "https://tass.ru/ekonomika/28389935",
+      "title": "В России стартовали финалы технологической олимпиады для школьников",
+      "link": "https://tass.ru/obschestvo/28389987",
       "date": "Mon, 07 Dec 2026",
-      "description": "Показатель составит 42-44 млн тонн, сообщил глава Минвостокразвития",
-      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20251031/8566687.jpg"
-    },
-    {
-      "region": "Мир",
-      "source": "ТАСС",
-      "title": "\"Слабая позиция\". Главком ВСУ раскритиковал идею о заморозке конфликта",
-      "link": "https://tass.ru/mezhdunarodnaya-panorama/28389933",
-      "date": "Mon, 07 Dec 2026",
-      "description": "Михаил Драпатый заявил, что окончание конфликта не должно быть привязано к конкретным срокам",
-      "image": ""
-    },
-    {
-      "region": "Мир",
-      "source": "ТАСС",
-      "title": "В \"Ахмате\" заявили, что ВС РФ помогают всем гражданским на сумском направлении",
-      "link": "https://tass.ru/armiya-i-opk/28389925",
-      "date": "Mon, 07 Dec 2026",
-      "description": "Мирных жителей эвакуируют на российскую территорию, рассказал начальник разведки спецназа Аид",
+      "description": "Они пройдут в 60 регионах",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "BBC World",
-      "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
-      "link": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
+      "title": "Eisenkot says he's ready to form Israeli government",
+      "link": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
+      "date": "Mon, 07 Dec 2026",
+      "description": "His declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f375/live/92dff5e0-f1bd-11f1-9630-09b3bd638639.jpg"
+    },
+    {
+      "region": "Мир",
+      "source": "BBC World",
+      "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+      "link": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
+      "date": "Mon, 07 Dec 2026",
+      "description": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e679/live/351d9be0-f1ba-11f1-99a1-253766e7ad8b.jpg"
+    },
+    {
+      "region": "Мир",
+      "source": "BBC World",
+      "title": "One year on from Bondi Beach shooting, Australia remembers",
+      "link": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss",
       "date": "Sun, 06 Dec 2026",
-      "description": "Thousands gathered in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2c88/live/2eb74670-f165-11f1-8477-69f8b8f099c0.jpg"
+      "description": "Thousands of people gathered at Bondi Beach in Sydney during the Jewish festival of Hanukkah.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6e2d/live/0d7dc120-f17c-11f1-99b6-a35a62fa4264.jpg"
     },
     {
       "region": "Мир",
@@ -101,24 +119,6 @@
       "date": "Sun, 06 Dec 2026",
       "description": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e72f/live/8546bc80-f171-11f1-99a1-253766e7ad8b.jpg"
-    },
-    {
-      "region": "Мир",
-      "source": "BBC World",
-      "title": "Iran says women can ride motorcycles",
-      "link": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss",
-      "date": "Sun, 06 Dec 2026",
-      "description": "Tehran has launched a programme allowing women to receive a motorcycle licence - with conditions from police.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/35ff/live/0ed2dac0-f185-11f1-b8ec-f71800d56289.jpg"
-    },
-    {
-      "region": "Мир",
-      "source": "BBC World",
-      "title": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
-      "link": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss",
-      "date": "Sun, 06 Dec 2026",
-      "description": "Le Pen, a one-time ally of Meloni, met privately with the Italian prime minister before the event.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7d73/live/01c5a560-f194-11f1-b30f-27f96ceff6c8.jpg"
     },
     {
       "region": "Европа",
@@ -231,55 +231,55 @@
     {
       "region": "Азия",
       "source": "Straits Times",
-      "title": "Revenue at China military firms turns the corner after corruption crackdown",
-      "link": "https://www.straitstimes.com/asia/east-asia/revenue-at-china-military-firms-turns-the-corner-after-corruption-crackdown",
+      "title": "Scams surge in Tokyo’s Kabukicho district as touts target foreign tourists, say police",
+      "link": "https://www.straitstimes.com/asia/east-asia/scams-surge-in-tokyos-kabukicho-district-as-touts-target-foreign-tourists-say-police",
       "date": "Mon, 07 Dec 2026",
-      "description": "China’s top defence firms saw revenues rise 3.2% to US$98 billion in 2025.",
+      "description": "The reported cases may be just the tip of the iceberg.",
       "image": ""
     },
     {
       "region": "Азия",
       "source": "Straits Times",
-      "title": "Australia tests for possible Ebola case in traveller from Congo",
-      "link": "https://www.straitstimes.com/asia/australianz/australia-tests-for-possible-ebola-case-in-traveller-from-congo",
+      "title": "RTS Link feeder bus service connects JB Sentral to Bukit Chagar station",
+      "link": "https://www.straitstimes.com/asia/se-asia/rts-link-feeder-bus-service-connects-jb-sentral-to-bukit-chagar-station",
       "date": "Mon, 07 Dec 2026",
-      "description": "The person was not infectious upon returning to Australia and is in stable condition.",
+      "description": "Four buses were proposed to operate at 15-minute intervals.",
       "image": ""
     },
     {
       "region": "Азия",
       "source": "Straits Times",
-      "title": "No country dares to offer petrol at Malaysia’s low price: PM Anwar",
-      "link": "https://www.straitstimes.com/asia/se-asia/no-country-dares-to-offer-petrol-at-malaysias-low-price-pm-anwar",
-      "date": "Sun, 06 Dec 2026",
-      "description": "The government had introduced the measure to ease the people’s financial burden.",
+      "title": "Bull shark weighing over 200kg found stranded in Malaysia’s Terengganu",
+      "link": "https://www.straitstimes.com/asia/se-asia/bull-shark-weighing-over-200kg-found-stranded-in-malaysias-terengganu",
+      "date": "Mon, 07 Dec 2026",
+      "description": "The marine predator was believed to have chased a dog along a shoreline before becoming stranded.",
       "image": ""
     },
     {
       "region": "Азия",
       "source": "Straits Times",
-      "title": "One injured after fallen tree traps vehicles, slows traffic in Selangor",
-      "link": "https://www.straitstimes.com/asia/se-asia/one-injured-after-fallen-tree-traps-vehicles-slows-traffic-in-selangor",
-      "date": "Sun, 06 Dec 2026",
-      "description": "Tree-cutting and removal operations are ongoing.",
+      "title": "Taiwan working with US to investigate transshipment of AI servers to China",
+      "link": "https://www.straitstimes.com/asia/east-asia/taiwan-working-with-us-to-investigate-transshipment-of-ai-servers-to-china",
+      "date": "Mon, 07 Dec 2026",
+      "description": "Taiwan said has held sessions with companies to remind them of export control compliance.",
       "image": ""
     },
     {
       "region": "Азия",
       "source": "Straits Times",
-      "title": "Western Japan hit by unusually heavy rain, conditions likely to remain unstable",
-      "link": "https://www.straitstimes.com/asia/east-asia/western-japan-hit-by-unusually-heavy-rain-conditions-to-remain-unstable",
-      "date": "Sun, 06 Dec 2026",
-      "description": "The downpour caused landslides and flooding in Kumamoto and Saga prefectures on Dec 6.",
+      "title": "Malaysia starts second round of repatriations to Myanmar: AFP",
+      "link": "https://www.straitstimes.com/asia/se-asia/malaysia-starts-second-round-of-repatriations-to-myanmar-afp",
+      "date": "Mon, 07 Dec 2026",
+      "description": "Police convoys escorting buses were seen entering the Lumut naval base in western Malaysia.",
       "image": ""
     },
     {
       "region": "Азия",
       "source": "Straits Times",
-      "title": "Huge car bomb was used in Pakistan gold mine attack: Regional minister",
-      "link": "https://www.straitstimes.com/asia/huge-car-bomb-was-used-in-pakistan-gold-mine-attack-regional-minister-says",
-      "date": "Sun, 06 Dec 2026",
-      "description": "At the time, there were 347 foreigners and 1,356 Pakistanis in the camp.",
+      "title": "China AI performance gap with US likely to widen on new chip curbs, says report",
+      "link": "https://www.straitstimes.com/asia/east-asia/china-ai-performance-gap-with-us-likely-to-widen-on-new-chip-curbs-says-report",
+      "date": "Mon, 07 Dec 2026",
+      "description": "In China, the industry is expected to remain unprofitable in cash terms until at least 2030.",
       "image": ""
     },
     {
@@ -438,110 +438,110 @@
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Умер гуру музыкального минимализма",
-      "link": "https://lenta.ru/news/2026/12/07/umer-guru-muzykalnogo-minimalizma/",
+      "title": "Раскрыт маневр ВС России в ДНР",
+      "link": "https://lenta.ru/news/2026/12/07/raskryt-manevr-vs-rossii-v-dnr/",
       "date": "Mon, 07 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/07/02/20261207025710841/pic_d9feae14951e9831260d826237f5129b.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/07/04/20261207045759637/pic_a132258ab3a60121bad96078eb6629d9.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "В Иране призвали страны Ближнего Востока к созданию новых механизмов безопасности",
-      "link": "https://lenta.ru/news/2026/12/07/v-irane-prizvali-strany-blizhnego-vostoka-k-sozdaniyu-novyh-mehanizmov-bezopasnosti/",
+      "title": "Поступило новое предложение по обязательному платежу за ОМС для неработающих россиян",
+      "link": "https://lenta.ru/news/2026/12/07/postupilo-novoe-predlozhenie-po-obyazatelnomu-platezhu-za-oms-dlya-nerabotayuschih-rossiyan/",
       "date": "Mon, 07 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/07/02/20261207023731859/pic_3808c3cbb74f396e3e591ce6eca17db3.jpg"
+      "image": "https://icdn.lenta.ru/assets/webpack/images/lenta_og.8735b949.png"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Девушка сняла колготки после длинного дня и незамедлительно пришла в ужас",
-      "link": "https://lenta.ru/news/2026/12/07/devushka-snyala-kolgotki-posle-dlinnogo-dnya-i-nezamedlitelno-prishla-v-uzhas/",
+      "title": "В «Ахмате» рассказали о работе с гражданскими на одном направлении СВО",
+      "link": "https://lenta.ru/news/2026/12/07/v-ahmate-rasskazali-o-rabote-s-grazhdanskimi-na-odnom-napravlenii-svo/",
       "date": "Mon, 07 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/04/17/20261204173723206/pic_7dbbe61a95374e8a9e9a72609766870a.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/07/04/20261207045656207/pic_6cb5a41d76d7bae7e664876d8b1d05ec.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "«Азов» пополнила выполняющая самоубийственные приказы бригада ВСУ",
-      "link": "https://lenta.ru/news/2026/12/07/azov-popolnila-vypolnyayuschaya-samoubiystvennye-prikazy-brigada-vsu/",
+      "title": "В МИД сделали заявление о защите интересов России в Арктике",
+      "link": "https://lenta.ru/news/2026/12/07/v-mid-sdelali-zayavlenie-o-zaschite-interesov-rossii-v-arktike/",
       "date": "Mon, 07 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/07/02/20261207022948215/pic_234d1fbc8317aa3f03c685aede9399ad.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/07/04/20261207045314770/pic_287d918b43ed2e5eed3f1f7a3a927500.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Зеленский захотел распространения «ядерного зонтика» Британии на Украину",
-      "link": "https://lenta.ru/news/2026/12/07/zelenskiy-zahotel-rasprostraneniya-yadernogo-zontika-britanii-na-ukrainu/",
+      "title": "Немецкий политик обрушился с критикой на дающих деньги Киеву людей",
+      "link": "https://lenta.ru/news/2026/12/07/nemetskiy-politik-obrushilsya-s-kritikoy-na-dayuschih-dengi-kievu-lyudey/",
       "date": "Mon, 07 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/07/02/20261207021448540/pic_bc261346e12c34e0d075fe40ae1b3d1a.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/07/04/20261207044537843/pic_568711182d74b8674a05a0db76d410ce.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "В России захотели увеличить зимние каникулы для школьников",
-      "link": "https://lenta.ru/news/2026/12/07/v-rossii-zahoteli-uvelichit-zimnie-kanikuly-dlya-shkolnikov/",
+      "title": "Поиски пропавшего в 2014 году самолета возобновились. Лайнер исчез в небе над Южно-Китайским морем. Что известно?",
+      "link": "https://lenta.ru/news/2026/12/07/long-poiski-propavshego-v-2014-godu-samoleta-vozobnovilis-layner-ischez-v-nebe-nad-yuzhno-kitayskim-morem-chto-izvestno/",
       "date": "Mon, 07 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/07/02/20261207021335564/pic_49da825295ac4fb04e15e63364370ce0.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/07/04/20261207041721646/pic_13d4b0b50b9c8365f329fdc46752ca5e.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "Кирпичная история ВРЗ. В Барнауле готовят к сносу дом 1935 года",
-      "link": "https://www.amic.ru/news/kirpichnaya-istoriya-vrz-v-barnaule-gotovyat-k-snosu-dom-1935-goda-598156",
+      "title": "Пенсионера, который пытался остановить разгром гаражей, обвиняют в похищении ребенка",
+      "link": "https://www.amic.ru/news/pensionera-kotoryy-pytalsya-ostanovit-razgrom-garazhey-obvinyayut-v-pohischenii-rebenka-598244",
       "date": "Mon, 07 Dec 2026",
-      "description": "Микрорайон ВРЗ формировался вокруг железнодорожных мастерских, а старые кирпичные дома до сих пор хранят память о его первых десят",
-      "image": "https://www.amic.ru/images/news/news/598156_size2.jpg"
+      "description": "Трое мужчин пострадали в Барнауле из-за безнаказанности подростков. Двое стали фигурантами уголовных дел, а один практически лишил",
+      "image": "https://www.amic.ru/images/news/news/526582_size2.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "На сколько вырастут тарифы ЖКХ в Алтайском крае в 2027 году?",
-      "link": "https://www.amic.ru/news/na-skolko-vyrastut-tarify-zhkh-v-altayskom-krae-v-2027-godu-598162",
+      "title": "В Барнауле изменили правила размещения торговых палаток и киосков. Что это даст бизнесу",
+      "link": "https://www.amic.ru/news/v-barnaule-izmenili-pravila-razmescheniya-torgovyh-palatok-i-kioskov-chto-eto-dast-biznesu-598159",
       "date": "Mon, 07 Dec 2026",
-      "description": "Для всех регионов России уже утвердили и индексы роста, и предельные отклонения от них",
-      "image": "https://www.amic.ru/images/news/news/542015_size2.jpg"
+      "description": "Мест для нестационарных торговых объектов должно стать больше",
+      "image": "https://www.amic.ru/images/news/news/435016_size2.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "Измените подход к делам. Астрологический прогноз для каждого знака зодиака на 7 декабря",
-      "link": "https://www.amic.ru/news/izmenite-podhod-k-delam-astrologicheskiy-prognoz-dlya-kazhdogo-znaka-zodiaka-na-7-dekabrya-598141",
+      "title": "Опасное развлечение. На улице Малахова в Барнауле заметили зацеперов",
+      "link": "https://www.amic.ru/news/opasnoe-razvlechenie-na-ulice-malahova-v-barnaule-zametili-zaceperov-598262",
       "date": "Mon, 07 Dec 2026",
-      "description": "Привычные методы, возможно, перестанут приносить результат",
-      "image": "https://www.amic.ru/images/news/news/598141_size2.jpg"
+      "description": "Такая поездка могла обернуться серьезными травмами",
+      "image": "https://www.amic.ru/images/news/news/598262_size2.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "\"Чего-то нет, но неформально есть\". Появится ли в России официальная цензура",
-      "link": "https://www.amic.ru/news/chego-to-net-no-neformalno-est-poyavitsya-li-v-rossii-oficialnaya-cenzura-598256",
+      "title": "Не просто дом за городом. Чего не хватает рынку загородного жилья в Алтайском крае",
+      "link": "https://www.amic.ru/news/ne-prosto-dom-za-gorodom-chego-ne-hvataet-rynku-zagorodnogo-zhilya-v-altayskom-krae-598149",
       "date": "Mon, 07 Dec 2026",
-      "description": "Эксперты находят частичное \"ужимание\" вольностей необходимым, однако считают, что слишком многие деятели шумно пиарятся на этой те",
-      "image": "https://www.amic.ru/images/news/news/598256_size2.jpg"
+      "description": "Эксперты связывают будущее частных домов с комплексной застройкой",
+      "image": "https://www.amic.ru/images/news/news/598149_size2.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "Снег и ветер до 16 м/с. Какой будет погода в Алтайском крае 7 декабря",
-      "link": "https://www.amic.ru/news/sneg-i-veter-do-16-ms-kakoy-budet-pogoda-v-altayskom-krae-7-dekabrya-598254",
+      "title": "Кукла Аня, не плачь: как алтайский реставратор возвращает жизнь любимым игрушкам россиян",
+      "link": "https://www.amic.ru/news/kukla-anya-ne-plach-kak-altayskiy-restavrator-vozvraschaet-zhizn-lyubimym-igrushkam-rossiyan-598164",
       "date": "Mon, 07 Dec 2026",
-      "description": "На западе региона местами пройдет небольшой снег, возможны метели",
-      "image": "https://www.amic.ru/images/news/news/554172_size2.jpg"
+      "description": "Какие воспоминания хранят старые куклы и медведи и почему их восстановление порой доводит хозяев до слез, рассказала Юлия Каблюков",
+      "image": "https://www.amic.ru/images/news/news/598164_size2.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "Такой день. Открытие нового горнолыжного комплекса и сокращение ставок в отделениях почты",
-      "link": "https://www.amic.ru/news/takoy-den-otkrytie-novogo-gornolyzhnogo-kompleksa-i-sokraschenie-stavok-v-otdeleniyah-pochty-598255",
-      "date": "Sun, 06 Dec 2026",
-      "description": "О главных событиях России и Алтайского края за 6 декабря",
-      "image": "https://www.amic.ru/images/news/news/573295_size2.jpg"
+      "title": "В январе 2027 года у россиян будет больше выходных дней, чем рабочих",
+      "link": "https://www.amic.ru/news/v-yanvare-2027-goda-u-rossiyan-budet-bolshe-vyhodnyh-dney-chem-rabochih-598251",
+      "date": "Mon, 07 Dec 2026",
+      "description": "После завершения новогодних праздников в январе останутся еще три пары обычных выходных",
+      "image": "https://www.amic.ru/images/news/news/581031_size2.jpg"
     }
   ]
 }
