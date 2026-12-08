@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08 23:01",
+  "updated": "2026-12-09 01:01",
   "categories": [
     "Мир",
     "Европа",
@@ -15,56 +15,65 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Геркус: Батраков может побить рекорд Сафонова по стоимости в ближайшее время",
-      "link": "https://tass.ru/sport/28396585",
+      "title": "Фракция ХДС/ХСС отвергла слухи о поддержке кандидата от АдГ в Саксонии-Анхальте",
+      "link": "https://tass.ru/mezhdunarodnaya-panorama/28396819",
       "date": "Tue, 08 Dec 2026",
-      "description": "На данный момент стоимость полузащитника \"Галатарасая\" оценивается в €28 млн на портале Transfermarkt",
+      "description": "Глава фракции консерваторов в парламенте ФРГ Торстен Фрай не верит в поддержку кандидата от АдГ со стороны христианских демократов",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Во Франции оппозиция инициирует голосование о доверии правительству из-за бюджета",
-      "link": "https://tass.ru/mezhdunarodnaya-panorama/28396589",
+      "title": "Western Union закрыла сделку по продаже российской \"дочки\"",
+      "link": "https://tass.ru/ekonomika/28396825",
       "date": "Tue, 08 Dec 2026",
-      "description": "Такое решение сделали после того как премьер-министр республики Себастьен Лекорню объявил о принятии законопроекта об обеспечении ",
+      "description": "Согласно данным ЕГРЮЛ, 100% долей российской \"дочки\" Western Union перешли в собственность \"Софтэкса\" 7 декабря",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Песков: контактов с Трампом в графике Путина до конца года пока нет",
-      "link": "https://tass.ru/politika/28396587",
+      "title": "В Крыму графики отключения света составят с учетом численности населения",
+      "link": "https://tass.ru/obschestvo/28396805",
       "date": "Tue, 08 Dec 2026",
-      "description": "Пресс-секретарь главы российского государства рассказал об этом в ответе на соответствующий вопрос",
-      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20251009/8512887.jpg"
+      "description": "Большая часть домов в регионе уже на индивидуальном отоплении, отметила помощник главы региона Ольга Курлаева",
+      "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Мазепин рассказал, что ОКР старается упростить получение виз для атлетов на ОИ-2028",
-      "link": "https://tass.ru/sport/28396577",
+      "title": "В Курске представили 15 рецептов местных блюд из архивов XIX века",
+      "link": "https://tass.ru/obschestvo/28396795",
+      "date": "Tue, 08 Dec 2026",
+      "description": "Среди них - уха с щукой и раковыми шейками, жаркое из утки с антоновкой и брусничным соусом и битки по-казацки с печеной капустой",
+      "image": ""
+    },
+    {
+      "region": "Мир",
+      "source": "ТАСС",
+      "title": "В Сане 25 человек пострадали при ударе аравийской коалиции по электростанции",
+      "link": "https://tass.ru/mezhdunarodnaya-panorama/28396799",
+      "date": "Tue, 08 Dec 2026",
+      "description": "Согласно информации хуситов, 8 декабря авиация коалиции также нанесла удары по распределительным подстанциям \"Аср\" и \"22 мая\" в Са",
+      "image": ""
+    },
+    {
+      "region": "Мир",
+      "source": "ТАСС",
+      "title": "Кушнер и Уиткофф обсудили с Ушаковым архитектуру безопасности Европы",
+      "link": "https://tass.ru/mezhdunarodnaya-panorama/28396801",
       "date": "Tue, 08 Dec 2026",
       "description": "",
       "image": ""
     },
     {
       "region": "Мир",
-      "source": "ТАСС",
-      "title": "ЦАХАЛ сообщил о задержании группы израильтян, проникших на территорию Сирии",
-      "link": "https://tass.ru/mezhdunarodnaya-panorama/28396575",
+      "source": "BBC World",
+      "title": "World on borrowed time with AI safety, Microsoft warns",
+      "link": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
       "date": "Tue, 08 Dec 2026",
-      "description": "Израильская армия \"решительно осуждает этот инцидент\", который, по ее данным, \"серьезно затруднил выполнение оперативных задач вое",
-      "image": ""
-    },
-    {
-      "region": "Мир",
-      "source": "ТАСС",
-      "title": "Сакс призвал Европу публично ответить на предложения РФ по безопасности",
-      "link": "https://tass.ru/mezhdunarodnaya-panorama/28396571",
-      "date": "Tue, 08 Dec 2026",
-      "description": "По мнению американского эксперта, позиция России сильна, потому что ее предложение действительно направлено на достижение мира",
-      "image": ""
+      "description": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/989c/live/af69aea0-f32e-11f1-99b6-a35a62fa4264.jpg"
     },
     {
       "region": "Мир",
@@ -78,20 +87,29 @@
     {
       "region": "Мир",
       "source": "BBC World",
-      "title": "Two years after Assad, optimism gives way to realism in Syria",
-      "link": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss",
+      "title": "Executive linked to Megaspeed charged with conspiring to divert Nvidia chips to China",
+      "link": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
       "date": "Tue, 08 Dec 2026",
-      "description": "It may be more stable and secure, but many Syrians say life is now harder than it was under the Assads.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eb68/live/a2a83470-f2de-11f1-a094-5fdc692f3e33.jpg"
+      "description": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b394/live/785bc720-f32b-11f1-be71-e7f20e05de79.png"
     },
     {
       "region": "Мир",
       "source": "BBC World",
-      "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
-      "link": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+      "title": "Batman and Daredevil comic book author Frank Miller dies at 69",
+      "link": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
       "date": "Tue, 08 Dec 2026",
-      "description": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cd74/live/645c62c0-f2b3-11f1-b322-8b3f15e5dce3.jpg"
+      "description": "Miller, best known for his works like Sin City and 300, died from atherosclerotic cardiovascular disease, his family said in a sta",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b10c/live/e6059ea0-f32a-11f1-be71-e7f20e05de79.jpg"
+    },
+    {
+      "region": "Мир",
+      "source": "BBC World",
+      "title": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
+      "link": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&at_campaign=rss",
+      "date": "Tue, 08 Dec 2026",
+      "description": "Estonia's defence minister has questioned whether Nato would be ready to fend off a Russian attack before 2030.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1442/live/3a6cd2c0-f311-11f1-88b9-059a8c8889e3.jpg"
     },
     {
       "region": "Мир",
@@ -103,30 +121,30 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cf13/live/c06ea4b0-f317-11f1-88b9-059a8c8889e3.jpg"
     },
     {
-      "region": "Мир",
-      "source": "BBC World",
-      "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
-      "link": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
-      "date": "Tue, 08 Dec 2026",
-      "description": "She is seeking to replace Senate Minority Leader Chuck Schumer, who recently announced he will retire.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ffd3/live/be2fceb0-f30b-11f1-99b6-a35a62fa4264.jpg"
-    },
-    {
-      "region": "Мир",
-      "source": "BBC World",
-      "title": "North Koreans told to use app to donate for warships",
-      "link": "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko?at_medium=RSS&at_campaign=rss",
-      "date": "Tue, 08 Dec 2026",
-      "description": "North Korea officially ended its tax system in 1974, but the government imposes fundraising contributions, reports say.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/66c0/live/cefe9a60-f2c4-11f1-93f6-e19f06b0e08b.jpg"
-    },
-    {
       "region": "Европа",
       "source": "DW Европа",
       "title": "DW",
       "link": "https://www.dw.com/russian/?maca=rus-rss-ru-eu-4384-rdf",
-      "date": "2026-12-08T06:41",
+      "date": "2026-12-08T14:45",
       "description": "News, Analysis and Service from Germany and Europe - in 30 Languages",
+      "image": ""
+    },
+    {
+      "region": "Европа",
+      "source": "DW Европа",
+      "title": "Эстония впервые после закрытия границы выдворила россиянина",
+      "link": "https://www.dw.com/ru/эстония-впервые-после-закрытия-границы-выдворила-россиянина/a-80168436?maca=rus-rss-ru-eu-4384-rdf",
+      "date": "2026-12-08T13:51",
+      "description": "",
+      "image": ""
+    },
+    {
+      "region": "Европа",
+      "source": "DW Европа",
+      "title": "Рютте предупредил об угрозе ИИ для шифрования НАТО",
+      "link": "https://www.dw.com/ru/рютте-предупредил-об-угрозе-ии-для-шифрования-нато/a-80164026?maca=rus-rss-ru-eu-4384-rdf",
+      "date": "2026-12-08T06:41",
+      "description": "Глава НАТО Рютте предупредил, что развитие искусственного интеллекта может создать угрозу для современных систем шифрования раньше",
       "image": ""
     },
     {
@@ -154,24 +172,6 @@
       "link": "https://www.dw.com/ru/великобритания-передаст-украине-крупную-партию-ракет-storm-shadow/a-80161701?maca=rus-rss-ru-eu-4384-rdf",
       "date": "2026-12-07T17:57",
       "description": "С января 2027 года Великобритания начнет передавать Украине \"новую крупную партию\" дальнобойных ракет Storm Shadow, заявил премьер",
-      "image": ""
-    },
-    {
-      "region": "Европа",
-      "source": "DW Европа",
-      "title": "После ЧП в ядерном центре Сарова США направили в Европу спецсамолет",
-      "link": "https://www.dw.com/ru/после-чп-в-ядерном-центре-сарова-сша-направили-в-европу-спецсамолет/a-80160199?maca=rus-rss-ru-eu-4384-rdf",
-      "date": "2026-12-07T13:55",
-      "description": "После инцидента в ядерном центре в нижегородском Сарове США перебросили в Великобританию самолет радиационного контроля WC-135R. Р",
-      "image": ""
-    },
-    {
-      "region": "Европа",
-      "source": "DW Европа",
-      "title": "Каллас раскритиковала Трампа и Кушнера из-за их высказываний о Путине",
-      "link": "https://www.dw.com/ru/каллас-раскритиковала-трампа-и-кушнера-из-за-их-высказываний-о-путине/a-80156685?maca=rus-rss-ru-eu-4384-rdf",
-      "date": "2026-12-07T10:24",
-      "description": "В интервью британскому подкасту глава европейской дипломатии Кая Каллас подвергла резкой критике слова президента США Дональда Тра",
       "image": ""
     },
     {
@@ -222,11 +222,20 @@
     {
       "region": "США",
       "source": "NPR News",
-      "title": "Rep. Don Beyer says Trump&apos;s arch funding upends &apos;a couple hundred years of precedent&apos;",
-      "link": "https://www.npr.org/2026/12/08/nx-s1-6068099/don-beyer-trump-arch-congress",
+      "title": "Trump administration wants to use TikTok settlement money to fund D.C. arch",
+      "link": "https://www.npr.org/2026/12/08/nx-s1-6068144/trump-administration-wants-to-use-tiktok-settlement-money-to-fund-d-c-arch",
       "date": "Tue, 08 Dec 2026",
-      "description": "The source of $300 million for Trump&apos;s Washington makeover is no longer a mystery. Rep. Don Beyer explains how Democrats coul",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F2f%2Fa8%2F259fcd0a430f919dcf6f1d7d3cf1%2Fgettyimages-2303182122.jpg"
+      "description": "President Trump has defended plans to pay for his triumphal arch with money from a TikTok child privacy settlement, though Democra",
+      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6068144"
+    },
+    {
+      "region": "Азия",
+      "source": "Straits Times",
+      "title": "China secretly tries US seismologist ahead of Trump, Xi meeting, US officials and wife say",
+      "link": "https://www.straitstimes.com/asia/china-secretly-tries-us-seismologist-ahead-of-trump-xi-meeting-us-officials-and-wife-say",
+      "date": "Wed, 09 Dec 2026",
+      "description": "WASHINGTON, Dec 8 - China has put an American seismologist on trial despite US requests for his release, said two US officials and",
+      "image": ""
     },
     {
       "region": "Азия",
@@ -240,10 +249,10 @@
     {
       "region": "Азия",
       "source": "Straits Times",
-      "title": "Poland's Tusk raises Ukraine, trade with China's Xi in Beijing talks",
+      "title": "Poland’s Tusk raises Ukraine, trade with China’s Xi in Beijing talks",
       "link": "https://www.straitstimes.com/asia/polands-tusk-raises-ukraine-trade-with-chinas-xi-in-beijing-talks",
       "date": "Tue, 08 Dec 2026",
-      "description": "BEIJING/WARSAW, Dec 8 - Polish Prime Minister Donald Tusk urged China on Tuesday to play a stabilising role on the Ukraine war, as",
+      "description": "Tusk is on the first official visit by a Polish premier to China since 2017.",
       "image": ""
     },
     {
@@ -271,15 +280,6 @@
       "link": "https://www.straitstimes.com/asia/se-asia/exxonmobil-to-divest-from-indonesias-cepu-oil-and-gas-block-upstream-regulator-says",
       "date": "Tue, 08 Dec 2026",
       "description": "The Cepu block accounted for about a quarter of the country’s oil production in 2025.",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Straits Times",
-      "title": "Brother of South African killed in Pakistan mine assault says militants sent hostage video",
-      "link": "https://www.straitstimes.com/asia/brother-of-south-african-killed-in-pakistan-mine-assault-says-militants-sent-hostage-video",
-      "date": "Tue, 08 Dec 2026",
-      "description": "JOHANNESBURG, Dec 8 - Juan Enslin was sending messages to his family in South Africa as gunfire and explosions ripped through Barr",
       "image": ""
     },
     {
@@ -438,56 +438,74 @@
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "В постсоветской стране огромная толпа вышла на протест",
-      "link": "https://lenta.ru/news/2026/12/08/v-postsovetskoy-strane-ogromnaya-tolpa-vyshla-na-protest/",
+      "title": "Россиянке с ногой-переростком из-за ДТП помогли восстановить позвоночник",
+      "link": "https://lenta.ru/news/2026/12/08/rossiyanke-s-nogoy-pererostkom-iz-za-dtp-pomogli-vosstanovit-pozvonochnik/",
       "date": "Tue, 08 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/08/18/20261208184000089/pic_607a474ca75e31b57a546a574de26b7b.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/08/20/20261208203608876/pic_18f2058238ccb36ac7dd1fb64c439974.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Прилетевшие из Египта в Россию пассажиры самолета остались без багажа",
-      "link": "https://lenta.ru/news/2026/12/08/priletevshie-iz-egipta-v-rossiyu-passazhiry-samoleta-ostalis-bez-bagazha/",
+      "title": "Названы последствия победы кандидата от АдГ в Германии",
+      "link": "https://lenta.ru/news/2026/12/08/nazvany-posledstviya-pobedy-kandidata-ot-adg-v-germanii/",
       "date": "Tue, 08 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/08/17/20261208174832797/pic_28d4ca1566ae5473f05e7ea2860c7df5.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/08/20/20261208202520650/pic_77b605c18c31c87fbcaa41c0fddbf5e4.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Western Union продала свою российскую «дочку»",
-      "link": "https://lenta.ru/news/2026/12/08/western-union-prodala-svoyu-rossiyskuyu-dochku/",
+      "title": "В России разработали проект в помощь онкобольным и их близким",
+      "link": "https://lenta.ru/news/2026/12/08/v-rossii-sozdali-proekt-v-podderzhku-lyudey-s-onkologicheskimi-zabolevaniyami-i-ih-blizkih/",
       "date": "Tue, 08 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/08/18/20261208183723302/pic_d6d6049466a31d420ca6db493b068a9c.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/08/20/20261208201028191/pic_0117783d8dfd928e452de4228d9bd26d.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Ford зарегистрировал в России три товарных знака",
-      "link": "https://lenta.ru/news/2026/12/08/ford-zaregistriroval-v-rossii-tri-tovarnyh-znaka/",
+      "title": "Уиткофф и Кушнер поговорили с помощником Путина",
+      "link": "https://lenta.ru/news/2026/12/08/uitkoff-i-kushner-pogovorili-s-pomoschnikom-putina/",
       "date": "Tue, 08 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/08/18/20261208184701973/pic_fa4425efc3dcd69fdcd19d46dc8cd0d0.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/08/20/20261208204455454/pic_224af4310cbbb00f1332048553bd4a15.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "В Москве подвели итоги первой зимней оттепели",
-      "link": "https://lenta.ru/news/2026/12/08/v-moskve-podveli-itogi-pervoy-zimney-ottepeli/",
+      "title": "Кушнер анонсировал новую встречу по Украине",
+      "link": "https://lenta.ru/news/2026/12/08/kushner-anonsiroval-novuyu-vstrechu-po-ukraine/",
       "date": "Tue, 08 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/08/18/20261208180806262/pic_a7cbf1c9e9a4223b89321933f8720be3.jpeg"
+      "image": "https://icdn.lenta.ru/images/2026/12/08/20/20261208204537597/pic_95bb123684a1a5dc6c9879b47fb01d6c.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Улетевший из России спецборт США приземлился в Лондоне",
-      "link": "https://lenta.ru/news/2026/12/08/uletevshiy-iz-rossii-spetsbort-ssha-prizemlilsya-v-londone/",
+      "title": "Зендея в оголяющем грудь топе появилась на пресс-туре третьей части «Дюны»",
+      "link": "https://lenta.ru/news/2026/12/08/zendeya-v-ogolyayuschem-grud-tope-poyavilas-na-press-ture-tretiey-chasti-dyuny/",
       "date": "Tue, 08 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/08/18/20261208184343772/pic_2a5b90426c7f14f6e6885e60d7563820.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/08/16/20261208164940879/pic_779a279cd9d2d2ecb7a9d9fc35e7f8ac.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "Такой день. Комментарий Минстроя об отоплении в районах и медведи-шатуны рядом с селом",
+      "link": "https://www.amic.ru/news/takoy-den-598422",
+      "date": "Tue, 08 Dec 2026",
+      "description": "О главных событиях России и Алтайского края за 8 декабря",
+      "image": "https://www.amic.ru/images/news/news/554127_size2.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "Адвокат рассказала, куда обратиться при бездействии школы во время буллинга ребенка",
+      "link": "https://www.amic.ru/news/advokat-rasskazala-kuda-obratitsya-pri-bezdeystvii-shkoly-vo-vremya-bullinga-rebenka-598421",
+      "date": "Tue, 08 Dec 2026",
+      "description": "При разбирательстве важно собрать доказательную базу, отмечает эксперт",
+      "image": "https://www.amic.ru/images/news/news/538933_size2.jpg"
     },
     {
       "region": "Барнаул",
@@ -524,24 +542,6 @@
       "date": "Tue, 08 Dec 2026",
       "description": "Вопрос поставили на контроль",
       "image": "https://www.amic.ru/images/news/news/542480_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "\"Окружили сразу семеро\". Сибиряк требует пять миллионов с алтайского казино за избиение",
-      "link": "https://www.amic.ru/news/sibiryak-trebuet-pyat-millionov-s-altayskogo-kazino-za-izbienie-598415",
-      "date": "Tue, 08 Dec 2026",
-      "description": "Теперь мужчине необходима операция",
-      "image": "https://www.amic.ru/images/news/news/584927_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "В России поддержали увеличение лимита больничных по уходу за ребенком",
-      "link": "https://www.amic.ru/news/v-rossii-podderzhali-uvelichenie-limita-bolnichnyh-po-uhodu-za-rebenkom-598414",
-      "date": "Tue, 08 Dec 2026",
-      "description": "При диагнозе болезни из спецперечня у ребенка лимит составит 120 дней",
-      "image": "https://www.amic.ru/images/news/news/570143_size2.jpg"
     }
   ]
 }
