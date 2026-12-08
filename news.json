@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08 05:01",
+  "updated": "2026-12-08 07:01",
   "categories": [
     "Мир",
     "Европа",
@@ -15,8 +15,8 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "МИД РФ сообщил о подвижках в вопросе задолженности Молдавии перед СНГ",
-      "link": "https://tass.ru/ekonomika/28393111",
+      "title": "Во Владивостоке после непогоды открыли движение для большегрузов",
+      "link": "https://tass.ru/obschestvo/28393223",
       "date": "Tue, 08 Dec 2026",
       "description": "",
       "image": ""
@@ -24,8 +24,8 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Глава \"Нацобъединения\" выступил против вотума недоверия правительству Франции",
-      "link": "https://tass.ru/mezhdunarodnaya-panorama/28393089",
+      "title": "Водолацкий: Драпатый работает на истребление населения Украины",
+      "link": "https://tass.ru/politika/28393227",
       "date": "Tue, 08 Dec 2026",
       "description": "",
       "image": ""
@@ -33,37 +33,37 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Захарова сообщила о подаче исков из-за дискриминации русских в Прибалтике",
-      "link": "https://tass.ru/politika/28393099",
+      "title": "Маск призвал все страны выйти из Европейской конвенции по правам человека",
+      "link": "https://tass.ru/obschestvo/28393225",
       "date": "Tue, 08 Dec 2026",
-      "description": "Причиной стала грубая и системная дискриминация русскоязычных жителей, а также реабилитация и героизация нацизма, отметила официал",
+      "description": "",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Россия намерена содействовать выходу своих цифровых платформ на зарубежные рынки",
-      "link": "https://tass.ru/ekonomika/28393105",
+      "title": "В ГД призвали не облагать налогом доходы на уровне прожиточного минимума",
+      "link": "https://tass.ru/obschestvo/28393221",
       "date": "Tue, 08 Dec 2026",
-      "description": "Это можно будет осуществить в том числе за счет межправительственного сотрудничества, выравнивания регуляторных требований и разви",
+      "description": "",
+      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20261208/9627369.jpg"
+    },
+    {
+      "region": "Мир",
+      "source": "ТАСС",
+      "title": "В Ингушетии восстановили подачу электроэнергии в дома более 24 тыс. человек",
+      "link": "https://tass.ru/obschestvo/28393217",
+      "date": "Tue, 08 Dec 2026",
+      "description": "В аварийно-восстановительных работах участвовали 13 человек и 4 единицы спецтехники",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "В астраханском Нариманове снова возникли перебои с отоплением в жилых домах",
-      "link": "https://tass.ru/obschestvo/28393093",
+      "title": "На Камчатке с техникума за травму студента на физкультуре взыскали 1 млн рублей",
+      "link": "https://tass.ru/proisshestviya/28393213",
       "date": "Tue, 08 Dec 2026",
-      "description": "Температура в квартирах составляет около плюс 14 градусов",
-      "image": ""
-    },
-    {
-      "region": "Мир",
-      "source": "ТАСС",
-      "title": "МИД РФ сообщил о проработке формата \"СНГ+1\" с Ираном",
-      "link": "https://tass.ru/politika/28393101",
-      "date": "Tue, 08 Dec 2026",
-      "description": "Развитие кооперации между Содружеством независимых государств и исламской республикой имеет большой потенциал, подчеркнули в росси",
+      "description": "Пострадавший два года проходит лечение и после нескольких операций полностью восстановить функции ноги не удалось",
       "image": ""
     },
     {
@@ -177,11 +177,29 @@
     {
       "region": "США",
       "source": "NPR News",
+      "title": "Federal court blocks Trump administration&apos;s posting of unredacted &apos;USAID files&apos;",
+      "link": "https://www.npr.org/2026/12/07/g-s1-157890/trump-administration-usaid",
+      "date": "Mon, 07 Dec 2026",
+      "description": "That&apos;s how the Trump administration refers to unredacted emails and other USAID communications posted, including the names of",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4000x2667+0+0/resize/4000x2667!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F3e%2F3f%2F6e5ed88b414fb3ad886cf4db555b%2Fusaid-signage.jpg"
+    },
+    {
+      "region": "США",
+      "source": "NPR News",
       "title": "First images from NASA&apos;s Roman Space Telescope capture the universe like never before",
       "link": "https://www.npr.org/2026/12/07/nx-s1-6062505/nasa-roman-space-telescope-first-seven-images-cosmos",
       "date": "Mon, 07 Dec 2026",
       "description": "NASA has released the first images from its Nancy Grace Roman Space Telescope during the American Geophysical Union annual meeting",
       "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/1920x1080!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F41%2Ff6%2F234d1b2943d2bf37bf35f7295d8d%2Fcarina-nebula.jpg"
+    },
+    {
+      "region": "США",
+      "source": "NPR News",
+      "title": "How 23/5 stock trading could change the markets",
+      "link": "https://www.npr.org/2026/12/07/nx-s1-6068031/how-23-5-stock-trading-could-change-the-markets",
+      "date": "Mon, 07 Dec 2026",
+      "description": "NPR&apos;s Sacha Pfeiffer speaks with Bidisha Chakrabarty, chair of the department of finance at Iowa State University, about the",
+      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6068031"
     },
     {
       "region": "США",
@@ -211,22 +229,22 @@
       "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5000x3333+0+0/resize/5000x3333!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fc1%2F90%2F46f727e84f2d91705e5cd83f868f%2Fap26341078283525.jpg"
     },
     {
-      "region": "США",
-      "source": "NPR News",
-      "title": "Gadi Eisenkot set to become Israel&apos;s new PM. And, Chuck Schumer won&apos;t seek reelection",
-      "link": "https://www.npr.org/2026/12/07/g-s1-157811/up-first-newsletter-gadi-eisenkot-israel-chuck-schumer-government-shutdown-nvidia-mike-waltz",
-      "date": "Mon, 07 Dec 2026",
-      "description": "Gadi Eisenkot says he has secured enough support to form a governing coalition and oust Benjamin Netanyahu. And, after securing th",
-      "image": "undefined"
+      "region": "Азия",
+      "source": "Straits Times",
+      "title": "New York City teens charged with murder on subway, China protests killing",
+      "link": "https://www.straitstimes.com/asia/new-york-city-teens-charged-with-murder-on-subway-china-protests-killing",
+      "date": "Tue, 08 Dec 2026",
+      "description": "NEW YORK, Dec 7 - New York City teenagers face murder charges after assaulting a Chinese man on the subway who later died of his i",
+      "image": ""
     },
     {
-      "region": "США",
-      "source": "NPR News",
-      "title": "He loved his public radio job. Then Alabama passed the &apos;Gulf of America&apos; law",
-      "link": "https://www.npr.org/2026/12/07/nx-s1-6027719/gulf-of-america-trump-alabama-public-radio-wbhm",
-      "date": "Mon, 07 Dec 2026",
-      "description": "Will Dahlberg led Alabama public radio station WBHM until the state followed President Trump&apos;s lead and renamed the body of w",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x3000+0+0/resize/4500x3000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F06%2Fdc%2F96871d5d4c5998f2873b1bb8f469%2Fnpr-will-dahlberg-11.jpg"
+      "region": "Азия",
+      "source": "Straits Times",
+      "title": "Chinese firms delay AI releases over cyber security concerns: Media",
+      "link": "https://www.straitstimes.com/asia/east-asia/chinese-firms-delay-ai-releases-over-cyber-security-concerns-media",
+      "date": "Tue, 08 Dec 2026",
+      "description": "The moves mark a shift in China’s AI ecosystem, which has been built on the philosophy of open models.",
+      "image": ""
     },
     {
       "region": "Азия",
@@ -262,24 +280,6 @@
       "link": "https://www.straitstimes.com/asia/se-asia/duterte-killings-turned-on-and-off-like-water-icc-hears",
       "date": "Mon, 07 Dec 2026",
       "description": "A political expert told the crimes against humanity trial that this suggested the violence was centrally controlled.",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Straits Times",
-      "title": "China must push Russia to end Ukraine war: German foreign minister",
-      "link": "https://www.straitstimes.com/asia/east-asia/china-must-push-russia-to-end-ukraine-war-german-foreign-minister",
-      "date": "Mon, 07 Dec 2026",
-      "description": "China is Russia’s most important foreign partner.",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Straits Times",
-      "title": "China expresses regret over Tokyo train station death, denies ‘anti-Japan’ education influence",
-      "link": "https://www.straitstimes.com/asia/east-asia/china-expresses-regret-over-tokyo-train-station-death-denies-anti-japan-education-influence",
-      "date": "Mon, 07 Dec 2026",
-      "description": "The incident occurred amid heightened Sino-Japanese tensions.",
       "image": ""
     },
     {
@@ -339,6 +339,15 @@
     {
       "region": "Таиланд",
       "source": "The Thaiger",
+      "title": "Thailand weather today, 8 December: thundershowers in 20 provinces",
+      "link": "https://thethaiger.com/hot-news/weather/thailand-weather-today-8-december-2026",
+      "date": "Mon, 07 Dec 2026",
+      "description": "TMD's bulletin of 08 December 2026 expects thundershowers in 20 provinces. Bangkok: cloudy. isolated rain/showers, 25-36°C. Foreca",
+      "image": "https://thethaiger.com/wp-content/uploads/2026/09/weather-today-storm.jpg"
+    },
+    {
+      "region": "Таиланд",
+      "source": "The Thaiger",
       "title": "BLACKPINK&#8217;s Lisa joins BTS fans at final Bangkok concert night",
       "link": "https://thethaiger.com/news/bangkok/blackpink-lisa-bts-bangkok-concert-rajamangala",
       "date": "Mon, 07 Dec 2026",
@@ -380,15 +389,6 @@
       "date": "Mon, 07 Dec 2026",
       "description": "Business owners and tourists want firm, ongoing measures after a viral clip appeared to show a homeless man threatening a foreigne",
       "image": "https://thethaiger.com/wp-content/uploads/2026/12/thaiger-Pattaya-Beach-homeless-crisis.jpg"
-    },
-    {
-      "region": "Таиланд",
-      "source": "The Thaiger",
-      "title": "Thai man held over iPhone theft from stranded Russian tourist in Phuket",
-      "link": "https://thethaiger.com/news/phuket/thai-man-held-phuket-iphone-theft-russian-tourist",
-      "date": "Mon, 07 Dec 2026",
-      "description": "Police say the man offered to help a Russian tourist whose motorcycle had broken down, then took her iPhone 17 and rode away. CCTV",
-      "image": "https://thethaiger.com/wp-content/uploads/2026/12/thaiger-Roadside-help-turns-into-theft.jpg"
     },
     {
       "region": "Таиланд",
@@ -438,56 +438,92 @@
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Европейскую страну предупредили о рисках теракта на рождественских ярмарках",
-      "link": "https://lenta.ru/news/2026/12/08/evropeyskuyu-stranu-predupredili-o-riskah-terakta-na-rozhdestvenskih-yarmarkah/",
+      "title": "Подполье на Украине нашло радикальный способ борьбы с отловом мобилизованных",
+      "link": "https://lenta.ru/news/2026/12/08/podpolie-na-ukraine-nashlo-radikalnyy-sposob-borby-s-otlovom-mobilizovannyh/",
       "date": "Tue, 08 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/08/00/20261208003342545/pic_854a1a0425ec4ecc87c31f65dbdc5d4b.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/08/02/20261208025705152/pic_f4b17fc977e129c8b6c77bc827cd3229.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Вэнс предупредил о возможной немыслимой цензуре в США из-за развития ИИ",
-      "link": "https://lenta.ru/news/2026/12/08/vens-predupredil-o-vozmozhnoy-nemyslimoy-tsenzure-v-ssha-iz-za-razvitiya-ii/",
+      "title": "В России обвинили Драпатого в истреблении украинцев",
+      "link": "https://lenta.ru/news/2026/12/08/v-rossii-obvinili-drapatogo-v-istreblenii-ukraintsev/",
       "date": "Tue, 08 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/08/00/20261208005713628/pic_911b525e9238936637dc353d3f7f26d0.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/08/02/20261208025643915/pic_06702ac8916a152a837898da404b1c90.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Раскрыто число привившихся от гриппа россиян",
-      "link": "https://lenta.ru/news/2026/12/08/raskryto-chislo-privivshihsya-ot-grippa-rossiyan/",
+      "title": "Путин разрешил купить акции российской «дочки» ING Bank",
+      "link": "https://lenta.ru/news/2026/12/08/putin-razreshil-kupit-aktsii-rossiyskoy-dochki-ing-bank/",
       "date": "Tue, 08 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/08/00/20261208005440058/pic_0c68037cf5109439726a09514650527c.jpg"
+      "image": "https://icdn.lenta.ru/assets/webpack/images/lenta_og.8735b949.png"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Мирошник раскритиковал Лондон за обещание поставить Киеву новые партии оружия",
-      "link": "https://lenta.ru/news/2026/12/08/miroshnik-raskritikoval-london-za-obeschanie-postavit-kievu-novye-partii-oruzhiya/",
+      "title": "На Западе назвали МИ-6 куратором Зеленского",
+      "link": "https://lenta.ru/news/2026/12/08/na-zapade-nazvali-mi-6-kuratorom-zelenskogo/",
       "date": "Tue, 08 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/08/00/20261208004522140/pic_c8909a4854235166fa15de090911284f.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/08/02/20261208024855434/pic_6b2c47966b0cc814300a893451ab5188.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "В Роспотребнадзоре сообщили о росте заболеваемости гриппом",
-      "link": "https://lenta.ru/news/2026/12/08/v-rospotrebnadzore-soobschili-o-roste-zabolevaemosti-grippom/",
+      "title": "Россиянам назвали условия досрочного выхода на пенсию",
+      "link": "https://lenta.ru/news/2026/12/08/rossiyanam-nazvali-usloviya-dosrochnogo-vyhoda-na-pensiyu/",
       "date": "Tue, 08 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/08/00/20261208004452841/pic_50541a1f50ace29a4a900375ccf7396f.jpg"
+      "image": "https://icdn.lenta.ru/assets/webpack/images/lenta_og.8735b949.png"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "UKMTO сообщил об ударе по СПГ-танкеру",
-      "link": "https://lenta.ru/news/2026/12/08/ukmto-soobschil-ob-udare-po-spg-tankeru/",
+      "title": "В Иране поблагодарили Россию и Китай за позицию по созыву СБ по ядерной программе",
+      "link": "https://lenta.ru/news/2026/12/08/v-irane-poblagodarili-rossiyu-i-kitay-za-pozitsiyu-po-sozyvu-sb-po-yadernoy-programme/",
       "date": "Tue, 08 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/08/00/20261208003525454/pic_90ef4d6923e402d2fe4f974caa1eae5f.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/08/02/20261208024611311/pic_214cb7dd49c44b6210eea2aa56a6a8aa.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "Проспект Ленина, Гоголя и Кутузова. Какие дороги отремонтируют в Барнауле в 2027 году",
+      "link": "https://www.amic.ru/news/prospekt-lenina-gogolya-i-kutuzova-kakie-dorogi-otremontiruyut-v-barnaule-v-2027-godu-598309",
+      "date": "Tue, 08 Dec 2026",
+      "description": "В предварительный список вошли восемь участков городских магистралей общей протяженностью более 10 км",
+      "image": "https://www.amic.ru/images/news/news/598309_size2.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "Неожиданные решения. Астрологический прогноз для каждого знака зодиака на 8 декабря",
+      "link": "https://www.amic.ru/news/neozhidannye-resheniya-astrologicheskiy-prognoz-dlya-kazhdogo-znaka-zodiaka-na-8-dekabrya-598142",
+      "date": "Tue, 08 Dec 2026",
+      "description": "Взгляните на проблему под новым углом, и выход найдется",
+      "image": "https://www.amic.ru/images/news/news/598142_size2.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "Борода за 50 тысяч и Дед Мороз из TikTok. Как изменился главный новогодний волшебник",
+      "link": "https://www.amic.ru/news/boroda-za-50-tysyach-i-ded-moroz-iz-tiktok-kak-izmenilsya-glavnyy-novogodniy-volshebnik-598287",
+      "date": "Tue, 08 Dec 2026",
+      "description": "Барнаульские артисты рассказали amic.ru, сколько денег вкладывают в сказочные образы и чем теперь удивляют детей",
+      "image": "https://www.amic.ru/images/news/news/598287_size2.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "Местами метели. Какую погоду ждать в Алтайском крае 8 декабря",
+      "link": "https://www.amic.ru/news/mestami-meteli-kakuyu-pogodu-zhdat-v-altayskom-krae-8-dekabrya-598332",
+      "date": "Tue, 08 Dec 2026",
+      "description": "Порывы достигнут 16 м/с",
+      "image": "https://www.amic.ru/images/news/news/378695_size2.jpg"
     },
     {
       "region": "Барнаул",
@@ -506,42 +542,6 @@
       "date": "Mon, 07 Dec 2026",
       "description": "Программа запланирована на 10 декабря",
       "image": "https://www.amic.ru/images/news/news/598334_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "Биолог ответила, вызывает ли камни в почках вода из чайника с накипью",
-      "link": "https://www.amic.ru/news/biolog-otvetila-opasno-li-pit-vodu-iz-chaynika-s-nakipyu-598328",
-      "date": "Mon, 07 Dec 2026",
-      "description": "По мнению эксперта, прямого вреда здоровью она не причинит",
-      "image": "https://www.amic.ru/images/news/news/578474_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "\"Мерзнут сотни человек!\" Жители районов Алтайского края жалуются на холод в квартирах",
-      "link": "https://www.amic.ru/news/sotni-chelovek-v-altayskom-krae-merznut-v-svoih-kvartirah-598330",
-      "date": "Mon, 07 Dec 2026",
-      "description": "По их словам, не спасают даже обогреватели",
-      "image": "https://www.amic.ru/images/news/news/598330_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "Певицу Славу экстренно госпитализировали",
-      "link": "https://www.amic.ru/news/pevicu-slavu-ekstrenno-gospitalizirovali-598329",
-      "date": "Mon, 07 Dec 2026",
-      "description": "Артистка сообщила о переносе ближайших концертов",
-      "image": "https://www.amic.ru/images/news/news/598329_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "Поиски кота актера из \"СашиТани\" помогли спасти бездомного животного в Керчи",
-      "link": "https://www.amic.ru/news/poiski-kota-aktera-iz-sashitani-pomogli-spasti-bezdomnogo-pitomca-v-kerchi-598324",
-      "date": "Mon, 07 Dec 2026",
-      "description": "Но любимца артиста пока так и не нашли",
-      "image": "https://www.amic.ru/images/news/news/598324_size2.jpg"
     }
   ]
 }
