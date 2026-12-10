@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10 23:01",
+  "updated": "2026-12-11 01:01",
   "categories": [
     "Мир",
     "Европа",
@@ -15,56 +15,56 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "В ЛНР собрали рекордные 1,2 млн тонн зерновых",
-      "link": "https://tass.ru/ekonomika/28405513",
+      "title": "Чертков: ДНР живет в состоянии острого дефицита электричества из-за атак ВСУ",
+      "link": "https://tass.ru/obschestvo/28405835",
       "date": "Thu, 10 Dec 2026",
-      "description": "Достичь показателей удалось благодаря мерам господдержки местных сельхозпроизводителей",
+      "description": "Особое внимание власти уделяют работе котельных, уточнил премьер-министр республики",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Эксперт Габербуш отметил рост числа сетевых уязвимостей на 295% из-за ИИ",
-      "link": "https://tass.ru/obschestvo/28405451",
+      "title": "Банк \"Новиком\" подтвердил рейтинг на уровне \"AA+\" в Китае",
+      "link": "https://tass.ru/ekonomika/28405865",
       "date": "Thu, 10 Dec 2026",
-      "description": "Злоумышленники используют ИИ-агентов для быстрого поиска проблемных мест в ПО и инфраструктуре компаний, объяснил он",
+      "description": "В течение 2026 года банк продемонстрировал положительную динамику в оценках российских рейтинговых агентств",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "В Грузии ввели обязательную школьную форму для учеников всех классов",
-      "link": "https://tass.ru/mezhdunarodnaya-panorama/28405485",
+      "title": "В ГД внесли законопроект о возможности привлечения пожарных к задачам в обороне",
+      "link": "https://tass.ru/politika/28405861",
       "date": "Thu, 10 Dec 2026",
-      "description": "Начиная с нынешнего учебного года в республике ношение школьной формы обязательно для учеников первых шести классов",
+      "description": "Документом также предусматривается возможность привлекать к выполнению отдельных задач в области обороны, включая территориальную ",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "В Запорожской области количество субъектов МСП превысило 17 тыс.",
-      "link": "https://tass.ru/ekonomika/28405473",
+      "title": "Лавров может выступить на правчасе в Госдуме 27 января",
+      "link": "https://tass.ru/politika/28405747",
       "date": "Thu, 10 Dec 2026",
-      "description": "В секторе экономики региона работают более 23 тыс. человек",
+      "description": "Мероприятие будет посвящено приоритетам внешней политики РФ",
+      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20260922/9411395.jpg"
+    },
+    {
+      "region": "Мир",
+      "source": "ТАСС",
+      "title": "Титов призвал расширять возможности отечественного бизнеса в сфере туризма",
+      "link": "https://tass.ru/politika/28405719",
+      "date": "Thu, 10 Dec 2026",
+      "description": "За первые три квартала 2026 года Россия страна приняла 812,5 тыс. гостей из КНР, сообщил председатель российской части Российско-к",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "В Моздокском районе Северной Осетии реконструируют мост впервые за 67 лет",
-      "link": "https://tass.ru/obschestvo/28405535",
+      "title": "Володин: турпоток из РФ во Вьетнам увеличился более чем вдвое",
+      "link": "https://tass.ru/politika/28405727",
       "date": "Thu, 10 Dec 2026",
-      "description": "Он связывает город Моздок с поселками Калининский, Кизляр, Октябрьский и станицей Терской, и является частью важных транзитных мар",
-      "image": ""
-    },
-    {
-      "region": "Мир",
-      "source": "ТАСС",
-      "title": "Переехавшие в Россию блогеры из США сняли документальный фильм о Дивееве",
-      "link": "https://tass.ru/obschestvo/28405503",
-      "date": "Thu, 10 Dec 2026",
-      "description": "Отец восьмерых детей Джозеф Шуцман рассказал, что РФ совсем не такая, как о ней рассказывают на Западе",
-      "image": ""
+      "description": "С января по ноябрь Вьетнам посетили порядка 1,3 млн россиян, сообщил председатель Госдумы",
+      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20250114/8006417.jpg"
     },
     {
       "region": "Мир",
@@ -125,8 +125,26 @@
       "source": "DW Европа",
       "title": "DW",
       "link": "https://www.dw.com/russian/?maca=rus-rss-ru-eu-4384-rdf",
-      "date": "2026-12-10T14:58",
+      "date": "2026-12-10T17:43",
       "description": "News, Analysis and Service from Germany and Europe - in 30 Languages",
+      "image": ""
+    },
+    {
+      "region": "Европа",
+      "source": "DW Европа",
+      "title": "Прокуратура закрыла дело о телефоне, выброшенном премьером Венгрии",
+      "link": "https://www.dw.com/ru/прокуратура-закрыла-дело-о-телефоне-выброшенном-премьером-венгрии/a-80193347?maca=rus-rss-ru-eu-4384-rdf",
+      "date": "2026-12-10T16:18",
+      "description": "Прокуратура Венгрии прекратила расследование против премьера Петера Мадьяра по делу о краже телефона. Поводом стал инцидент в буда",
+      "image": ""
+    },
+    {
+      "region": "Европа",
+      "source": "DW Европа",
+      "title": "Франция депортировала в Азербайджан информатора о нападениях",
+      "link": "https://www.dw.com/ru/франция-депортировала-в-азербайджан-информатора-о-нападениях/a-80192420?maca=rus-rss-ru-eu-4384-rdf",
+      "date": "2026-12-10T14:58",
+      "description": "Рамазан Яман, сообщивший французским властям о возможных нападениях на азербайджанских оппозиционеров в Европе, депортирован в Бак",
       "image": ""
     },
     {
@@ -157,22 +175,22 @@
       "image": ""
     },
     {
-      "region": "Европа",
-      "source": "DW Европа",
-      "title": "FT: Послевоенная оборона Украины оценивается в 900 млрд долларов",
-      "link": "https://www.dw.com/ru/ft-послевоенная-оборона-украины-оценивается-в-900-млрд-долларов/a-80189138?maca=rus-rss-ru-eu-4384-rdf",
-      "date": "2026-12-10T11:36",
-      "description": "На безопасность Украины в течение 10 лет после войны может потребоваться до 900 млрд долларов, пишет FT со ссылкой на оценку Киева",
-      "image": ""
+      "region": "США",
+      "source": "NPR News",
+      "title": "The once-unthinkable idea gaining traction in college sports: collective bargaining",
+      "link": "https://www.npr.org/2026/12/10/nx-s1-6071661/collective-bargaining-college-sports-ncaa",
+      "date": "Thu, 10 Dec 2026",
+      "description": "The idea of unionizing college athletes has long been dismissed as impractical. But as Congress debates a reform bill, one men&apo",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5000x3334+0+0/resize/5000x3334!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fc1%2Fa1%2F97b222c244a69c5a1425f3fa0d52%2Fgettyimages-2267893209.jpg"
     },
     {
-      "region": "Европа",
-      "source": "DW Европа",
-      "title": "Сербия после Вучича: кто среди кандидатов в президенты",
-      "link": "https://www.dw.com/ru/сербия-после-вучича-кто-среди-кандидатов-в-президенты/a-80178809?maca=rus-rss-ru-eu-4384-rdf",
-      "date": "2026-12-10T05:27",
-      "description": "После поражения партии Вучича на парламентских выборах Сербия готовится избрать нового президента. Почему исход голосования считаю",
-      "image": ""
+      "region": "США",
+      "source": "NPR News",
+      "title": "Trump administration strips ABA&apos;s authority to accredit law schools",
+      "link": "https://www.npr.org/2026/12/10/nx-s1-6071683/trump-administration-strips-abas-authority-to-accredit-law-schools",
+      "date": "Thu, 10 Dec 2026",
+      "description": "The U.S. Department of Education claims the American Bar Association lacks independence and has failed to comply with federal law.",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4553x2446+0+0/resize/4553x2446!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fac%2F11%2F98b2ee62443094085b203e8b280a%2Fap26344092198287.jpg"
     },
     {
       "region": "США",
@@ -209,24 +227,6 @@
       "date": "Thu, 10 Dec 2026",
       "description": "Putin boasted that Russia has far more battlefield nuclear weapons than NATO and claimed his forces are making gains in Ukraine, e",
       "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5863x3909+0+0/resize/5863x3909!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F8b%2Fd4%2Fa62e54a94db9b24adb3ccd2dc2a1%2Fap26344383101291.jpg"
-    },
-    {
-      "region": "США",
-      "source": "NPR News",
-      "title": "GOP leaders at odds on how to fund government. And, Israel to swear in a new government",
-      "link": "https://www.npr.org/2026/12/10/g-s1-158611/up-first-newsletter-government-funding-inflation-interest-rates-gadi-eisenkot-israel",
-      "date": "Thu, 10 Dec 2026",
-      "description": "With a Friday deadline looming, Senate and House Republicans have vastly different strategies for how they want to fund the govern",
-      "image": "undefined"
-    },
-    {
-      "region": "США",
-      "source": "NPR News",
-      "title": "This California city already had a soda tax. Voters just agreed to double it",
-      "link": "https://www.npr.org/2026/12/10/nx-s1-6049119/this-california-city-already-had-a-soda-tax-voters-just-agreed-to-double-it",
-      "date": "Thu, 10 Dec 2026",
-      "description": "Many midterm voters were motivated by concerns about inflation and affordability. But in Berkeley, Calif. voters chose to double a",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8192x5464+0+0/resize/8192x5464!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F57%2F4d%2F1c0533ca49948cfd5153c4911620%2Fsoda-tax-e-z-stop.jpg"
     },
     {
       "region": "Азия",
@@ -438,56 +438,83 @@
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Раскрыты подробности ракетного удара ВСУ по предприятию в Орловской области",
-      "link": "https://lenta.ru/news/2026/12/10/raskryty-podrobnosti-raketnogo-udara-vsu-po-predpriyatiyu-v-orlovskoy-oblasti/",
+      "title": "МИД Франции заявил о готовности к диалогу с Россией по Украине",
+      "link": "https://lenta.ru/news/2026/12/10/mid-frantsii-zayavil-o-gotovnosti-k-dialogu-s-rossiey-po-ukraine/",
       "date": "Thu, 10 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/10/18/20261210185210145/pic_fc78374e0e6def9e29b91f2a3aadc1dd.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/10/20/20261210205727664/pic_e320335e1d85d05fac5a7614c66c6ba5.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Мерц расстроился из-за сорвавшегося решения ЕС по Украине",
-      "link": "https://lenta.ru/news/2026/12/10/merts-rasstroilsya-iz-za-sorvavshegosya-resheniya-es-po-ukraine/",
+      "title": "Киберкомандование Вооруженных сил США взломали",
+      "link": "https://lenta.ru/news/2026/12/10/kiberkomandovanie-vooruzhennyh-sil-ssha-vzlomali/",
       "date": "Thu, 10 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/10/18/20261210185231309/pic_0a00ef28a3f67999005ddecec8390c20.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/10/20/20261210204622554/pic_b825d1b187911c15a9a52070cf3283dc.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Минэнерго ответило на вопрос о дата-центрах в угольных регионах России",
-      "link": "https://lenta.ru/news/2026/12/10/minenergo-otvetilo-na-vopros-o-data-tsentrah-v-ugolnyh-regionah-rossii/",
+      "title": "Землетрясение произошло в российском регионе",
+      "link": "https://lenta.ru/news/2026/12/10/zemletryasenie-proizoshlo-v-rossiyskom-regione/",
       "date": "Thu, 10 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/10/18/20261210184905604/pic_79b71c133821824b132534681c2bd305.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/10/20/20261210204213680/pic_97a5ec9b2f9ce3d4b18b2238d706b809.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Россияне рассказали о правилах путешествий с детьми",
-      "link": "https://lenta.ru/news/2026/12/10/rossiyane-rasskazali-o-pravilah-puteshestviy-s-detmi/",
+      "title": "Москвич ушел из жизни и обрек соседей на двойные счета за ЖКУ",
+      "link": "https://lenta.ru/news/2026/12/10/moskvich-ushel-iz-zhizni-i-obrek-sosedey-na-dvoynye-scheta-za-zhku/",
       "date": "Thu, 10 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/10/18/20261210184326957/pic_a42c7a6caaf4edc2c393fc8a4f3936ab.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/10/20/20261210202256031/pic_8aa935c3580df9d0ad356828cc1dfbe3.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "58-летний Владимир Пресняков показал внешность с дредами",
-      "link": "https://lenta.ru/news/2026/12/10/58-letniy-vladimir-presnyakov-pokazal-vneshnost-s-dredami/",
+      "title": "Тренер вызвалась помочь Путину затанцевать танго",
+      "link": "https://lenta.ru/news/2026/12/10/trener-vyzvalas-pomoch-putinu-zatantsevat-tango/",
       "date": "Thu, 10 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/09/17/20261209171458246/pic_452c9d616d38508b0a046f4c8fb76017.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/10/20/20261210203910996/pic_20b25706e224dfaadd57ad21a98b5418.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Бывшая жена Сафонова ответила на претензии футболиста о ходе суда",
-      "link": "https://lenta.ru/news/2026/12/10/byvshaya-zhena-safonova-otvetila-na-pretenzii-futbolista-o-hode-suda/",
+      "title": "КДК РФС дисквалифицировал нападающего «Зенита» на два матча",
+      "link": "https://lenta.ru/news/2026/12/10/kdk-rfs-diskvalifitsiroval-napadayuschego-zenita-na-dva-matcha/",
       "date": "Thu, 10 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/10/17/20261210175622655/pic_453bd9e7b6288672e41541e8b5561e40.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/10/20/20261210203754091/pic_b9f0900b9e51a9c7937e446cf35aa50d.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "Такой день. Прямая линия с Владимиром Путиным и бесплатная земля во всех регионах России",
+      "link": "https://www.amic.ru/news/takoy-den-pryamaya-liniya-s-vladimirom-putinym-i-besplatnaya-zemlya-vo-vseh-regionah-rossii-598604",
+      "date": "Thu, 10 Dec 2026",
+      "description": "О главных событиях России и Алтайского края за 10 декабря",
+      "image": "https://www.amic.ru/images/news/news/571702_size2.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "Звонок из \"военкомата\" обошелся пенсионерке Алтайского края в 1,2 миллиона рублей",
+      "link": "https://www.amic.ru/news/zvonok-iz-voenkomata-oboshelsya-pensionerke-altayskogo-kraya-v-12-milliona-rubley-598603",
+      "date": "Thu, 10 Dec 2026",
+      "description": "Под предлогом оформления некой денежной выплаты собеседник попросил женщину сообщить данные СНИЛС",
+      "image": "https://www.amic.ru/images/news/news/569642_size2.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "В Новосибирске мать девочки с ДЦП требует миллионы рублей от роддома",
+      "link": "https://www.amic.ru/news/v-novosibirske-mat-devochki-s-dcp-trebuet-milliony-rubley-ot-roddoma-598600",
+      "date": "Thu, 10 Dec 2026",
+      "description": "Девочка появилась на свет весом 4,3 килограмма, а позднее экспертиза установила наличие короткой пуповины",
+      "image": "https://www.amic.ru/images/news/news/573065_size2.jpg"
     },
     {
       "region": "Барнаул",
@@ -515,33 +542,6 @@
       "date": "Thu, 10 Dec 2026",
       "description": "Одними из наиболее значимых для Алтайского края глава региона назвал заявления президента, касающиеся агропромышленного комплекса",
       "image": "https://www.amic.ru/images/news/news/598605_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "На Телецком озере косуля провалилась под лед и утонула, убегая от волков",
-      "link": "https://www.amic.ru/news/na-teleckom-ozere-kosulya-provalilas-pod-led-i-utonula-ubegaya-ot-volkov-598595",
-      "date": "Thu, 10 Dec 2026",
-      "description": "Позднее государственный инспектор Алтайского заповедника обследовал место происшествия",
-      "image": "https://www.amic.ru/images/news/news/598595_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "Верховный суд России объяснил, кто может получить годовую премию",
-      "link": "https://www.amic.ru/news/verhovnyy-sud-rossii-obyasnil-kto-mozhet-poluchit-godovuyu-premiyu-598596",
-      "date": "Thu, 10 Dec 2026",
-      "description": "Коллегия ВС поддержала работодателя в споре с бывшим работником",
-      "image": "https://www.amic.ru/images/news/news/538369_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "В Барнауле минивэн врезался в металлический забор после столкновения с иномаркой",
-      "link": "https://www.amic.ru/news/v-barnaule-miniven-vrezalsya-v-metallicheskiy-zabor-posle-stolknoveniya-s-inomarkoy-598589",
-      "date": "Thu, 10 Dec 2026",
-      "description": "Информации о характере повреждений транспортных средств пока нет",
-      "image": "https://www.amic.ru/images/news/news/545137_size2.jpg"
     }
   ]
 }
