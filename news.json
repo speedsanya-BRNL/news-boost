@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11 03:01",
+  "updated": "2026-12-11 05:01",
   "categories": [
     "Мир",
     "Европа",
@@ -15,56 +15,65 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Кличко сообщил о перебоях с водой в Киеве",
-      "link": "https://tass.ru/proisshestviya/28406037",
-      "date": "Thu, 10 Dec 2026",
-      "description": "Проблемы есть на левом берегу Днепра и частично на правом, сообщил мэр украинской столицы",
+      "title": "\"Реал Сосьедад\" победил \"Торренсе\" в Лиге Европы. Захаряна заменили в перерыве",
+      "link": "https://tass.ru/sport/28406239",
+      "date": "Fri, 11 Dec 2026",
+      "description": "Испанцы отыгрались со счета 0:2",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "NASA сообщило о завершении миссии Mars Odyssey спустя 25 лет",
-      "link": "https://tass.ru/kosmos/28406077",
-      "date": "Thu, 10 Dec 2026",
-      "description": "Причиной стали неисправность некоторых систем и недостаток топлива",
+      "title": "\"Брайтон\" и \"Монако\" сыграли вничью в матче Лиги конференций",
+      "link": "https://tass.ru/sport/28406237",
+      "date": "Fri, 11 Dec 2026",
+      "description": "Российский полузащитник \"Монако\" Александр Головин не принимал участия в матче",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "В Таганроге вторые сутки ищут выживших под завалами после атаки ВСУ",
-      "link": "https://tass.ru/proisshestviya/28406075",
-      "date": "Thu, 10 Dec 2026",
-      "description": "Погибли 14 человек",
+      "title": "По предварительным данным, около 70 квартир повреждено из-за атаки ВСУ в Брянске",
+      "link": "https://tass.ru/proisshestviya/28406229",
+      "date": "Fri, 11 Dec 2026",
+      "description": "",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Биография чемпиона мира по шахматам Жавохира Синдарова",
-      "link": "https://tass.ru/info/28406071",
-      "date": "Thu, 10 Dec 2026",
-      "description": "Представитель Узбекистана досрочно после 13 партий выиграл матч за мировую корону",
+      "title": "Число пострадавших при атаке ВСУ на дом в Брянске достигло пяти",
+      "link": "https://tass.ru/proisshestviya/28406227",
+      "date": "Fri, 11 Dec 2026",
+      "description": "Трое из них - дети, сообщил губернатор Егор Ковальчук",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "В непризнанном Косове предупредили о возможных перебоях в подаче электроэнергии",
-      "link": "https://tass.ru/ekonomika/28406011",
-      "date": "Thu, 10 Dec 2026",
-      "description": "Причиной стали дефицит собственной выработки, рост потребления и высокие цен на международных рынках",
+      "title": "В МИД РФ не исключили перенос выборов генсека ООН на 2027 год",
+      "link": "https://tass.ru/politika/28406225",
+      "date": "Fri, 11 Dec 2026",
+      "description": "Замминистра иностранных дел России Александр Алимов отметил, что в Совбезе организации стараются избежать такого сценария",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "В Минэкономразвития заявили, что ЕС отходит от принципов свободной торговли ВТО",
-      "link": "https://tass.ru/ekonomika/28406021",
-      "date": "Thu, 10 Dec 2026",
-      "description": "Все чаще за разговорами Евросоюза о свободных рынках стоят меры, которые ущемляют доступ зарубежных поставщиков, недобросовестно д",
+      "title": "МАГАТЭ не видит признаков активности на предполагаемом ядерном объекте у Натанза",
+      "link": "https://tass.ru/mezhdunarodnaya-panorama/28406221",
+      "date": "Fri, 11 Dec 2026",
+      "description": "Генеральный директор агентства Рафаэль Гросси заявил, что не знает о судьбе имевшегося у Ирана высокообогащенного урана",
       "image": ""
+    },
+    {
+      "region": "Мир",
+      "source": "BBC World",
+      "title": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
+      "link": "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo?at_medium=RSS&at_campaign=rss",
+      "date": "Thu, 10 Dec 2026",
+      "description": "The buyer plans to display the iconic dress that Princess Diana wore in 1994 as part of an exhibit in Paris next summer.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/86c9/live/9b7fed60-f4e0-11f1-8195-9b194497d3ab.jpg"
     },
     {
       "region": "Мир",
@@ -90,7 +99,7 @@
       "title": "Canada has been quietly building its first ever foreign spy service, Carney says",
       "link": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss",
       "date": "Thu, 10 Dec 2026",
-      "description": "Canada is the only G7 nation without its own dedicate foreign spy service, and has relied on intelligence collected from allies li",
+      "description": "Canada is the only G7 nation without its own dedicate foreign spy service like the CIA or MI6, and has relied on intelligence coll",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/127b/live/d3143f90-f4ba-11f1-adce-d13ac0b54061.jpg"
     },
     {
@@ -112,21 +121,21 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b619/live/66e486c0-f480-11f1-8195-9b194497d3ab.jpg"
     },
     {
-      "region": "Мир",
-      "source": "BBC World",
-      "title": "FBI Director Kash Patel made unannounced Russia visit, US confirms",
-      "link": "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo?at_medium=RSS&at_campaign=rss",
-      "date": "Thu, 10 Dec 2026",
-      "description": "Attorney General Todd Blanche confirms the visit after the sighting of a US plane in Moscow sparked rumours.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d538/live/f47af690-f47b-11f1-a84a-317f12e8f123.jpg"
-    },
-    {
       "region": "Европа",
       "source": "DW Европа",
       "title": "DW",
       "link": "https://www.dw.com/russian/?maca=rus-rss-ru-eu-4384-rdf",
-      "date": "2026-12-10T18:12",
+      "date": "2026-12-10T21:18",
       "description": "News, Analysis and Service from Germany and Europe - in 30 Languages",
+      "image": ""
+    },
+    {
+      "region": "Европа",
+      "source": "DW Европа",
+      "title": "ЕС согласовал правила \"военного Шенгена\" для быстрых перебросок войск",
+      "link": "https://www.dw.com/ru/ес-согласовал-правила-военного-шенгена-для-быстрых-перебросок-войск/a-80194230?maca=rus-rss-ru-eu-4384-rdf",
+      "date": "2026-12-10T18:12",
+      "description": "Страны ЕС предварительно согласовали правила \"военного Шенгена\": разрешения на часть военных перевозок должны выдавать за пять дне",
       "image": ""
     },
     {
@@ -166,13 +175,13 @@
       "image": ""
     },
     {
-      "region": "Европа",
-      "source": "DW Европа",
-      "title": "ЕС согласовал правовую основу для введения цифрового евро",
-      "link": "https://www.dw.com/ru/ес-согласовал-правовую-основу-для-введения-цифрового-евро/a-80190687?maca=rus-rss-ru-eu-4384-rdf",
-      "date": "2026-12-10T13:46",
-      "description": "Совет ЕС и Европарламент согласовали правовую основу цифрового евро. Новая форма европейской валюты должна дополнить наличные расч",
-      "image": ""
+      "region": "США",
+      "source": "NPR News",
+      "title": "Jensen Huang tells lawmakers Nvidia will overhaul chip sales outside the U.S.",
+      "link": "https://www.npr.org/2026/12/10/nx-s1-6070743/nvidia-jensen-huang-house-intelligence-hearing",
+      "date": "Thu, 10 Dec 2026",
+      "description": "The chipmaking giant said it was making a \"significant change\" in how it does business overseas, amid mounting scrutiny of its sec",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5340x3560+0+0/resize/5340x3560!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fdc%2Ffa%2F43f448b248d7aa26e730f4cef8d1%2Fgettyimages-2309241218.jpg"
     },
     {
       "region": "США",
@@ -220,13 +229,22 @@
       "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/1920x1080!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fcb%2F82%2Fa96ec40b4e4a959fad9cd68089a7%2Ffarflungpostcard-kenya.jpg"
     },
     {
-      "region": "США",
-      "source": "NPR News",
-      "title": "How Nvidia has tried to influence congressional regulation",
-      "link": "https://www.npr.org/2026/12/10/nx-s1-6071580/nvidia-lobbying-congressional-regulation",
-      "date": "Thu, 10 Dec 2026",
-      "description": "Nvidia&apos;s embattled CEO Jensen Huang is back in Congress Thursday, testifying in a classified, closed-door hearing in front of",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe8%2F3c%2Fb0f006fb4b239c04d864cf280dc1%2Fgettyimages-2307483624.jpg"
+      "region": "Азия",
+      "source": "Straits Times",
+      "title": "Pocky turns 60: What’s next for the biscuit stick?",
+      "link": "https://www.straitstimes.com/asia/east-asia/pocky-turns-60-whats-next-for-the-biscuit-stick",
+      "date": "Fri, 11 Dec 2026",
+      "description": "As Pocky enters its seventh decade, the 104-year-old company behind it is not just staging a victory lap.",
+      "image": ""
+    },
+    {
+      "region": "Азия",
+      "source": "Straits Times",
+      "title": "US, South Korea agree to restart nuclear fuel, submarine talks, Yonhap reports",
+      "link": "https://www.straitstimes.com/asia/us-south-korea-agree-to-restart-nuclear-fuel-submarine-talks-yonhap-reports",
+      "date": "Fri, 11 Dec 2026",
+      "description": "Dec 10 - The US and South Korea have agreed to \\\"swiftly\\\" resume talks on nuclear-powered submarines and nuclear fuel enrichment",
+      "image": ""
     },
     {
       "region": "Азия",
@@ -262,24 +280,6 @@
       "link": "https://www.straitstimes.com/asia/se-asia/photographer-says-he-documented-over-900-killings-in-ex-philippine-presidents-drug-war",
       "date": "Thu, 10 Dec 2026",
       "description": "Vincent Go said he pinned killing sites on his phone to help document deaths linked to the drug war.",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Straits Times",
-      "title": "Hong Kong's ICAC charges Guotai Junan banker, wife and two others with money laundering",
-      "link": "https://www.straitstimes.com/asia/hong-kongs-icac-charges-guotai-junan-banker-wife-and-two-others-with-money-laundering",
-      "date": "Thu, 10 Dec 2026",
-      "description": "Dec 10 - Hong Kong's anti-graft agency on Thursday charged a senior executive at a unit of Chinese wealth manager Guotai Junan Int",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Straits Times",
-      "title": "Myanmar opium poppy farms expand to two-decade record: UN",
-      "link": "https://www.straitstimes.com/asia/se-asia/myanmar-opium-poppy-farms-expand-to-two-decade-record-un",
-      "date": "Thu, 10 Dec 2026",
-      "description": "Poppy cultivation area in 2026 was estimated at 58,100ha.",
       "image": ""
     },
     {
@@ -438,56 +438,56 @@
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Фетисов одной фразой оценил наказание австрийским хоккеистам за отказ играть с Россией",
-      "link": "https://lenta.ru/news/2026/12/10/fetisov-odnoy-frazoy-otsenil-nakazanie-avstriyskim-hokkeistam-za-otkaz-igrat-s-rossiey/",
-      "date": "Thu, 10 Dec 2026",
+      "title": "В МИД допустили перенос выборов генсека ООН",
+      "link": "https://lenta.ru/news/2026/12/11/v-mid-dopustili-perenos-vyborov-genseka-oon/",
+      "date": "Fri, 11 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/10/21/20261210214546231/pic_2a9833e7a3d72a3fb1bf934f46f9c711.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/11/00/20261211005851289/pic_b6ddb49eac309f67afcb73671b9512af.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Военный эксперт заявил о желании ЕС создать «безвизовые коридоры» для переброски войск",
-      "link": "https://lenta.ru/news/2026/12/10/voennyy-ekspert-zayavil-o-zhelanii-es-sozdat-bezvizovye-koridory-dlya-perebroski-voysk/",
-      "date": "Thu, 10 Dec 2026",
+      "title": "Посол России заявил о неизменности курса Парижа в отношениях с Москвой",
+      "link": "https://lenta.ru/news/2026/12/11/posol-rossii-zayavil-o-neizmennosti-kursa-parizha-v-otnosheniyah-s-moskvoy/",
+      "date": "Fri, 11 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/10/22/20261210225140597/pic_771b66526d25999ff8b6ef367d73e60c.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/11/00/20261211005333970/pic_e2c1b7879a3708c848ca76ff2054d4cf.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Несколько человек пострадали при ударе ВСУ в российском регионе",
-      "link": "https://lenta.ru/news/2026/12/10/neskolko-chelovek-postradali-pri-udare-vsu-v-rossiyskom-regione/",
-      "date": "Thu, 10 Dec 2026",
+      "title": "Стало известно о повреждении инфраструктуры метро в Киеве",
+      "link": "https://lenta.ru/news/2026/12/11/stalo-izvestno-o-povrezhdenii-infrastruktury-metro-v-kieve/",
+      "date": "Fri, 11 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/10/22/20261210224925826/pic_8d9f8a9a0a34675946733db6ab453842.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/11/00/20261211004738764/pic_00c450b7579c175c62ae2a87e4efa119.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Макрон анонсировал встречу с союзниками для обсуждения помощи Украине",
-      "link": "https://lenta.ru/news/2026/12/10/makron-anonsiroval-vstrechu-s-soyuznikami-dlya-obsuzhdeniya-pomoschi-ukraine/",
-      "date": "Thu, 10 Dec 2026",
+      "title": "Политолог оценил попытки ЕС навязаться на переговоры по Украине",
+      "link": "https://lenta.ru/news/2026/12/11/politolog-otsenil-popytki-es-navyazatsya-na-peregovory-po-ukraine/",
+      "date": "Fri, 11 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/10/22/20261210223041696/pic_72048f3273d983ffaf8f53fb17151721.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/11/00/20261211004026804/pic_8cf8737933f525158540e54471ced791.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Китайский журналист поделился впечатлениями от прямой линии Путина",
-      "link": "https://lenta.ru/news/2026/12/11/kitayskiy-zhurnalist-podelilsya-vpechatleniyami-ot-pryamoy-linii-putina/",
-      "date": "Thu, 10 Dec 2026",
+      "title": "Помощница учителя два месяца насиловала 15-летнего школьника на парковке",
+      "link": "https://lenta.ru/news/2026/12/11/pomoschnitsa-uchitelya-dva-mesyatsa-nasilovala-15-letnego-shkolnika-na-parkovke/",
+      "date": "Fri, 11 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/10/22/20261210224009537/pic_99c61569c7ac659b95f4e6bcab682dd8.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/10/13/20261210133539006/pic_34228544f257013bbb8b8b110dd243c0.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Мендель призвала украинцев задуматься о ситуации с правами человека",
-      "link": "https://lenta.ru/news/2026/12/10/mendel-prizvala-ukraintsev-zadumatsya-o-situatsii-s-pravami-cheloveka/",
-      "date": "Thu, 10 Dec 2026",
+      "title": "Популярный способ украшения елки назвали ошибочным",
+      "link": "https://lenta.ru/news/2026/12/11/ne-ukrashay/",
+      "date": "Fri, 11 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/10/22/20261210223845249/pic_bca40c020de2dc3770854b8078c5da43.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/10/12/20261210121510228/pic_b02920279828be8c5c52e5317537d564.jpg"
     },
     {
       "region": "Барнаул",
