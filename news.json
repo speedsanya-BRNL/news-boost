@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10 19:01",
+  "updated": "2026-12-10 21:01",
   "categories": [
     "Мир",
     "Европа",
@@ -15,55 +15,55 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "В РАН прорабатывают обращения, касающиеся выходов диких животных к людям",
-      "link": "https://tass.ru/obschestvo/28404171",
+      "title": "В Ровно произошел взрыв",
+      "link": "https://tass.ru/proisshestviya/28405031",
       "date": "Thu, 10 Dec 2026",
-      "description": "От нападений медведей за последние месяцы в России погибли более 35 человек",
+      "description": "В Ровненской области объявили воздушную тревогу",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Путин: правила приема олимпиадников без экзаменов в вузы уже изменили",
-      "link": "https://tass.ru/obschestvo/28404169",
+      "title": "Путин отметил значимость психологической помощи бойцам СВО",
+      "link": "https://tass.ru/obschestvo/28405051",
       "date": "Thu, 10 Dec 2026",
-      "description": "Президент надеется на улучшение ситуации с поступлением абитуриентов после введения ограничений",
+      "description": "Каждый формат поддержки важен по-своему, однако такая помощь \"требует больших внутренних эмоций\", заявил президент",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Фигуристка Трусова стала четвертой в короткой программе в финале Гран-при",
-      "link": "https://tass.ru/sport/28404175",
+      "title": "В Иванове восстановили теплоснабжение",
+      "link": "https://tass.ru/obschestvo/28405049",
       "date": "Thu, 10 Dec 2026",
-      "description": "Первые три места занимают японские спортсменки",
+      "description": "Более 3 тыс. человек оставались без отопления",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Путин рассказал о строительстве ВСМ",
-      "link": "https://tass.ru/ekonomika/28404177",
+      "title": "Путин рассказал, какие песни иногда напевает",
+      "link": "https://tass.ru/politika/28405029",
       "date": "Thu, 10 Dec 2026",
-      "description": "",
+      "description": "Иногда они становится навязчивыми, уже надоедают, но никак не избавиться, с иронией отметил глава государства",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "В ГД предложили развивать гибкие формы занятости для матерей в декрете",
-      "link": "https://tass.ru/obschestvo/28404153",
+      "title": "Поддубный: \"Прямая линия\" дает возможность узнать мнение президента",
+      "link": "https://tass.ru/obschestvo/28404967",
       "date": "Thu, 10 Dec 2026",
-      "description": "Необходимы доступные программы профессиональной переподготовки и повышения квалификации для матерей в декрете, развитие гибких и д",
+      "description": "Это очень важно, заявил военный корреспондент",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "В Югре планируют включить бизнес в программу поддержки северного завоза",
-      "link": "https://tass.ru/ekonomika/28404091",
+      "title": "В Башкирии на двух участках дорог сняли ограничения движения",
+      "link": "https://tass.ru/obschestvo/28404983",
       "date": "Thu, 10 Dec 2026",
-      "description": "Речь идет о доставке муки, топлива и других необходимых товарах",
+      "description": "Их вводили из-за непогоды",
       "image": ""
     },
     {
@@ -125,8 +125,26 @@
       "source": "DW Европа",
       "title": "ДВ",
       "link": "https://www.dw.com/russian/?maca=rus-rss-ru-eu-4384-rdf",
-      "date": "2026-12-10T11:36",
+      "date": "2026-12-10T13:46",
       "description": "Новости, аналитика и услуги из Германии и Европы – на 30 языках",
+      "image": ""
+    },
+    {
+      "region": "Европа",
+      "source": "DW Европа",
+      "title": "Путин требует от Макрона и Бёрнема опровергнуть фейковую \"стенограмму\"",
+      "link": "https://www.dw.com/ru/путин-требует-от-макрона-и-бёрнема-опровергнуть-фейковую-стенограмму/a-80191141?maca=rus-rss-ru-eu-4384-rdf",
+      "date": "2026-12-10T13:26",
+      "description": "Владимир Путин призвал Эмманюэля Макрона и Энди Бёрнема лично опровергнуть опубликованную в интернете \"стенограмму\" их якобы состо",
+      "image": ""
+    },
+    {
+      "region": "Европа",
+      "source": "DW Европа",
+      "title": "FT: Послевоенная оборона Украины оценивается в 900 млрд долларов",
+      "link": "https://www.dw.com/ru/ft-послевоенная-оборона-украины-оценивается-в-900-млрд-долларов/a-80189138?maca=rus-rss-ru-eu-4384-rdf",
+      "date": "2026-12-10T11:36",
+      "description": "На безопасность Украины в течение 10 лет после войны может потребоваться до 900 млрд долларов, пишет FT со ссылкой на оценку Киева",
       "image": ""
     },
     {
@@ -157,22 +175,31 @@
       "image": ""
     },
     {
-      "region": "Европа",
-      "source": "DW Европа",
-      "title": "Санкции против РФ: на каких условиях Евросоюз готов их ослабить",
-      "link": "https://www.dw.com/ru/санкции-против-рф-на-каких-условиях-евросоюз-готов-их-ослабить/a-80184584?maca=rus-rss-ru-eu-4384-rdf",
-      "date": "2026-12-09T18:30",
-      "description": "В ЕС обсуждают ослабление санкций против России в обмен на мирное соглашение с Украиной. Какие условия должен выполнить для этого ",
-      "image": ""
+      "region": "США",
+      "source": "NPR News",
+      "title": "Инфляция остается высокой на уровне 3,7% в ноябре, даже несмотря на падение цен на газ",
+      "link": "https://www.npr.org/2026/12/10/nx-s1-6068281/inflation-consumer-prices-economy-federal-reserve",
+      "date": "Thu, 10 Dec 2026",
+      "description": "Хотя падение цен на бензин в последние недели принесло водителям некоторое облегчение, общая стоимость жизни все еще растет, согласно данным",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x3872+0+0/resize/6000x3872!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F47%2Fed%2F53b31a504f86ade15c43b48ef2af%2Fgettyimages-2304499362.jpg"
     },
     {
-      "region": "Европа",
-      "source": "DW Европа",
-      "title": "Украине нужно еще 700 млн евро на энергооборудование",
-      "link": "https://www.dw.com/ru/украине-нужно-еще-700-млн-евро-на-энергооборудование/a-80184238?maca=rus-rss-ru-eu-4384-rdf",
-      "date": "2026-12-09T18:04",
-      "description": "Украинским энергокомпаниям не хватает оборудования примерно на 700 млн евро. Но даже при немедленном выделении средств часть заказ",
-      "image": ""
+      "region": "США",
+      "source": "NPR News",
+      "title": "Путин хвастается позицией России в Украине и ядерным арсеналом на пресс-конференции в конце года",
+      "link": "https://www.npr.org/2026/12/10/g-s1-158613/russia-putin-end-of-year-news-conference",
+      "date": "Thu, 10 Dec 2026",
+      "description": "Путин хвастался, что у России гораздо больше боевого ядерного оружия, чем у НАТО, и заявил, что его войска добиваются успехов на Украине, e",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5863x3909+0+0/resize/5863x3909!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F8b%2Fd4%2Fa62e54a94db9b24adb3ccd2dc2a1%2Fap26344383101291.jpg"
+    },
+    {
+      "region": "США",
+      "source": "NPR News",
+      "title": "Лидеры Республиканской партии расходятся во мнениях по поводу того, как финансировать правительство. И Израиль приведёт к присяге новое правительство",
+      "link": "https://www.npr.org/2026/12/10/g-s1-158611/up-first-newsletter-government-funding-inflation-interest-rates-gadi-eisenkot-israel",
+      "date": "Thu, 10 Dec 2026",
+      "description": "С приближением крайнего срока в пятницу республиканцы в Сенате и Палате представителей имеют совершенно разные стратегии финансирования правительства",
+      "image": "undefined"
     },
     {
       "region": "США",
@@ -195,38 +222,38 @@
     {
       "region": "США",
       "source": "NPR News",
-      "title": "Что нужно знать о новом правительстве Израиля",
-      "link": "https://www.npr.org/2026/12/10/nx-s1-6070666/israel-new-government",
+      "title": "Министерство юстиции хочет использовать новый закон о реформе разрешений для продвижения плана по созданию полей для гольфа в округе Колумбия",
+      "link": "https://www.npr.org/2026/12/10/nx-s1-6069629/doj-wants-to-used-new-permitting-reform-law-to-advance-dc-golf-course-plan",
       "date": "Thu, 10 Dec 2026",
-      "description": "Ожидается, что парламент Израиля проголосует в четверг за утверждение нового правительства во главе с Гади Айзенкотом. 38-е правительство Израиля",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2514x1676+0+0/resize/2514x1676!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F36%2F29%2F1e3c97ca49239e576f627f41482f%2Fgettyimages-2308179905.jpg"
+      "description": "BAAJA стремится облегчить правительству реализацию энергетических и инфраструктурных проектов. Администрация Трампа надеется, что так и будет",
+      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6069629"
     },
     {
-      "region": "США",
-      "source": "NPR News",
-      "title": "Меч Наполеона пережил его империю. Теперь это может принести миллионы",
-      "link": "https://www.npr.org/2026/12/10/nx-s1-6071489/napoleon-sword-auction-paris",
+      "region": "Азия",
+      "source": "Straits Times",
+      "title": "Китай заявляет, что будет стремиться к более сбалансированной торговле, поскольку приближается очередная встреча Трампа и Си Цзиньпина",
+      "link": "https://www.straitstimes.com/asia/china-says-it-will-aim-for-more-balanced-trade-as-another-trump-xi-meet-looms",
       "date": "Thu, 10 Dec 2026",
-      "description": "Украшенная золотом сабля сопровождала внушающего страх французского генерала в битве при Маренго. Покупатель получит часть легена",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7479x4986+0+0/resize/7479x4986!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6b%2F0c%2F158ed9674dfd81a7db59b06a40e4%2Fap26342392897246.jpg"
+      "description": "ПЕКИН, 10 декабря – Китай пообещал в четверг способствовать «более сбалансированной торговле», но не просигнализировал об отсутствии серьезных сдвигов в промышленной политике",
+      "image": ""
     },
     {
-      "region": "США",
-      "source": "NPR News",
-      "title": "Палата представителей принимает законопроект, запрещающий законодателям покупать акции",
-      "link": "https://www.npr.org/2026/12/09/nx-s1-6070728/congress-stock-trading-ban",
-      "date": "Wed, 09 Dec 2026",
-      "description": "Законопроект запретит законодателям покупать акции, но также будет распространяться на президента, вице-президента и членов Верховного суда",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8618x5746+0+0/resize/8618x5746!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff9%2F86%2Fd75944a34ac79f85df4bb263a5db%2Fap26323678599076.jpg"
+      "region": "Азия",
+      "source": "Straits Times",
+      "title": "Раненый стареющий тигр в Индии ускользает от сотен следопытов на шестой день массовых поисков",
+      "link": "https://www.straitstimes.com/asia/south-asia/injured-ageing-tiger-in-india-evades-hundreds-of-trackers-on-sixth-day-of-massive-search",
+      "date": "Thu, 10 Dec 2026",
+      "description": "Команды используют тепловые дроны, дрессированных слонов и живую наживку, чтобы поймать тигра возле оживленных дорог.",
+      "image": ""
     },
     {
-      "region": "США",
-      "source": "NPR News",
-      "title": "Nvidia сокращает зарплату Дженсена Хуанга до 1 доллара после романа и возвращения к производителю чипов для искусственного интеллекта",
-      "link": "https://www.npr.org/2026/12/09/nx-s1-6071012/nvidia-jensen-huang-salary",
-      "date": "Wed, 09 Dec 2026",
-      "description": "В заявлении регулирующих органов компания сообщила, что Хуан также конфисковал акции на сумму 189 миллионов долларов и что многочисленные федеральные и государственные расследования",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4799x3199+0+0/resize/4799x3199!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F9a%2Fa6%2F6ebda7e640318a20270dedc8f027%2Fgettyimages-2306065551.jpg"
+      "region": "Азия",
+      "source": "Straits Times",
+      "title": "Северная Корея заявляет, что сохранит ядерное оружие «при любых обстоятельствах»",
+      "link": "https://www.straitstimes.com/asia/east-asia/north-korea-says-it-will-keep-nuclear-weapons-under-any-circumstances",
+      "date": "Thu, 10 Dec 2026",
+      "description": "США и Южная Корея подтвердили свою «общую цель» — заставить Север отказаться от своего ядерного арсенала.",
+      "image": ""
     },
     {
       "region": "Азия",
@@ -249,37 +276,10 @@
     {
       "region": "Азия",
       "source": "Straits Times",
-      "title": "Фермы опийного мака в Мьянме выросли до рекордного уровня за последние два десятилетия: ООН",
+      "title": "Фермы опийного мака в Мьянме выросли до рекордного уровня за два десятилетия - ООН",
       "link": "https://www.straitstimes.com/asia/se-asia/myanmar-opium-poppy-farms-expand-to-two-decade-record-un",
       "date": "Thu, 10 Dec 2026",
       "description": "Площадь выращивания мака в 2026 году оценивалась в 58,1 тыс. га.",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Straits Times",
-      "title": "DeepSeek оценивает IPO в 250 миллиардов долларов США и подаст заявку к началу февраля, говорят люди",
-      "link": "https://www.straitstimes.com/asia/east-asia/deepseek-weighs-us250-billion-ipo-valuation-filing-by-early-february-people-say",
-      "date": "Thu, 10 Dec 2026",
-      "description": "DeepSeek планирует подать заявку на IPO к 6 февраля, что совпадет с началом Лунного Нового года.",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Straits Times",
-      "title": "Северная Корея запускает баллистические ракеты малой дальности второй день подряд, заявляет Сеул",
-      "link": "https://www.straitstimes.com/asia/north-korea-fires-short-range-ballistic-missiles-for-a-second-straight-day-seoul-says",
-      "date": "Thu, 10 Dec 2026",
-      "description": "СЕУЛ, 10 декабря – Северная Корея запустила несколько баллистических ракет малой дальности в четверг, сообщили военные Южной Кореи, на следующий день после Py",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Straits Times",
-      "title": "Парламент Южной Кореи объявил импичмент главному судье Чо Хи-де из-за дел о военном положении",
-      "link": "https://www.straitstimes.com/asia/east-asia/south-korea-parliament-impeaches-chief-justice-over-martial-law-cases",
-      "date": "Thu, 10 Dec 2026",
-      "description": "Оппозиция и судебная власть яростно выступили против голосования, поддержанного правящей Демократической партией и ее союзниками.",
       "image": ""
     },
     {
@@ -438,110 +438,110 @@
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "В Калининграде прокомментировали слова Путина об усилении защиты региона",
-      "link": "https://lenta.ru/news/2026/12/10/v-kaliningrade-prokommentirovali-slova-putina-ob-usilenii-zaschity-regiona/",
+      "title": "Король Великобритании наградил актрису Елену Миронову",
+      "link": "https://lenta.ru/news/2026/12/10/korol-velikobritanii-nagradil-aktrisu-elenu-mironovu/",
       "date": "Thu, 10 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/10/14/20261210145108253/pic_fa9b2e10301277741fd13f93c180ad99.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/10/16/20261210165522594/pic_e6f609ddd22d1dbbb6f7cdd78333c1cb.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Путин не исключил ускорения роста цен в России",
-      "link": "https://lenta.ru/news/2026/12/10/putin-ne-isklyuchil-uskoreniya-rosta-tsen-v-rossii/",
+      "title": "Осужденный журналист «Новой газеты» по ходу процесса поменял свою позицию по делу",
+      "link": "https://lenta.ru/news/2026/12/10/osuzhdennyy-zhurnalist-novoy-gazety-po-hodu-protsessa-pomenyal-svoyu-pozitsiyu-po-delu/",
       "date": "Thu, 10 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/10/14/20261210145357059/pic_ac8d7f27ff59615aac75784de7c12dea.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/10/16/20261210164314373/pic_19ee55c50b442c721dbc59e71f3322a9.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Журналист смутил Путина оговоркой на прямой линии",
-      "link": "https://lenta.ru/news/2026/12/10/zhurnalist-smutil-putina-ogovorkoy-na-pryamoy-linii/",
+      "title": "Найдено природное вещество для защиты печени от накопления жира",
+      "link": "https://lenta.ru/news/2026/12/10/naydeno-prirodnoe-veschestvo-dlya-zaschity-pecheni-ot-nakopleniya-zhira/",
       "date": "Thu, 10 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/10/14/20261210145901975/pic_0bcb96ae6fc53afd42ee1e832e6a51d2.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/10/12/20261210124456887/pic_1433f6ed064471883e81082bc1b8faa7.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Путин ответил на вопрос о наказании для снимающих последствия атак ВСУ россиянах",
-      "link": "https://lenta.ru/news/2026/12/10/putin-otvetil-na-vopros-o-nakazanii-dlya-snimayuschih-posledstviya-atak-vsu-rossiyanah/",
+      "title": "Россия резко снизила импорт одного вида автомобилей",
+      "link": "https://lenta.ru/news/2026/12/10/rossiya-rezko-snizila-import-odnogo-vida-avtomobiley/",
       "date": "Thu, 10 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/10/14/20261210145838791/pic_57298fb0fd48b7ba9963c21ef8b3d2bf.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/10/16/20261210165530018/pic_15aa0ed622696729ea38edcba12009ab.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Военный Следком отреагировал на обращение матери погибшего бойца СВО к Путину",
-      "link": "https://lenta.ru/news/2026/12/10/voennyy-sledkom-otreagiroval-na-obraschenie-materi-pogibshego-boytsa-svo-k-putinu/",
+      "title": "Журнал Time назвал человека года",
+      "link": "https://lenta.ru/news/2026/12/10/time/",
       "date": "Thu, 10 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/10/14/20261210145430419/pic_6297bc52ab1f5b64436c13b95990f091.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/10/16/20261210164050378/pic_c2ed6bb169738b3db5320e6eab244b8e.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Мать погибшего бойца СВО высказалась о реакции Путина на ее обращение",
-      "link": "https://lenta.ru/news/2026/12/10/mat-pogibshego-boytsa-svo-vyskazalas-o-reaktsii-putina-na-ee-obraschenie/",
+      "title": "В центре Москвы перекрыли движение",
+      "link": "https://lenta.ru/news/2026/12/10/v-tsentre-moskvy-perekryli-dvizhenie/",
       "date": "Thu, 10 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/10/14/20261210144947329/pic_c567e32eccf07b5292112c80f61e9acf.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/10/16/20261210164530602/pic_a53ccfa9c4a4114be9ce4273598da95f.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "Путин допустил наличие коррупционных схем при поступлении в престижные вузы",
-      "link": "https://www.amic.ru/news/putin-dopustil-nalichie-korrupcionnyh-shem-pri-postuplenii-v-prestizhnye-vuzy-598598",
+      "title": "В Алтайском крае потеплеет до -1 градуса, но выходные принесут метели",
+      "link": "https://www.amic.ru/news/v-altayskom-krae-potepleet-do-minus-odnogo-gradusa-no-vyhodnye-prinesut-meteli-598582",
       "date": "Thu, 10 Dec 2026",
-      "description": "Президента спросили, почему даже стобалльников могут не взять на бюджетное место",
-      "image": "https://www.amic.ru/images/news/news/523201_size2.jpg"
+      "description": "Особенно внимательными стоит быть автомобилистам, планирующим поездки по региону",
+      "image": "https://www.amic.ru/images/news/news/378646_size2.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "\"Пролежал 30 минут\". В Барнауле водитель сбил ребенка на пешеходном переходе",
-      "link": "https://www.amic.ru/news/prolezhal-30-minut-v-barnaule-voditel-sbil-rebenka-na-peshehodnom-perehode-598590",
+      "title": "\"России могло бы не существовать\". Яркие цитаты с прямой линии Владимира Путина",
+      "link": "https://www.amic.ru/news/rossii-moglo-by-ne-suschestvovat-yarkie-citaty-s-pryamoy-linii-vladimira-putina-598570",
       "date": "Thu, 10 Dec 2026",
-      "description": "По данным из соцсетей, подросток ждал скорую помощь полчаса",
-      "image": "https://www.amic.ru/images/news/news/598590_size2.jpg"
+      "description": "Президент обсуждал серьезные вопросы, однако порой делал это с юмором",
+      "image": "https://www.amic.ru/images/news/news/598570_size2.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "Выплаты по ОСАГО хотят ограничить суммой в 400 тысяч рублей",
-      "link": "https://www.amic.ru/news/vyplaty-po-osago-hotyat-ogranichit-summoy-v-400-tysyach-rubley-598575",
+      "title": "Путин высказался о роли Сталина в истории России и призвал не забывать о репрессиях",
+      "link": "https://www.amic.ru/news/putin-vyskazalsya-o-roli-stalina-v-istorii-rossii-i-prizval-ne-zabyvat-o-repressiyah-598602",
       "date": "Thu, 10 Dec 2026",
-      "description": "Даже если реальный ремонт обойдется дороже, страховая выплатит не больше установленного предела — разницу придется взыскивать с ви",
-      "image": "https://www.amic.ru/images/news/news/512007_size2.jpg"
+      "description": "Поводом для обсуждения стал вопрос о сериале, посвященном Сталину",
+      "image": "https://www.amic.ru/images/news/news/317854_size2.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "Путин назвал защиту жизни человека приоритетом при нападении диких животных",
-      "link": "https://www.amic.ru/news/putin-nazval-zaschitu-zhizni-cheloveka-prioritetom-pri-napadenii-dikih-zhivotnyh-598594",
+      "title": "Стало известно, что мешает школьникам насладиться предновогодней атмосферой в России",
+      "link": "https://www.amic.ru/news/stalo-izvestno-chto-meshaet-shkolnikam-nasladitsya-prednovogodney-atmosferoy-v-rossii-598550",
       "date": "Thu, 10 Dec 2026",
-      "description": "Россияне, которые убивают хищника, защищая собственную жизнь, рискуют столкнуться с обвинениями в браконьерстве",
-      "image": "https://www.amic.ru/images/news/news/570880_size2.jpg"
+      "description": "Главной причиной стала учебная нагрузка",
+      "image": "https://www.amic.ru/images/news/news/375648_size2.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "Путин объяснил, почему в России не хватает врачей и где их взять",
-      "link": "https://www.amic.ru/news/putin-obyasnil-pochemu-v-rossii-ne-hvataet-vrachey-i-gde-ih-vzyat-598591",
+      "title": "Путин пообещал поручить правительству проработать дополнительную поддержку ветеранов ВОВ",
+      "link": "https://www.amic.ru/news/putin-poobeschal-poruchit-pravitelstvu-prorabotat-dopolnitelnuyu-podderzhku-veteranov-vov-598601",
       "date": "Thu, 10 Dec 2026",
-      "description": "По его словам, в стране развернули большую работу по борьбе с кадровым дефицитом",
-      "image": "https://www.amic.ru/images/news/news/598591_size2.jpg"
+      "description": "Вопрос о материальном обеспечении ветеранов поднял один из журналистов",
+      "image": "https://www.amic.ru/images/news/news/598601_size2.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "Парашютист, побивший рекорд на Алтае, спросил Путина о самом экстремальном его решении",
-      "link": "https://www.amic.ru/news/parashyutist-pobivshiy-rekord-na-altae-sprosil-putina-o-samom-ekstremalnom-ego-reshenii-598592",
+      "title": "Россиянам объяснили, как быть, если деньги переведены не тому получателю",
+      "link": "https://www.amic.ru/news/rossiyanam-obyasnili-kak-byt-esli-dengi-perevedeny-ne-tomu-poluchatelyu-598569",
       "date": "Thu, 10 Dec 2026",
-      "description": "Глава государства признался, что многие решения приходилось принимать, понимая, насколько они сложные",
-      "image": "https://www.amic.ru/images/news/news/598592_size2.jpg"
+      "description": "В первые минуты после ошибки шансы вернуть деньги максимальны",
+      "image": "https://www.amic.ru/images/news/news/582396_size2.jpg"
     }
   ]
 }
