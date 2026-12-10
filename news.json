@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10 17:01",
+  "updated": "2026-12-10 19:01",
   "categories": [
     "Мир",
     "Европа",
@@ -15,26 +15,35 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Во Франции 42% избирателей могут воспользоваться ИИ при выборе президента",
-      "link": "https://tass.ru/obschestvo/28403223",
+      "title": "В РАН прорабатывают обращения, касающиеся выходов диких животных к людям",
+      "link": "https://tass.ru/obschestvo/28404171",
       "date": "Thu, 10 Dec 2026",
-      "description": "Пользователи прибегают к ИИ прежде всего для того, чтобы сравнить программы кандидатов и узнать их биографию, отмечается в исследо",
+      "description": "От нападений медведей за последние месяцы в России погибли более 35 человек",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Некоторые испанские СМИ ведут трансляцию прямой линии с Путиным",
-      "link": "https://tass.ru/mezhdunarodnaya-panorama/28403207",
+      "title": "Путин: правила приема олимпиадников без экзаменов в вузы уже изменили",
+      "link": "https://tass.ru/obschestvo/28404169",
       "date": "Thu, 10 Dec 2026",
-      "description": "Выступление президента показывают RTVE и El Pais",
+      "description": "Президент надеется на улучшение ситуации с поступлением абитуриентов после введения ограничений",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Прокуратура обжалует приговор бывшего вице-губернатора Кубани Коробки",
-      "link": "https://tass.ru/obschestvo/28403239",
+      "title": "Фигуристка Трусова стала четвертой в короткой программе в финале Гран-при",
+      "link": "https://tass.ru/sport/28404175",
+      "date": "Thu, 10 Dec 2026",
+      "description": "Первые три места занимают японские спортсменки",
+      "image": ""
+    },
+    {
+      "region": "Мир",
+      "source": "ТАСС",
+      "title": "Путин рассказал о строительстве ВСМ",
+      "link": "https://tass.ru/ekonomika/28404177",
       "date": "Thu, 10 Dec 2026",
       "description": "",
       "image": ""
@@ -42,28 +51,19 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Путин: еще в XIV веке не было языковых различий между Киевом и Москвой",
-      "link": "https://tass.ru/politika/28403241",
+      "title": "В ГД предложили развивать гибкие формы занятости для матерей в декрете",
+      "link": "https://tass.ru/obschestvo/28404153",
       "date": "Thu, 10 Dec 2026",
-      "description": "",
-      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20261210/9634401.jpg"
-    },
-    {
-      "region": "Мир",
-      "source": "ТАСС",
-      "title": "В Индии разработали план по ликвидации наркоторговли в стране к 2029 году",
-      "link": "https://tass.ru/obschestvo/28403217",
-      "date": "Thu, 10 Dec 2026",
-      "description": "В частности, свыше 200 пунктов плана предусматривают ликвидацию подпольного производства наркотиков в республике местными и иностр",
+      "description": "Необходимы доступные программы профессиональной переподготовки и повышения квалификации для матерей в декрете, развитие гибких и д",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Telegraph: Британия может пересмотреть запрет музеям возвращать экспонаты",
-      "link": "https://tass.ru/iskusstvo/28402899",
+      "title": "В Югре планируют включить бизнес в программу поддержки северного завоза",
+      "link": "https://tass.ru/ekonomika/28404091",
       "date": "Thu, 10 Dec 2026",
-      "description": "Это решение может вновь запустить обсуждение о возврате мраморных скульптур из греческого Парфенона, пишет газета",
+      "description": "Речь идет о доставке муки, топлива и других необходимых товарах",
       "image": ""
     },
     {
@@ -78,55 +78,64 @@
     {
       "region": "Мир",
       "source": "BBC World",
-      "title": "Почему это суперЭль-Ниньо поднимает новые вопросы об изменении климата",
-      "link": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&at_campaign=rss",
+      "title": "Директор ФБР Каш Патель совершил необъявленный визит в Россию, подтверждают США",
+      "link": "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo?at_medium=RSS&at_campaign=rss",
       "date": "Thu, 10 Dec 2026",
-      "description": "Громадный монстр, монстр и на стероидах. Но усиливает ли Эль-Ниньо антропогенное изменение климата?",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/caa3/live/e2ee8240-f3e8-11f1-8195-9b194497d3ab.jpg"
+      "description": "Генеральный прокурор Тодд Бланш подтвердил визит после того, как появление американского самолета в Москве породило слухи.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d538/live/f47af690-f47b-11f1-a84a-317f12e8f123.jpg"
     },
     {
       "region": "Мир",
       "source": "BBC World",
-      "title": "Nvidia сокращает зарплату Дженсена Хуанга до 1 доллара и предупреждает о возможных штрафах после предполагаемого шпионского скандала в Китае",
-      "link": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+      "title": "Субъект «Шоу Трумэна» в реальной жизни говорит, что телевизионная мистификация вызвала у него гнев и смущение",
+      "link": "https://www.bbc.co.uk/news/articles/c59vw2yyp737o?at_medium=RSS&at_campaign=rss",
       "date": "Thu, 10 Dec 2026",
-      "description": "Поведение Хуана привело к нескольким расследованиям деятельности Nvidia.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/320f/live/d064dfd0-f432-11f1-a177-cdd300155b36.jpg"
+      "description": "Датскому комику Расмусу Уоллбридже сказали, что о нем был снят документальный фильм, но это была тщательно продуманная шутка.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4cb7/live/12b4aec0-f478-11f1-a177-cdd300155b36.jpg"
     },
     {
       "region": "Мир",
       "source": "BBC World",
-      "title": "Во время рейда на школу в Нигерии боевики убили учителя и похитили 25 учеников",
-      "link": "https://www.bbc.co.uk/news/articles/cvlyjxkx377go?at_medium=RSS&at_campaign=rss",
+      "title": "Мэр Нью-Йорка Мамдани извинился за реакцию на нападение в метро, ​​заявляют общественные лидеры",
+      "link": "https://www.bbc.co.uk/news/articles/c3y0x45nk08ro?at_medium=RSS&at_campaign=rss",
       "date": "Thu, 10 Dec 2026",
-      "description": "Последнее похищение усиливает обеспокоенность по поводу безопасности школьников в Нигерии, где вооруженные группировки неоднократно смолили",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1eba/live/8dcb8ab0-f46f-11f1-a84a-317f12e8f123.jpg"
+      "description": "Мэр Нью-Йорка заявил, что поздно отреагировал на смертельное избиение китайского шеф-повара, по словам тех, кто с ним встречался.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b619/live/66e486c0-f480-11f1-8195-9b194497d3ab.jpg"
     },
     {
       "region": "Мир",
       "source": "BBC World",
-      "title": "Китайские выпускники платят за то, чтобы получить работу в офисе",
-      "link": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o?at_medium=RSS&at_campaign=rss",
-      "date": "Wed, 09 Dec 2026",
-      "description": "Китайские выпускники потеряли десятки миллионов долларов из-за рекрутингового рэкета, показало расследование BBC.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bfbc/live/111c0fa0-f3c3-11f1-aa6d-cfaee771ca81.jpg"
+      "title": "Столица Кении рискует остаться без воды к апрелю 2027 года, если пройдут дожди",
+      "link": "https://www.bbc.co.uk/news/articles/cvn0d7yn1n02o?at_medium=RSS&at_campaign=rss",
+      "date": "Thu, 10 Dec 2026",
+      "description": "Компания Nairobi Water предупреждает о «нулевом дне», поскольку вводит новые нормы для жителей столицы Кении.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2ace/live/3c05bff0-f48a-11f1-8195-9b194497d3ab.png"
     },
     {
       "region": "Мир",
       "source": "BBC World",
-      "title": "Рубио назвал Зеленского «неблагодарным» за то, что он поставил под сомнение поддержку Трампа",
-      "link": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss",
-      "date": "Wed, 09 Dec 2026",
-      "description": "В интервью Зеленский обвинил администрацию Трампа в том, что она не хочет, чтобы Украина выиграла войну против России.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0fa5/live/65011040-f3fd-11f1-a443-271e54337b63.jpg"
+      "title": "Данные 1,7 миллиона пассажиров украдены в результате взлома сингапурского аэропорта Чанги",
+      "link": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss",
+      "date": "Thu, 10 Dec 2026",
+      "description": "Аэропорт теперь предупреждает пассажиров, чтобы они были готовы к мошенническим звонкам или электронным письмам.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3e63/live/2f511dc0-f48c-11f1-82ed-d7a9ea026b70.jpg"
     },
     {
       "region": "Европа",
       "source": "DW Европа",
       "title": "ДВ",
       "link": "https://www.dw.com/russian/?maca=rus-rss-ru-eu-4384-rdf",
-      "date": "2026-12-10T05:27",
+      "date": "2026-12-10T11:36",
       "description": "Новости, аналитика и услуги из Германии и Европы – на 30 языках",
+      "image": ""
+    },
+    {
+      "region": "Европа",
+      "source": "DW Европа",
+      "title": "Сербия после Вучича: кто среди кандидатов в президенты",
+      "link": "https://www.dw.com/ru/сербия-после-вучича-кто-среди-кандидатов-в-президенты/a-80178809?maca=rus-rss-ru-eu-4384-rdf",
+      "date": "2026-12-10T05:27",
+      "description": "После поражения партии Вучича на парламентских выборах Сербия готовится избрать нового президента. Почему исход голосования считаю",
       "image": ""
     },
     {
@@ -166,13 +175,13 @@
       "image": ""
     },
     {
-      "region": "Европа",
-      "source": "DW Европа",
-      "title": "Еврокомиссар Кубилюс: Россия может \"довольно скоро\" напасть на ЕС",
-      "link": "https://www.dw.com/ru/еврокомиссар-кубилюс-россия-может-довольно-скоро-напасть-на-ес/a-80183106?maca=rus-rss-ru-eu-4384-rdf",
-      "date": "2026-12-09T17:18",
-      "description": "Россия может \"довольно скоро\" начать войну против стран ЕС, предупредил еврокомиссар Андрюс Кубилюс. Между тем в Евросоюзе обсужда",
-      "image": ""
+      "region": "США",
+      "source": "NPR News",
+      "title": "В этом калифорнийском городе уже был налог на газировку. Избиратели только что согласились удвоить сумму",
+      "link": "https://www.npr.org/2026/12/10/nx-s1-6049119/this-california-city-already-had-a-soda-tax-voters-just-agreed-to-double-it",
+      "date": "Thu, 10 Dec 2026",
+      "description": "Многие промежуточные избиратели были мотивированы опасениями по поводу инфляции и доступности. Но в Беркли, Калифорния, избиратели решили удвоить",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8192x5464+0+0/resize/8192x5464!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F57%2F4d%2F1c0533ca49948cfd5153c4911620%2Fsoda-tax-e-z-stop.jpg"
     },
     {
       "region": "США",
@@ -182,6 +191,15 @@
       "date": "Thu, 10 Dec 2026",
       "description": "Законодатели спешат избежать закрытия правительства, ожидается, что отчет Министерства труда о стоимости жизни покажет, что цены все еще растут,",
       "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6064818"
+    },
+    {
+      "region": "США",
+      "source": "NPR News",
+      "title": "Что нужно знать о новом правительстве Израиля",
+      "link": "https://www.npr.org/2026/12/10/nx-s1-6070666/israel-new-government",
+      "date": "Thu, 10 Dec 2026",
+      "description": "Ожидается, что парламент Израиля проголосует в четверг за утверждение нового правительства во главе с Гади Айзенкотом. 38-е правительство Израиля",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2514x1676+0+0/resize/2514x1676!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F36%2F29%2F1e3c97ca49239e576f627f41482f%2Fgettyimages-2308179905.jpg"
     },
     {
       "region": "США",
@@ -211,22 +229,31 @@
       "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4799x3199+0+0/resize/4799x3199!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F9a%2Fa6%2F6ebda7e640318a20270dedc8f027%2Fgettyimages-2306065551.jpg"
     },
     {
-      "region": "США",
-      "source": "NPR News",
-      "title": "Федеральная резервная система повышает ключевую процентную ставку, несмотря на давление со стороны Трампа с целью ее снижения",
-      "link": "https://www.npr.org/2026/12/09/nx-s1-6068232/federal-reserve-trump-interest-rate-inflation",
-      "date": "Wed, 09 Dec 2026",
-      "description": "",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3744x2496+0+0/resize/3744x2496!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F24%2F7b%2F510f710246b38941b104a8f218c7%2Fgettyimages-2302419998-1.jpg"
+      "region": "Азия",
+      "source": "Straits Times",
+      "title": "Фотограф говорит, что задокументировал более 900 убийств во время войны с наркотиками, которую вел экс-президент Филиппин",
+      "link": "https://www.straitstimes.com/asia/se-asia/photographer-says-he-documented-over-900-killings-in-ex-philippine-presidents-drug-war",
+      "date": "Thu, 10 Dec 2026",
+      "description": "Винсент Го сказал, что он закрепил на своем телефоне места убийств, чтобы документировать случаи смерти, связанные с войной с наркотиками.",
+      "image": ""
     },
     {
-      "region": "США",
-      "source": "NPR News",
-      "title": "Республиканцы идут разными путями, пытаясь избежать очередного закрытия правительства",
-      "link": "https://www.npr.org/2026/12/09/nx-s1-6070659/government-funding-congress-shutdown",
-      "date": "Wed, 09 Dec 2026",
-      "description": "В связи с быстрым приближением крайнего срока закрытия Палата представителей в среду приняла узкоспециализированный временный план, призванный удержать правительство от работы.",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5849x3899+0+0/resize/5849x3899!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F69%2F2c%2F9ed7f11c4203818db7e322354a0d%2Fgettyimages-2309053682.jpg"
+      "region": "Азия",
+      "source": "Straits Times",
+      "title": "ICAC Гонконга обвиняет банкира Гуотая Цзюнаня, его жену и еще двоих в отмывании денег",
+      "link": "https://www.straitstimes.com/asia/hong-kongs-icac-charges-guotai-junan-banker-wife-and-two-others-with-money-laundering",
+      "date": "Thu, 10 Dec 2026",
+      "description": "10 декабря – Гонконгское агентство по борьбе с коррупцией в четверг предъявило обвинения старшему руководителю подразделения китайского управляющего активами Guotai Junan Int",
+      "image": ""
+    },
+    {
+      "region": "Азия",
+      "source": "Straits Times",
+      "title": "Фермы опийного мака в Мьянме выросли до рекордного уровня за последние два десятилетия: ООН",
+      "link": "https://www.straitstimes.com/asia/se-asia/myanmar-opium-poppy-farms-expand-to-two-decade-record-un",
+      "date": "Thu, 10 Dec 2026",
+      "description": "Площадь выращивания мака в 2026 году оценивалась в 58,1 тыс. га.",
+      "image": ""
     },
     {
       "region": "Азия",
@@ -249,37 +276,10 @@
     {
       "region": "Азия",
       "source": "Straits Times",
-      "title": "Парламент Южной Кореи объявил импичмент главному судье по делам о военном положении",
-      "link": "https://www.straitstimes.com/asia/south-korea-parliament-impeaches-chief-justice-over-martial-law-cases",
+      "title": "Парламент Южной Кореи объявил импичмент главному судье Чо Хи-де из-за дел о военном положении",
+      "link": "https://www.straitstimes.com/asia/east-asia/south-korea-parliament-impeaches-chief-justice-over-martial-law-cases",
       "date": "Thu, 10 Dec 2026",
-      "description": "СЕУЛ, 10 декабря – Парламент Южной Кореи проголосовал в четверг за импичмент председателю Верховного суда Чо Хи-де, что привело к созданию Конституции",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Straits Times",
-      "title": "Индонезия выберет нового вице-президента; Суджионо считается фаворитом, хотя Прабово официально нейтрально относится к победителю",
-      "link": "https://www.straitstimes.com/asia/se-asia/indonesia-to-pick-new-v-p-sugiono-seen-as-front-runner-though-prabowo-officially-neutral-on-winner",
-      "date": "Thu, 10 Dec 2026",
-      "description": "Сессия 11 декабря по выбору нового вице-президента станет первой в своем роде с 2001 года.",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Straits Times",
-      "title": "Индия и Канада добиваются гарантий обмена разведданными после разрыва в 2023 году",
-      "link": "https://www.straitstimes.com/asia/india-canada-seek-safeguards-for-intelligence-sharing-after-2023-rupture",
-      "date": "Thu, 10 Dec 2026",
-      "description": "НЬЮ-ДЕЛИ, 10 декабря – Индия и Канада стремятся завершить соглашение о защите конфиденциальной информации во время премьер-министра Нарендры Мод",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Straits Times",
-      "title": "Однополые пары Японии добиваются знаковой победы, поскольку Верховный суд назначает слушания по браку",
-      "link": "https://www.straitstimes.com/asia/east-asia/japanese-same-sex-couples-vow-to-fight-for-marriage-equality-as-supreme-court-sets-march-hearings",
-      "date": "Thu, 10 Dec 2026",
-      "description": "Отдельное постановление признало брак, зарегистрированный во Франции, однако соответствующий город все еще может подать апелляцию.",
+      "description": "Оппозиция и судебная власть яростно выступили против голосования, поддержанного правящей Демократической партией и ее союзниками.",
       "image": ""
     },
     {
@@ -339,6 +339,15 @@
     {
       "region": "Таиланд",
       "source": "The Thaiger",
+      "title": "Подозреваемая афера оставила иностранных туристов без билетов в Tomorrowland",
+      "link": "https://thethaiger.com/news/national/tomorrowland-thailand-ticket-scam-tourists",
+      "date": "Thu, 10 Dec 2026",
+      "description": "Иностранные туристы, приехавшие в Таиланд на Tomorrowland, остались без билетов после того, как сторонний поставщик не смог",
+      "image": "https://thethaiger.com/wp-content/uploads/2026/12/สำเนาของ-23-34-2026-12-10T170743.399.jpg"
+    },
+    {
+      "region": "Таиланд",
+      "source": "The Thaiger",
       "title": "Количество пользователей электронных сигарет в Таиланде сократилось на 41%, поскольку репрессии продолжаются",
       "link": "https://thethaiger.com/news/national/e-cigarette-thailand-falls-41-crackdown-continues",
       "date": "Thu, 10 Dec 2026",
@@ -375,20 +384,20 @@
     {
       "region": "Таиланд",
       "source": "The Thaiger",
-      "title": "Монк получил черепно-мозговую травму в результате наезда, водитель винит в этом страх призраков",
+      "title": "Монах получил черепно-мозговую травму в результате наезда, водитель винит в этом страх призраков",
       "link": "https://thethaiger.com/news/national/monk-suffers-brain-injury-in-hit-and-run-driver-blames-ghost-scare",
       "date": "Thu, 10 Dec 2026",
-      "description": "В Накхонпханоме мужчина был арестован за побег с места происшествия, в результате которого буддийский монах был серьезно ранен. Он утверждал, что скрылся с места происшествия b",
+      "description": "В Накхонпханоме мужчина был арестован за побег с места происшествия, в результате которого буддийский монах был серьезно ранен. Он утверждал, что скрылся с места происшествия.",
       "image": "https://thethaiger.com/wp-content/uploads/2026/12/สำเนาของ-23-34-2026-12-10T141010.854.jpg"
     },
     {
       "region": "Таиланд",
-      "source": "The Thaiger",
-      "title": "Диплом последипломного образования AIHM дает профессионалам гостиничного бизнеса из Бангкока путь к магистратуре Les Roches.",
-      "link": "https://thethaiger.com/guides/education/aihm-postgraduate-diploma-hospitality-management-bangkok",
+      "source": "Khaosod English",
+      "title": "Тайский фигурист Хиро Кеутатхип занял 3-е место в финале исторического юниорского Гран-при ISU",
+      "link": "https://www.khaosodenglish.com/news/2026/12/10/thai-figure-skater-hiro-kaewtathip-ranks-3rd-in-historic-isu-junior-grand-prix-final/",
       "date": "Thu, 10 Dec 2026",
-      "description": "Годичная программа неполного рабочего времени или онлайн, преподаваемая в Les Roches, с шестью наборами в год и прямым путем к получению степени магистра T.",
-      "image": "https://thethaiger.com/wp-content/uploads/2026/12/image-1-web-16.jpg"
+      "description": "ЧУНЦИН, Китай — Тайский фигурист Хиро Кеутатхип вошел в историю в день открытия финала Гран-при среди юниоров 2026/2027",
+      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/Thai-Figure-Skater-Hiro-Kaewtathip-Ranks-3rd-in-Historic-ISU-Junior-Grand-Prix-Final.jpg"
     },
     {
       "region": "Таиланд",
@@ -423,125 +432,116 @@
       "title": "Полиция усилила безопасность парламента в преддверии митинга поколения Z в честь Дня Конституции",
       "link": "https://www.khaosodenglish.com/politics/2026/12/10/police-tighten-parliament-security-ahead-of-gen-z-constitution-day-rally/",
       "date": "Thu, 10 Dec 2026",
-      "description": "БАНГКОК – 10 декабря 2026 г. три роты полиции по сдерживанию массовых беспорядков были развернуты вокруг парламента перед запланированной демонстрацией",
+      "description": "БАНГКОК – 10 декабря 2026 года, три роты полиции по сдерживанию массовых беспорядков были развернуты вокруг парламента перед запланированной демонстрацией.",
       "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/Police-tighten-Parliament-security-ahead-of-Gen-Z-Constitution-Day-rally.jpg"
     },
     {
-      "region": "Таиланд",
-      "source": "Khaosod English",
-      "title": "Водителю водного мотоцикла на Пхукете грозит штраф за превышение скорости через мангровые заросли",
-      "link": "https://www.khaosodenglish.com/news/2026/12/10/phuket-jet-ski-rider-faces-fine-after-speeding-through-mangroves/",
+      "region": "Россия",
+      "source": "Лента.ру",
+      "title": "В Калининграде прокомментировали слова Путина об усилении защиты региона",
+      "link": "https://lenta.ru/news/2026/12/10/v-kaliningrade-prokommentirovali-slova-putina-ob-usilenii-zaschity-regiona/",
       "date": "Thu, 10 Dec 2026",
-      "description": "ПХУКЕТ – 10 декабря 2026 г. морские власти выследили гонщика на гидроцикле, показанного на вирусном видео, мчавшегося через мангровые заросли.",
-      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/Phuket-jet-ski-rider-faces-fine-after-speeding-through-mangroves.jpg"
+      "description": "",
+      "image": "https://icdn.lenta.ru/images/2026/12/10/14/20261210145108253/pic_fa9b2e10301277741fd13f93c180ad99.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Путин дал однозначный ответ на вопрос о русских и украинцах",
-      "link": "https://lenta.ru/news/2026/12/10/putin-dal-odnoznachnyy-otvet-na-vopros-o-russkih-i-ukraintsah/",
+      "title": "Путин не исключил ускорения роста цен в России",
+      "link": "https://lenta.ru/news/2026/12/10/putin-ne-isklyuchil-uskoreniya-rosta-tsen-v-rossii/",
       "date": "Thu, 10 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/10/12/20261210125825657/pic_61fb811fa04d36f5d7b04d531b34fb28.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/10/14/20261210145357059/pic_ac8d7f27ff59615aac75784de7c12dea.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Прокуратура отреагировала на мощный пожар на юге Москвы",
-      "link": "https://lenta.ru/news/2026/12/10/prokuratura-otreagirovala-na-moschnyy-pozhar-na-yuge-moskvy/",
+      "title": "Журналист смутил Путина оговоркой на прямой линии",
+      "link": "https://lenta.ru/news/2026/12/10/zhurnalist-smutil-putina-ogovorkoy-na-pryamoy-linii/",
       "date": "Thu, 10 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/10/12/20261210124023428/pic_810ea2bc2cbddd60171d465e300623e1.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/10/14/20261210145901975/pic_0bcb96ae6fc53afd42ee1e832e6a51d2.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Путин сделал заявление о стенограмме Макрона и Бернема",
-      "link": "https://lenta.ru/news/2026/12/10/putin/",
+      "title": "Путин ответил на вопрос о наказании для снимающих последствия атак ВСУ россиянах",
+      "link": "https://lenta.ru/news/2026/12/10/putin-otvetil-na-vopros-o-nakazanii-dlya-snimayuschih-posledstviya-atak-vsu-rossiyanah/",
       "date": "Thu, 10 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/10/12/20261210125738873/pic_713a5d882bf6790ffd6513ca5a53eded.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/10/14/20261210145838791/pic_57298fb0fd48b7ba9963c21ef8b3d2bf.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "В России перед Новым годом подешевел iPhone 18 Pro Max",
-      "link": "https://lenta.ru/news/2026/12/10/podeshevel/",
+      "title": "Военный Следком отреагировал на обращение матери погибшего бойца СВО к Путину",
+      "link": "https://lenta.ru/news/2026/12/10/voennyy-sledkom-otreagiroval-na-obraschenie-materi-pogibshego-boytsa-svo-k-putinu/",
       "date": "Thu, 10 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/10/12/20261210124343626/pic_64bf0d4b0ac009e8906d5f229d90df31.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/10/14/20261210145430419/pic_6297bc52ab1f5b64436c13b95990f091.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Ценам на золото предсказали наихудший результат за десятилетие",
-      "link": "https://lenta.ru/news/2026/12/10/tsenam-na-zoloto-predskazali-naihudshiy-rezultat-za-desyatiletie/",
+      "title": "Мать погибшего бойца СВО высказалась о реакции Путина на ее обращение",
+      "link": "https://lenta.ru/news/2026/12/10/mat-pogibshego-boytsa-svo-vyskazalas-o-reaktsii-putina-na-ee-obraschenie/",
       "date": "Thu, 10 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/10/12/20261210124817871/pic_d81609144fc0c9ca4344bcd7ba046657.jpg"
-    },
-    {
-      "region": "Россия",
-      "source": "Лента.ру",
-      "title": "Путин прокомментировал сроки восстановления Крымского моста",
-      "link": "https://lenta.ru/news/2026/12/10/putin-prokommentiroval-sroki-vosstanovleniya-krymskogo-mosta/",
-      "date": "Thu, 10 Dec 2026",
-      "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/10/12/20261210124608674/pic_f2ed1b435426d2cb002136631318d15b.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/10/14/20261210144947329/pic_c567e32eccf07b5292112c80f61e9acf.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "В больнице Таганрога после атаки ВСУ находятся 60 человек",
-      "link": "https://www.amic.ru/news/v-bolnice-taganroga-posle-ataki-vsu-nahodyatsya-60-chelovek-598580",
+      "title": "Путин допустил наличие коррупционных схем при поступлении в престижные вузы",
+      "link": "https://www.amic.ru/news/putin-dopustil-nalichie-korrupcionnyh-shem-pri-postuplenii-v-prestizhnye-vuzy-598598",
       "date": "Thu, 10 Dec 2026",
-      "description": "Состояние части пострадавших медики оценивают как тяжелое",
-      "image": "https://www.amic.ru/images/news/news/570143_size2.jpg"
+      "description": "Президента спросили, почему даже стобалльников могут не взять на бюджетное место",
+      "image": "https://www.amic.ru/images/news/news/523201_size2.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "Невролог рассказала, как правильно держать мышь и беречь кисть",
-      "link": "https://www.amic.ru/news/nevrolog-rasskazala-kak-pravilno-derzhat-mysh-i-berech-kist-598560",
+      "title": "\"Пролежал 30 минут\". В Барнауле водитель сбил ребенка на пешеходном переходе",
+      "link": "https://www.amic.ru/news/prolezhal-30-minut-v-barnaule-voditel-sbil-rebenka-na-peshehodnom-perehode-598590",
       "date": "Thu, 10 Dec 2026",
-      "description": "Ключевую роль играет не только сам гаджет, но и то, как организовано рабочее место",
-      "image": "https://www.amic.ru/images/news/news/598560_size2.jpg"
+      "description": "По данным из соцсетей, подросток ждал скорую помощь полчаса",
+      "image": "https://www.amic.ru/images/news/news/598590_size2.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "Путин пообещал отремонтировать Крымский мост, но не сказал когда это произойдет",
-      "link": "https://www.amic.ru/news/putin-poobeschal-otremontirovat-krymskiy-most-no-ne-skazal-kogda-eto-proizoydet-598578",
+      "title": "Выплаты по ОСАГО хотят ограничить суммой в 400 тысяч рублей",
+      "link": "https://www.amic.ru/news/vyplaty-po-osago-hotyat-ogranichit-summoy-v-400-tysyach-rubley-598575",
       "date": "Thu, 10 Dec 2026",
-      "description": "Глава государства пообещал восстановить объект, пострадавший от удара Украины",
-      "image": "https://www.amic.ru/images/news/news/598578_size2.jpg"
+      "description": "Даже если реальный ремонт обойдется дороже, страховая выплатит не больше установленного предела — разницу придется взыскивать с ви",
+      "image": "https://www.amic.ru/images/news/news/512007_size2.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "Путин заявил, что любое ядерное оружие представляет опасность для человечества",
-      "link": "https://www.amic.ru/news/putin-zayavil-chto-lyuboe-yadernoe-oruzhie-predstavlyaet-opasnost-dlya-chelovechestva-598577",
+      "title": "Путин назвал защиту жизни человека приоритетом при нападении диких животных",
+      "link": "https://www.amic.ru/news/putin-nazval-zaschitu-zhizni-cheloveka-prioritetom-pri-napadenii-dikih-zhivotnyh-598594",
       "date": "Thu, 10 Dec 2026",
-      "description": "Глава государства подчеркнул, что вопрос ядерных амбиций носит крайне серьезный характер",
-      "image": "https://www.amic.ru/images/news/news/598577_size2.jpg"
+      "description": "Россияне, которые убивают хищника, защищая собственную жизнь, рискуют столкнуться с обвинениями в браконьерстве",
+      "image": "https://www.amic.ru/images/news/news/570880_size2.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "В Госдуме предлагают обнулить НДС на гречку, хлеб и молоко",
-      "link": "https://www.amic.ru/news/v-gosdume-predlagayut-obnulit-nds-na-grechku-hleb-i-moloko-598554",
+      "title": "Путин объяснил, почему в России не хватает врачей и где их взять",
+      "link": "https://www.amic.ru/news/putin-obyasnil-pochemu-v-rossii-ne-hvataet-vrachey-i-gde-ih-vzyat-598591",
       "date": "Thu, 10 Dec 2026",
-      "description": "Инициатива предполагает внесение изменений в Налоговый кодекс",
-      "image": "https://www.amic.ru/images/news/news/598554_size2.jpg"
+      "description": "По его словам, в стране развернули большую работу по борьбе с кадровым дефицитом",
+      "image": "https://www.amic.ru/images/news/news/598591_size2.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "Войска России взяли под контроль свыше 8 тысяч квадратных километров на СВО за 2026 год",
-      "link": "https://www.amic.ru/news/voyska-rossii-vzyali-pod-kontrol-vosem-tysyach-kvadratnyh-kilometrov-na-svo-za-2026-god-598572",
+      "title": "Парашютист, побивший рекорд на Алтае, спросил Путина о самом экстремальном его решении",
+      "link": "https://www.amic.ru/news/parashyutist-pobivshiy-rekord-na-altae-sprosil-putina-o-samom-ekstremalnom-ego-reshenii-598592",
       "date": "Thu, 10 Dec 2026",
-      "description": "Глава государства также назвал полное освобождение ДНР главной задачей",
-      "image": "https://www.amic.ru/images/news/news/598572_size2.jpg"
+      "description": "Глава государства признался, что многие решения приходилось принимать, понимая, насколько они сложные",
+      "image": "https://www.amic.ru/images/news/news/598592_size2.jpg"
     }
   ]
 }
