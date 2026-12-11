@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11 07:01",
+  "updated": "2026-12-11 09:01",
   "categories": [
     "Мир",
     "Европа",
@@ -15,8 +15,17 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Лула да Силва получил удостоверение избранного президента Бразилии",
-      "link": "https://tass.ru/mezhdunarodnaya-panorama/28406361",
+      "title": "Новак: сделка ОПЕК+ создала механизм для более 20 стран мира",
+      "link": "https://tass.ru/ekonomika/28406509",
+      "date": "Fri, 11 Dec 2026",
+      "description": "",
+      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20250619/8298433.jpg"
+    },
+    {
+      "region": "Мир",
+      "source": "ТАСС",
+      "title": "В ГД рассказали, как региональный бизнес может заработать на съемках кино",
+      "link": "https://tass.ru/obschestvo/28406505",
       "date": "Fri, 11 Dec 2026",
       "description": "",
       "image": ""
@@ -24,17 +33,17 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Мелони назвала красной линией попытки Украины втянуть Ливию в конфликт",
-      "link": "https://tass.ru/mezhdunarodnaya-panorama/28406367",
+      "title": "Аэропорты Пензы и Саратова возобновили прием и выпуск самолетов",
+      "link": "https://tass.ru/ekonomika/28406507",
       "date": "Fri, 11 Dec 2026",
-      "description": "Премьер-министр Италии довела позицию Рима до Владимира Зеленского",
+      "description": "Ограничения вводили для обеспечения безопасности полетов",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Опасность БПЛА объявили в Ленинградской области",
-      "link": "https://tass.ru/proisshestviya/28406369",
+      "title": "На Дальнем Востоке построят 10 судов для ловли крабов",
+      "link": "https://tass.ru/obschestvo/28406497",
       "date": "Fri, 11 Dec 2026",
       "description": "",
       "image": ""
@@ -42,8 +51,8 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "ГД: успех России в зоне спецоперации заставит Запад остановить поддержку Украины",
-      "link": "https://tass.ru/politika/28406365",
+      "title": "Военмедик Ткач рассказал о применении ВСУ боеприпасов с вольфрамовыми осколками",
+      "link": "https://tass.ru/armiya-i-opk/28406503",
       "date": "Fri, 11 Dec 2026",
       "description": "",
       "image": ""
@@ -51,19 +60,10 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "На Камчатке продлили выплату 1 млн рублей на ипотеку при рождении третьего ребенка",
-      "link": "https://tass.ru/obschestvo/28406359",
+      "title": "Разработчик рассказал о возможности применять \"Дань-Т\" с иностранной авиацией",
+      "link": "https://tass.ru/armiya-i-opk/28406499",
       "date": "Fri, 11 Dec 2026",
-      "description": "",
-      "image": ""
-    },
-    {
-      "region": "Мир",
-      "source": "ТАСС",
-      "title": "В МИД КНДР сообщили, что США и Республика Корея стали целями ядерных сил",
-      "link": "https://tass.ru/mezhdunarodnaya-panorama/28406349",
-      "date": "Fri, 11 Dec 2026",
-      "description": "",
+      "description": "Барражирующий боеприпас может быть интегрирован с различными вертолетами и самолетами заказчиков, рассказала официальный представи",
       "image": ""
     },
     {
@@ -71,7 +71,7 @@
       "source": "BBC World",
       "title": "Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote",
       "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
-      "date": "Thu, 10 Dec 2026",
+      "date": "Fri, 11 Dec 2026",
       "description": "The former military chief vowed to \"change the course\" of the country after replacing Israel's longest-serving prime minister.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/61da/live/82058aa0-f4e7-11f1-a11e-7d1d67700488.jpg"
     },
@@ -100,7 +100,7 @@
       "link": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss",
       "date": "Thu, 10 Dec 2026",
       "description": "Artists fear the changes could weaken copyright laws, turning the country into \"a kind of pariah\".",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a0ef/live/5d6d3eb0-f3a5-11f1-b64c-832f19e17473.jpg"
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f192/live/9a743900-f4fc-11f1-822d-57100dd59d2c.jpg"
     },
     {
       "region": "Мир",
@@ -177,6 +177,15 @@
     {
       "region": "США",
       "source": "NPR News",
+      "title": "A Birmingham exhibit highlights the &apos;sacred&apos; U.S. history that exists beyond museums",
+      "link": "https://www.npr.org/2026/12/10/nx-s1-6028767/grassroots-movement-historic-preservation-civil-rights-birmingham",
+      "date": "Thu, 10 Dec 2026",
+      "description": "The creator of an outdoor art exhibit in Birmingham, Ala., wants the public to think about what historical sites — even those that",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2966x2003+0+0/resize/2966x2003!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F1c%2F85%2F9afda0d544eb8569b68f043010d1%2F2-ap23283744230340.jpg"
+    },
+    {
+      "region": "США",
+      "source": "NPR News",
       "title": "&apos;I think I will know exactly how much I&apos;m ready&apos;: Diane Rehm on choosing physician-assisted death",
       "link": "https://www.npr.org/2026/12/10/nx-s1-6065742/diane-rehm-cancer-diagnosis-npr-interview-assisted-death-conversation-advocacy",
       "date": "Thu, 10 Dec 2026",
@@ -186,10 +195,10 @@
     {
       "region": "США",
       "source": "NPR News",
-      "title": "Jensen Huang tells lawmakers Nvidia will overhaul chip sales outside the U.S.",
+      "title": "Lawmakers call Nvidia scandal &apos;a counterintelligence catastrophe&apos; after hearing",
       "link": "https://www.npr.org/2026/12/10/nx-s1-6070743/nvidia-jensen-huang-house-intelligence-hearing",
       "date": "Thu, 10 Dec 2026",
-      "description": "The chipmaking giant said it was making a \"significant change\" in how it does business overseas, amid mounting scrutiny of its sec",
+      "description": "House Intelligence Committee members said CEO Jensen Huang&apos;s latest testimony left them with more questions than answers abou",
       "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5340x3560+0+0/resize/5340x3560!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fdc%2Ffa%2F43f448b248d7aa26e730f4cef8d1%2Fgettyimages-2309241218.jpg"
     },
     {
@@ -220,13 +229,22 @@
       "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5000x3334+0+0/resize/5000x3334!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fc1%2Fa1%2F97b222c244a69c5a1425f3fa0d52%2Fgettyimages-2267893209.jpg"
     },
     {
-      "region": "США",
-      "source": "NPR News",
-      "title": "Trump administration strips ABA&apos;s authority to accredit law schools",
-      "link": "https://www.npr.org/2026/12/10/nx-s1-6071683/trump-administration-strips-abas-authority-to-accredit-law-schools",
-      "date": "Thu, 10 Dec 2026",
-      "description": "The U.S. Department of Education claims the American Bar Association lacks independence and has failed to comply with federal law.",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4553x2446+0+0/resize/4553x2446!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fac%2F11%2F98b2ee62443094085b203e8b280a%2Fap26344092198287.jpg"
+      "region": "Азия",
+      "source": "Straits Times",
+      "title": "Australia unveils $11 billion of savings to fight inflation",
+      "link": "https://www.straitstimes.com/asia/australianz/australia-unveils-11-billion-of-savings-to-fight-inflation",
+      "date": "Fri, 11 Dec 2026",
+      "description": "The update comes against an increasingly bleak backdrop for Australia.",
+      "image": ""
+    },
+    {
+      "region": "Азия",
+      "source": "Straits Times",
+      "title": "Australia’s NSW to make data centres bring renewable power, pay grid costs",
+      "link": "https://www.straitstimes.com/asia/australianz/australias-nsw-to-make-data-centres-bring-renewable-power-pay-grid-costs",
+      "date": "Fri, 11 Dec 2026",
+      "description": "Australia's data centre expansion has run into grid constraints and local pushback.",
+      "image": ""
     },
     {
       "region": "Азия",
@@ -262,24 +280,6 @@
       "link": "https://www.straitstimes.com/asia/east-asia/us-south-korea-agree-to-restart-nuclear-fuel-submarine-talks-yonhap-reports",
       "date": "Fri, 11 Dec 2026",
       "description": "The two countries held talks in June on expanding South Korea’s uranium enrichment.",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Straits Times",
-      "title": "China says it will aim for more balanced trade, as another Trump-Xi meet looms",
-      "link": "https://www.straitstimes.com/asia/china-says-it-will-aim-for-more-balanced-trade-as-another-trump-xi-meet-looms",
-      "date": "Thu, 10 Dec 2026",
-      "description": "BEIJING, Dec 10 - China promised on Thursday to promote \\\"more balanced trade\\\" but signalled no major shifts in industrial policy",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Straits Times",
-      "title": "Injured, ageing tiger in India evades hundreds of trackers on sixth day of massive search",
-      "link": "https://www.straitstimes.com/asia/south-asia/injured-ageing-tiger-in-india-evades-hundreds-of-trackers-on-sixth-day-of-massive-search",
-      "date": "Thu, 10 Dec 2026",
-      "description": "Teams are using thermal drones, trained elephants and live bait to catch a tiger near crowded roads.",
       "image": ""
     },
     {
@@ -438,110 +438,110 @@
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Немецкий депутат указал на охватившую Германию из-за упадка экономики депрессию",
-      "link": "https://lenta.ru/news/2026/12/11/nemetskiy-deputat-ukazal-na-ohvativshuyu-germaniyu-iz-za-upadka-ekonomiki-depressiyu/",
+      "title": "В России назвали невыгодным конфликт на Украине для Европы",
+      "link": "https://lenta.ru/news/2026/12/11/v-rossii-nazvali-nevygodnym-konflikt-na-ukraine-dlya-evropy/",
       "date": "Fri, 11 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/11/02/20261211025040343/pic_b7f9629ddcda8abe6ef3ae153159400d.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/11/04/20261211040941749/pic_8cf8737933f525158540e54471ced791.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "В России появится первое удостоверение учителя",
-      "link": "https://lenta.ru/news/2026/12/11/v-rossii-poyavitsya-pervoe-udostoverenie-uchitelya/",
+      "title": "В США обновили особый список международных террористов",
+      "link": "https://lenta.ru/news/2026/12/11/v-ssha-obnovili-osobyy-spisok-mezhdunarodnyh-terroristov/",
       "date": "Fri, 11 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/11/02/20261211025138967/pic_4008613bd036575af8e0079ce71868f4.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/11/04/20261211043249807/pic_33a4ab4b7cb7124b899a50dd9f6c9e8c.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "В США заявили о крахе украинской экономики",
-      "link": "https://lenta.ru/news/2026/12/11/v-ssha-zayavili-o-krahe-ukrainskoy-ekonomiki/",
+      "title": "Кардиолог раскрыл настоящее влияние кофе на организм",
+      "link": "https://lenta.ru/news/2026/12/11/kardiolog-raskryl-nastoyaschee-vliyanie-kofe-na-organizm/",
       "date": "Fri, 11 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/11/02/20261211023839923/pic_14de4712f63431af5b62af96aaee4bf9.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/10/14/20261210144225660/pic_3d50c3835e7fb43cbfda18d44c37b9e3.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Определена недооцененная причина ухудшения работы легких",
-      "link": "https://lenta.ru/news/2026/12/11/opredelena-nedootsenennaya-prichina-uhudsheniya-raboty-legkih/",
+      "title": "Назван способствующий повышению физической работоспособности орех",
+      "link": "https://lenta.ru/news/2026/12/11/nazvan-sposobstvuyuschiy-povysheniyu-fizicheskoy-rabotosposobnosti-oreh/",
       "date": "Fri, 11 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/10/12/20261210125237587/pic_63ea482aa9ec2bc625a339a2ec26683b.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/10/14/20261210140733876/pic_ee731826154ab29026db13a81b579019.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Оставленная женой записка с благодарностью за оргазмы развеселила пользователей сети",
-      "link": "https://lenta.ru/news/2026/12/11/ostavlennaya-zhenoy-zapiska-s-blagodarnostyu-za-orgazmy-razveselila-polzovateley-seti/",
+      "title": "Боец ВС России рассказал о бесчеловечном отношении ВСУ к пленным",
+      "link": "https://lenta.ru/news/2026/12/11/boets-vs-rossii-rasskazal-o-beschelovechnom-otnoshenii-vsu-k-plennym/",
       "date": "Fri, 11 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/10/12/20261210120630351/pic_bec3c7d43ba7d300f4267258bcb5cc33.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/11/04/20261211042900134/pic_23f8125e97eab1c73c21e75f5cba479b.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Названа цель упреждающих ударов России по Украине",
-      "link": "https://lenta.ru/news/2026/12/11/nazvana-tsel-uprezhdayuschih-udarov-rossii-po-ukraine/",
+      "title": "Бастрыкин назвал стоимость арестованного у коррупционеров в России имущества",
+      "link": "https://lenta.ru/news/2026/12/11/bastrykin-nazval-stoimost-arestovannogo-u-korruptsionerov-v-rossii-imuschestva/",
       "date": "Fri, 11 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/11/02/20261211022932566/pic_b3a63aa56b13b8093df9ded14da97d72.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/11/04/20261211042353762/pic_e1f119a734141876eb86a7e8c0a2f1c4.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "Народные приметы 11 декабря. Какой ритуал нужно сделать, чтобы разбогатеть",
-      "link": "https://www.amic.ru/news/narodnye-primety-pochemu-11-dekabrya-nelzya-raspuskat-volosy-i-delitsya-s-sosedyami-473648",
+      "title": "В Бийске фельдшеры скорой помощи предотвратили трагедию из-за утечки газа",
+      "link": "https://www.amic.ru/news/v-biyske-feldshery-skoroy-pomoschi-predotvratili-tragediyu-iz-za-utechki-gaza-598608",
       "date": "Fri, 11 Dec 2026",
-      "description": "Предки верили, что в этот день каждый может стать богатым, если проведет денежный ритуал",
-      "image": "https://www.amic.ru/images/news/news/561165_size2.jpg"
+      "description": "Незадолго до происшествия пенсионерка поставила чайник на газовую плиту, но впоследствии забыла выключить конфорку",
+      "image": "https://www.amic.ru/images/news/news/598608_size2.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "Вырвитесь из рутины. Астрологический прогноз для каждого знака зодиака на 11 декабря",
-      "link": "https://www.amic.ru/news/vyrvites-iz-rutiny-astrologicheskiy-prognoz-dlya-kazhdogo-znaka-zodiaka-na-11-dekabrya-598489",
+      "title": "В квартире холодно. Кто виноват и что делать, если есть проблемы с отоплением?",
+      "link": "https://www.amic.ru/news/v-kvartire-holodno-kto-vinovat-i-chto-delat-esli-est-problemy-s-otopleniem-598567",
       "date": "Fri, 11 Dec 2026",
-      "description": "Найдите то, что станет вашей отдушиной от повседневных дел",
-      "image": "https://www.amic.ru/images/news/news/598489_size2.jpg"
+      "description": "Почему тепло не всегда доходит до квартир и куда обращаться жителям Барнаула и Алтайского края",
+      "image": "https://www.amic.ru/images/news/news/554033_size2.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "Счет на секунды. В БСМП № 2 открыли самое современное в Алтайском крае приемное отделение",
-      "link": "https://www.amic.ru/news/schet-na-sekundy-v-bsmp--2-otkryli-samoe-sovremennoe-v-altayskom-krae-priemnoe-otdelenie-598568",
+      "title": "Климатологи предсказали аномальную жару на 2027 год по всему миру",
+      "link": "https://www.amic.ru/news/klimatologi-predskazali-anomalnuyu-zharu-na-2027-god-po-vsemu-miru-598610",
       "date": "Fri, 11 Dec 2026",
-      "description": "Формат оказания экстренной и неотложной помощи в больнице полностью изменится",
-      "image": "https://www.amic.ru/images/news/news/598568_size2.jpg"
+      "description": "Средняя температура может превысить доиндустриальные показатели на 1,7 °C из‑за парниковых газов и Эль‑Ниньо",
+      "image": "https://www.amic.ru/images/news/news/565387_size2.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "До -12 и без осадков. Какую погоду ждать в Алтайском крае 11 декабря",
-      "link": "https://www.amic.ru/news/preimuschestvenno-bez-osadkov-kakuyu-pogodu-zhdat-v-altayskom-krae-11-dekabrya-598551",
+      "title": "Когда в Барнауле начнут работать елочные базары и сколько будут стоить елки?",
+      "link": "https://www.amic.ru/news/kogda-v-barnaule-nachnut-rabotat-elochnye-bazary-i-skolko-budut-stoit-elki-598559",
       "date": "Fri, 11 Dec 2026",
-      "description": "В регионе ожидается потепление",
-      "image": "https://www.amic.ru/images/news/news/494247_size2.jpg"
+      "description": "Рассказываем, где в краевой столице купить живую елку к Новому году — 2027",
+      "image": "https://www.amic.ru/images/news/news/475144_size2.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "Такой день. Прямая линия с Владимиром Путиным и бесплатная земля во всех регионах России",
-      "link": "https://www.amic.ru/news/takoy-den-pryamaya-liniya-s-vladimirom-putinym-i-besplatnaya-zemlya-vo-vseh-regionah-rossii-598604",
-      "date": "Thu, 10 Dec 2026",
-      "description": "О главных событиях России и Алтайского края за 10 декабря",
-      "image": "https://www.amic.ru/images/news/news/571702_size2.jpg"
+      "title": "В Алтайском крае упавшая труба дымохода стала причиной пожара в частном доме",
+      "link": "https://www.amic.ru/news/v-altayskom-krae-upavshaya-truba-dymohoda-stala-prichinoy-pozhara-v-chastnom-dome-598607",
+      "date": "Fri, 11 Dec 2026",
+      "description": "Благодаря оперативным действиям пожарных пламя удалось потушить в короткие сроки",
+      "image": "https://www.amic.ru/images/news/news/598607_size2.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "Звонок из \"военкомата\" обошелся пенсионерке Алтайского края в 1,2 миллиона рублей",
-      "link": "https://www.amic.ru/news/zvonok-iz-voenkomata-oboshelsya-pensionerke-altayskogo-kraya-v-12-milliona-rubley-598603",
-      "date": "Thu, 10 Dec 2026",
-      "description": "Под предлогом оформления некой денежной выплаты собеседник попросил женщину сообщить данные СНИЛС",
-      "image": "https://www.amic.ru/images/news/news/569642_size2.jpg"
+      "title": "Число погибших после атаки ВСУ в Таганроге выросло до 14",
+      "link": "https://www.amic.ru/news/chislo-pogibshih-posle-ataki-vsu-v-taganroge-vyroslo-do-14-598609",
+      "date": "Fri, 11 Dec 2026",
+      "description": "Губернатор Ростовской области объявил 11 декабря днем траура",
+      "image": "https://www.amic.ru/images/news/news/559490_size2.jpg"
     }
   ]
 }
