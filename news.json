@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11 05:01",
+  "updated": "2026-12-11 07:01",
   "categories": [
     "Мир",
     "Европа",
@@ -15,26 +15,8 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "\"Реал Сосьедад\" победил \"Торренсе\" в Лиге Европы. Захаряна заменили в перерыве",
-      "link": "https://tass.ru/sport/28406239",
-      "date": "Fri, 11 Dec 2026",
-      "description": "Испанцы отыгрались со счета 0:2",
-      "image": ""
-    },
-    {
-      "region": "Мир",
-      "source": "ТАСС",
-      "title": "\"Брайтон\" и \"Монако\" сыграли вничью в матче Лиги конференций",
-      "link": "https://tass.ru/sport/28406237",
-      "date": "Fri, 11 Dec 2026",
-      "description": "Российский полузащитник \"Монако\" Александр Головин не принимал участия в матче",
-      "image": ""
-    },
-    {
-      "region": "Мир",
-      "source": "ТАСС",
-      "title": "По предварительным данным, около 70 квартир повреждено из-за атаки ВСУ в Брянске",
-      "link": "https://tass.ru/proisshestviya/28406229",
+      "title": "Лула да Силва получил удостоверение избранного президента Бразилии",
+      "link": "https://tass.ru/mezhdunarodnaya-panorama/28406361",
       "date": "Fri, 11 Dec 2026",
       "description": "",
       "image": ""
@@ -42,29 +24,56 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Число пострадавших при атаке ВСУ на дом в Брянске достигло пяти",
-      "link": "https://tass.ru/proisshestviya/28406227",
+      "title": "Мелони назвала красной линией попытки Украины втянуть Ливию в конфликт",
+      "link": "https://tass.ru/mezhdunarodnaya-panorama/28406367",
       "date": "Fri, 11 Dec 2026",
-      "description": "Трое из них - дети, сообщил губернатор Егор Ковальчук",
+      "description": "Премьер-министр Италии довела позицию Рима до Владимира Зеленского",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "В МИД РФ не исключили перенос выборов генсека ООН на 2027 год",
-      "link": "https://tass.ru/politika/28406225",
+      "title": "Опасность БПЛА объявили в Ленинградской области",
+      "link": "https://tass.ru/proisshestviya/28406369",
       "date": "Fri, 11 Dec 2026",
-      "description": "Замминистра иностранных дел России Александр Алимов отметил, что в Совбезе организации стараются избежать такого сценария",
+      "description": "",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "МАГАТЭ не видит признаков активности на предполагаемом ядерном объекте у Натанза",
-      "link": "https://tass.ru/mezhdunarodnaya-panorama/28406221",
+      "title": "ГД: успех России в зоне спецоперации заставит Запад остановить поддержку Украины",
+      "link": "https://tass.ru/politika/28406365",
       "date": "Fri, 11 Dec 2026",
-      "description": "Генеральный директор агентства Рафаэль Гросси заявил, что не знает о судьбе имевшегося у Ирана высокообогащенного урана",
+      "description": "",
       "image": ""
+    },
+    {
+      "region": "Мир",
+      "source": "ТАСС",
+      "title": "На Камчатке продлили выплату 1 млн рублей на ипотеку при рождении третьего ребенка",
+      "link": "https://tass.ru/obschestvo/28406359",
+      "date": "Fri, 11 Dec 2026",
+      "description": "",
+      "image": ""
+    },
+    {
+      "region": "Мир",
+      "source": "ТАСС",
+      "title": "В МИД КНДР сообщили, что США и Республика Корея стали целями ядерных сил",
+      "link": "https://tass.ru/mezhdunarodnaya-panorama/28406349",
+      "date": "Fri, 11 Dec 2026",
+      "description": "",
+      "image": ""
+    },
+    {
+      "region": "Мир",
+      "source": "BBC World",
+      "title": "Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote",
+      "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+      "date": "Thu, 10 Dec 2026",
+      "description": "The former military chief vowed to \"change the course\" of the country after replacing Israel's longest-serving prime minister.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/61da/live/82058aa0-f4e7-11f1-a11e-7d1d67700488.jpg"
     },
     {
       "region": "Мир",
@@ -90,7 +99,7 @@
       "title": "AI firms want Australia to change copyright laws",
       "link": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss",
       "date": "Thu, 10 Dec 2026",
-      "description": "Artists fear the changes could weaken copyright laws , tunring the county into \"a kind of pariah\".",
+      "description": "Artists fear the changes could weaken copyright laws, turning the country into \"a kind of pariah\".",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a0ef/live/5d6d3eb0-f3a5-11f1-b64c-832f19e17473.jpg"
     },
     {
@@ -110,15 +119,6 @@
       "date": "Thu, 10 Dec 2026",
       "description": "Danish comedian Rasmus Wallbridge was told he was the subject of a documentary but it was an elaborate prank.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4cb7/live/12b4aec0-f478-11f1-a177-cdd300155b36.jpg"
-    },
-    {
-      "region": "Мир",
-      "source": "BBC World",
-      "title": "New York City Mayor Mamdani apologised for response to subway attack, community leaders say",
-      "link": "https://www.bbc.co.uk/news/articles/c3y0x45nk08ro?at_medium=RSS&at_campaign=rss",
-      "date": "Thu, 10 Dec 2026",
-      "description": "The New York mayor said he reacted late to the fatal beating of a Chinese chef, according to those who met him.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b619/live/66e486c0-f480-11f1-8195-9b194497d3ab.jpg"
     },
     {
       "region": "Европа",
@@ -177,6 +177,15 @@
     {
       "region": "США",
       "source": "NPR News",
+      "title": "&apos;I think I will know exactly how much I&apos;m ready&apos;: Diane Rehm on choosing physician-assisted death",
+      "link": "https://www.npr.org/2026/12/10/nx-s1-6065742/diane-rehm-cancer-diagnosis-npr-interview-assisted-death-conversation-advocacy",
+      "date": "Thu, 10 Dec 2026",
+      "description": "Legendary journalist Diane Rehm has been an advocate for physician-assisted death for years. Now, she is choosing it for herself.",
+      "image": "undefined"
+    },
+    {
+      "region": "США",
+      "source": "NPR News",
       "title": "Jensen Huang tells lawmakers Nvidia will overhaul chip sales outside the U.S.",
       "link": "https://www.npr.org/2026/12/10/nx-s1-6070743/nvidia-jensen-huang-house-intelligence-hearing",
       "date": "Thu, 10 Dec 2026",
@@ -220,13 +229,22 @@
       "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4553x2446+0+0/resize/4553x2446!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fac%2F11%2F98b2ee62443094085b203e8b280a%2Fap26344092198287.jpg"
     },
     {
-      "region": "США",
-      "source": "NPR News",
-      "title": "Greetings from a Nairobi market, where the West&apos;s unwanted clothes begin a second life",
-      "link": "https://www.npr.org/2026/12/10/g-s1-158199/nairobi-gikomba-secondhand-clothing-market-kenya",
-      "date": "Thu, 10 Dec 2026",
-      "description": "Ever wondered where the clothes you drop in a charity bin end up? Some of them — jeans, hoodies, wedding dresses, even winter glov",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/1920x1080!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fcb%2F82%2Fa96ec40b4e4a959fad9cd68089a7%2Ffarflungpostcard-kenya.jpg"
+      "region": "Азия",
+      "source": "Straits Times",
+      "title": "IMF approves US$105 million for Nepal after devastating floods",
+      "link": "https://www.straitstimes.com/asia/south-asia/imf-approves-us105-million-for-nepal-after-devastating-floods",
+      "date": "Fri, 11 Dec 2026",
+      "description": "Hundreds remain missing from the disaster, which also destroyed hydropower infrastructure, transportation and agricultural land.",
+      "image": ""
+    },
+    {
+      "region": "Азия",
+      "source": "Straits Times",
+      "title": "Pyongyang warns US, South Korea ‘will pay dearly’ for calls to drop nuclear programme",
+      "link": "https://www.straitstimes.com/asia/east-asia/pyongyang-warns-us-south-korea-will-pay-dearly-for-calls-to-drop-nuclear-programme",
+      "date": "Fri, 11 Dec 2026",
+      "description": "The statement came after two consecutive days of North Korean ballistic missile launches.",
+      "image": ""
     },
     {
       "region": "Азия",
@@ -241,9 +259,9 @@
       "region": "Азия",
       "source": "Straits Times",
       "title": "US, South Korea agree to restart nuclear fuel, submarine talks, Yonhap reports",
-      "link": "https://www.straitstimes.com/asia/us-south-korea-agree-to-restart-nuclear-fuel-submarine-talks-yonhap-reports",
+      "link": "https://www.straitstimes.com/asia/east-asia/us-south-korea-agree-to-restart-nuclear-fuel-submarine-talks-yonhap-reports",
       "date": "Fri, 11 Dec 2026",
-      "description": "Dec 10 - The US and South Korea have agreed to \\\"swiftly\\\" resume talks on nuclear-powered submarines and nuclear fuel enrichment",
+      "description": "The two countries held talks in June on expanding South Korea’s uranium enrichment.",
       "image": ""
     },
     {
@@ -262,24 +280,6 @@
       "link": "https://www.straitstimes.com/asia/south-asia/injured-ageing-tiger-in-india-evades-hundreds-of-trackers-on-sixth-day-of-massive-search",
       "date": "Thu, 10 Dec 2026",
       "description": "Teams are using thermal drones, trained elephants and live bait to catch a tiger near crowded roads.",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Straits Times",
-      "title": "North Korea says nuclear programme ‘irreversible’",
-      "link": "https://www.straitstimes.com/asia/east-asia/north-korea-says-it-will-keep-nuclear-weapons-under-any-circumstances",
-      "date": "Thu, 10 Dec 2026",
-      "description": "The US and South Korea had reaffirmed their “shared goal” of getting the North to give up its nuclear arsenal.",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Straits Times",
-      "title": "Photographer says he documented over 900 killings in ex-Philippine president’s drug war",
-      "link": "https://www.straitstimes.com/asia/se-asia/photographer-says-he-documented-over-900-killings-in-ex-philippine-presidents-drug-war",
-      "date": "Thu, 10 Dec 2026",
-      "description": "Vincent Go said he pinned killing sites on his phone to help document deaths linked to the drug war.",
       "image": ""
     },
     {
@@ -339,6 +339,15 @@
     {
       "region": "Таиланд",
       "source": "The Thaiger",
+      "title": "Thailand weather today, 11 December: heavy rain in 2 provinces, Bangkok a few showers",
+      "link": "https://thethaiger.com/hot-news/weather/thailand-weather-today-11-december-2026",
+      "date": "Thu, 10 Dec 2026",
+      "description": "The Thai Meteorological Department forecasts heavy rain in 2 provinces today, with Narathiwat and Pattani worst affected in the So",
+      "image": "https://thethaiger.com/wp-content/uploads/2026/09/weather-today-rain.jpg"
+    },
+    {
+      "region": "Таиланд",
+      "source": "The Thaiger",
       "title": "Suspected scam leaves foreign tourists without Tomorrowland tickets",
       "link": "https://thethaiger.com/news/national/tomorrowland-thailand-ticket-scam-tourists",
       "date": "Thu, 10 Dec 2026",
@@ -380,15 +389,6 @@
       "date": "Thu, 10 Dec 2026",
       "description": "Pattaya police charged a transgender woman and her friend over the theft of a 60,000 baht gold necklace from an Indian tourist lat",
       "image": "https://thethaiger.com/wp-content/uploads/2026/12/สำเนาของ-23-34-2026-12-10T145617.029.jpg"
-    },
-    {
-      "region": "Таиланд",
-      "source": "The Thaiger",
-      "title": "Monk suffers brain injury in hit-and-run, driver blames ghost scare",
-      "link": "https://thethaiger.com/news/national/monk-suffers-brain-injury-in-hit-and-run-driver-blames-ghost-scare",
-      "date": "Thu, 10 Dec 2026",
-      "description": "A man was arrested over a hit-and-run that left a Buddhist monk seriously injured in Nakhon Phanom. He claimed he fled the scene b",
-      "image": "https://thethaiger.com/wp-content/uploads/2026/12/สำเนาของ-23-34-2026-12-10T141010.854.jpg"
     },
     {
       "region": "Таиланд",
@@ -438,56 +438,92 @@
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "В МИД допустили перенос выборов генсека ООН",
-      "link": "https://lenta.ru/news/2026/12/11/v-mid-dopustili-perenos-vyborov-genseka-oon/",
+      "title": "Немецкий депутат указал на охватившую Германию из-за упадка экономики депрессию",
+      "link": "https://lenta.ru/news/2026/12/11/nemetskiy-deputat-ukazal-na-ohvativshuyu-germaniyu-iz-za-upadka-ekonomiki-depressiyu/",
       "date": "Fri, 11 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/11/00/20261211005851289/pic_b6ddb49eac309f67afcb73671b9512af.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/11/02/20261211025040343/pic_b7f9629ddcda8abe6ef3ae153159400d.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Посол России заявил о неизменности курса Парижа в отношениях с Москвой",
-      "link": "https://lenta.ru/news/2026/12/11/posol-rossii-zayavil-o-neizmennosti-kursa-parizha-v-otnosheniyah-s-moskvoy/",
+      "title": "В России появится первое удостоверение учителя",
+      "link": "https://lenta.ru/news/2026/12/11/v-rossii-poyavitsya-pervoe-udostoverenie-uchitelya/",
       "date": "Fri, 11 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/11/00/20261211005333970/pic_e2c1b7879a3708c848ca76ff2054d4cf.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/11/02/20261211025138967/pic_4008613bd036575af8e0079ce71868f4.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Стало известно о повреждении инфраструктуры метро в Киеве",
-      "link": "https://lenta.ru/news/2026/12/11/stalo-izvestno-o-povrezhdenii-infrastruktury-metro-v-kieve/",
+      "title": "В США заявили о крахе украинской экономики",
+      "link": "https://lenta.ru/news/2026/12/11/v-ssha-zayavili-o-krahe-ukrainskoy-ekonomiki/",
       "date": "Fri, 11 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/11/00/20261211004738764/pic_00c450b7579c175c62ae2a87e4efa119.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/11/02/20261211023839923/pic_14de4712f63431af5b62af96aaee4bf9.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Политолог оценил попытки ЕС навязаться на переговоры по Украине",
-      "link": "https://lenta.ru/news/2026/12/11/politolog-otsenil-popytki-es-navyazatsya-na-peregovory-po-ukraine/",
+      "title": "Определена недооцененная причина ухудшения работы легких",
+      "link": "https://lenta.ru/news/2026/12/11/opredelena-nedootsenennaya-prichina-uhudsheniya-raboty-legkih/",
       "date": "Fri, 11 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/11/00/20261211004026804/pic_8cf8737933f525158540e54471ced791.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/10/12/20261210125237587/pic_63ea482aa9ec2bc625a339a2ec26683b.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Помощница учителя два месяца насиловала 15-летнего школьника на парковке",
-      "link": "https://lenta.ru/news/2026/12/11/pomoschnitsa-uchitelya-dva-mesyatsa-nasilovala-15-letnego-shkolnika-na-parkovke/",
+      "title": "Оставленная женой записка с благодарностью за оргазмы развеселила пользователей сети",
+      "link": "https://lenta.ru/news/2026/12/11/ostavlennaya-zhenoy-zapiska-s-blagodarnostyu-za-orgazmy-razveselila-polzovateley-seti/",
       "date": "Fri, 11 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/10/13/20261210133539006/pic_34228544f257013bbb8b8b110dd243c0.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/10/12/20261210120630351/pic_bec3c7d43ba7d300f4267258bcb5cc33.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Популярный способ украшения елки назвали ошибочным",
-      "link": "https://lenta.ru/news/2026/12/11/ne-ukrashay/",
+      "title": "Названа цель упреждающих ударов России по Украине",
+      "link": "https://lenta.ru/news/2026/12/11/nazvana-tsel-uprezhdayuschih-udarov-rossii-po-ukraine/",
       "date": "Fri, 11 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/10/12/20261210121510228/pic_b02920279828be8c5c52e5317537d564.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/11/02/20261211022932566/pic_b3a63aa56b13b8093df9ded14da97d72.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "Народные приметы 11 декабря. Какой ритуал нужно сделать, чтобы разбогатеть",
+      "link": "https://www.amic.ru/news/narodnye-primety-pochemu-11-dekabrya-nelzya-raspuskat-volosy-i-delitsya-s-sosedyami-473648",
+      "date": "Fri, 11 Dec 2026",
+      "description": "Предки верили, что в этот день каждый может стать богатым, если проведет денежный ритуал",
+      "image": "https://www.amic.ru/images/news/news/561165_size2.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "Вырвитесь из рутины. Астрологический прогноз для каждого знака зодиака на 11 декабря",
+      "link": "https://www.amic.ru/news/vyrvites-iz-rutiny-astrologicheskiy-prognoz-dlya-kazhdogo-znaka-zodiaka-na-11-dekabrya-598489",
+      "date": "Fri, 11 Dec 2026",
+      "description": "Найдите то, что станет вашей отдушиной от повседневных дел",
+      "image": "https://www.amic.ru/images/news/news/598489_size2.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "Счет на секунды. В БСМП № 2 открыли самое современное в Алтайском крае приемное отделение",
+      "link": "https://www.amic.ru/news/schet-na-sekundy-v-bsmp--2-otkryli-samoe-sovremennoe-v-altayskom-krae-priemnoe-otdelenie-598568",
+      "date": "Fri, 11 Dec 2026",
+      "description": "Формат оказания экстренной и неотложной помощи в больнице полностью изменится",
+      "image": "https://www.amic.ru/images/news/news/598568_size2.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "До -12 и без осадков. Какую погоду ждать в Алтайском крае 11 декабря",
+      "link": "https://www.amic.ru/news/preimuschestvenno-bez-osadkov-kakuyu-pogodu-zhdat-v-altayskom-krae-11-dekabrya-598551",
+      "date": "Fri, 11 Dec 2026",
+      "description": "В регионе ожидается потепление",
+      "image": "https://www.amic.ru/images/news/news/494247_size2.jpg"
     },
     {
       "region": "Барнаул",
@@ -506,42 +542,6 @@
       "date": "Thu, 10 Dec 2026",
       "description": "Под предлогом оформления некой денежной выплаты собеседник попросил женщину сообщить данные СНИЛС",
       "image": "https://www.amic.ru/images/news/news/569642_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "В Новосибирске мать девочки с ДЦП требует миллионы рублей от роддома",
-      "link": "https://www.amic.ru/news/v-novosibirske-mat-devochki-s-dcp-trebuet-milliony-rubley-ot-roddoma-598600",
-      "date": "Thu, 10 Dec 2026",
-      "description": "Девочка появилась на свет весом 4,3 килограмма, а позднее экспертиза установила наличие короткой пуповины",
-      "image": "https://www.amic.ru/images/news/news/573065_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "\"Дураков стало поменьше\". На \"Итогах\" Путин рассказал о степи, медведях и сериале \"Сталин\"",
-      "link": "https://www.amic.ru/news/durakov-stalo-pomenshe-na-itogah-putin-rasskazal-o-stepi-medvedyah-i-seriale-stalin-598606",
-      "date": "Thu, 10 Dec 2026",
-      "description": "Президент России сообщил об успехах на СВО, уличил Макрона и Бернема в ксенофобии и показал себя марксистом",
-      "image": "https://www.amic.ru/images/news/news/598606_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "Республика Алтай вошла в число лидеров регионов России по росту спроса на новогодний отдых",
-      "link": "https://www.amic.ru/news/respublika-altay-voshla-v-chislo-liderov-regionov-rossii-po-rostu-sprosa-na-novogodniy-otdyh-598599",
-      "date": "Thu, 10 Dec 2026",
-      "description": "Одним из перспективных направлений развития туристической отрасли республики станет расширение географии зимних путешествий",
-      "image": "https://www.amic.ru/images/news/news/433735_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "Томенко рассказал, какие заявления Путина на прямой линии важны для Алтайского края",
-      "link": "https://www.amic.ru/news/tomenko-rasskazal-kakie-zayavleniya-putina-na-pryamoy-linii-vazhny-dlya-altayskogo-kraya-598605",
-      "date": "Thu, 10 Dec 2026",
-      "description": "Одними из наиболее значимых для Алтайского края глава региона назвал заявления президента, касающиеся агропромышленного комплекса",
-      "image": "https://www.amic.ru/images/news/news/598605_size2.jpg"
     }
   ]
 }
