@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12 23:01",
+  "updated": "2026-12-13 01:01",
   "categories": [
     "Мир",
     "Европа",
@@ -15,65 +15,83 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "В Вологде открыли обновленный Кремлевский сад",
-      "link": "https://tass.ru/obschestvo/28411697",
+      "title": "Трамп допустил, что посетит Украину, когда там будет мир",
+      "link": "https://tass.ru/mezhdunarodnaya-panorama/28411839",
       "date": "Sat, 12 Dec 2026",
-      "description": "На территории сада обустроили пешеходные дорожки, современные детские игровые площадки, обновили городок для изучения ПДД, установ",
+      "description": "Президент США призвал к урегулированию конфликта",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "ТАСС: у Краматорска ликвидировал подполковник ВСУ",
-      "link": "https://tass.ru/armiya-i-opk/28411701",
+      "title": "В Самарской области троим потребовалась медпомощь после ДТП с автобусом",
+      "link": "https://tass.ru/proisshestviya/28411797",
       "date": "Sat, 12 Dec 2026",
-      "description": "В российских силовых структурах сообщили, что ранее он занимал должность начальника местного ТЦК, где брал взятки за снятие с воин",
+      "description": "Общественный транспорт и легковой автомобиль столкнулись в городе Жигулевске",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "В Сербии объявили трехдневный траур по жертвам взрыва под Белградом",
-      "link": "https://tass.ru/obschestvo/28411703",
+      "title": "Айзенкот встретился с главами \"Моссад\" и Службы общей безопасности",
+      "link": "https://tass.ru/mezhdunarodnaya-panorama/28411831",
       "date": "Sat, 12 Dec 2026",
-      "description": "Он продлится с 13 по 15 декабря",
+      "description": "Вечером 11 декабря у премьер-министра Израиля запланированы несколько встреч по вопросам безопасности и политики, включая встречу ",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "ТАСС: погибший в Киеве офицер возглавлял заградотряд БПЛА",
-      "link": "https://tass.ru/mezhdunarodnaya-panorama/28411699",
+      "title": "Фидан: Мекканский альянс стал шагом к созданию архитектуры безопасности региона",
+      "link": "https://tass.ru/mezhdunarodnaya-panorama/28411825",
       "date": "Sat, 12 Dec 2026",
-      "description": "Богдан Калинюк заработал дурную репутацию среди личного состава, сообщили в российских силовых структурах",
+      "description": "Глава МИД Турции отметил, что идея расширения альянса находит поддержку среди всех участников договоренностей",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Военная контрразведка Сербии присоединилась к расследованию взрыва под Белградом",
-      "link": "https://tass.ru/mezhdunarodnaya-panorama/28411691",
+      "title": "В Татарстане мужчина получил ожоги 10% тела после взрыва газа в автомобиле",
+      "link": "https://tass.ru/proisshestviya/28411833",
       "date": "Sat, 12 Dec 2026",
-      "description": "Глава ведомства Ненад Нешович рассказал, что агентство изучает возможную связь между взрывом под Белградом и пожаром на оборонном ",
+      "description": "Пострадавшего госпитализировали",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Число пострадавших из-за взрыва на заводе в Сербии граждан КНР превысило 20",
-      "link": "https://tass.ru/proisshestviya/28411685",
+      "title": "Дмитрий Бивол защитил титулы чемпиона мира по боксу по трем версиям",
+      "link": "https://tass.ru/sport/28411835",
       "date": "Sat, 12 Dec 2026",
-      "description": "Они работали на двух расположенных поблизости предприятиях с китайским капиталом, сообщило Центральное телевидение страны",
-      "image": ""
+      "description": "",
+      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20261212/9641887.jpg"
     },
     {
       "region": "Мир",
       "source": "BBC World",
-      "title": "Serbia explosion survivor describes waking to screams as blasts rocked homes",
+      "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+      "link": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
+      "date": "Sat, 12 Dec 2026",
+      "description": "A number of people are dead and hundreds injured, local officials say.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9c57/live/a1d117d0-f61f-11f1-a11e-7d1d67700488.jpg"
+    },
+    {
+      "region": "Мир",
+      "source": "BBC World",
+      "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
       "link": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
       "date": "Sat, 12 Dec 2026",
-      "description": "More than 1,600 people have been injured, and at least 11 killed, in the blasts at the explosives factory, emergency services say.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/17d3/live/86bfc6c0-f639-11f1-a11e-7d1d67700488.jpg"
+      "description": "At least 11 people have been killed and more than 1,600 injured by blasts at an explosives factory, a local official has said.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b761/live/43d8cad0-f64a-11f1-a11e-7d1d67700488.jpg"
+    },
+    {
+      "region": "Мир",
+      "source": "BBC World",
+      "title": "Belgium's prime minister resigns after failed budget negotiations",
+      "link": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
+      "date": "Sat, 12 Dec 2026",
+      "description": "Bart De Wever quits after months of failed negotiations over the country's budget.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fff/live/a12ce590-f640-11f1-833f-a5afe60d6389.jpg"
     },
     {
       "region": "Мир",
@@ -96,24 +114,6 @@
     {
       "region": "Мир",
       "source": "BBC World",
-      "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
-      "link": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
-      "date": "Sat, 12 Dec 2026",
-      "description": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/74f1/live/53fd1ac0-f5b8-11f1-a0b3-dd947cb09e37.jpg"
-    },
-    {
-      "region": "Мир",
-      "source": "BBC World",
-      "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
-      "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
-      "date": "Sat, 12 Dec 2026",
-      "description": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" im",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f13/live/83464970-8414-11f1-b3ec-1d7f0502d196.png"
-    },
-    {
-      "region": "Мир",
-      "source": "BBC World",
       "title": "Gotye sues Doechii over sample from Somebody That I Used To Know",
       "link": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o?at_medium=RSS&at_campaign=rss",
       "date": "Sat, 12 Dec 2026",
@@ -125,8 +125,26 @@
       "source": "DW Европа",
       "title": "DW",
       "link": "https://www.dw.com/russian/?maca=rus-rss-ru-eu-4384-rdf",
-      "date": "2026-12-12T15:49",
+      "date": "2026-12-12T17:33",
       "description": "News, Analysis and Service from Germany and Europe - in 30 Languages",
+      "image": ""
+    },
+    {
+      "region": "Европа",
+      "source": "DW Европа",
+      "title": "Глава Евросовета приветствовал возможное перемирие между Украиной и РФ",
+      "link": "https://www.dw.com/ru/глава-евросовета-приветствовал-возможное-перемирие-между-украиной-и-рф/a-80209346?maca=rus-rss-ru-eu-4384-rdf",
+      "date": "2026-12-12T16:42",
+      "description": "Председатель Евросовета Антониу Кошта приветствовал возможность прекращения огня в Украине на рождественские и новогодние праздник",
+      "image": ""
+    },
+    {
+      "region": "Европа",
+      "source": "DW Европа",
+      "title": "Италия заблокировала реформу торговли квотами на выбросы CO₂ в ЕС",
+      "link": "https://www.dw.com/ru/италия-заблокировала-реформу-торговли-квотами-на-выбросы-co₂-в-ес/a-80208852?maca=rus-rss-ru-eu-4384-rdf",
+      "date": "2026-12-12T15:49",
+      "description": "Италия возглавила группу стран ЕС, заблокировавших реформу системы торговли квотами на выбросы CO₂. Рим требует дополнительных мер",
       "image": ""
     },
     {
@@ -154,24 +172,6 @@
       "link": "https://www.dw.com/ru/беглый-лидер-каталонии-карлес-пучдемон-вернулся-на-родину/a-80208488?maca=rus-rss-ru-eu-4384-rdf",
       "date": "2026-12-12T14:17",
       "description": "В Барселону вернулся экс-глава Каталонии Карлес Пучдемон, преследовавшийся судом за попытку отделить в 2017 году каталонский регио",
-      "image": ""
-    },
-    {
-      "region": "Европа",
-      "source": "DW Европа",
-      "title": "Взрывы на заводе в Сербии: 11 человек погибли, более 1600 ранены",
-      "link": "https://www.dw.com/ru/взрывы-на-заводе-в-сербии-11-человек-погибли-более-1600-ранены/a-80207064?maca=rus-rss-ru-eu-4384-rdf",
-      "date": "2026-12-12T13:36",
-      "description": "Серия мощных взрывов на оборонном заводе по производству взрывчатых веществ Prva iskra - namenska proizvodnja a.d. Baric произошла",
-      "image": ""
-    },
-    {
-      "region": "Европа",
-      "source": "DW Европа",
-      "title": "Взрыв в Сербии: завод связан с фирмами, обвиненными РФ в поставках ВСУ",
-      "link": "https://www.dw.com/ru/взрыв-в-сербии-завод-связан-с-фирмами-обвиненными-рф-в-поставках-всу/a-80208089?maca=rus-rss-ru-eu-4384-rdf",
-      "date": "2026-12-12T12:17",
-      "description": "Взорвавшийся под Белградом завод Prva iskra связан с производителями боеприпасов, которых СВР России обвиняла в поставках Украине,",
       "image": ""
     },
     {
@@ -438,56 +438,56 @@
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "США задействуют лазерное оружие для защиты саммита G20 в Майами",
-      "link": "https://lenta.ru/news/2026/12/12/ssha-zadeystvuyut-lazernoe-oruzhie-dlya-zaschity-sammita-g20-v-mayami/",
+      "title": "Вучич назвал «решающий период» в конфликте на Украине",
+      "link": "https://lenta.ru/news/2026/12/12/vuchich-nazval-reshayuschiy-period-v-konflikte-na-ukraine/",
       "date": "Sat, 12 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/12/18/20261212185355173/pic_ba4c672afd327f4cfa13ed1b3f3732c4.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/12/20/20261212205326708/pic_2c37642441236f9b6aee19a5fdab0230.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "В Европарламенте призвали Францию вернуться к диалогу с Россией после слов Путина",
-      "link": "https://lenta.ru/news/2026/12/12/v-evroparlamente-prizvali-frantsiyu-vernutsya-k-dialogu-s-rossiey-posle-slov-putina/",
+      "title": "Украина захотела построить ядерный завод",
+      "link": "https://lenta.ru/news/2026/12/12/ukraina-zahotela-postroit-yadernyy-zavod/",
       "date": "Sat, 12 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/12/18/20261212184204845/pic_7bd41ef68b06bccb4af0e6476090672e.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/12/20/20261212204927297/pic_5c997ae3a741585103f5bd1c4f88d542.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Российская певица встретила курьера в откровенном платье без бюстгальтера",
-      "link": "https://lenta.ru/news/2026/12/12/rossiyskaya-pevitsa-vstretila-kuriera-v-otkrovennom-platie-bez-byustgaltera/",
+      "title": "Стало известно о катастрофических разрушениях в Сербии",
+      "link": "https://lenta.ru/news/2026/12/12/stalo-izvestno-o-katastroficheskih-razrusheniyah-v-serbii/",
       "date": "Sat, 12 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/11/17/20261211171522973/pic_2bd30c9a4b4669f5bd1a8005c3134186.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/12/20/20261212203824312/pic_80229ea6635ea133115847807dc17a5a.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Фотографии Мелони и Муссолини сожгли на протестном шествии в Риме",
-      "link": "https://lenta.ru/news/2026/12/12/fotografii-meloni-i-mussolini-sozhgli-na-protestnom-shestvii-v-rime/",
+      "title": "В Европе высказались о позиции Брюсселя по российским активам после отставки правительства",
+      "link": "https://lenta.ru/news/2026/12/12/v-evrope-vyskazalis-o-pozitsii-bryusselya-po-rossiyskim-aktivam-posle-otstavki-pravitelstva/",
       "date": "Sat, 12 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/12/18/20261212181725298/pic_d7b5e11059603956a0c5af54165aff06.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/12/20/20261212201457269/pic_7b4350a881df1e7fa8c8fec07b0f98dc.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Захарова прокомментировала ЧП на оборонном предприятии в Сербии",
-      "link": "https://lenta.ru/news/2026/12/12/zaharova-prokommentirovala-chp-na-oboronnom-predpriyatii-v-serbii/",
+      "title": "Трамп попросил Зеленского поехать в Москву",
+      "link": "https://lenta.ru/news/2026/12/12/tramp-poprosil-zelenskogo-poehat-v-moskvu/",
       "date": "Sat, 12 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/12/18/20261212182552062/pic_4d9cd951ccd7ef685a60c4336f2f2941.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/12/20/20261212203709784/pic_75793d703af3b73fa627db8b145f5cf6.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Зеленский признался в усталости от благодарности Западу",
-      "link": "https://lenta.ru/news/2026/12/12/zelenskiy-priznalsya-v-ustalosti-ot-blagodarnosti-zapadu/",
+      "title": "Российские таможенники перечислили изъятые за год на границе странные и опасные вещи",
+      "link": "https://lenta.ru/news/2026/12/12/rossiyskie-tamozhenniki-perechislili-iz-yatye-za-god-na-granitse-strannye-i-opasnye-veschi/",
       "date": "Sat, 12 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/12/18/20261212182434546/pic_82ef488c64440d44f6d79ace2429c835.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/12/20/20261212201113038/pic_c17aab55b268a09e06f654da11cb2900.jpg"
     },
     {
       "region": "Барнаул",
