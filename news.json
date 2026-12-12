@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12 07:01",
+  "updated": "2026-12-12 09:01",
   "categories": [
     "Мир",
     "Европа",
@@ -15,56 +15,65 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Постпред США при НАТО допустил \"более широкую сделку\" по Украине",
-      "link": "https://tass.ru/mezhdunarodnaya-panorama/28410465",
+      "title": "Axios: Трамп в телефонном разговоре с Зеленским повышал на него голос",
+      "link": "https://tass.ru/mezhdunarodnaya-panorama/28410525",
       "date": "Sat, 12 Dec 2026",
-      "description": "Мэтью Уитэкер полагает, что новогоднее и рождественское перемирие может стать основанием для мирного урегулирования украинского ко",
+      "description": "По данным портала, беседа была непростой",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Врач Трушина рассказала, почему нужно мыть искусственную ель перед установкой",
-      "link": "https://tass.ru/obschestvo/28410463",
+      "title": "Ким Чен Ын анонсировал открытие около 100 объектов в регионах КНДР",
+      "link": "https://tass.ru/mezhdunarodnaya-panorama/28410523",
       "date": "Sat, 12 Dec 2026",
-      "description": "",
+      "description": "Лидер республики также указал на необходимость внедрения передовых технологий, автоматизации технологических процессов, повышения ",
+      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20250626/8313163.jpg"
+    },
+    {
+      "region": "Мир",
+      "source": "ТАСС",
+      "title": "Эксперт Дудчак заявил о \"коррупционном душке\" главы Нацбанка Украины",
+      "link": "https://tass.ru/mezhdunarodnaya-panorama/28410521",
+      "date": "Sat, 12 Dec 2026",
+      "description": "Андрей Пышный замешан в делах, связанных с так называемым Миндичгейтом, отметил ведущий научный сотрудник Института стран СНГ",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Урбанист Мурунов: Владивосток, Севастополь и Кемерово уже имеют \"столичные\" функции",
-      "link": "https://tass.ru/obschestvo/28410453",
+      "title": "Косачев: внимание Трампа к важным для РФ вопросам можно высоко оценить",
+      "link": "https://tass.ru/politika/28410037",
       "date": "Sat, 12 Dec 2026",
-      "description": "Эксперт по комплексному развитию и создатель проекта \"Городской диалог\" считает, что фокус развития городов сместился на Дальний В",
+      "description": "Так председатель Совета Федерации прокомментировал решение президента США освободить задержанного корреспондента Первого канала Ми",
+      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20260317/8888591.jpg"
+    },
+    {
+      "region": "Мир",
+      "source": "ТАСС",
+      "title": "В Москве призвали расширить на всю страну опыт уведомлений об эвакуации авто",
+      "link": "https://tass.ru/obschestvo/28410519",
+      "date": "Sat, 12 Dec 2026",
+      "description": "Водитель должен оперативно получать информацию о причине, местонахождении машины и порядке ее возврата, сообщил депутат Мосгордумы",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Сессию парламента Японии продлили до 23 декабря из-за оппозиции",
-      "link": "https://tass.ru/mezhdunarodnaya-panorama/28410459",
+      "title": "В аэропортах Иваново и Нижнего Новгорода сняли ограничения",
+      "link": "https://tass.ru/ekonomika/28410513",
       "date": "Sat, 12 Dec 2026",
-      "description": "Правящему блоку помешали в срок принять законопроекты о снижении налога на продукты и о сокращении числа депутатов нижней палаты п",
+      "description": "Аэропорты не принимали и не отправляли рейсы",
       "image": ""
     },
     {
       "region": "Мир",
-      "source": "ТАСС",
-      "title": "Эксперт Шоко: Путин решительно предупредил поддерживающий Киев Запад",
-      "link": "https://tass.ru/mezhdunarodnaya-panorama/28410457",
-      "date": "Sat, 12 Dec 2026",
-      "description": "Российский лидер \"мастерски изложил свои доводы не только европейским замечтавшимся элитам, но и всем миру\", подчеркнул главный ре",
-      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20250128/8033165.jpg"
-    },
-    {
-      "region": "Мир",
-      "source": "ТАСС",
-      "title": "Эксперт Селезнев назвал страны с наибольшей потерей от снижения турпотока из РФ",
-      "link": "https://tass.ru/ekonomika/28410449",
-      "date": "Sat, 12 Dec 2026",
-      "description": "Речь идет о Франции, Италии и Испании, отметил декан факультета международных экономических отношений Финансового университета при",
-      "image": ""
+      "source": "BBC World",
+      "title": "Украина и Россия сигнализируют о поддержке поддержанного Трампом рождественского и новогоднего прекращения огня",
+      "link": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+      "date": "Fri, 11 Dec 2026",
+      "description": "Путин и Зеленский провели отдельные разговоры с Трампом, чтобы обсудить планируемый обмен пленными и предложения о прекращении огня.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1695/live/1d56ed30-f59e-11f1-9963-4b3a7197140e.jpg"
     },
     {
       "region": "Мир",
@@ -78,11 +87,11 @@
     {
       "region": "Мир",
       "source": "BBC World",
-      "title": "Украина и Россия сигнализируют о поддержке поддержанного Трампом рождественского и новогоднего прекращения огня",
-      "link": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
-      "date": "Fri, 11 Dec 2026",
-      "description": "Путин и Зеленский провели отдельные разговоры с Трампом, чтобы обсудить планируемый обмен пленными и предложения о прекращении огня.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1695/live/1d56ed30-f59e-11f1-9963-4b3a7197140e.jpg"
+      "title": "Один человек погиб в результате «целенаправленного нападения на мусульманскую общину» в мечети Милуоки",
+      "link": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
+      "date": "Sat, 12 Dec 2026",
+      "description": "19-летний подозреваемый, смертельно раненный вооруженным человеком, носил бронежилет со свастикой.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/74f1/live/53fd1ac0-f5b8-11f1-a0b3-dd947cb09e37.jpg"
     },
     {
       "region": "Мир",
@@ -105,28 +114,28 @@
     {
       "region": "Мир",
       "source": "BBC World",
-      "title": "Эритрейцы бегут в горы, поскольку призыв в армию усиливается",
+      "title": "Эритрейцы бегут в горы из-за усиления призыва в армию",
       "link": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss",
       "date": "Fri, 11 Dec 2026",
       "description": "Власти усиливают призыв в армию, ориентируясь на тех, кто бросил школу, и на тех, кому за 70.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d004/live/4f6cacb0-f535-11f1-a11e-7d1d67700488.png"
     },
     {
-      "region": "Мир",
-      "source": "BBC World",
-      "title": "Циклон обрушился на Мальдивы после наводнения в Шри-Ланке",
-      "link": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
-      "date": "Fri, 11 Dec 2026",
-      "description": "Мальдивы объявили состояние национальной катастрофы в преддверии циклона Каани.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/86db/live/00417380-f50f-11f1-bf2b-fbca60bc3727.jpg"
-    },
-    {
       "region": "Европа",
       "source": "DW Европа",
       "title": "ДВ",
       "link": "https://www.dw.com/russian/?maca=rus-rss-ru-eu-4384-rdf",
-      "date": "2026-12-11T20:26",
+      "date": "2026-12-12T00:13",
       "description": "Новости, аналитика и услуги из Германии и Европы – на 30 языках",
+      "image": ""
+    },
+    {
+      "region": "Европа",
+      "source": "DW Европа",
+      "title": "ЕС готовит \"план Маршалла\" для восстановления Украины после войны",
+      "link": "https://www.dw.com/ru/ес-готовит-план-маршалла-для-восстановления-украины-после-войны/a-80205518?maca=rus-rss-ru-eu-4384-rdf",
+      "date": "2026-12-11T20:26",
+      "description": "Евросоюз начал готовить масштабную программу восстановления Украины после войны. Урсула фон дер Ляйен сравнила будущую инициативу ",
       "image": ""
     },
     {
@@ -166,13 +175,13 @@
       "image": ""
     },
     {
-      "region": "Европа",
-      "source": "DW Европа",
-      "title": "Германия хочет разместить в Польше и Румынии радары для Украины",
-      "link": "https://www.dw.com/ru/германия-хочет-разместить-в-польше-и-румынии-радары-для-украины/a-80198454?maca=rus-rss-ru-eu-4384-rdf",
-      "date": "2026-12-11T10:34",
-      "description": "Германия обсуждает с Польшей и Румынией размещение радаров большой дальности TRL-4D LR. Полученные данные планируют интегрировать ",
-      "image": ""
+      "region": "США",
+      "source": "NPR News",
+      "title": "Что мы знаем о стрельбе в Исламском центре Милуоки",
+      "link": "https://www.npr.org/2026/12/11/nx-s1-6076311/two-people-dead-including-suspect-in-shooting-at-a-milwaukee-mosque",
+      "date": "Fri, 11 Dec 2026",
+      "description": "По меньшей мере два человека, включая предполагаемого стрелка, погибли в результате стрельбы в Исламском центре Да'ва в Милуоки, штат Западная",
+      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6076311"
     },
     {
       "region": "США",
@@ -198,7 +207,7 @@
       "title": "Власти заявляют, что мечеть Милуоки стала объектом обстрела 19-летнего преступника",
       "link": "https://www.npr.org/2026/12/11/nx-s1-6076309/milwaukee-shooting-islamic-center",
       "date": "Fri, 11 Dec 2026",
-      "description": "Начальник полиции Милуоки Джеффри Норман заявил, что власти обнаружили несколько винтовок, журналов и «баллистическую броню со свастикой o",
+      "description": "Начальник полиции Милуоки Джеффри Норман заявил, что власти обнаружили несколько винтовок, журналов и «баллистической брони со свастикой o",
       "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x2000+0+0/resize/3000x2000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F2c%2F2c%2F3a262a34474c879e52557f7cc139%2Fgettyimages-2308850019.jpg"
     },
     {
@@ -216,17 +225,17 @@
       "title": "Открытие Гуггенхайма в Абу-Даби, проливающее свет на мировой поп-арт",
       "link": "https://www.npr.org/2026/12/11/g-s1-158936/abu-dhabi-guggenheim-uae-art",
       "date": "Fri, 11 Dec 2026",
-      "description": "Музей Гуггенхайма в Абу-Даби открывается для публики через 20 лет после своего открытия, показывая архитектурное чудо с региональными деталями",
+      "description": "Музей Гуггенхайма в Абу-Даби открывается для публики через 20 лет после своего открытия, открывая архитектурное чудо с региональными элементами",
       "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8066x5377+0+0/resize/8066x5377!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F70%2Fe4%2F11db280343ecbc5933637d148bb5%2Fap26345480003586.jpg"
     },
     {
-      "region": "США",
-      "source": "NPR News",
-      "title": "Общественная площадь: Как история о выборах стала сериалом о сообществе",
-      "link": "https://www.npr.org/sections/the-picture-show/2026/12/11/g-s1-156834/how-a-story-about-election-became-series-about-community",
-      "date": "Fri, 11 Dec 2026",
-      "description": "Поскольку президентские выборы привлекли внимание всей страны к Фотожурналист Джо Тиммерман из Висконсина увидел, как возникла другая история.",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x2953+0+0/resize/3000x2953!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fc0%2Fdc%2Fc9ff4d65498388544c2f8f6e0362%2Fnpr-public-square-grid-timmerman-square-lede.jpg"
+      "region": "Азия",
+      "source": "Straits Times",
+      "title": "Одиночество власти в Китае при Си Цзиньпине",
+      "link": "https://www.straitstimes.com/asia/the-loneliness-of-power-in-xis-china",
+      "date": "Sat, 12 Dec 2026",
+      "description": "ПЕКИН, 12 декабря – Си Цзиньпин приближается к 2027 году, эквивалентному году выборов в Коммунистической партии Китая, с четвертым сроком",
+      "image": ""
     },
     {
       "region": "Азия",
@@ -271,15 +280,6 @@
       "link": "https://www.straitstimes.com/asia/australianz/david-jones-hit-by-hackers-as-troubled-australian-department-store-chain-seeks-buyer",
       "date": "Fri, 11 Dec 2026",
       "description": "Сеть приостановила использование в магазинах подарочных ваучеров по электронной почте и потребует сброса пароля учетной записи.",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Straits Times",
-      "title": "Япония устанавливает оборонный план на 410 миллиардов долларов, в то время как США требуют от союзников большего",
-      "link": "https://www.straitstimes.com/asia/japan-sets-410-billion-defence-plan-as-us-presses-allies-for-more",
-      "date": "Fri, 11 Dec 2026",
-      "description": "ТОКИО, 11 декабря – Япония в пятницу заявила, что потратит 66,3 триллиона иен (410 миллиардов долларов) на свою армию в течение следующих пяти лет, что на 5 лет больше.",
       "image": ""
     },
     {
@@ -438,56 +438,101 @@
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "На прямой линии Путина заметили решительное предупреждение Западу",
-      "link": "https://lenta.ru/news/2026/12/12/na-pryamoy-linii-putina-zametili-reshitelnoe-preduprezhdenie-zapadu/",
+      "title": "Госдеп аннулировал свыше 9000 виз за «родильный туризм» с августа",
+      "link": "https://lenta.ru/news/2026/12/12/gosdep-annuliroval-svyshe-9000-viz-za-rodilnyy-turizm-s-avgusta/",
       "date": "Sat, 12 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/12/02/20261212025453544/pic_ca0b6aed3b7c6d6ebb059f4937a168e4.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/12/04/20261212043826271/pic_41bdf8936d2c2fbcab8d4bf13b0929f3.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Зеленскому указали на бесперспективность его требований насчет России",
-      "link": "https://lenta.ru/news/2026/12/12/zelenskomu-ukazali-na-besperspektivnost-ego-trebovaniy-naschet-rossii/",
+      "title": "Трамп повысил голос на Зеленского во время разговора",
+      "link": "https://lenta.ru/news/2026/12/12/tramp-povysil-golos-na-zelenskogo/",
       "date": "Sat, 12 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/12/02/20261212025147578/pic_fea173c452472176f0f82e352060fb71.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/12/04/20261212044447875/pic_45ffd300079f1654d02e182bf22ff374.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "«Миротворец» объявил европейских депутатов противниками Украины",
-      "link": "https://lenta.ru/news/2026/12/12/mirotvorets-ob-yavil-evropeyskih-deputatov-protivnikami-ukrainy/",
+      "title": "Раскрыт план Зеленского против России",
+      "link": "https://lenta.ru/news/2026/12/12/raskryt-plan-zelenskogo-protiv-rossii/",
       "date": "Sat, 12 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/12/02/20261212022201920/pic_9baabe96ccd1c6ee812f531c690d4c79.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/12/04/20261212043819160/pic_7f965ea75b735be59aed93e07b21ee12.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Умерла старейшая жительница планеты",
-      "link": "https://lenta.ru/news/2026/12/12/umerla-sta/",
+      "title": "Россиянам рассказали о вреде токсичного позитива",
+      "link": "https://lenta.ru/news/2026/12/12/rossiyanam-rasskazali-o-vrede-toksichnogo-pozitiva/",
       "date": "Sat, 12 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/12/02/20261212020940084/pic_a67ba5dbbc99a478a424da9507c51e39.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/12/04/20261212042908405/pic_d448b0e26a52a96e6e485d3fe64f591f.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "В Европарламенте назвали условие восстановления отношений с Россией",
-      "link": "https://lenta.ru/news/2026/12/12/v-evroparlamente-nazvali-uslovie-vosstanovleniya-otnosheniy-s-rossiey/",
+      "title": "Нетаньяху пригрозил новым властям Израиля",
+      "link": "https://lenta.ru/news/2026/12/12/netanyahu-prigrozil-novym-vlastyam-izrailya/",
       "date": "Sat, 12 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/12/02/20261212020243156/pic_6f35cc0743bf962b5ecedd02fb69eca4.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/12/04/20261212041130750/pic_36d33d82d66b661c90dc76c2be1c644e.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Пентагон раскрыл документы о наблюдениях НЛО над Вашингтоном",
-      "link": "https://lenta.ru/news/2026/12/12/pentagon-raskryl-dokumenty-o-nablyudeniyah-nlo-nad-vashingtonom/",
+      "title": "Украину сравнили с пациентом на ИВЛ",
+      "link": "https://lenta.ru/news/2026/12/12/ukrainu-sravnili-s-patsientom-na-ivl/",
       "date": "Sat, 12 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/12/01/20261212013451603/pic_43e6fa8b06e30d961e33ce6cd7c5fc73.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/12/04/20261212041056953/pic_a123526af3f7322fd22df05efe2120e2.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "Путин и Трамп договорились о новогоднем прекращении огня в зоне СВО",
+      "link": "https://www.amic.ru/news/putin-i-tramp-dogovorilis-o-novogodnem-prekraschenii-ognya-v-zone-svo-598695",
+      "date": "Sat, 12 Dec 2026",
+      "description": "Перемирие запланировано на периоды с 31 декабря по 2 января и с 6 по 8 января 2027 года",
+      "image": "https://www.amic.ru/images/news/news/562627_size2.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "В Рубцовске восстановили теплоснабжение после аварии на теплотрассе",
+      "link": "https://www.amic.ru/news/v-rubcovske-vosstanovili-teplosnabzhenie-posle-avarii-na-teplotrasse-598692",
+      "date": "Sat, 12 Dec 2026",
+      "description": "Без тепла оставались 9 домов, 2 школы и административное здание;",
+      "image": "https://www.amic.ru/images/news/news/598692_size2.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "Вкусные, яркие, пушистые. Какие елочные игрушки продают в барнаульских магазинах",
+      "link": "https://www.amic.ru/news/vkusnye-yarkie-pushistye-kakie-elochnye-igrushki-prodayut-v-barnaulskih-magazinah-598662",
+      "date": "Sat, 12 Dec 2026",
+      "description": "От мороженого в вафельном стаканчике до золотых часов и яичницы — в магазинах Барнаула продают самые необычные новогодние игрушки",
+      "image": "https://www.amic.ru/images/news/news/598662_size2.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "В России средняя стоимость подержанного автомобиля снизилась до 1,43 миллиона рублей",
+      "link": "https://www.amic.ru/news/v-rossii-srednyaya-stoimost-poderzhannogo-avtomobilya-snizilas-do-143-milliona-rubley-598684",
+      "date": "Sat, 12 Dec 2026",
+      "description": "В ноябре средняя стоимость легковушек с пробегом сократилась на 1,5% относительно предыдущего месяца",
+      "image": "https://www.amic.ru/images/news/news/591762_size2.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "Где покататься на коньках в Барнауле зимой 2026–2027 и сколько это стоит?",
+      "link": "https://www.amic.ru/news/gde-pokatatsya-na-konkah-v-barnaule-zimoy-2026-2027-i-skolko-eto-stoit-598646",
+      "date": "Sat, 12 Dec 2026",
+      "description": "Собрали адреса ледовых площадок, цены на прокат и графики работы в разных районах города",
+      "image": "https://www.amic.ru/images/news/news/495520_size2.jpg"
     },
     {
       "region": "Барнаул",
@@ -497,51 +542,6 @@
       "date": "Sat, 12 Dec 2026",
       "description": "Праздничное настроение придет быстрее, если вы будете к нему открыты",
       "image": "https://www.amic.ru/images/news/news/598537_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "До -1 градуса и гололедица. Какую погоду ждать в Алтайском крае 12 декабря",
-      "link": "https://www.amic.ru/news/do-1-gradusa-i-gololedica-kakuyu-pogodu-zhdat-v-altayskom-krae-12-dekabrya-598685",
-      "date": "Sat, 12 Dec 2026",
-      "description": "В предгорьях утром возможен туман, местами ожидается изморозь",
-      "image": "https://www.amic.ru/images/news/news/378750_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "Такой день. Самое современное приемное отделение в БСМП № 2 и выселение семей без детей",
-      "link": "https://www.amic.ru/news/takoy-den-samoe-sovremennoe-priemnoe-otdelenie-v-bsmp--2-i-vyselenie-semey-bez-detey-598689",
-      "date": "Fri, 11 Dec 2026",
-      "description": "О главных событиях России и Алтайского края за 11 декабря",
-      "image": "https://www.amic.ru/images/news/news/494247_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "На Алтае два человека пострадали в ДТП с вылетевшим с дороги внедорожником",
-      "link": "https://www.amic.ru/news/na-altae-dva-cheloveka-postradali-v-dtp-s-vyletevshim-s-dorogi-vnedorozhnikom-598682",
-      "date": "Fri, 11 Dec 2026",
-      "description": "В результате происшествия водитель получил травмы различной степени тяжести",
-      "image": "https://www.amic.ru/images/news/news/598682_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "Новый год без переплат: эксперты назвали самые бюджетные направления для путешествий",
-      "link": "https://www.amic.ru/news/novyy-god-bez-pereplat-eksperty-nazvali-samye-byudzhetnye-napravleniya-dlya-puteshestviy-598679",
-      "date": "Fri, 11 Dec 2026",
-      "description": "Самые выгодные форматы — короткие поездки на три-пять дней, автобусные и комбинированные туры, жилье вне центра",
-      "image": "https://www.amic.ru/images/news/news/541709_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "Умер известный алтайский художник Николай Острицов",
-      "link": "https://www.amic.ru/news/umer-izvestnyy-altayskiy-hudozhnik-nikolay-ostricov-598681",
-      "date": "Fri, 11 Dec 2026",
-      "description": "Ему было всего 75 лет",
-      "image": "https://www.amic.ru/images/news/news/598681_size2.jpg"
     }
   ]
 }
