@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12 09:01",
+  "updated": "2026-12-12 11:01",
   "categories": [
     "Мир",
     "Европа",
@@ -15,55 +15,55 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Axios: Трамп в телефонном разговоре с Зеленским повышал на него голос",
-      "link": "https://tass.ru/mezhdunarodnaya-panorama/28410525",
+      "title": "В ГД рассказали, кто получит в декабре две пенсии",
+      "link": "https://tass.ru/obschestvo/28410647",
       "date": "Sat, 12 Dec 2026",
-      "description": "По данным портала, беседа была непростой",
+      "description": "",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Ким Чен Ын анонсировал открытие около 100 объектов в регионах КНДР",
-      "link": "https://tass.ru/mezhdunarodnaya-panorama/28410523",
+      "title": "Петербург превзошел Мальдивы в рейтинге направлений мечты для новогодних поездок",
+      "link": "https://tass.ru/obschestvo/28410635",
       "date": "Sat, 12 Dec 2026",
-      "description": "Лидер республики также указал на необходимость внедрения передовых технологий, автоматизации технологических процессов, повышения ",
-      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20250626/8313163.jpg"
-    },
-    {
-      "region": "Мир",
-      "source": "ТАСС",
-      "title": "Эксперт Дудчак заявил о \"коррупционном душке\" главы Нацбанка Украины",
-      "link": "https://tass.ru/mezhdunarodnaya-panorama/28410521",
-      "date": "Sat, 12 Dec 2026",
-      "description": "Андрей Пышный замешан в делах, связанных с так называемым Миндичгейтом, отметил ведущий научный сотрудник Института стран СНГ",
+      "description": "В пятерку лидеров реальных планов вошли только российские направления: Санкт-Петербург и Ленинградская область, Москва, Казань, Мо",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Косачев: внимание Трампа к важным для РФ вопросам можно высоко оценить",
-      "link": "https://tass.ru/politika/28410037",
+      "title": "В ГД предложили поддержать российских производителей новогодних елей и игрушек",
+      "link": "https://tass.ru/obschestvo/28410643",
       "date": "Sat, 12 Dec 2026",
-      "description": "Так председатель Совета Федерации прокомментировал решение президента США освободить задержанного корреспондента Первого канала Ми",
-      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20260317/8888591.jpg"
-    },
-    {
-      "region": "Мир",
-      "source": "ТАСС",
-      "title": "В Москве призвали расширить на всю страну опыт уведомлений об эвакуации авто",
-      "link": "https://tass.ru/obschestvo/28410519",
-      "date": "Sat, 12 Dec 2026",
-      "description": "Водитель должен оперативно получать информацию о причине, местонахождении машины и порядке ее возврата, сообщил депутат Мосгордумы",
+      "description": "",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "В аэропортах Иваново и Нижнего Новгорода сняли ограничения",
-      "link": "https://tass.ru/ekonomika/28410513",
+      "title": "Ростовская область подверглась атаке БПЛА",
+      "link": "https://tass.ru/proisshestviya/28410639",
       "date": "Sat, 12 Dec 2026",
-      "description": "Аэропорты не принимали и не отправляли рейсы",
+      "description": "Информация о пострадавших не поступала",
+      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20261212/9640847.jpg"
+    },
+    {
+      "region": "Мир",
+      "source": "ТАСС",
+      "title": "Аравийская коалиция сообщила о перехвате двух запущенных хуситами БПЛА",
+      "link": "https://tass.ru/mezhdunarodnaya-panorama/28410633",
+      "date": "Sat, 12 Dec 2026",
+      "description": "Беспилотники летели в сторону Эр-Рияда",
+      "image": ""
+    },
+    {
+      "region": "Мир",
+      "source": "ТАСС",
+      "title": "Производитель рассказал, чем БПЛА \"Сокол\" может заинтересовать страны АТР",
+      "link": "https://tass.ru/armiya-i-opk/28410629",
+      "date": "Sat, 12 Dec 2026",
+      "description": "",
       "image": ""
     },
     {
@@ -96,6 +96,15 @@
     {
       "region": "Мир",
       "source": "BBC World",
+      "title": "Сенат принимает законопроект о финансировании, чтобы предотвратить приостановку работы правительства США",
+      "link": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
+      "date": "Sat, 12 Dec 2026",
+      "description": "Сенат проголосовал за законопроект о расходах, уже принятый Палатой представителей, отправив законопроект президенту Трампу.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a13f/live/45ee57e0-f59b-11f1-85d6-313907e4218c.jpg"
+    },
+    {
+      "region": "Мир",
+      "source": "BBC World",
       "title": "Паспорта Гарри, Меган и бывших премьер-министров, похоже, были взломаны",
       "link": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
       "date": "Fri, 11 Dec 2026",
@@ -110,15 +119,6 @@
       "date": "Fri, 11 Dec 2026",
       "description": "Президент США приглашает Гади Айзенкота посетить Белый дом, поскольку новое правительство Израиля вступает в должность после свержения Бенджамина",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4446/live/ec77f7b0-f550-11f1-a11e-7d1d67700488.jpg"
-    },
-    {
-      "region": "Мир",
-      "source": "BBC World",
-      "title": "Эритрейцы бегут в горы из-за усиления призыва в армию",
-      "link": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss",
-      "date": "Fri, 11 Dec 2026",
-      "description": "Власти усиливают призыв в армию, ориентируясь на тех, кто бросил школу, и на тех, кому за 70.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d004/live/4f6cacb0-f535-11f1-a11e-7d1d67700488.png"
     },
     {
       "region": "Европа",
@@ -231,10 +231,37 @@
     {
       "region": "Азия",
       "source": "Straits Times",
-      "title": "Одиночество власти в Китае при Си Цзиньпине",
-      "link": "https://www.straitstimes.com/asia/the-loneliness-of-power-in-xis-china",
+      "title": "Козырная карта Си Цзиньпина: вести себя хорошо с Дональдом Трампом и не обращать внимания на Вашингтон",
+      "link": "https://www.straitstimes.com/asia/east-asia/xis-trump-card-play-nice-with-donald-trump-and-tune-out-washington",
       "date": "Sat, 12 Dec 2026",
-      "description": "ПЕКИН, 12 декабря – Си Цзиньпин приближается к 2027 году, эквивалентному году выборов в Коммунистической партии Китая, с четвертым сроком",
+      "description": "Трамп и Си проведут свою четвертую встречу в 2026 году во время саммита G20, который начнется 14 декабря.",
+      "image": ""
+    },
+    {
+      "region": "Азия",
+      "source": "Straits Times",
+      "title": "Около 1500 мигрантов, отправленных обратно из Малайзии, прибыли в Мьянму: офицер ВМФ",
+      "link": "https://www.straitstimes.com/asia/se-asia/1500-migrants-sent-back-by-malaysia-arrive-in-myanmar-navy-officer",
+      "date": "Sat, 12 Dec 2026",
+      "description": "Конвой отплыл с военно-морской базы Лумут на западе Малайзии вечером 7 ноября.",
+      "image": ""
+    },
+    {
+      "region": "Азия",
+      "source": "Straits Times",
+      "title": "Рабочие места, доходы и ИИ: экономические приоритеты Китая на 2027 год отражают растущее давление",
+      "link": "https://www.straitstimes.com/asia/east-asia/jobs-incomes-and-ai-chinas-economic-priorities-for-2027-reflect-mounting-pressures",
+      "date": "Sat, 12 Dec 2026",
+      "description": "Пекин впервые открыто обратился к влиянию ИИ на занятость, призвав к принятию эффективных мер реагирования.",
+      "image": ""
+    },
+    {
+      "region": "Азия",
+      "source": "Straits Times",
+      "title": "Одиночество власти в Китае при Си Цзиньпине",
+      "link": "https://www.straitstimes.com/asia/east-asia/the-loneliness-of-power-in-xis-china",
+      "date": "Sat, 12 Dec 2026",
+      "description": "В 2027 году КПК произведет перестановки сотен руководящих постов, многие из которых занимают ближайшие союзники Си Цзиньпина.",
       "image": ""
     },
     {
@@ -249,92 +276,83 @@
     {
       "region": "Азия",
       "source": "Straits Times",
-      "title": "Ведется расследование смертельного пожара, в результате которого 3 человека погибли и 33 получили ранения в китайском Нинбо",
+      "title": "В китайском Нинбо ведется расследование смертельного пожара, в результате которого погибли 3 и получили ранения 33 человека.",
       "link": "https://www.straitstimes.com/asia/east-asia/investigations-under-way-into-deadly-blaze-that-killed-3-injured-33-in-chinas-ningbo",
       "date": "Fri, 11 Dec 2026",
       "description": "Пожар вспыхнул в 14.52 того же дня и был локализован в 3.39 утра следующего дня.",
       "image": ""
     },
     {
-      "region": "Азия",
-      "source": "Straits Times",
-      "title": "Китай и Великобритания договорились расширить военное сотрудничество",
-      "link": "https://www.straitstimes.com/asia/east-asia/china-britain-agree-to-expand-military-cooperation",
+      "region": "Китай",
+      "source": "CGTN Китай",
+      "title": "Китай поздравляет Израиль с формированием нового правительства",
+      "link": "https://news.cgtn.com/news/2026-12-11/China-congratulates-Israel-on-formation-of-new-government-1SMS5ZHWDok/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
       "date": "Fri, 11 Dec 2026",
-      "description": "Ожидается, что второй чиновник Китая, премьер-министр Ли Цян, отправится в Великобританию в январе 2027 года.",
-      "image": ""
+      "description": "МИД Китая поздравил Израиль с формированием нового правительства во главе с Гади Айзенкотом.",
+      "image": "https://news.cgtn.com/news/2026-12-11/China-congratulates-Israel-on-formation-of-new-government-1SMS5ZHWDok/img/cccd19267ee74b80b45dca09975701d8/cccd19267ee74b80b45dca09975701d8-750.png"
     },
     {
-      "region": "Азия",
-      "source": "Straits Times",
-      "title": "Японский суд обязал правительство возместить ущерб в связи со смертью задержанного шри-ланкийца",
-      "link": "https://www.straitstimes.com/asia/east-asia/japan-court-orders-government-to-pay-damages-over-death-of-detained-sri-lankan",
+      "region": "Китай",
+      "source": "CGTN Китай",
+      "title": "Премьер Китая председательствует на исполнительном заседании Госсовета",
+      "link": "https://news.cgtn.com/news/2026-12-11/Chinese-premier-chairs-State-Council-executive-meeting-1SNcADcbHoY/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
       "date": "Fri, 11 Dec 2026",
-      "description": "Женщина умерла в 2018 году в иммиграционном изоляторе Нагои.",
-      "image": ""
+      "description": "Премьер-министр Китая Ли Цян в пятницу возглавил исполнительное заседание Госсовета по организации реализации решений и планов",
+      "image": "https://news.cgtn.com/news/2026-12-11/Chinese-premier-chairs-State-Council-executive-meeting-1SNcADcbHoY/img/33c0da3296274e9c81faf43d4f4bbe25/33c0da3296274e9c81faf43d4f4bbe25-750.png"
     },
     {
-      "region": "Азия",
-      "source": "Straits Times",
-      "title": "Дэвид Джонс пострадал от хакеров, поскольку проблемная австралийская сеть универмагов ищет покупателя",
-      "link": "https://www.straitstimes.com/asia/australianz/david-jones-hit-by-hackers-as-troubled-australian-department-store-chain-seeks-buyer",
+      "region": "Китай",
+      "source": "CGTN Китай",
+      "title": "Доска искусственного интеллекта в Китае устраняет цифровой разрыв",
+      "link": "https://news.cgtn.com/news/2026-12-11/China-s-AI-blackboard-bridges-digital-divide-1SLAtclRO3m/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
       "date": "Fri, 11 Dec 2026",
-      "description": "Сеть приостановила использование в магазинах подарочных ваучеров по электронной почте и потребует сброса пароля учетной записи.",
-      "image": ""
+      "description": "",
+      "image": "https://video.cgtn.com/news/2026-12-11/China-s-AI-blackboard-bridges-digital-divide-1SLAtclRO3m/video/wu_1k9funshf11cj2rebrlilbph1a/wu_1k9funshf11cj2rebrlilbph1a-1280.png"
     },
     {
       "region": "Китай",
       "source": "CGTN Китай",
-      "title": "Режиссер Бингэм Брайант о «Мираже» и китайском кино",
-      "link": "https://news.cgtn.com/news/2026-12-10/Filmmaker-Bingham-Bryant-on-Mirage-and-Chinese-cinema-1SL3A5qFoL6/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
-      "date": "Thu, 10 Dec 2026",
-      "description": "Американский режиссер Бингэм Брайант беседует с CGTN на Международном кинофестивале на острове Хайнань, где состоялся его первый независимый фильм",
-      "image": "https://news.cgtn.com/news/2026-12-10/Filmmaker-Bingham-Bryant-on-Mirage-and-Chinese-cinema-1SL3A5qFoL6/img/c029b8fae42f4ca4844a01f838e68179/c029b8fae42f4ca4844a01f838e68179-1280.jpeg"
+      "title": "Какие фильмы возглавили общие списки критиков 2026 года?",
+      "link": "https://news.cgtn.com/news/2026-12-11/Which-films-topped-critics-shared-lists-of-2026--1SMTkUDLO7e/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+      "date": "Fri, 11 Dec 2026",
+      "description": "По мере того, как год подходит к концу, основные группы кинокритиков и издания, в том числе Американский институт кино (AFI), Rolling Stone, Sight",
+      "image": "https://news.cgtn.com/news/2026-12-11/Which-films-topped-critics-shared-lists-of-2026--1SMTkUDLO7e/img/dad311ccd45a4ef5947be626b54b1947/dad311ccd45a4ef5947be626b54b1947-750.jpeg"
     },
     {
       "region": "Китай",
       "source": "CGTN Китай",
-      "title": "Пилотажная группа Байи НОАК ошеломила на авиашоу в Китае",
-      "link": "https://newsus.cgtn.com/news/2026-12-11/PLA-s-Bayi-aerobatic-team-dazzles-at-Airshow-China-1SMfukOP5ok/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
-      "date": "Thu, 10 Dec 2026",
-      "description": "Послушайте рассказы китайских и российских летчиков-истребителей о том, что нужно для выполнения такой великолепной демонстрации синхронных маневров в",
-      "image": "https://newsus.cgtn.com/news/2026-12-11/PLA-s-Bayi-aerobatic-team-dazzles-at-Airshow-China-1SMfukOP5ok/img/1914acb0743c4ea3b77142ec6723debf/1914acb0743c4ea3b77142ec6723debf-1280.jpeg"
+      "title": "Кинофестиваль на Хайнане пробуждает интерес к Китаю у мировых кинематографистов",
+      "link": "https://news.cgtn.com/news/2026-12-11/Hainan-film-festival-stirs-curiosity-about-China-in-global-filmmakers-1SMXbOlnK3S/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+      "date": "Fri, 11 Dec 2026",
+      "description": "«Теперь, когда вы находитесь на Хайнане, какие новые любопытства в отношении китайской культуры пробудились в вас?»",
+      "image": "https://news.cgtn.com/news/2026-12-11/Hainan-film-festival-stirs-curiosity-about-China-in-global-filmmakers-1SMXbOlnK3S/img/e06b470bc7ce4b3597250ed9e012d4e7/e06b470bc7ce4b3597250ed9e012d4e7-1280.jpeg"
     },
     {
       "region": "Китай",
       "source": "CGTN Китай",
-      "title": "Кинематографические путешествия: список фильмов Китая на конец года и глобальный охват кино",
-      "link": "https://news.cgtn.com/news/2026-12-10/Cinematic-journeys-China-s-year-end-slate-and-global-film-outreach-1SL7RQRznCU/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
-      "date": "Thu, 10 Dec 2026",
-      "description": "Завершающий год киносезон в Китае в самом разгаре: кассовые сборы составили более 500 миллионов юаней (около 75 миллионов долларов США)",
-      "image": "https://news.cgtn.com/news/2026-12-10/Cinematic-journeys-China-s-year-end-slate-and-global-film-outreach-1SL7RQRznCU/img/7936592211064183805eb1f76467e0f3/7936592211064183805eb1f76467e0f3-750.jpeg"
+      "title": "Предприятия в центральном Китае активизируют инновации и глобальную экспансию",
+      "link": "https://news.cgtn.com/news/2026-12-11/Enterprises-in-central-China-step-up-innovation-and-global-expansion-1SMS8OwRzdS/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+      "date": "Fri, 11 Dec 2026",
+      "description": "",
+      "image": "https://video.cgtn.com/news/2026-12-11/Enterprises-in-central-China-step-up-innovation-and-global-expansion-1SMS8OwRzdS/video/wu_1k9i0ec84p836gk4lirakngqa/wu_1k9i0ec84p836gk4lirakngqa-1280.jpg"
     },
     {
-      "region": "Китай",
-      "source": "CGTN Китай",
-      "title": "УСПЕХ В ТКАЧЕСТВЕ: ПУЩЕНИЕ КОРНЕЙ",
-      "link": "https://news.cgtn.com/news/2026-12-10/WEAVING-SUCCESS-PUTTING-DOWN-ROOTS-1SL5nQ06xK8/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
-      "date": "Thu, 10 Dec 2026",
-      "description": "Starlinger — ведущий мировой поставщик оборудования для производства тканой пластиковой упаковки и переработки пластмасс. Его история на C",
-      "image": "https://video.cgtn.com/news/2026-12-10/WEAVING-SUCCESS-PUTTING-DOWN-ROOTS-1SL5nQ06xK8/video/wu_1k9f7l5i71cpi1jcj1dlls2dka4a/wu_1k9f7l5i71cpi1jcj1dlls2dka4a-1280.png"
+      "region": "Таиланд",
+      "source": "The Thaiger",
+      "title": "Индиец, задержанный за незаконные кредиты в Районге, утверждает, что не говорит по-тайски",
+      "link": "https://thethaiger.com/news/eastern-thailand/indian-man-held-illegal-loans-rayong-sting",
+      "date": "Sat, 12 Dec 2026",
+      "description": "Полиция сообщает, что индиец ответил им на беглом тайском языке, когда его поймали на получении 700 бат ежедневного платежа в Пак Наме, а затем са",
+      "image": "https://thethaiger.com/wp-content/uploads/2026/12/thaiger-Indian-man-held-over-illegal-loans.jpg"
     },
     {
-      "region": "Китай",
-      "source": "CGTN Китай",
-      "title": "The Sun Within: Что такое синий цвет?",
-      "link": "https://news.cgtn.com/news/2026-12-10/The-Sun-Within-What-does-blue-feel-like--1SJS9TaGklG/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
-      "date": "Thu, 10 Dec 2026",
-      "description": "Что такое синий цвет, если вы никогда в жизни не видели неба, бирюзового озера или ни одной цветной вспышки?",
-      "image": "https://news.cgtn.com/news/2026-12-10/The-Sun-Within-What-does-blue-feel-like--1SJS9TaGklG/img/6254352a8e4340c088a859f2c0a85a00/6254352a8e4340c088a859f2c0a85a00-1280.png"
-    },
-    {
-      "region": "Китай",
-      "source": "CGTN Китай",
-      "title": "Подход Китая к глобальному разделению и управлению ИИ",
-      "link": "https://news.cgtn.com/news/2026-12-10/China-s-approach-to-global-AI-divide-and-governance-1SKWcTbiuY0/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
-      "date": "Thu, 10 Dec 2026",
-      "description": "Уже формируется увеличивающийся разрыв в возможностях разработки, внедрения ИИ и получения выгоды от него. В ответ Китай активизировал усилия.",
-      "image": "https://news.cgtn.com/news/2026-12-10/China-s-approach-to-global-AI-divide-and-governance-1SKWcTbiuY0/img/0f6d4c881c734933acbaab89aa4d0dec/0f6d4c881c734933acbaab89aa4d0dec-750.png"
+      "region": "Таиланд",
+      "source": "The Thaiger",
+      "title": "На электрических автобусах Чиангмая можно ездить бесплатно до марта, затем 20 бат",
+      "link": "https://thethaiger.com/news/chiang-mai/chiang-mai-electric-buses-free-until-march",
+      "date": "Sat, 12 Dec 2026",
+      "description": "Администрация провинции Чиангмай запустила полностью электрические автобусы с шаттлом для фестиваля цветов и двумя городскими маршрутами",
+      "image": "https://thethaiger.com/wp-content/uploads/2026/12/thaiger-Chiang-Mai-electric-buses-free-to-ride.jpg"
     },
     {
       "region": "Таиланд",
@@ -366,29 +384,38 @@
     {
       "region": "Таиланд",
       "source": "The Thaiger",
-      "title": "Китайская туристка ищет пассажира Phuket Grab, который поможет ей успеть на рейс домой",
+      "title": "Китайская туристка ищет пассажира Phuket Grab, который поможет ей успеть на самолет домой",
       "link": "https://thethaiger.com/news/phuket/chinese-tourist-searches-for-kind-grab-rider-after-airport-rescue",
       "date": "Fri, 11 Dec 2026",
-      "description": "Китайская туристка пытается выследить мотоциклистку Grab на Пхукете после того, как он, как сообщается, бесплатно отвез ее в аэропорт w",
+      "description": "Китайская туристка пытается выследить мотоциклистку Grab на Пхукете после того, как он, как сообщается, бесплатно отвез ее в аэропорт.",
       "image": "https://thethaiger.com/wp-content/uploads/2026/12/Thaiger-News-Cover-Picture-with-Template-2026-12-11T161101.084.jpg"
     },
     {
       "region": "Таиланд",
-      "source": "The Thaiger",
-      "title": "Мужчина умер, потеряв сознание во время массажа в Накхонратчасиме",
-      "link": "https://thethaiger.com/news/national/man-dies-collapsing-during-massage-nakhon-ratchasima",
-      "date": "Fri, 11 Dec 2026",
-      "description": "29-летний мужчина умер после потери сознания во время массажа в Накхонратчасиме 6 декабря, а врачи позже обнаружили, что h",
-      "image": "https://thethaiger.com/wp-content/uploads/2026/12/สำเนาของ-23-34-2026-12-11T153842.787.jpg"
+      "source": "Khaosod English",
+      "title": "Дикий гаур убит фургоном при переходе дороги в Пак Чонге",
+      "link": "https://www.khaosodenglish.com/news/2026/12/12/wild-gaur-killed-by-van-while-crossing-road-in-pak-chong/",
+      "date": "Sat, 12 Dec 2026",
+      "description": "НАХОН РАТЧАСИМА — 12 декабря 2026 г. Дикий гаур был убит после того, как его сбил фургон, когда он переходил дорогу с двумя другими гаурами",
+      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/Wild-gaur-killed-by-van-while-crossing-road-in-Pak-Chong.jpg"
     },
     {
       "region": "Таиланд",
-      "source": "The Thaiger",
-      "title": "Подозреваемого в мошенничестве с визой в Индию депортировали из Таиланда после превышения срока пребывания",
-      "link": "https://thethaiger.com/hot-news/crime/indian-visa-fraud-suspect-deported-thailand-overstay",
-      "date": "Fri, 11 Dec 2026",
-      "description": "Таиланд депортировал 42-летнего индийского беглеца, разыскиваемого по многочисленным делам о мошенничестве с визами после того, как он просрочил свою визу.",
-      "image": "https://thethaiger.com/wp-content/uploads/2026/12/สำเนาของ-23-34-2026-12-11T151610.946.jpg"
+      "source": "Khaosod English",
+      "title": "Туристический автомобиль упал на 200 метров в ущелье, один человек погиб в Мае Хонг Сон",
+      "link": "https://www.khaosodenglish.com/news/2026/12/12/tourist-vehicle-plunges-200-metres-down-ravine-killing-one-in-mae-hong-son/",
+      "date": "Sat, 12 Dec 2026",
+      "description": "МАЭ ХОНСОН — 12 декабря 2026 г. Турист погиб, а еще один получил ранения после того, как их автомобиль перевернулся и упал примерно",
+      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/Tourist-vehicle-plunges-200-metres-down-ravine-killing-one-in-Mae-Hong-Son.jpg"
+    },
+    {
+      "region": "Таиланд",
+      "source": "Khaosod English",
+      "title": "Tomorrowland Таиланд освещает Чонбури в ночь премьеры",
+      "link": "https://www.khaosodenglish.com/life/2026/12/12/tomorrowland-thailand-lights-up-chonburi-on-opening-night/",
+      "date": "Sat, 12 Dec 2026",
+      "description": "ЧОНБУРИ — 11 декабря 2026 г., Tomorrowland Thai 2026 открылся впечатляющими световыми представлениями, гремящей электронной музыкой и",
+      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/Tomorrowland-Thailand-lights-up-Chonburi-on-opening-night.jpg"
     },
     {
       "region": "Таиланд",
@@ -409,85 +436,94 @@
       "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/200.jpg"
     },
     {
-      "region": "Таиланд",
-      "source": "Khaosod English",
-      "title": "​Опасность расовых стереотипов",
-      "link": "https://www.khaosodenglish.com/opinion/2026/12/11/the-peril-of-racial-stereotypes/",
-      "date": "Fri, 11 Dec 2026",
-      "description": "Четыре недавних инцидента по всему миру побуждают людей обобщать и создавать расовые стереотипы в отношении других. В их число входит смертельное нападение на",
-      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/IMG_8304.jpeg"
-    },
-    {
-      "region": "Таиланд",
-      "source": "Khaosod English",
-      "title": "Тайские пользователи спрашивают в ChatGPT предсказания, обучение HYROX и рецепты вареных яиц",
-      "link": "https://www.khaosodenglish.com/tech/2026/12/11/thai-users-ask-chatgpt-for-fortunes-hyrox-training-and-boiled-egg-recipes/",
-      "date": "Fri, 11 Dec 2026",
-      "description": "Отчет OpenAI за 2026 год основан на анонимных агрегированных выборках использования из семи стран Азиатско-Тихоокеанского региона. Согласно данным еженедельного ChatGPT",
-      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/fb350c58-fe47-4554-a8d6-e13388444620.png"
-    },
-    {
-      "region": "Таиланд",
-      "source": "Khaosod English",
-      "title": "Японская фирма покидает бизнес по производству кешью в Камбодже из-за проблем с прибыльностью",
-      "link": "https://www.khaosodenglish.com/tech/2026/12/11/japanese-firm-to-exit-cambodia-cashew-business-after-profitability-struggle/",
-      "date": "Fri, 11 Dec 2026",
-      "description": "Японская компания прекращает свой бизнес по производству кешью в Камбодже примерно через два года после открытия завода по переработке кешью в Кампоне.",
-      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/505922933_1050090173905860_719234497955697852_n.jpg"
+      "region": "Россия",
+      "source": "Лента.ру",
+      "title": "Трамп поговорил с Зеленским на повышенных тонах. В чем суть его недовольства?",
+      "link": "https://lenta.ru/news/2026/12/12/long-naoral/",
+      "date": "Sat, 12 Dec 2026",
+      "description": "",
+      "image": "https://icdn.lenta.ru/images/2026/12/12/06/20261212065600785/pic_f48739181769f469d8226faa68ab3afa.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Госдеп аннулировал свыше 9000 виз за «родильный туризм» с августа",
-      "link": "https://lenta.ru/news/2026/12/12/gosdep-annuliroval-svyshe-9000-viz-za-rodilnyy-turizm-s-avgusta/",
+      "title": "СБУ устроила массовые обыски из-за взрыва автомобиля с офицерами ВСУ в Киеве",
+      "link": "https://lenta.ru/news/2026/12/12/sbu-ustroila-massovye-obyski-iz-za-vzryva-avtomobilya-s-ofitserami-vsu-v-kieve/",
       "date": "Sat, 12 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/12/04/20261212043826271/pic_41bdf8936d2c2fbcab8d4bf13b0929f3.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/12/06/20261212065813713/pic_0688152e6a6b2bb4215092c235b5b43a.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Трамп повысил голос на Зеленского во время разговора",
-      "link": "https://lenta.ru/news/2026/12/12/tramp-povysil-golos-na-zelenskogo/",
+      "title": "Беспилотники атаковали российский регион",
+      "link": "https://lenta.ru/news/2026/12/12/bespilotniki-atakovali-rossiyskiy-region/",
       "date": "Sat, 12 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/12/04/20261212044447875/pic_45ffd300079f1654d02e182bf22ff374.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/12/06/20261212064727362/pic_68f984643e317b66b0a8f6f2a39a756e.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Раскрыт план Зеленского против России",
-      "link": "https://lenta.ru/news/2026/12/12/raskryt-plan-zelenskogo-protiv-rossii/",
+      "title": "Россиянам перечислили пять ошибок при установке новогодней елки",
+      "link": "https://lenta.ru/news/2026/12/12/rossiyanam-perechislili-pyat-oshibok-pri-ustanovke-novogodney-elki/",
       "date": "Sat, 12 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/12/04/20261212043819160/pic_7f965ea75b735be59aed93e07b21ee12.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/11/16/20261211160353756/pic_054cf5ebaed66b79c45351acf4790e91.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Россиянам рассказали о вреде токсичного позитива",
-      "link": "https://lenta.ru/news/2026/12/12/rossiyanam-rasskazali-o-vrede-toksichnogo-pozitiva/",
+      "title": "Замаскированный объект ВСУ нашли по следам на снегу",
+      "link": "https://lenta.ru/news/2026/12/12/zamaskirovannyy-ob-ekt-vsu-nashli-po-sledam-na-snegu/",
       "date": "Sat, 12 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/12/04/20261212042908405/pic_d448b0e26a52a96e6e485d3fe64f591f.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/12/06/20261212063012357/pic_fc22b17ebbb629e9c3ef1a41abec132e.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Нетаньяху пригрозил новым властям Израиля",
-      "link": "https://lenta.ru/news/2026/12/12/netanyahu-prigrozil-novym-vlastyam-izrailya/",
+      "title": "Евродепутат подарил Медведеву топор",
+      "link": "https://lenta.ru/news/2026/12/12/evrodeputat-podaril-medvedevu-topor/",
       "date": "Sat, 12 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/12/04/20261212041130750/pic_36d33d82d66b661c90dc76c2be1c644e.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/12/05/20261212055120947/pic_d44838d7e610ca2cf55f5e68c1f9013b.jpg"
     },
     {
-      "region": "Россия",
-      "source": "Лента.ру",
-      "title": "Украину сравнили с пациентом на ИВЛ",
-      "link": "https://lenta.ru/news/2026/12/12/ukrainu-sravnili-s-patsientom-na-ivl/",
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "Путин поддержал идею помилования тяжелобольных заключенных",
+      "link": "https://www.amic.ru/news/putin-podderzhal-ideyu-pomilovaniya-tyazhelobolnyh-zaklyuchennyh-598697",
       "date": "Sat, 12 Dec 2026",
-      "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/12/04/20261212041056953/pic_a123526af3f7322fd22df05efe2120e2.jpg"
+      "description": "Президент согласился проработать этот вопрос в отношении осужденных за нетяжкие преступления",
+      "image": "https://www.amic.ru/images/news/news/598587_size2.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "На Алтае юный спортсмен получил тяжелую травму на тренировке по единоборствам",
+      "link": "https://www.amic.ru/news/na-altae-yunyy-sportsmen-poluchil-tyazheluyu-travmu-na-trenirovke-po-edinoborstvam-598694",
+      "date": "Sat, 12 Dec 2026",
+      "description": "Из‑за отсутствия видео с занятия и выводов экспертизы ответственность возложили на владельца клуба",
+      "image": "https://www.amic.ru/images/news/news/459284_size2.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "Силуанов заявил, что контроль за безналичными переводами не коснется простых граждан",
+      "link": "https://www.amic.ru/news/siluanov-zayavil-chto-kontrol-za-beznalichnymi-perevodami-ne-kosnetsya-prostyh-grazhdan-598696",
+      "date": "Sat, 12 Dec 2026",
+      "description": "Семейные транзакции и поступления вне предпринимательской деятельности под проверки не подпадут",
+      "image": "https://www.amic.ru/images/news/news/555255_size2.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "В Барнауле восстановили водоснабжение после коммунальной аварии на ул. Чеглецова",
+      "link": "https://www.amic.ru/news/v-barnaule-vosstanovili-vodosnabzhenie-posle-kommunalnoy-avarii-na-ul-cheglecova-598693",
+      "date": "Sat, 12 Dec 2026",
+      "description": "Повреждение водовода диаметром 200 мм ликвидировали за ночь",
+      "image": "https://www.amic.ru/images/news/news/598693_size2.jpg"
     },
     {
       "region": "Барнаул",
@@ -506,42 +542,6 @@
       "date": "Sat, 12 Dec 2026",
       "description": "Без тепла оставались 9 домов, 2 школы и административное здание;",
       "image": "https://www.amic.ru/images/news/news/598692_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "Вкусные, яркие, пушистые. Какие елочные игрушки продают в барнаульских магазинах",
-      "link": "https://www.amic.ru/news/vkusnye-yarkie-pushistye-kakie-elochnye-igrushki-prodayut-v-barnaulskih-magazinah-598662",
-      "date": "Sat, 12 Dec 2026",
-      "description": "От мороженого в вафельном стаканчике до золотых часов и яичницы — в магазинах Барнаула продают самые необычные новогодние игрушки",
-      "image": "https://www.amic.ru/images/news/news/598662_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "В России средняя стоимость подержанного автомобиля снизилась до 1,43 миллиона рублей",
-      "link": "https://www.amic.ru/news/v-rossii-srednyaya-stoimost-poderzhannogo-avtomobilya-snizilas-do-143-milliona-rubley-598684",
-      "date": "Sat, 12 Dec 2026",
-      "description": "В ноябре средняя стоимость легковушек с пробегом сократилась на 1,5% относительно предыдущего месяца",
-      "image": "https://www.amic.ru/images/news/news/591762_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "Где покататься на коньках в Барнауле зимой 2026–2027 и сколько это стоит?",
-      "link": "https://www.amic.ru/news/gde-pokatatsya-na-konkah-v-barnaule-zimoy-2026-2027-i-skolko-eto-stoit-598646",
-      "date": "Sat, 12 Dec 2026",
-      "description": "Собрали адреса ледовых площадок, цены на прокат и графики работы в разных районах города",
-      "image": "https://www.amic.ru/images/news/news/495520_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "Настройтесь на отдых. Астрологический прогноз для каждого знака зодиака на 12 декабря",
-      "link": "https://www.amic.ru/news/nastroytes-na-otdyh-astrologicheskiy-prognoz-dlya-kazhdogo-znaka-zodiaka-na-12-dekabrya-598537",
-      "date": "Sat, 12 Dec 2026",
-      "description": "Праздничное настроение придет быстрее, если вы будете к нему открыты",
-      "image": "https://www.amic.ru/images/news/news/598537_size2.jpg"
     }
   ]
 }
