@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13 01:01",
+  "updated": "2026-12-13 03:01",
   "categories": [
     "Мир",
     "Европа",
@@ -15,56 +15,65 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Трамп допустил, что посетит Украину, когда там будет мир",
-      "link": "https://tass.ru/mezhdunarodnaya-panorama/28411839",
-      "date": "Sat, 12 Dec 2026",
-      "description": "Президент США призвал к урегулированию конфликта",
-      "image": ""
-    },
-    {
-      "region": "Мир",
-      "source": "ТАСС",
-      "title": "В Самарской области троим потребовалась медпомощь после ДТП с автобусом",
-      "link": "https://tass.ru/proisshestviya/28411797",
-      "date": "Sat, 12 Dec 2026",
-      "description": "Общественный транспорт и легковой автомобиль столкнулись в городе Жигулевске",
-      "image": ""
-    },
-    {
-      "region": "Мир",
-      "source": "ТАСС",
-      "title": "Айзенкот встретился с главами \"Моссад\" и Службы общей безопасности",
-      "link": "https://tass.ru/mezhdunarodnaya-panorama/28411831",
-      "date": "Sat, 12 Dec 2026",
-      "description": "Вечером 11 декабря у премьер-министра Израиля запланированы несколько встреч по вопросам безопасности и политики, включая встречу ",
-      "image": ""
-    },
-    {
-      "region": "Мир",
-      "source": "ТАСС",
-      "title": "Фидан: Мекканский альянс стал шагом к созданию архитектуры безопасности региона",
-      "link": "https://tass.ru/mezhdunarodnaya-panorama/28411825",
-      "date": "Sat, 12 Dec 2026",
-      "description": "Глава МИД Турции отметил, что идея расширения альянса находит поддержку среди всех участников договоренностей",
-      "image": ""
-    },
-    {
-      "region": "Мир",
-      "source": "ТАСС",
-      "title": "В Татарстане мужчина получил ожоги 10% тела после взрыва газа в автомобиле",
-      "link": "https://tass.ru/proisshestviya/28411833",
-      "date": "Sat, 12 Dec 2026",
-      "description": "Пострадавшего госпитализировали",
-      "image": ""
-    },
-    {
-      "region": "Мир",
-      "source": "ТАСС",
-      "title": "Дмитрий Бивол защитил титулы чемпиона мира по боксу по трем версиям",
-      "link": "https://tass.ru/sport/28411835",
+      "title": "Временно ограничена работа аэропорта Калуги В аэропорту Калуги ввели ограничения",
+      "link": "https://tass.ru/ekonomika/28411961",
       "date": "Sat, 12 Dec 2026",
       "description": "",
-      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20261212/9641887.jpg"
+      "image": ""
+    },
+    {
+      "region": "Мир",
+      "source": "ТАСС",
+      "title": "В аэропорту Геленджика ввели дополнительные ограничения",
+      "link": "https://tass.ru/ekonomika/28411959",
+      "date": "Sat, 12 Dec 2026",
+      "description": "Они необходимы для обеспечения безопасности полетов",
+      "image": ""
+    },
+    {
+      "region": "Мир",
+      "source": "ТАСС",
+      "title": "Сторонники Нетаньяху вышли на массовую демонстрацию против нового правительства",
+      "link": "https://tass.ru/mezhdunarodnaya-panorama/28411955",
+      "date": "Sat, 12 Dec 2026",
+      "description": "Перед собравшимися выступили многие участники прежней правящей коалиции, включая экс-министра нацбезопасности Итамара Бен-Гвира",
+      "image": ""
+    },
+    {
+      "region": "Мир",
+      "source": "ТАСС",
+      "title": "Полиция Гамбурга начала задерживать участников молодежной демонстрации",
+      "link": "https://tass.ru/mezhdunarodnaya-panorama/28411951",
+      "date": "Sat, 12 Dec 2026",
+      "description": "Протестующие вышли с антивоенными лозунгами и требовали отставки канцлера ФРГ Фридриха Мерца",
+      "image": ""
+    },
+    {
+      "region": "Мир",
+      "source": "ТАСС",
+      "title": "\"Манчестер Сити\" сыграл вничью с \"Челси\" в матче чемпионата Англии по футболу",
+      "link": "https://tass.ru/sport/28411953",
+      "date": "Sat, 12 Dec 2026",
+      "description": "Встреча завершилась со счетом 3:3",
+      "image": ""
+    },
+    {
+      "region": "Мир",
+      "source": "ТАСС",
+      "title": "Трамп рассказал, что еще 80 стран хотели присутствовать на саммите G20 в США",
+      "link": "https://tass.ru/mezhdunarodnaya-panorama/28411945",
+      "date": "Sat, 12 Dec 2026",
+      "description": "Он пройдет 14-15 декабря в окрестностях Майами",
+      "image": ""
+    },
+    {
+      "region": "Мир",
+      "source": "BBC World",
+      "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
+      "link": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
+      "date": "Sat, 12 Dec 2026",
+      "description": "Three days of national mourning have been declared after the overnight explosion in Barič near Belgrade.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3991/live/2af04c00-f64a-11f1-a177-cdd300155b36.jpg"
     },
     {
       "region": "Мир",
@@ -81,7 +90,7 @@
       "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
       "link": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
       "date": "Sat, 12 Dec 2026",
-      "description": "At least 11 people have been killed and more than 1,600 injured by blasts at an explosives factory, a local official has said.",
+      "description": "The country's Seismological Survey says it recorded more than 10 detonations within a 15-minute time span in the area.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b761/live/43d8cad0-f64a-11f1-a11e-7d1d67700488.jpg"
     },
     {
@@ -110,15 +119,6 @@
       "date": "Sat, 12 Dec 2026",
       "description": "Carles Puigdemont fled to Belgium to avoid arrest after his regional government organised an independence referendum in 2017.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b316/live/1c2f5120-f622-11f1-a177-cdd300155b36.jpg"
-    },
-    {
-      "region": "Мир",
-      "source": "BBC World",
-      "title": "Gotye sues Doechii over sample from Somebody That I Used To Know",
-      "link": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o?at_medium=RSS&at_campaign=rss",
-      "date": "Sat, 12 Dec 2026",
-      "description": "The singer claims his song was never properly licensed for use in the rapper's hit Anxiety.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6220/live/84d6cd00-f5ed-11f1-8981-cf290249d81b.jpg"
     },
     {
       "region": "Европа",
@@ -177,6 +177,15 @@
     {
       "region": "США",
       "source": "NPR News",
+      "title": "Nationwide rallies to honor Jacky Liang, Chinese chef killed in the New York subway",
+      "link": "https://www.npr.org/2026/12/12/nx-s1-6076840/jacky-liang-death-rally",
+      "date": "Sat, 12 Dec 2026",
+      "description": "Community groups across the country will hold a 42-second moment of silence for 42-year-old Liang Jie Cai, known as Jacky. The cal",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F9b%2F9a%2F4d6dea344e65987ad46ee19a9493%2Fap26344588761477.jpg"
+    },
+    {
+      "region": "США",
+      "source": "NPR News",
       "title": "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile",
       "link": "https://www.npr.org/2026/12/12/nx-s1-6076829/catalan-separatist-puigdemont-returns-to-spain",
       "date": "Sat, 12 Dec 2026",
@@ -220,13 +229,13 @@
       "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3500x2625+0+0/resize/3500x2625!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F11%2F69%2Ff2f5aac246048f02c003aa6446b8%2F20261117-ai-chatbots-eating-disorders-9.jpg"
     },
     {
-      "region": "США",
-      "source": "NPR News",
-      "title": "Women drivers love these autorickshaws. So does Prince William&apos;s Earthshot Prize",
-      "link": "https://www.npr.org/2026/12/12/g-s1-158133/earthshot-prize-prince-william-india-rickshaws",
-      "date": "Sat, 12 Dec 2026",
-      "description": "The makers of this electric rickshaw were one of the 2026 Earthshot Prize winners. It doesn&apos;t pollute like the gas-powered ve",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2048x1366+0+0/resize/2048x1366!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd8%2F33%2F4cbdd5b44e6c9d1f3a2f066beaa6%2F55657724578-ca1d11a658-k.jpg"
+      "region": "Азия",
+      "source": "Straits Times",
+      "title": "Trump to sign trade deal with Vietnam during G-20 summit, White House says",
+      "link": "https://www.straitstimes.com/asia/se-asia/trump-to-sign-trade-deal-with-vietnam-during-g20-summit-white-house-says",
+      "date": "Sun, 13 Dec 2026",
+      "description": "US negotiators are making progress on a similar deal with India, US officials said.",
+      "image": ""
     },
     {
       "region": "Азия",
@@ -271,15 +280,6 @@
       "link": "https://www.straitstimes.com/asia/japan-fans-mourn-death-of-punch-the-lonely-monkey-with-flowers",
       "date": "Sat, 12 Dec 2026",
       "description": "ICHIKAWA, Japan, Dec 12 - Fans bearing flowers and fruit thronged a zoo near Tokyo on Saturday to mourn the death of Punch, a youn",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Straits Times",
-      "title": "Fourth Filipino killed fighting for Russia in Ukraine: Kyiv",
-      "link": "https://www.straitstimes.com/asia/se-asia/fourth-filipino-killed-fighting-for-russia-in-ukraine-kyiv",
-      "date": "Sat, 12 Dec 2026",
-      "description": "Russia reportedly engages in illegal recruitment schemes that lure Filipinos into the military through civilian employment offers.",
       "image": ""
     },
     {
@@ -438,56 +438,56 @@
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Вучич назвал «решающий период» в конфликте на Украине",
-      "link": "https://lenta.ru/news/2026/12/12/vuchich-nazval-reshayuschiy-period-v-konflikte-na-ukraine/",
+      "title": "Школам запретили отказывать девятиклассникам в приеме в 10-й класс",
+      "link": "https://lenta.ru/news/2026/12/12/shkolam-zapretili-otkazyvat-devyatiklassnikam-v-prieme-v-10-y-klass/",
       "date": "Sat, 12 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/12/20/20261212205326708/pic_2c37642441236f9b6aee19a5fdab0230.jpg"
+      "image": "https://icdn.lenta.ru/assets/webpack/images/lenta_og.8735b949.png"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Украина захотела построить ядерный завод",
-      "link": "https://lenta.ru/news/2026/12/12/ukraina-zahotela-postroit-yadernyy-zavod/",
+      "title": "Трамп оценил масштаб предстоящего саммита «Большой двадцатки»",
+      "link": "https://lenta.ru/news/2026/12/12/tramp-otsenil-masshtab-predstoyaschego-sammita-bolshoy-dvadtsatki/",
       "date": "Sat, 12 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/12/20/20261212204927297/pic_5c997ae3a741585103f5bd1c4f88d542.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/12/22/20261212225018940/pic_5e3d17ba6effc991802e16a6423f9754.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Стало известно о катастрофических разрушениях в Сербии",
-      "link": "https://lenta.ru/news/2026/12/12/stalo-izvestno-o-katastroficheskih-razrusheniyah-v-serbii/",
+      "title": "Во Франции одобрили отмену «супружеского долга»",
+      "link": "https://lenta.ru/news/2026/12/12/vo-frantsii-odobrili-otmenu-supruzheskogo-dolga/",
       "date": "Sat, 12 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/12/20/20261212203824312/pic_80229ea6635ea133115847807dc17a5a.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/12/22/20261212224824701/pic_c97d8fe9aedc7ee10dbc3ebe1e716adf.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "В Европе высказались о позиции Брюсселя по российским активам после отставки правительства",
-      "link": "https://lenta.ru/news/2026/12/12/v-evrope-vyskazalis-o-pozitsii-bryusselya-po-rossiyskim-aktivam-posle-otstavki-pravitelstva/",
+      "title": "Дети пострадали при массированной атаке БПЛА на российский город",
+      "link": "https://lenta.ru/news/2026/12/12/vsu-sovershili-massirovannuyu-ataku-na-rossiyskiy-gorod/",
       "date": "Sat, 12 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/12/20/20261212201457269/pic_7b4350a881df1e7fa8c8fec07b0f98dc.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/12/22/20261212225054681/pic_39f020ee5964ed3bf8c4a681e64cf309.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Трамп попросил Зеленского поехать в Москву",
-      "link": "https://lenta.ru/news/2026/12/12/tramp-poprosil-zelenskogo-poehat-v-moskvu/",
+      "title": "«Много раз настаивал, что он не верит». Трамп раскритиковал позицию Киева и призвал Зеленского поехать в Москву",
+      "link": "https://lenta.ru/news/2026/12/12/long-mnogo-raz-nastaival-chto-on-ne-verit-tramp-raskritikoval-pozitsiyu-kieva-i-prizval-zelenskogo-poehat-v-moskvu/",
       "date": "Sat, 12 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/12/20/20261212203709784/pic_75793d703af3b73fa627db8b145f5cf6.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/12/22/20261212220105481/pic_75a6a7f26cbf8bdaf7f4eaafb8cc2029.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Российские таможенники перечислили изъятые за год на границе странные и опасные вещи",
-      "link": "https://lenta.ru/news/2026/12/12/rossiyskie-tamozhenniki-perechislili-iz-yatye-za-god-na-granitse-strannye-i-opasnye-veschi/",
+      "title": "Украине сообщили неприятные новости насчет помощи Евросоюза Киеву",
+      "link": "https://lenta.ru/news/2026/12/12/ukraine-soobschili-nepriyatnye-novosti-naschet-pomoschi-evrosoyuza-kievu/",
       "date": "Sat, 12 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/12/20/20261212201113038/pic_c17aab55b268a09e06f654da11cb2900.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/12/22/20261212221248899/pic_a6212a74dc1e1645a0bed232893008d6.jpg"
     },
     {
       "region": "Барнаул",
