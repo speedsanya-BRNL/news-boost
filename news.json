@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13 11:01",
+  "updated": "2026-12-13 13:01",
   "categories": [
     "Мир",
     "Европа",
@@ -15,8 +15,35 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Times узнала о нежелании фон дер Ляйен вести переговоры об активах РФ",
-      "link": "https://tass.ru/mezhdunarodnaya-panorama/28412221",
+      "title": "В поселке на Урале восстановили теплоснабжение домов после аварии",
+      "link": "https://tass.ru/obschestvo/28412325",
+      "date": "Sun, 13 Dec 2026",
+      "description": "Из-за отключения прокуратура Свердловской области начала проверку",
+      "image": ""
+    },
+    {
+      "region": "Мир",
+      "source": "ТАСС",
+      "title": "Боксер Тим Цзю не сумел стать чемпионом мира во второй весовой категории",
+      "link": "https://tass.ru/sport/28412327",
+      "date": "Sun, 13 Dec 2026",
+      "description": "Его нокаутировал Эрисланди Лара",
+      "image": ""
+    },
+    {
+      "region": "Мир",
+      "source": "ТАСС",
+      "title": "Над регионами России за ночь сбили 14 украинских БПЛА",
+      "link": "https://tass.ru/armiya-i-opk/28412321",
+      "date": "Sun, 13 Dec 2026",
+      "description": "Работали средства ПВО",
+      "image": ""
+    },
+    {
+      "region": "Мир",
+      "source": "ТАСС",
+      "title": "ВС РФ поразили три судна с вооружением и грузами военного назначения для ВСУ",
+      "link": "https://tass.ru/armiya-i-opk/28412319",
       "date": "Sun, 13 Dec 2026",
       "description": "",
       "image": ""
@@ -24,8 +51,8 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "В Приморье отловили истощенного тигра",
-      "link": "https://tass.ru/obschestvo/28412217",
+      "title": "ВС РФ поразили предприятие в Равнополье в Черниговской области",
+      "link": "https://tass.ru/armiya-i-opk/28412317",
       "date": "Sun, 13 Dec 2026",
       "description": "",
       "image": ""
@@ -33,38 +60,11 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Боец Пассаж: БПЛА \"Севера\" уничтожили патч-антенну ВСУ на сумском направлении",
-      "link": "https://tass.ru/armiya-i-opk/28412213",
+      "title": "ВС РФ поразили электроподстанции в Житомирской и Черниговской областях",
+      "link": "https://tass.ru/armiya-i-opk/28412315",
       "date": "Sun, 13 Dec 2026",
-      "description": "Противник также потерял наземный роботизированный комплекс",
+      "description": "",
       "image": ""
-    },
-    {
-      "region": "Мир",
-      "source": "ТАСС",
-      "title": "В Иркутске загорелся торговый центр",
-      "link": "https://tass.ru/proisshestviya/28412211",
-      "date": "Sun, 13 Dec 2026",
-      "description": "Из здания эвакуировали 450 человек",
-      "image": ""
-    },
-    {
-      "region": "Мир",
-      "source": "ТАСС",
-      "title": "Терещенко: заявления об отказе во въезде атлетов могли быть вызваны эмоциями",
-      "link": "https://tass.ru/sport/28412037",
-      "date": "Sun, 13 Dec 2026",
-      "description": "Ранее правительства ряда западноевропейских стран заявили, что откажут во въезде российским спортсменам для участия в соревнования",
-      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20261213/9642097.jpg"
-    },
-    {
-      "region": "Мир",
-      "source": "ТАСС",
-      "title": "Дмитриев заявил о конце глобализма",
-      "link": "https://tass.ru/politika/28412207",
-      "date": "Sun, 13 Dec 2026",
-      "description": "Спецпредставитель президента РФ по инвестиционно-экономическому сотрудничеству с зарубежными странами призвал уничтожить глобалист",
-      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20260712/9217161.jpg"
     },
     {
       "region": "Мир",
@@ -125,8 +125,17 @@
       "source": "DW Европа",
       "title": "ДВ",
       "link": "https://www.dw.com/russian/?maca=rus-rss-ru-eu-4384-rdf",
-      "date": "2026-12-12T17:33",
+      "date": "2026-12-13T04:22",
       "description": "Новости, аналитика и услуги из Германии и Европы – на 30 языках",
+      "image": ""
+    },
+    {
+      "region": "Европа",
+      "source": "DW Европа",
+      "title": "Сербия объявила трехдневный траур после взрывов на оборонном заводе",
+      "link": "https://www.dw.com/ru/сербия-объявила-трехдневный-траур-после-взрывов-на-оборонном-заводе/a-80209805?maca=rus-rss-ru-eu-4384-rdf",
+      "date": "2026-12-12T17:33",
+      "description": "В Сербии объявлен трехдневный национальный траур после мощных взрывов на заводе по производству взрывчатки под Белградом. Погибли ",
       "image": ""
     },
     {
@@ -163,15 +172,6 @@
       "link": "https://www.dw.com/ru/мерц-пообещал-сербии-поддержку-после-взрывов-на-оборонном-заводе/a-80208512?maca=rus-rss-ru-eu-4384-rdf",
       "date": "2026-12-12T14:25",
       "description": "Канцлер ФРГ Мерц и глава МИД Германии Вадефуль предложили Сербии помощь после взрывов на заводе по производству взрывчатки под Бел",
-      "image": ""
-    },
-    {
-      "region": "Европа",
-      "source": "DW Европа",
-      "title": "Беглый лидер Каталонии Карлес Пучдемон вернулся на родину",
-      "link": "https://www.dw.com/ru/беглый-лидер-каталонии-карлес-пучдемон-вернулся-на-родину/a-80208488?maca=rus-rss-ru-eu-4384-rdf",
-      "date": "2026-12-12T14:17",
-      "description": "В Барселону вернулся экс-глава Каталонии Карлес Пучдемон, преследовавшийся судом за попытку отделить в 2017 году каталонский регио",
       "image": ""
     },
     {
@@ -231,6 +231,42 @@
     {
       "region": "Азия",
       "source": "Straits Times",
+      "title": "Абанг Джохари приведен к присяге в качестве премьер-министра Саравака",
+      "link": "https://www.straitstimes.com/asia/se-asia/abang-johari-sworn-in-as-sarawak-premier",
+      "date": "Sun, 13 Dec 2026",
+      "description": "Ожидается, что Абанг Джохари Опенг назовет имя своего нового кабинета министров штата на этой неделе.",
+      "image": ""
+    },
+    {
+      "region": "Азия",
+      "source": "Straits Times",
+      "title": "Тайская организация по надзору за потребителями призывает сайты бронирования путешествий проверять лицензии на отели",
+      "link": "https://www.straitstimes.com/asia/se-asia/thai-consumer-watchdog-urges-travel-booking-sites-to-verify-hotel-licences",
+      "date": "Sun, 13 Dec 2026",
+      "description": "Звонок последовал за обнаружением нелицензированного отеля в Чиангмае, который был указан на сайтах Agoda, Booking.com и Trip.com",
+      "image": ""
+    },
+    {
+      "region": "Азия",
+      "source": "Straits Times",
+      "title": "Тигр, сбежавший из индийского зоопарка, благополучно пойман, сообщил министр лесного хозяйства",
+      "link": "https://www.straitstimes.com/asia/tiger-that-escaped-indian-zoo-safely-recaptured-forest-minister-says",
+      "date": "Sun, 13 Dec 2026",
+      "description": "13 декабря – 12-летний тигр-самец, сбежавший из спасательного центра на юге Индии, был пойман после введения транквилизатора",
+      "image": ""
+    },
+    {
+      "region": "Азия",
+      "source": "Straits Times",
+      "title": "Сбежавший тигр пойман в Индии после лихорадочных поисков",
+      "link": "https://www.straitstimes.com/asia/south-asia/escaped-tiger-captured-in-india-after-frantic-search",
+      "date": "Sun, 13 Dec 2026",
+      "description": "Тигр был связан со смертью двух человек в отдельных инцидентах.",
+      "image": ""
+    },
+    {
+      "region": "Азия",
+      "source": "Straits Times",
       "title": "Бангкок требует двухдневной работы из дома, поскольку качество воздуха остается нездоровым",
       "link": "https://www.straitstimes.com/asia/se-asia/bangkok-calls-for-two-days-of-working-from-home-as-air-quality-remains-unhealthy",
       "date": "Sun, 13 Dec 2026",
@@ -244,42 +280,6 @@
       "link": "https://www.straitstimes.com/asia/se-asia/malaysian-drug-kingpin-devid-udin-spent-a-week-in-hiding-before-his-arrest",
       "date": "Sun, 13 Dec 2026",
       "description": "До ареста он скрывался в арендованном доме на Калимантане.",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Straits Times",
-      "title": "Увядающее искусство Индии — раскрашенные вручную болливудские плакаты",
-      "link": "https://www.straitstimes.com/asia/south-asia/indias-fading-art-of-hand-painted-bollywood-posters",
-      "date": "Sun, 13 Dec 2026",
-      "description": "Раскрашенные вручную болливудские плакаты исчезают по мере того, как цифровой дизайн и искусственный интеллект заменяют традиционные работы.",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Straits Times",
-      "title": "All Nippon Airways приостанавливает обслуживание участников после попытки кибератаки, полеты не затронуты",
-      "link": "https://www.straitstimes.com/asia/east-asia/all-nippon-airways-suspends-member-services-after-cyberattack-attempt-flights-unaffected",
-      "date": "Sun, 13 Dec 2026",
-      "description": "Нарушение работы сайта ANA Mileage Club началось утром 12 декабря.",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Straits Times",
-      "title": "Новый закон запрещает японской принцессе становиться императрицей. Ее поклонники выходят на улицы в знак протеста",
-      "link": "https://www.straitstimes.com/asia/east-asia/new-law-bans-japanese-princess-from-becoming-empress-her-fans-are-taking-to-the-streets-to-protest",
-      "date": "Sun, 13 Dec 2026",
-      "description": "С момента принятия поправок каждые выходные собираются толпы сторонников принцессы.",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Straits Times",
-      "title": "Японские исследователи разработали соевый соус из выбракованных оленей и кабанов, чтобы сократить мясные отходы дичи",
-      "link": "https://www.straitstimes.com/asia/east-asia/japanese-researchers-develop-soy-sauce-made-from-culled-deer-boar-to-cut-game-meat-waste",
-      "date": "Sun, 13 Dec 2026",
-      "description": "Это могло бы помочь сократить отходы, поскольку почти 90% отбракованных животных в настоящее время не используются продуктивно.",
       "image": ""
     },
     {
@@ -339,6 +339,42 @@
     {
       "region": "Таиланд",
       "source": "The Thaiger",
+      "title": "Иностранный мотоциклист погиб после наезда грузовика в Чонбури",
+      "link": "https://thethaiger.com/news/eastern-thailand/foreign-motorcyclist-dies-truck-chon-buri-bypass",
+      "date": "Sun, 13 Dec 2026",
+      "description": "Полиция работает над установлением личности иностранца, который погиб на объездной дороге Чонбури после того, как его мотоцикл, как сообщается, вышел из-под контроля",
+      "image": "https://thethaiger.com/wp-content/uploads/2026/12/thaiger-French-national-dies-after-being-run-over-by-truck.jpg"
+    },
+    {
+      "region": "Таиланд",
+      "source": "The Thaiger",
+      "title": "Бангкок призывает работать из дома 14–15 декабря в преддверии повышения уровня PM2,5",
+      "link": "https://thethaiger.com/news/bangkok/bangkok-work-from-home-december-14-15-pm25",
+      "date": "Sun, 13 Dec 2026",
+      "description": "Столичная администрация Бангкока (BMA) призывает правительственные учреждения, частные компании и образовательные учреждения ко всем",
+      "image": "https://thethaiger.com/wp-content/uploads/2026/12/สำเนาของ-23-34-10.jpg"
+    },
+    {
+      "region": "Таиланд",
+      "source": "The Thaiger",
+      "title": "Тайскую женщину арестовали за продажу несовершеннолетних девочек для иностранных клиентов",
+      "link": "https://thethaiger.com/news/bangkok/thai-woman-arrested-child-trafficking-bangkok",
+      "date": "Sun, 13 Dec 2026",
+      "description": "Иммиграционная полиция арестовала тайскую женщину во время секретной операции на роскошном курорте в районе Лат Прао в Бангкоке на Де",
+      "image": "https://thethaiger.com/wp-content/uploads/2026/12/สำเนาของ-23-34-6.jpg"
+    },
+    {
+      "region": "Таиланд",
+      "source": "The Thaiger",
+      "title": "Тайский мужчина погиб, шестеро иностранцев пострадали в результате крушения пикапа в Мьянме недалеко от Канчанабури",
+      "link": "https://thethaiger.com/news/central-thailand/thai-man-dies-six-foreigners-hurt-myanmar-pickup-crash-kanchanaburi",
+      "date": "Sun, 13 Dec 2026",
+      "description": "Пятерых граждан Китая и одного малазийца перевезли через границу в больницу Канчанабури после того, как поднятый пикап врезался в",
+      "image": "https://thethaiger.com/wp-content/uploads/2026/12/thaiger-Forest-Trip-Turns-Deadly.jpg"
+    },
+    {
+      "region": "Таиланд",
+      "source": "The Thaiger",
       "title": "Иностранные пропагандисты ночной жизни Паттайи обвинены в преследовании туристов",
       "link": "https://thethaiger.com/news/pattaya/pattaya-walking-street-foreign-touts-harassment",
       "date": "Sun, 13 Dec 2026",
@@ -348,47 +384,20 @@
     {
       "region": "Таиланд",
       "source": "The Thaiger",
-      "title": "Bang Saen планирует использовать камеры с искусственным интеллектом стоимостью 15 миллионов бат, чтобы ловить курильщиков и мусор на пляжах",
+      "title": "Bang Saen планирует использовать ИИ-камеры стоимостью 15 миллионов бат для ловли курильщиков и мусора на пляжах",
       "link": "https://thethaiger.com/news/eastern-thailand/bang-saen-ai-cameras-beach-smoking-litter",
       "date": "Sun, 13 Dec 2026",
-      "description": "Муниципалитет города Саен Сук в Чонбури планирует потратить около 15 миллионов бат на камеры искусственного интеллекта, которые фиксируют курение и мусор на Банг",
+      "description": "Муниципалитет города Саен Сук в Чонбури планирует потратить около 15 миллионов бат на камеры искусственного интеллекта, которые фиксируют курение и мусор на Банге.",
       "image": "https://thethaiger.com/wp-content/uploads/2026/12/thaiger-Chon-Buri-beach-to-get-15-million-baht-AI-cameras.jpg"
     },
     {
       "region": "Таиланд",
-      "source": "The Thaiger",
-      "title": "В преддверии Нового года Пхукет лидирует по заболеваемости лихорадкой денге в Таиланде",
-      "link": "https://thethaiger.com/news/national/phuket-highest-dengue-fever-rate-thailand",
+      "source": "Khaosod English",
+      "title": "Граница закрыта 500 лет? Хун Сен говорит, что Камбоджа не умрет",
+      "link": "https://www.khaosodenglish.com/news/asean/2026/12/13/border-closed-for-500-years-hun-sen-says-cambodia-wont-die/",
       "date": "Sun, 13 Dec 2026",
-      "description": "На Пхукете зарегистрирован самый высокий уровень заболеваемости лихорадкой денге в Таиланде за последние четыре недели, поскольку представители здравоохранения предупредили о продолжении",
-      "image": "https://thethaiger.com/wp-content/uploads/2026/12/สำเนาของ-23-34.jpg"
-    },
-    {
-      "region": "Таиланд",
-      "source": "The Thaiger",
-      "title": "Туристическая полиция задействовала дроны и командирскую машину на фестивале «Большая гора» в Кхао Яй",
-      "link": "https://thethaiger.com/hot-news/tourism/tourist-police-drones-big-mountain-festival-khao-yai",
-      "date": "Sun, 13 Dec 2026",
-      "description": "Туристическая полиция привезла на фестиваль Big Mountain Village на ферме мобильную командную машину, дроны, переводчиков и волонтеров",
-      "image": "https://thethaiger.com/wp-content/uploads/2026/12/thaiger-Big-Mountain-Bigger-Security.jpg"
-    },
-    {
-      "region": "Таиланд",
-      "source": "The Thaiger",
-      "title": "Погода в Таиланде сегодня, 13 декабря: сильный дождь в 3 провинциях, Бангкок, несколько ливней",
-      "link": "https://thethaiger.com/hot-news/weather/thailand-weather-today-13-december-2026",
-      "date": "Sat, 12 Dec 2026",
-      "description": "В бюллетене TMD от 13 декабря 2026 года ожидается сильный дождь в трех провинциях. Бангкок: отдельные дожди/ливни, 26-36°C. Окно прогноза 06:",
-      "image": "https://thethaiger.com/wp-content/uploads/2026/09/weather-today-rain.jpg"
-    },
-    {
-      "region": "Таиланд",
-      "source": "The Thaiger",
-      "title": "Две туристические фирмы сообщили об убытке в 17,56 млн бат из-за билетов Tomorrowland в Паттайе",
-      "link": "https://thethaiger.com/news/pattaya/tomorrowland-ticket-complaint-pattaya-travel-firms",
-      "date": "Sat, 12 Dec 2026",
-      "description": "Две туристические компании заявляют, что заплатили агентству 17,56 миллиона бат за 1300 путевок в Таиланд Tomorrowland, но получили только 83, некоторые",
-      "image": "https://thethaiger.com/wp-content/uploads/2026/12/tomorrowland-ticket-complaint-pattaya-travel-firms-cover.jpg"
+      "description": "Президент Сената Камбоджи Хун Сен ответил на комментарии премьер-министра Таиланда Анутина Чарнвиракула о том, что пограничные переходы будут отменены",
+      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/939739227_1797578665057246_8073846180307700020_n.jpg"
     },
     {
       "region": "Таиланд",
@@ -420,74 +429,101 @@
     {
       "region": "Таиланд",
       "source": "Khaosod English",
-      "title": "Грузовик с сахарным тростником врезался в четыре автомобиля на красный свет в Накхонратчасиме",
+      "title": "Грузовик сахарного тростника врезался в четыре автомобиля на красный свет в Накхонратчасиме",
       "link": "https://www.khaosodenglish.com/news/2026/12/12/sugarcane-truck-crashes-into-four-vehicles-at-red-light-in-nakhon-ratchasima/",
       "date": "Sat, 12 Dec 2026",
-      "description": "НАКХОН РАТЧАСИМА — 12 декабря 2026 г., на кадрах видеонаблюдения запечатлено драматическое столкновение нескольких транспортных средств после полностью загруженного 10-колесного сахарного автомобиля",
+      "description": "НАКХОНРАТЧАСИМА — 12 декабря 2026 г., на кадрах видеонаблюдения запечатлено драматическое столкновение нескольких транспортных средств после полностью загруженного 10-колесного сахарного автомобиля.",
       "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/Sugarcane-truck-crashes-into-four-vehicles-at-red-light-in-Nakhon-Ratchasima.jpg"
     },
     {
-      "region": "Таиланд",
-      "source": "Khaosod English",
-      "title": "Дикие слоны столкнулись менее чем в 100 метрах от рейнджеров в Накхонратчасиме",
-      "link": "https://www.khaosodenglish.com/news/2026/12/12/wild-elephants-clash-less-than-100-metres-from-rangers-in-nakhon-ratchasima/",
-      "date": "Sat, 12 Dec 2026",
-      "description": "НАКХОНРАТЧАСИМА — 12 декабря 2026 г. Два взрослых самца диких слонов были засняты на видео, сцепляющими бивни на расстоянии менее 100 метров от дикой природы.",
-      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/Wild-elephants-clash-less-than-100-metres-from-rangers-in-Nakhon-Ratchasima.jpg"
+      "region": "Россия",
+      "source": "Лента.ру",
+      "title": "Россиян предупредили об опасности одного действия при обморожении рук и ног",
+      "link": "https://lenta.ru/news/2026/12/13/rossiyan-predupredili-ob-opasnosti-odnogo-deystviya-pri-obmorozhenii-ruk-i-nog/",
+      "date": "Sun, 13 Dec 2026",
+      "description": "",
+      "image": "https://icdn.lenta.ru/images/2026/12/13/08/20261213085531064/pic_e7caf29da1b134e9117ff3c26e3c58e5.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Появились кадры мощного пожара в административном здании в Ставрополе",
-      "link": "https://lenta.ru/news/2026/12/13/poyavilis-kadry-moschnogo-pozhara-v-administrativnom-zdanii-v-stavropole/",
+      "title": "Фон дер Ляйен померилась зарплатой с Трампом и Макроном и победила",
+      "link": "https://lenta.ru/news/2026/12/12/fon-der-lyayen-pomerilas-zarplatoy-s-trampom-i-makronom-i-pobedila/",
       "date": "Sun, 13 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/13/06/20261213065008718/pic_eb7f10980ddcd4fa5db8826ca1b51c9e.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/13/08/20261213085813218/pic_c3c1174667e531ab6557fcc8f0c2c849.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Украина столкнулась с серьезной проблемой",
-      "link": "https://lenta.ru/news/2026/12/13/ukraina-stolknulas-s-serieznoy-problemoy/",
+      "title": "Оценена роль ОБСЕ в урегулировании конфликта на Украине",
+      "link": "https://lenta.ru/news/2026/12/13/otsenena-rol-obse-v-uregulirovanii-konflikta-na-ukraine/",
       "date": "Sun, 13 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/13/06/20261213065243962/pic_64bd18b0f60c108b72d8dc97dde3a476.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/13/08/20261213084707909/pic_377711a4b573c3cf0aa80585c2a8cb85.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Трамп назвал Зеленскому три аргумента для немедленной остановки конфликта",
-      "link": "https://lenta.ru/news/2026/12/13/tramp-nazval-zelenskomu-tri-argumenta-dlya-nemedlennoy-ostanovki-konflikta/",
+      "title": "Сын Трампа потерял 1 миллиард долларов и захотел управлять чужими деньгами",
+      "link": "https://lenta.ru/news/2026/12/13/syn-trampa-poteryal-1-milliard-dollarov-i-zahotel-upravlyat-chuzhimi-dengami/",
       "date": "Sun, 13 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/13/06/20261213064634993/pic_34488eaf92318e5bed401f0b9f8cdeba.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/13/08/20261213084550040/pic_66f162322ec949fe69005ae2f75831ff.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "В российском городе загорелся торговый центр",
-      "link": "https://lenta.ru/news/2026/12/13/v-rossiyskom-gorode-zagorelsya-torgovyy-tsentr/",
+      "title": "Появились подробности о мощном пожаре в Ставрополе",
+      "link": "https://lenta.ru/news/2026/12/13/poyavilis-podrobnosti-o-moschnom-pozhare-v-stavropole/",
       "date": "Sun, 13 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/13/06/20261213063513605/pic_cef527cf40de032b043d203f5c3de24f.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/13/08/20261213083837594/pic_ec4d57171dde4843bcb1bd07a6f39307.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Раскрыта доля помощи Запада в доходах Украины",
-      "link": "https://lenta.ru/news/2026/12/13/raskryta-dolya-zapadnoy-pomoschi-v-dohodah-ukrainy/",
+      "title": "В Лондоне потратили предназначенные для беженцев с Украины деньги на шоу",
+      "link": "https://lenta.ru/news/2026/12/13/v-londone-potratili-prednaznachennye-dlya-bezhentsev-s-ukrainy-dengi-na-shou/",
       "date": "Sun, 13 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/13/06/20261213063500331/pic_7559cd0c8523ed19b7853c005778e399.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/13/08/20261213084039862/pic_c76d1acc6a6a2da0d4bb79f380bfbdf8.jpg"
     },
     {
-      "region": "Россия",
-      "source": "Лента.ру",
-      "title": "Лисовец назвал главный тренд в одежде в 2027 году",
-      "link": "https://lenta.ru/news/2026/12/13/lisovets-nazval-glavnyy-trend-v-odezhde-v-2027-godu/",
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "Мужчина погиб во время пожара в жилом доме в алтайском селе",
+      "link": "https://www.amic.ru/news/muzhchina-pogib-vo-vremya-pozhara-v-zhilom-dome-v-altayskom-sele-598731",
       "date": "Sun, 13 Dec 2026",
-      "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/13/06/20261213063033869/pic_448a6ce23ec93fa997f5bd59f4a1f870.jpg"
+      "description": "В результате больше никто не пострадал",
+      "image": "https://www.amic.ru/images/news/news/598731_size2.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "В Ребрихе задержали мужчину после конфликта со стрельбой",
+      "link": "https://www.amic.ru/news/v-rebrihe-zaderzhali-muzhchinu-posle-konflikta-so-strelboy-598730",
+      "date": "Sun, 13 Dec 2026",
+      "description": "В результате происшествия никто не пострадал",
+      "image": "https://www.amic.ru/images/news/news/559666_size2.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "В России изменят методику расчета платных мест в вузах по регулируемым специальностям",
+      "link": "https://www.amic.ru/news/v-rossii-izmenyat-metodiku-rascheta-platnyh-mest-v-vuzah-po-reguliruemym-specialnostyam-598729",
+      "date": "Sun, 13 Dec 2026",
+      "description": "На это повлияет профильность учреждения",
+      "image": "https://www.amic.ru/images/news/news/572306_size2.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "\"В городе не выжить\". В Барнауле спасли брошенную енотовидную собаку",
+      "link": "https://www.amic.ru/news/v-gorode-dikomu-ne-vyzhit-v-barnaule-nashli-broshennuyu-enotovidnuyu-sobaku-598728",
+      "date": "Sun, 13 Dec 2026",
+      "description": "Животное передали мини-зоопарку",
+      "image": "https://www.amic.ru/images/news/news/598728_size2.jpg"
     },
     {
       "region": "Барнаул",
@@ -506,42 +542,6 @@
       "date": "Sun, 13 Dec 2026",
       "description": "На обновление учреждения направили 1,8 млн рублей",
       "image": "https://www.amic.ru/images/news/news/598726_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "Ученый назвал главные астрономические явления в 2027 году",
-      "link": "https://www.amic.ru/news/uchenyy-nazval-glavnye-astronomicheskie-yavleniya-v-2027-godu-598725",
-      "date": "Sun, 13 Dec 2026",
-      "description": "Астрономы ожидают несколько затмений",
-      "image": "https://www.amic.ru/images/news/news/555874_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "Больше тысячи человек пострадали в результате взрыва на заводе в Сербии",
-      "link": "https://www.amic.ru/news/bolshe-tysyachi-chelovek-postradali-v-rezultate-vzryva-na-zavode-v-serbii-598723",
-      "date": "Sun, 13 Dec 2026",
-      "description": "Также стало известно о большем числе погибших",
-      "image": "https://www.amic.ru/images/news/news/554625_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "\"Ярче миллиардов солнц\". Взрыв сверхновой запечатлели на Алтае",
-      "link": "https://www.amic.ru/news/yarche-milliardov-solnc-vzryv-sverhnovoy-zapechatleli-na-altae-598722",
-      "date": "Sun, 13 Dec 2026",
-      "description": "Свет от него шел до Земли 50 млн лет",
-      "image": "https://www.amic.ru/images/news/news/598722_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "В России проработают особый подход к делам жертв телефонных аферистов",
-      "link": "https://www.amic.ru/news/v-rossii-prorabotayut-osobyy-podhod-k-delam-zhertv-telefonnyh-aferistov-598711",
-      "date": "Sun, 13 Dec 2026",
-      "description": "Инициатива включает обязательный осмотр переписки и психолого‑психиатрическую экспертизу",
-      "image": "https://www.amic.ru/images/news/news/560614_size2.jpg"
     }
   ]
 }
