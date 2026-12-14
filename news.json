@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14 23:01",
+  "updated": "2026-12-15 01:01",
   "categories": [
     "Мир",
     "Европа",
@@ -15,55 +15,55 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "В Нижегородской области впервые начал работу передвижной аптечный пункт",
-      "link": "https://tass.ru/obschestvo/28416077",
+      "title": "Патриарх Кирилл выразил соболезнования Си Цзиньпину из-за землетрясения в Ганьсу",
+      "link": "https://tass.ru/obschestvo/28416549",
       "date": "Mon, 14 Dec 2026",
-      "description": "За день аптека успела обслужить жителей трех населенных пунктов",
+      "description": "Предстоятель Русской Церкви пожелал скорейшего выздоровления раненым и крепости сил спасателям",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "В СФ призвали ускорить работу по проектам в сфере эксплуатации СИМ",
-      "link": "https://tass.ru/obschestvo/28416097",
+      "title": "В районе на Кубани восстановили электроснабжение, прерванное из-за снега",
+      "link": "https://tass.ru/proisshestviya/28416547",
       "date": "Mon, 14 Dec 2026",
-      "description": "",
+      "description": "Также продолжается работа по возобновлению подачи тепла в соцучреждениях",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Присяжные по делу Павла Христева и его банды должны ответить на 183 вопроса",
-      "link": "https://tass.ru/proisshestviya/28416095",
+      "title": "Путин призвал не допустить спекулятивных пузырей на фоне развития ИИ",
+      "link": "https://tass.ru/ekonomika/28416417",
       "date": "Mon, 14 Dec 2026",
-      "description": "",
+      "description": "Глобальные капиталовложения в искусственный интеллект в 2027 году могут превысить $4 трлн, отметил президент РФ",
+      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20251016/8529903.jpg"
+    },
+    {
+      "region": "Мир",
+      "source": "ТАСС",
+      "title": "Все больше компаний проходят второй этап ЭКГ-рейтинга",
+      "link": "https://tass.ru/obschestvo/28416543",
+      "date": "Mon, 14 Dec 2026",
+      "description": "Работникам предоставляются полисы ДМС, в том числе в рамках программы \"Врач в офисе\", для них организуют онлайн-занятия йогой, еже",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Награждение лауреатов премии ТАСС \"За верность\". Видеотрансляция",
-      "link": "https://tass.ru/obschestvo/28400415",
+      "title": "В Роскачестве назвали проблемные категории товаров по итогам 2026 года",
+      "link": "https://tass.ru/ekonomika/28416515",
       "date": "Mon, 14 Dec 2026",
-      "description": "ТАСС",
-      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20261209/9632439.jpg"
-    },
-    {
-      "region": "Мир",
-      "source": "ТАСС",
-      "title": "Баста не исключил второй части фильма о себе и съемок в Ростове-на-Дону",
-      "link": "https://tass.ru/obschestvo/28416009",
-      "date": "Mon, 14 Dec 2026",
-      "description": "По словам Василия Вакуленко, целью фильма является показать зрителю, что человек может пройти через внутренние терзания и прийти к",
+      "description": "Наиболее проблемными оказались школьные брюки для мальчиков, светодиодные лампочки и подушки",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Kurir: взрыв на заводе может приостановить производство ракет в Сербии",
-      "link": "https://tass.ru/ekonomika/28416087",
+      "title": "Трамп: США хотели бы продавать нефть всем странам",
+      "link": "https://tass.ru/ekonomika/28416541",
       "date": "Mon, 14 Dec 2026",
-      "description": "Как пишет газета, наиболее серьезные последствия инцидент будет иметь для предприятий \"Крушик\" из Валево и \"Први партизан\" из Ужиц",
+      "description": "Соединенные Штаты намерены активнее вести бизнес, заявил американский президент",
       "image": ""
     },
     {
@@ -96,6 +96,15 @@
     {
       "region": "Мир",
       "source": "BBC World",
+      "title": "Russia confirms Christmas and New Year ceasefires in Ukraine",
+      "link": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss",
+      "date": "Mon, 14 Dec 2026",
+      "description": "If the December and January ceasefires are observed, Ukraine will have a total of six days of respite.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e158/live/820f6680-f7d8-11f1-b390-bfacab8ed0b3.jpg"
+    },
+    {
+      "region": "Мир",
+      "source": "BBC World",
       "title": "Race to find survivors as dozens feared trapped in India coal mine",
       "link": "https://www.bbc.co.uk/news/articles/c32l5875vrpqo?at_medium=RSS&at_campaign=rss",
       "date": "Mon, 14 Dec 2026",
@@ -112,21 +121,39 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/af96/live/8e5b8e10-f782-11f1-8d39-35e8c7b540ed.jpg"
     },
     {
-      "region": "Мир",
-      "source": "BBC World",
-      "title": "At least 13 killed in armed attack in Colombia, president says",
-      "link": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss",
-      "date": "Mon, 14 Dec 2026",
-      "description": "No group has claimed responsibility for the shooting - the latest in a wave of separate attacks across the country.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d1a0/live/f7707480-f7cb-11f1-a177-cdd300155b36.jpg"
-    },
-    {
       "region": "Европа",
       "source": "DW Европа",
       "title": "DW",
       "link": "https://www.dw.com/russian/?maca=rus-rss-ru-eu-4384-rdf",
-      "date": "2026-12-14T15:38",
+      "date": "2026-12-14T17:19",
       "description": "News, Analysis and Service from Germany and Europe - in 30 Languages",
+      "image": ""
+    },
+    {
+      "region": "Европа",
+      "source": "DW Европа",
+      "title": "ЕС ввел санкции против иранских хакеров за атаки на супермаркеты",
+      "link": "https://www.dw.com/ru/ес-ввел-санкции-против-иранских-хакеров-за-атаки-на-супермаркеты/a-80222108?maca=rus-rss-ru-eu-4384-rdf",
+      "date": "2026-12-14T17:04",
+      "description": "ЕС ввел санкции против трех граждан Ирана и киберподразделения КСИР. По данным Брюсселя, иранские хакеры атаковали системы охлажде",
+      "image": ""
+    },
+    {
+      "region": "Европа",
+      "source": "DW Европа",
+      "title": "Военный эксперт: Нейтралитет",
+      "link": "https://www.dw.com/ru/военный-эксперт-нейтралитет-не-защита-от-гибридной-войны/a-80220382?maca=rus-rss-ru-eu-4384-rdf",
+      "date": "2026-12-14T16:24",
+      "description": "Могла ли Россия быть причастна к взрывам на сербском заводе? Эксперт по безопасности Никола Лунич говорит о возможных причинах тра",
+      "image": ""
+    },
+    {
+      "region": "Европа",
+      "source": "DW Европа",
+      "title": "Премьер-министр Тофан: РФ потеряла все экономические рычаги в Молдове",
+      "link": "https://www.dw.com/ru/премьер-министр-тофан-рф-потеряла-все-экономические-рычаги-в-молдове/a-80221518?maca=rus-rss-ru-eu-4384-rdf",
+      "date": "2026-12-14T15:38",
+      "description": "Россия лишилась экономических рычагов давления на Молдову, но продолжает влиять на происходящее в стране через пропаганду. Интервь",
       "image": ""
     },
     {
@@ -145,33 +172,6 @@
       "link": "https://www.dw.com/ru/мерц-на-саммите-g20-намерен-потребовать-от-путина-прекращения-войны/a-80220292?maca=rus-rss-ru-eu-4384-rdf",
       "date": "2026-12-14T14:25",
       "description": "На саммите G20 в Майами канцлер ФРГ Мерц намерен призвать Путина в ходе его подключения по видеосвязи прекратить войну против Укра",
-      "image": ""
-    },
-    {
-      "region": "Европа",
-      "source": "DW Европа",
-      "title": "ЕС расширил санкции против РФ: в списке",
-      "link": "https://www.dw.com/ru/ес-расширил-санкции-против-рф-в-списке-кириенко-и-пропагандисты/a-80219360?maca=rus-rss-ru-eu-4384-rdf",
-      "date": "2026-12-14T12:37",
-      "description": "ЕС ввел новые санкции против России за дезинформацию и вмешательство в дела других стран. В черный список попали чиновники Кремля ",
-      "image": ""
-    },
-    {
-      "region": "Европа",
-      "source": "DW Европа",
-      "title": "Взрывы на военном заводе в Сербии: последствия для оружейной отрасли",
-      "link": "https://www.dw.com/ru/взрывы-на-военном-заводе-в-сербии-последствия-для-оружейной-отрасли/a-80218445?maca=rus-rss-ru-eu-4384-rdf",
-      "date": "2026-12-14T12:34",
-      "description": "После взрывов на заводе Prva Iskra в Бариче погибли 14 человек, около 1800 пострадали. Почему он важен для ВПК страны, какую роль ",
-      "image": ""
-    },
-    {
-      "region": "Европа",
-      "source": "DW Европа",
-      "title": "Виталий Нягу",
-      "link": "https://www.dw.com/ru/виталий-нягу-новый-президент-приднестровья-что-ждет-регион/a-80216951?maca=rus-rss-ru-eu-4384-rdf",
-      "date": "2026-12-14T10:42",
-      "description": "Пятидесятилетний \"вице-премьер\" Виталий Нягу, ранее возглавлявший МВД и таможенную службу непризнанной ПМР, будет руководить Придн",
       "image": ""
     },
     {
@@ -213,20 +213,20 @@
     {
       "region": "США",
       "source": "NPR News",
+      "title": "Father remembers son killed in Milwaukee mosque shooting",
+      "link": "https://www.npr.org/2026/12/14/nx-s1-6077427/father-remembers-son-killed-in-milwaukee-mosque-shooting",
+      "date": "Mon, 14 Dec 2026",
+      "description": "Leila Fadel speaks with Yaseen Domineck, whose son was killed guarding the Islamic Dawah Center in Milwaukee.",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1024x683+0+0/resize/1024x683!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff5%2F08%2F5c4d09634140b7a80987920b0568%2Fgettyimages-2309011847-1.jpg"
+    },
+    {
+      "region": "США",
+      "source": "NPR News",
       "title": "Trump&apos;s Florida G20 summit begins Monday with some notable absences",
       "link": "https://www.npr.org/2026/12/14/nx-s1-6073806/trump-g20-global-summit",
       "date": "Mon, 14 Dec 2026",
       "description": "The Saudi Crown Prince is missing this year&apos;s summit. Russian President Vladimir Putin will only attend virtually, while Trum",
       "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4675x3116+0+0/resize/4675x3116!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fb8%2F4d%2Fdd047fa44df7847242feb321802b%2Fap26348063313718.jpg"
-    },
-    {
-      "region": "США",
-      "source": "NPR News",
-      "title": "Morning News Brief",
-      "link": "https://www.npr.org/2026/12/14/nx-s1-6071913/morning-news-brief",
-      "date": "Mon, 14 Dec 2026",
-      "description": "Trump hosts G20 leaders in Florida, How will Republicans use the last week on the legislative calendar, White House holds an unusu",
-      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6071913"
     },
     {
       "region": "Азия",
@@ -438,56 +438,74 @@
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "СБУ обвинила священников УПЦ в краже «скифского золота»",
-      "link": "https://lenta.ru/news/2026/12/14/sbu-obvinila-svyaschennikov-upts-v-krazhe-skifskogo-zolota/",
+      "title": "Две страны ввели режим ЧП из-за Эль-Ниньо",
+      "link": "https://lenta.ru/news/2026/12/14/dve-strany-vveli-rezhim-chp-iz-za-el-nino/",
       "date": "Mon, 14 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/assets/webpack/images/lenta_og.8735b949.png"
+      "image": "https://icdn.lenta.ru/images/2026/12/14/20/20261214202100005/pic_a8fa3cc5312f04c7b6423b6fc9721ea5.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "В России упала добыча одного из ключевых энергоносителей",
-      "link": "https://lenta.ru/news/2026/12/14/v-rossii-upala-dobycha-odnogo-iz-klyuchevyh-energonositeley/",
+      "title": "Необычный способ зимней рыбалки показали в России",
+      "link": "https://lenta.ru/news/2026/12/14/neobychnyy-sposob-zimney-rybalki-pokazali-v-rossii/",
       "date": "Mon, 14 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/14/18/20261214185719625/pic_464a60930b5edf63441aca937350508b.jpeg"
+      "image": "https://icdn.lenta.ru/images/2026/12/14/20/20261214200457552/pic_5c28b784d752ef1bfb1b44525a1c8246.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Бывший советник главы российского региона признался в госизмене",
-      "link": "https://lenta.ru/news/2026/12/14/byvshiy-sovetnik-glavy-rossiyskogo-regiona-priznalsya-v-gosizmene/",
+      "title": "Зеленский отправил главу Нацбанка в отставку",
+      "link": "https://lenta.ru/news/2026/12/14/zelenskiy-otpravil-glavu-natsbanka-v-otstavku/",
       "date": "Mon, 14 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/14/18/20261214185025527/pic_e41c998c8a557b5ea83e4d0775ae78e0.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/14/20/20261214205026754/pic_88cbf2f8289a212bbe60a62d8a84db08.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "В Госдуме ответили на заявление Каллас о России",
-      "link": "https://lenta.ru/news/2026/12/14/v-gosdume-otvetili-na-zayavlenie-kallas-o-rossii/",
+      "title": "В России создали нейросеть для развития и восстановления речи",
+      "link": "https://lenta.ru/news/2026/12/14/v-rossii-sozdali-neyroset-dlya-razvitiya-i-vosstanovleniya-rechi/",
       "date": "Mon, 14 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/14/18/20261214184325492/pic_6b4c6da41e689baea5f0cf0248c062b9.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/14/19/20261214195006815/pic_b1bd46a7f909fd598b7f6b427748d6c5.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Путин впервые за семь лет примет участие в саммите G20. Почему там не будет Украины и как эта встреча изменит расклад сил в мире?",
-      "link": "https://lenta.ru/news/2026/12/14/long-sammit-g20/",
+      "title": "На Камчатке спасатель на спине перенес попавшего в водную ловушку 85-летнего рыбака",
+      "link": "https://lenta.ru/news/2026/12/14/na-kamchatke-spasatel-na-spine-perenes-popavshego-v-vodnuyu-lovushku-85-letnego-rybaka/",
       "date": "Mon, 14 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/14/14/20261214143231832/pic_f08f3e4fa821ddd8a17e70e764a9169f.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/14/20/20261214203500960/pic_688720e850bbb29cafce563f957d1d4b.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Скончавшегося экс-заместителя Силуанова назвали главным переговорщиком по долгу СССР",
-      "link": "https://lenta.ru/news/2026/12/14/skonchavshegosya-eks-zamestitelya-siluanova-nazvali-glavnym-peregovorschikom-po-dolgu-sssr/",
+      "title": "Меган Фокс в нижнем белье снялась с полуголым Микеле Морроне",
+      "link": "https://lenta.ru/news/2026/12/14/megan-foks-v-nizhnem-belie-snyalas-s-polugolym-mikele-morrone/",
       "date": "Mon, 14 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/14/18/20261214183034205/pic_b84c87126ffd957cbb6e3ce01e074d7f.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/14/15/20261214154134050/pic_cecd61997caa5b9bb6642a38fa4e3880.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "Такой день. Новый 22-й пакет санкций и найденные тела утонувших в Оби мужчин",
+      "link": "https://www.amic.ru/news/takoy-den-598828",
+      "date": "Mon, 14 Dec 2026",
+      "description": "О главных событиях России и Алтайского края за 14 декабря",
+      "image": "https://www.amic.ru/images/news/news/598828_size2.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "Для школ и детских садов Крыма закупили более 450 генераторов в этом году",
+      "link": "https://www.amic.ru/news/dlya-shkol-i-detskih-sadov-kryma-zakupili-466-generatorov-v-etom-godu-598830",
+      "date": "Mon, 14 Dec 2026",
+      "description": "В 2027-м администрацией города Ялты планируется закупить еще 24",
+      "image": "https://www.amic.ru/images/news/news/538933_size2.jpg"
     },
     {
       "region": "Барнаул",
@@ -524,24 +542,6 @@
       "date": "Mon, 14 Dec 2026",
       "description": "Схему движения поменяли 11 составов",
       "image": "https://www.amic.ru/images/news/news/549630_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "В Барнауле сотрудники МЧС спасли шесть человек во время пожара",
-      "link": "https://www.amic.ru/news/v-barnaule-sotrudniki-mchs-spasli-shest-chelovek-vo-vremya-pozhara-598827",
-      "date": "Mon, 14 Dec 2026",
-      "description": "Возгорание в девятиэтажке потушили",
-      "image": "https://www.amic.ru/images/news/news/598827_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "В зоне СВО введут режим прекращения огня во время новогодних и рождественских праздников",
-      "link": "https://www.amic.ru/news/vo-vremya-novogodnih-i-rozhdestvenskih-prazdnikov-v-zone-svo-vvedut-rezhim-prekrascheniya-ognya-598826",
-      "date": "Mon, 14 Dec 2026",
-      "description": "Такое решение принял Владимир Путин",
-      "image": "https://www.amic.ru/images/news/news/562334_size2.jpg"
     }
   ]
 }
