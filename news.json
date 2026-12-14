@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14 13:01",
+  "updated": "2026-12-14 15:01",
   "categories": [
     "Мир",
     "Европа",
@@ -15,56 +15,65 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "В работе Instagram в США произошел сбой",
-      "link": "https://tass.ru/ekonomika/28413911",
+      "title": "Le Monde: более половины F-16 ВСУ находятся за пределами Украины",
+      "link": "https://tass.ru/mezhdunarodnaya-panorama/28414341",
       "date": "Mon, 14 Dec 2026",
-      "description": "По данным портала Downdetector, более 34,4 тыс. человек отметили неполадки в работе сервиса",
+      "description": "Истребители проходят техобслуживание из-за повышенного износа, пишет газета",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Балицкий: ВСУ знали, что в атакованной машине ехал запорожский омбудсмен",
-      "link": "https://tass.ru/proisshestviya/28413851",
+      "title": "ЕС намерен запретить выдачу виз командам и индивидуальным спортсменам из РФ",
+      "link": "https://tass.ru/mezhdunarodnaya-panorama/28414269",
       "date": "Mon, 14 Dec 2026",
-      "description": "Николай Мирошниченко получил ушиб плеча, когда выпрыгивал из автомобиля",
-      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20260216/8819501.jpg"
-    },
-    {
-      "region": "Мир",
-      "source": "ТАСС",
-      "title": "CNN: Трамп подарит участникам саммита G20 наборы клюшек для гольфа",
-      "link": "https://tass.ru/mezhdunarodnaya-panorama/28413905",
-      "date": "Mon, 14 Dec 2026",
-      "description": "Поданным телекомпании, делегациям рекомендовали подготовить достаточно вместительные для подарков транспортные средства",
+      "description": "Ограничение станет частью 22-го пакета санкций Евросоюза, заявила глава дипслужбы ЕС Кая Каллас",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "В течение недели ожидается спокойная геомагнитная обстановка",
-      "link": "https://tass.ru/kosmos/28413907",
+      "title": "В Анкаре опровергли данные о передаче Джакарте самолета в рамках сделки по С-400",
+      "link": "https://tass.ru/mezhdunarodnaya-panorama/28414319",
       "date": "Mon, 14 Dec 2026",
-      "description": "Вероятность магнитных бурь в течение недели не превысит 26%",
+      "description": "Упомянутая сделка представляет собой исключительно коммерческую продажу, осуществленную в соответствии с рыночными условиями, отме",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "В РАН предложили запустить экспрессы для доставки ученых к СКИФ",
-      "link": "https://tass.ru/nauka/28413843",
-      "date": "Mon, 14 Dec 2026",
-      "description": "Директор Института ядерной физики СО РАН Павел Логачев отметил, что нужно запустить из регионов Сибири к Сибирскому кольцевому ист",
-      "image": ""
-    },
-    {
-      "region": "Мир",
-      "source": "ТАСС",
-      "title": "При атаке ВСУ на Валуйки число пострадавших выросло до 18",
-      "link": "https://tass.ru/proisshestviya/28413895",
+      "title": "В Таганроге при атаке ВСУ пострадали три человека",
+      "link": "https://tass.ru/proisshestviya/28414339",
       "date": "Mon, 14 Dec 2026",
       "description": "",
       "image": ""
+    },
+    {
+      "region": "Мир",
+      "source": "ТАСС",
+      "title": "В главной библиотеке ДНР потушили пожар",
+      "link": "https://tass.ru/proisshestviya/28414317",
+      "date": "Mon, 14 Dec 2026",
+      "description": "Никто не пострадал",
+      "image": ""
+    },
+    {
+      "region": "Мир",
+      "source": "ТАСС",
+      "title": "В Петербурге задержали россиянина за подготовку теракта с использованием БПЛА",
+      "link": "https://tass.ru/proisshestviya/28414337",
+      "date": "Mon, 14 Dec 2026",
+      "description": "",
+      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20261214/9644001.jpg"
+    },
+    {
+      "region": "Мир",
+      "source": "BBC World",
+      "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+      "link": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
+      "date": "Mon, 14 Dec 2026",
+      "description": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0c69/live/792a4350-f760-11f1-8606-dbcf1cda6cae.jpg"
     },
     {
       "region": "Мир",
@@ -78,11 +87,11 @@
     {
       "region": "Мир",
       "source": "BBC World",
-      "title": "Israel's new foreign minister says suffering of Gazans is 'human tragedy'",
-      "link": "https://www.bbc.co.uk/news/articles/c6p9d3n7981ro?at_medium=RSS&at_campaign=rss",
-      "date": "Sun, 13 Dec 2026",
-      "description": "In his first major speech, Yair Lapid says the plight of Palestinians in the Strip \"contributed nothing to Israel's security\".",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/20a8/live/b489eaa0-f714-11f1-a901-6b7ba727c513.jpg"
+      "title": "Trump to host new Israeli PM in Florida next week",
+      "link": "https://www.bbc.co.uk/news/articles/cqn7046m1k77o?at_medium=RSS&at_campaign=rss",
+      "date": "Mon, 14 Dec 2026",
+      "description": "It will be the first meeting with Trump the since the former military chief won enough support from Israeli MPs to form a governme",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2853/live/989cc370-f779-11f1-ba1c-cb8c1304de57.jpg"
     },
     {
       "region": "Мир",
@@ -109,16 +118,7 @@
       "link": "https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&at_campaign=rss",
       "date": "Sun, 13 Dec 2026",
       "description": "Australia's image of itself - a harmonious, safe nation - remains shattered by the tragedy.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ff76/live/da07a8b0-f752-11f1-8195-9b194497d3ab.jpg"
-    },
-    {
-      "region": "Мир",
-      "source": "BBC World",
-      "title": "Canada's former Prime Minister Paul Martin dies aged 88",
-      "link": "https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o?at_medium=RSS&at_campaign=rss",
-      "date": "Mon, 14 Dec 2026",
-      "description": "Prime Minister Mark Carney said Martin \"was devoted to his country and leaves an extraordinary legacy of public service\".",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0443/live/49752f90-f75a-11f1-b627-5d0a472f14c5.jpg"
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b255/live/2ffc3a50-f78b-11f1-a177-cdd300155b36.jpg"
     },
     {
       "region": "Европа",
@@ -177,6 +177,15 @@
     {
       "region": "США",
       "source": "NPR News",
+      "title": "Earthquake in China kills at least 61 as rescuers search in freezing temperatures",
+      "link": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china",
+      "date": "Mon, 14 Dec 2026",
+      "description": "A strong earthquake struck northwestern China early Monday, killing at least 61 people, according to state media. Rescuers searche",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3554x2304+0+0/resize/3554x2304!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ffb%2F96%2F9f3ac2b240f299990eb5895632c2%2Fap26348098880608.jpg"
+    },
+    {
+      "region": "США",
+      "source": "NPR News",
       "title": "After 8 days on the lam in an Indian forest, an escaped tiger has been captured",
       "link": "https://www.npr.org/2026/12/13/nx-s1-6077505/tiger-caught-india",
       "date": "Sun, 13 Dec 2026",
@@ -220,66 +229,57 @@
       "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8289x5526+0+0/resize/8289x5526!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F3d%2Fad%2F21335c474d44b3d179ab6fac711d%2Fap26320668632466.jpg"
     },
     {
-      "region": "США",
-      "source": "NPR News",
-      "title": "Protest against Israel&apos;s new government leads to arrests",
-      "link": "https://www.npr.org/2026/12/13/nx-s1-6077374/protest-against-israels-new-government",
-      "date": "Sun, 13 Dec 2026",
-      "description": "Police in Israel arrested people blocking Tel Aviv&apos;s main highway during protest against Gadi Eisenkot&apos;s new government,",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6627x4418+0+0/resize/6627x4418!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa8%2F26%2F72b73fda4a80a501f7ed25205ddc%2Fap26346754469246.jpg"
-    },
-    {
       "region": "Азия",
       "source": "Straits Times",
-      "title": "India’s IndiGo cancels over 230 flights, delays 870 due to Microsoft service outage",
-      "link": "https://www.straitstimes.com/asia/south-asia/indias-indigo-cancels-over-230-flights-delays-870-due-to-microsoft-service-outage",
+      "title": "Leader of ‘Luffy’ crime ring sentenced to death over Japan robberies",
+      "link": "https://www.straitstimes.com/asia/east-asia/leader-of-luffy-crime-ring-sentenced-to-death-over-japan-robberies",
       "date": "Mon, 14 Dec 2026",
-      "description": "A global Microsoft service outage affected Indigo's reservation system, according to India's largest airline.",
+      "description": "This marks the first time the death penalty has been handed down for a robbery resulting in the death of a single victim.",
       "image": ""
     },
     {
       "region": "Азия",
       "source": "Straits Times",
-      "title": "South Korea’s top court upholds ex-minister’s jail term in martial law case",
-      "link": "https://www.straitstimes.com/asia/east-asia/south-koreas-top-court-upholds-ex-ministers-jail-term-in-martial-law-case",
+      "title": "Volkswagen loses Indian court fight over record US$1.2 billion tax bill",
+      "link": "https://www.straitstimes.com/asia/south-asia/volkswagen-loses-indian-court-fight-over-record-us1-2-billion-tax-bill",
       "date": "Mon, 14 Dec 2026",
-      "description": "In May, an appeals court increased former interior minister Lee Sang-min’s sentence from seven to nine years.",
+      "description": "The court gave Volkswagen six weeks to respond to the tax authorities’ notice.",
       "image": ""
     },
     {
       "region": "Азия",
       "source": "Straits Times",
-      "title": "Misleading jobs lure South-east Asians to Russia’s front lines",
-      "link": "https://www.straitstimes.com/asia/se-asia/misleading-jobs-lure-south-east-asians-to-russias-front-lines",
+      "title": "South Korea appoints minister despite ‘dirtiest races’ remark",
+      "link": "https://www.straitstimes.com/asia/east-asia/south-korea-appoints-minister-despite-dirtiest-races-remark",
       "date": "Mon, 14 Dec 2026",
-      "description": "Russia is increasingly turning to recruits from across Africa, Asia and Latin America to power its war machine.",
+      "description": "South Korea’s President Lee Jae Myung formally approved the appointment of Han Jun-ho.",
       "image": ""
     },
     {
       "region": "Азия",
       "source": "Straits Times",
-      "title": "Teenage girl in India swallows mobile phone to hide device from mum",
-      "link": "https://www.straitstimes.com/asia/south-asia/teenage-girl-in-india-swallows-mobile-phone-to-hide-device-from-mum",
+      "title": "Trump gathers world leaders in south Florida for G20 summit",
+      "link": "https://www.straitstimes.com/asia/trump-gathers-world-leaders-in-south-florida-for-g20-summit",
       "date": "Mon, 14 Dec 2026",
-      "description": "She swallowed the phone after her mother caught her talking to her boyfriend on the device.",
+      "description": "DORAL, Florida, Dec 14 - US President Donald Trump will be at center stage on Monday when he hosts leaders from the Group of 20 na",
       "image": ""
     },
     {
       "region": "Азия",
       "source": "Straits Times",
-      "title": "China to open new Xiamen airport just across from Taiwan in January",
-      "link": "https://www.straitstimes.com/asia/east-asia/china-to-open-new-xiamen-airport-just-across-from-taiwan-in-january",
+      "title": "Taiwan says US military exchanges form ‘cornerstone’ of regional peace",
+      "link": "https://www.straitstimes.com/asia/east-asia/taiwan-says-us-military-exchanges-form-cornerstone-of-regional-peace",
       "date": "Mon, 14 Dec 2026",
-      "description": "The airport's 550,000-sq-m terminal is the single largest terminal building in Fujian and will feature dual-runway operations.",
+      "description": "Defence Minister Wellington Koo said a close military relationship served both Taiwan and the US.",
       "image": ""
     },
     {
       "region": "Азия",
       "source": "Straits Times",
-      "title": "Jumbo onigiri rice balls gain popularity in Japan amid rising inflation",
-      "link": "https://www.straitstimes.com/asia/east-asia/jumbo-onigiri-rice-balls-gain-popularity-in-japan-amid-rising-inflation",
+      "title": "South Korea to launch free home-grown AI service in challenge to foreign rivals",
+      "link": "https://www.straitstimes.com/asia/east-asia/south-korea-to-launch-free-homegrown-ai-service-in-challenge-to-foreign-rivals",
       "date": "Mon, 14 Dec 2026",
-      "description": "Once overlooked, the items have become hit products amid soaring inflation.",
+      "description": "It is rolling out the service with telecom companies SK Telecom and KT, as well as Kakao.",
       "image": ""
     },
     {
@@ -339,209 +339,209 @@
     {
       "region": "Таиланд",
       "source": "The Thaiger",
-      "title": "SAS launches direct seasonal routes to Krabi and Phuket",
-      "link": "https://thethaiger.com/hot-news/tourism/sas-copenhagen-direct-flights-krabi-phuket",
+      "title": "Warangkana mamed preferred candidate for Thai Airways CEO",
+      "link": "https://thethaiger.com/news/business/warangkana-to-become-first-female-ceo-for-thai-airways",
       "date": "Mon, 14 Dec 2026",
-      "description": "Scandinavian Airlines' first Copenhagen flights landed in Krabi on December 9 and Phuket on December 10, with seasonal services ru",
-      "image": "https://thethaiger.com/wp-content/uploads/2026/12/Thaiger-News-Cover-Picture-with-Template-2026-12-14T114955.095.jpg"
+      "description": "Thai Airways' selection committee chose aviation business chief Warangkana Luerojwong for CEO, and the board votes on December 25",
+      "image": "https://thethaiger.com/wp-content/uploads/2026/12/Thaiger-News-Cover-Picture-with-Template-2026-12-14T145335.210.jpg"
     },
     {
       "region": "Таиланд",
       "source": "The Thaiger",
-      "title": "British driver leaves crashed car in Rayong ditch, saying he will buy new car",
-      "link": "https://thethaiger.com/news/eastern-thailand/british-driver-leaves-car-in-ditch-after-crash-in-rayong",
+      "title": "Phuket sea sport crew helps disabled Russian enjoy sofa boat",
+      "link": "https://thethaiger.com/news/phuket/phuket-sea-sport-crew-helps-disabled-russian-enjoy-sofa-boat",
       "date": "Mon, 14 Dec 2026",
-      "description": "A British driver had minor injuries after his car slid into a central reservation ditch in Klaeng, Rayong. He told rescuers he wou",
-      "image": "https://thethaiger.com/wp-content/uploads/2026/12/Thaiger-News-Cover-Picture-with-Template-2026-12-14T111203.635.jpg"
+      "description": "Staff at a Karon Beach water sports team lifted a Russian woman who cannot walk onto a jet ski-towed sofa boat so she could ride o",
+      "image": "https://thethaiger.com/wp-content/uploads/2026/12/Thaiger-News-Cover-Picture-with-Template-2026-12-14T142031.658.jpg"
     },
     {
       "region": "Таиланд",
       "source": "The Thaiger",
-      "title": "Mahan Air halts Tehran flights to Bangkok and Phuket, citing Thai permits",
-      "link": "https://thethaiger.com/news/national/mahan-air-halts-tehran-flights-to-bangkok-and-phuket-citing-thai-permits",
+      "title": "Pattaya suitcase murder accused gets disability pay in jail",
+      "link": "https://thethaiger.com/news/pattaya/pattaya-suitcase-murder-accused-disability-payouts-verdict",
       "date": "Mon, 14 Dec 2026",
-      "description": "Iran&#8217;s Mahan Air has stopped flying directly between Tehran and Thailand this week, telling travel agents that Thai aviation",
-      "image": "https://thethaiger.com/wp-content/uploads/2026/12/mahan-tehran-bangkok-phuket-suspended-cover.jpg"
+      "description": "Australian Simon Peter Carman denies murdering a 17 year old girl in Pattaya and told reporters he still receives A$7,000 a month.",
+      "image": "https://thethaiger.com/wp-content/uploads/2026/12/pattaya-suitcase-murder-1.jpg"
     },
     {
       "region": "Таиланд",
       "source": "The Thaiger",
-      "title": "Chinese couple and Thai man held in Bangkok fake father probe",
-      "link": "https://thethaiger.com/news/bangkok/chinese-held-for-fake-father-scheme-and-nominee-companies",
+      "title": "Foreign man arrested over clothing theft at Phuket hotel",
+      "link": "https://thethaiger.com/news/phuket/foreign-man-arrested-over-clothing-theft-at-phuket-hotel",
       "date": "Mon, 14 Dec 2026",
-      "description": "Police say DNA tests show a Chinese couple are the parents of a boy registered to a Thai man, and they have linked the husband to",
-      "image": "https://thethaiger.com/wp-content/uploads/2026/12/Thaiger-News-Cover-Picture-with-Template-2026-12-14T103724.504.jpg"
+      "description": "A foreign tourist was arrested after allegedly stealing clothes from a hotel in Patong, Phuket, while appearing to be under the in",
+      "image": "https://thethaiger.com/wp-content/uploads/2026/12/Thaiger-News-Cover-Picture-with-Template-2026-12-14T133054.739.jpg"
     },
     {
       "region": "Таиланд",
       "source": "The Thaiger",
-      "title": "Survey suggests confidence in Anutin&#8217;s government has slipped",
-      "link": "https://thethaiger.com/hot-news/politics/anutin-survey-suggests-confidence-in-government-has-slipped",
+      "title": "Facebook, Instagram and WhatsApp hit by outage in Thailand and worldwide",
+      "link": "https://thethaiger.com/hot-news/technology/facebook-instagram-whatsapp-outage-thailand",
       "date": "Mon, 14 Dec 2026",
-      "description": "People who followed the no-confidence debate rated the government 3.72 out of 10 and the opposition 6.79, after Anutin and 17 mini",
-      "image": "https://thethaiger.com/wp-content/uploads/2026/12/anutin-survey.jpg"
+      "description": "",
+      "image": "https://thethaiger.com/wp-content/uploads/2026/12/facebook-instagram-whatsapp-outage-thailand-cover.jpg"
     },
     {
       "region": "Таиланд",
       "source": "The Thaiger",
-      "title": "Bangkok road closures announced for December 15-19 during royal cremation ceremony",
-      "link": "https://thethaiger.com/news/bangkok/bangkok-road-closures-announced-for-december-15-19-during-royal-cremation-ceremony",
+      "title": "Why some retirees in Thailand slide into heavy drinking, and where to get help",
+      "link": "https://thethaiger.com/guides/best-of/health/retirees-in-thailand-heavy-drinking-help",
       "date": "Mon, 14 Dec 2026",
-      "description": "Bangkok Metropolitan Police Bureau will close several roads around Sanam Luang and the Grand Palace from December 15 to 19 to faci",
-      "image": "https://thethaiger.com/wp-content/uploads/2026/12/Thaiger-News-Cover-Picture-with-Template-2026-12-14T100935.129.jpg"
+      "description": "Retirees who move to Thailand can slide into heavy drinking, and the path towards alcohol addiction is easy to miss until health p",
+      "image": "https://thethaiger.com/wp-content/uploads/2026/12/image-1-web-20.jpg"
     },
     {
       "region": "Таиланд",
       "source": "Khaosod English",
-      "title": "Seven Cambodian migrants intercepted at Sa Kaeo border, guide escapes",
-      "link": "https://www.khaosodenglish.com/news/2026/12/14/seven-cambodian-migrants-intercepted-at-sa-kaeo-border-guide-escapes/",
+      "title": "Mysterious man targets local cars with paint remover in Samut Prakan",
+      "link": "https://www.khaosodenglish.com/news/2026/12/14/mysterious-man-targets-local-cars-with-paint-remover-in-samut-prakan/",
       "date": "Mon, 14 Dec 2026",
-      "description": "SA KAEO — Thai paramilitary rangers intercepted seven Cambodian migrants accompanied by two children after they allegedly crossed",
-      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/Seven-Cambodian-migrants-intercepted-at-Sa-Kaeo-border-guide-escapes.jpg"
+      "description": "SAMUT PRAKAN — 14 December 2026, residents along the entire street were left alarmed after a mysterious man went around spraying p",
+      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/WEB-Paint-remover-2-1.jpg"
     },
     {
       "region": "Таиланд",
       "source": "Khaosod English",
-      "title": "Cambodian man stabbed in Pattaya after online dispute with Myanmar group",
-      "link": "https://www.khaosodenglish.com/news/crimecourtscalamity/2026/12/14/cambodian-man-stabbed-in-pattaya-after-online-dispute-with-myanmar-group/",
+      "title": "Thailand weighs 180-day notice for online marketplace fee hikes",
+      "link": "https://www.khaosodenglish.com/tech/2026/12/14/thailand-weighs-180-day-notice-for-online-marketplace-fee-hikes/",
       "date": "Mon, 14 Dec 2026",
-      "description": "A 21-year-old Cambodian man was stabbed during a confrontation with a group of Myanmar nationals at Bali Hai Pier in Pattaya early",
-      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/news179997_Hs5BiOdBY51797216828.jpeg"
+      "description": "BANGKOK — 14 December 2026, Deputy Prime Minister and Commerce Minister Suphajee Suthumpun says the government is seeking to preve",
+      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/0-feat-21.jpg"
     },
     {
       "region": "Таиланд",
       "source": "Khaosod English",
-      "title": "Meta&#8217;s platforms, Instagram, Facebook, WhatsApp, and more down for thousands of users",
-      "link": "https://www.khaosodenglish.com/news/2026/12/14/metas-platforms-instagram-facebook-whatsapp-and-more-down-for-thousands-of-users/",
+      "title": "Wife kills husband with shovel before burning his remains and burying them",
+      "link": "https://www.khaosodenglish.com/news/2026/12/14/wife-kills-husband-with-shovel-before-burning-his-remains-and-burying-them/",
       "date": "Mon, 14 Dec 2026",
-      "description": "Meta’s Instagram, Facebook, WhatsApp and Muse saw a spike in outage reports on Monday, with thousands of users reporting problems",
-      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/0-feat-19.jpg"
+      "description": "CHIANG MAI — 14 December 2026, a 36-year-old woman told police in Doi Saket district that she killed her husband with an iron shov",
+      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/Wife-kills-husband-web-1_0.jpg"
     },
     {
       "region": "Таиланд",
       "source": "Khaosod English",
-      "title": "Unoccupied house catches fire in Trat after years without residents",
-      "link": "https://www.khaosodenglish.com/news/2026/12/14/unoccupied-house-catches-fire-in-trat-after-years-without-residents/",
+      "title": "How Thailand won the right to host Tomorrowland",
+      "link": "https://www.khaosodenglish.com/featured/2026/12/14/how-thailand-won-the-right-to-host-tomorrowland/",
       "date": "Mon, 14 Dec 2026",
-      "description": "TRAT — 14 December 2026, a vacant house that had been unoccupied for years caught fire, accompanied by a loud explosion-like noise",
-      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/WEB-House-fire-Trat.jpg"
+      "description": "The three-day festival brought an estimated 150,000 visitors to Chonburi, with organisers and officials counting on international",
+      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/958154087_1431222905518469_6215700615414353480_n-scaled.jpg"
     },
     {
       "region": "Таиланд",
       "source": "Khaosod English",
-      "title": "Police arrest suspect in alleged 200-million-baht fake stock-trading scam",
-      "link": "https://www.khaosodenglish.com/news/2026/12/14/police-arrest-suspect-in-alleged-200-million-baht-fake-stock-trading-scam/",
+      "title": "Fire breaks out at Chachoengsao chemical warehouse after March blaze",
+      "link": "https://www.khaosodenglish.com/news/2026/12/14/fire-breaks-out-at-chachoengsao-chemical-warehouse-after-march-blaze/",
       "date": "Mon, 14 Dec 2026",
-      "description": "SARABURI — 14 December 2026, Central Investigation Bureau police have arrested a 37-year-old man in connection with an alleged fak",
-      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/936062326_41064419989838344_8326524693640487644_n.jpg"
+      "description": "CHACHOENGSAO — 14 December 2026, A fire broke out at a chemical warehouse formerly used to manufacture paint thinner in Ban Pho di",
+      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/0-feat-20.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Разноцветные метеоры озарили небо над Россией и попали на видео",
-      "link": "https://lenta.ru/news/2026/12/14/raznotsvetnye-meteory-ozarili-nebo-nad-rossiey-i-popali-na-video/",
+      "title": "Названы последствия удара «Сармата» по Британии",
+      "link": "https://lenta.ru/news/2026/12/14/nazvany-posledstviya-udara-sarmata-po-britanii/",
       "date": "Mon, 14 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/14/08/20261214083710429/pic_003e08ca3e6b05775cb33b0f60685b31.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/14/09/20261214093928223/pic_cdca6cb658dd94b863bc253f5bf932c8.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Стало известно о поставках Су-57Э за рубеж",
-      "link": "https://lenta.ru/news/2026/12/14/stalo-izvestno-o-postavkah-su-57e-za-rubezh/",
+      "title": "Стало известно о попытках США утихомирить Зеленского",
+      "link": "https://lenta.ru/news/2026/12/14/stalo-izvestno-o-popytkah-ssha-utihomirit-zelenskogo/",
       "date": "Mon, 14 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/14/08/20261214084933533/pic_83199a432d46fdb9872f6f6f1d9a8a05.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/14/10/20261214104509478/pic_aa077f7c3f9cf7bdd1d75ae7cf208850.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Токаев обсудил с Рубио перспективы сближения с США",
-      "link": "https://lenta.ru/news/2026/12/14/tokaev-obsudil-s-rubio-perspektivy-sblizheniya-s-ssha/",
+      "title": "Навка высказалась о переходе сына Плющенко в сборную Азербайджана",
+      "link": "https://lenta.ru/news/2026/12/14/navka-vyskazalas-o-perehode-syna-plyuschenko-v-sbornuyu-azerbaydzhana/",
       "date": "Mon, 14 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/14/08/20261214085037521/pic_ac557a5a8a0bfbc2f0432e6796b4076e.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/14/10/20261214100918259/pic_5c26383a92ea89001ce59a3293f5d3ad.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Россия испытала новую систему группового управления БПЛА",
-      "link": "https://lenta.ru/news/2026/12/14/rossiya-ispytala-novuyu-sistemu-gruppovogo-upravleniya-bpla/",
+      "title": "Коростелев обогнал Клебо на этапе Кубка мира",
+      "link": "https://lenta.ru/news/2026/12/14/korostelev-obognal-klebo-na-etape-kubka-mira/",
       "date": "Mon, 14 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/14/08/20261214085227829/pic_5f749277b3e431bc543dd57a9f9c7b03.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/14/10/20261214105015891/pic_dcd9c4501aac6be49545ec724ee1d61d.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Тысячи россиян лишились воды",
-      "link": "https://lenta.ru/news/2026/12/14/tysyachi-rossiyan-lishilis-vody/",
+      "title": "Накашима выиграл итоговый турнир UTS и стал чемпионом серии",
+      "link": "https://lenta.ru/news/2026/12/14/nakashima-vyigral-itogovyy-turnir-uts-i-stal-chempionom-serii/",
       "date": "Mon, 14 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/14/08/20261214084609014/pic_fdbbacc2ea720f5f0a8f0b5579fa3e4f.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/14/10/20261214104807315/pic_447e637a2ba9b45ff286129ba0a39953.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Европейским лидерам предрекли неловкое взаимодействие с Трампом",
-      "link": "https://lenta.ru/news/2026/12/14/evropeyskim-lideram-predrekli-nelovkoe-vzaimodeystvie-s-trampom/",
+      "title": "Апелляция «Манчестер Сити» начнет рассматриваться в Лондоне",
+      "link": "https://lenta.ru/news/2026/12/14/apellyatsiya-manchester-siti-nachnet-rassmatrivatsya-v-londone/",
       "date": "Mon, 14 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/14/08/20261214084656596/pic_1fae8352c61ca6ee2d7e4d52d0457fc8.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/14/10/20261214104846511/pic_05f242d32051cfef6014773607281e17.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "В Барнауле потратят больше денег на безопасность и удобство пляжа на острове Помазкин",
-      "link": "https://www.amic.ru/news/v-barnaule-potratyat-bolshe-deneg-na-bezopasnost-i-udobstvo-plyazha-na-ostrove-pomazkin-598772",
+      "title": "Россиянам рассказали, сколько можно заработать в новогоднюю ночь",
+      "link": "https://www.amic.ru/news/rossiyanam-rasskazali-skolko-mozhno-zarabotat-v-novogodnyuyu-noch-598785",
       "date": "Mon, 14 Dec 2026",
-      "description": "Власти увеличат число спасателей, отремонтируют подъездную дорогу и рассмотрят запуск автобусного маршрута",
-      "image": "https://www.amic.ru/images/news/news/484538_size2.jpg"
+      "description": "Для тех, кто ищет разовую подработку, новогодние сутки — один из самых простых способов получить деньги без долгосрочных обязатель",
+      "image": "https://www.amic.ru/images/news/news/596972_size2.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "Стало еще меньше. Алтай оказался в конце рейтинга регионов по доступности электроэнергии",
-      "link": "https://www.amic.ru/news/stalo-esche-menshe-altay-okazalsya-v-konce-reytinga-regionov-po-dostupnosti-elektroenergii-598769",
+      "title": "Водолазы обнаружили тела двух мужчин, утонувших в Оби",
+      "link": "https://www.amic.ru/news/vodolazy-obnaruzhili-tela-dvuh-muzhchin-utonuvshih-v-obi-598795",
       "date": "Mon, 14 Dec 2026",
-      "description": "В крае на среднюю зарплату можно приобрести 8602 кВт⋅ч — это на 126 кВт⋅ч меньше, чем полгода назад",
-      "image": "https://www.amic.ru/images/news/news/557164_size2.jpg"
+      "description": "На легковом автомобиле они выехали на неокрепший лед",
+      "image": "https://www.amic.ru/images/news/news/598795_size2.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "В России арестовали топ‑менеджера НАМИ, причастного к созданию Aurus",
-      "link": "https://www.amic.ru/news/v-rossii-arestovali-topmenedzhera-nami-prichastnogo-k-sozdaniyu-aurus-598770",
+      "title": "Мессенджер Max вернулся на iPhone под названием Teens",
+      "link": "https://www.amic.ru/news/messendzher-max-vernulsya-na-iphone-pod-nazvaniem-teens-598792",
       "date": "Mon, 14 Dec 2026",
-      "description": "Денису Ендачеву грозит до десяти лет тюрьмы за мошенничество с бюджетными средствами",
-      "image": "https://www.amic.ru/images/news/news/598770_size2.jpg"
+      "description": "В приложении доступны чаты, звонки и другие основные функции",
+      "image": "https://www.amic.ru/images/news/news/577589_size2.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "В Госдуме объяснили, кто может уйти в отпуск в любое удобное время",
-      "link": "https://www.amic.ru/news/v-gosdume-obyasnili-kto-mozhet-uyti-v-otpusk-v-lyuboe-udobnoe-vremya-598765",
+      "title": "Агрегаторы такси интегрируют с системой \"Антифрод\" для охоты за мошенниками",
+      "link": "https://www.amic.ru/news/agregatory-taksi-integriruyut-s-sistemoy-antifrod-dlya-ohoty-za-moshennikami-598781",
       "date": "Mon, 14 Dec 2026",
-      "description": "Депутат Госдумы Екатерина Стенякина перечислила льготные категории работников",
-      "image": "https://www.amic.ru/images/news/news/585345_size2.jpg"
+      "description": "Система будет анализировать поездки и поведение участников сервиса, чтобы оперативно фиксировать подозрительные заказы, фейковые а",
+      "image": "https://www.amic.ru/images/news/news/591775_size2.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "В АлтГУ предложили создать альянс химической промышленности Алтайского края",
-      "link": "https://www.amic.ru/news/v-altgu-predlozhili-sozdat-alyans-himicheskoy-promyshlennosti-altayskogo-kraya-598665",
+      "title": "Позаботься о себе в новом году! Amic.ru проводит предновогодний розыгрыш подарков",
+      "link": "https://www.amic.ru/news/pozabotsya-o-sebe-v-novom-godu-amicru-provodit-prednovogodniy-rozygrysh-podarkov-598790",
       "date": "Mon, 14 Dec 2026",
-      "description": "Университет и предприятия региона будут вместе разрабатывать образовательные программы с учетом потребностей бизнеса",
-      "image": "https://www.amic.ru/images/news/news/598665_size2.jpg"
+      "description": "25 декабря с помощью рандомайзера определим пятерых победителей",
+      "image": "https://www.amic.ru/images/news/news/598790_size2.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "До 350 рублей за килограмм огурцов. Цены на овощи резко взлетели в России",
-      "link": "https://www.amic.ru/news/do-350-rubley-za-kilogramm-ogurcov-ceny-na-ovoschi-rezko-vzleteli-v-rossii-598764",
+      "title": "В Барнауле выберут 100 лучших любителей циклических видов спорта",
+      "link": "https://www.amic.ru/news/v-barnaule-vyberut-100-luchshih-lyubiteley-ciklicheskih-vidov-sporta-598780",
       "date": "Mon, 14 Dec 2026",
-      "description": "Тепличные хозяйства объясняют рост высокими затратами на свет и тепло",
-      "image": "https://www.amic.ru/images/news/news/589052_size2.jpg"
+      "description": "15 декабря в краевой столице наградят бегунов, лыжников, велосипедистов и триатлетов",
+      "image": "https://www.amic.ru/images/news/news/598780_size2.jpg"
     }
   ]
 }
