@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15 05:01",
+  "updated": "2026-12-15 07:01",
   "categories": [
     "Мир",
     "Европа",
@@ -15,17 +15,26 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Трамп допустил возможность визита в Индию",
-      "link": "https://tass.ru/mezhdunarodnaya-panorama/28416911",
+      "title": "Основатель Cloud X считает, что Россия может стать экспортером цифровых услуг",
+      "link": "https://tass.ru/ekonomika/28417015",
       "date": "Tue, 15 Dec 2026",
-      "description": "Президент США не уточнил сроки поездки",
+      "description": "Денис Хлебородов также думает, что РФ в перспективе способна быть поставщиком вычислительных мощностей",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Кастюкевич: жители Херсонщины вопреки атакам ВСУ заняты бытовыми вопросами",
-      "link": "https://tass.ru/politika/28416909",
+      "title": "UKMTO сообщил об ударе по танкеру в Ормузском проливе",
+      "link": "https://tass.ru/mezhdunarodnaya-panorama/28417017",
+      "date": "Tue, 15 Dec 2026",
+      "description": "Все члены экипажа находятся в безопасности",
+      "image": ""
+    },
+    {
+      "region": "Мир",
+      "source": "ТАСС",
+      "title": "Лула да Силва пригласил на инаугурацию экс-лидеров Аргентины вместо Милея",
+      "link": "https://tass.ru/mezhdunarodnaya-panorama/28416995",
       "date": "Tue, 15 Dec 2026",
       "description": "",
       "image": ""
@@ -33,37 +42,28 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Израиль ударил по производственному объекту \"Хезболлах\" на востоке Ливана",
-      "link": "https://tass.ru/mezhdunarodnaya-panorama/28416907",
+      "title": "Трамп признал сложность контроля поставок американских микрочипов в Китай",
+      "link": "https://tass.ru/ekonomika/28417011",
       "date": "Tue, 15 Dec 2026",
-      "description": "Он использовался для производства ракет и хранения оружия, сообщили ВВС страны",
+      "description": "",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Lebanon 24: самолеты Израиля атаковали базы \"Хезболлах\" на востоке Ливана",
-      "link": "https://tass.ru/mezhdunarodnaya-panorama/28416903",
+      "title": "В ОП рассказали, как должен выглядеть идеальный завтрак школьника",
+      "link": "https://tass.ru/obschestvo/28417009",
       "date": "Tue, 15 Dec 2026",
-      "description": "По информации портала, бомбардировкам подверглись базы бойцов исламского сопротивления на высотах Телль-эль-Фустук и в окрестностя",
+      "description": "Член комиссии Общественной палаты по вопросам здоровья Ирина Писарева сообщила, что приему пищи следует быть разнообразным и сочет",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Казахстан подписал договор о проведении двух турниров UFC Fight Night",
-      "link": "https://tass.ru/sport/28416901",
+      "title": "В парке \"Три вулкана\" доля иностранных туристов составит 10-20% посетителей",
+      "link": "https://tass.ru/obschestvo/28417005",
       "date": "Tue, 15 Dec 2026",
-      "description": "Первый из них запланирован на 2027 год",
-      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20261215/9646057.jpg"
-    },
-    {
-      "region": "Мир",
-      "source": "ТАСС",
-      "title": "Блогер О’Киф заявил, что США платят за убийства жителей Донбасса",
-      "link": "https://tass.ru/mezhdunarodnaya-panorama/28416895",
-      "date": "Tue, 15 Dec 2026",
-      "description": "Вашингтону следует прекратить финансировать Украину, чтобы конфликт завершился, считает антивоенный активист",
+      "description": "Для региона это значительные цифры, отметили в пресс-службе парка",
       "image": ""
     },
     {
@@ -125,8 +125,17 @@
       "source": "DW Европа",
       "title": "ДВ",
       "link": "https://www.dw.com/russian/?maca=rus-rss-ru-eu-4384-rdf",
-      "date": "2026-12-14T19:23",
+      "date": "2026-12-14T22:52",
       "description": "Новости, аналитика и услуги из Германии и Европы – на 30 языках",
+      "image": ""
+    },
+    {
+      "region": "Европа",
+      "source": "DW Европа",
+      "title": "Экс-священников УПЦ МП подозревают в попытке продать \"скифское золото\"",
+      "link": "https://www.dw.com/ru/экс-священников-упц-мп-подозревают-в-попытке-продать-скифское-золото/a-80223305?maca=rus-rss-ru-eu-4384-rdf",
+      "date": "2026-12-14T19:23",
+      "description": "В Испании изъяли украинское \"скифское золото\" стоимостью более 1 млн евро. Следствие подозревает бывших священников УПЦ МП в попыт",
       "image": ""
     },
     {
@@ -166,13 +175,13 @@
       "image": ""
     },
     {
-      "region": "Европа",
-      "source": "DW Европа",
-      "title": "Премьер-министр Тофан: РФ потеряла все экономические рычаги в Молдове",
-      "link": "https://www.dw.com/ru/премьер-министр-тофан-рф-потеряла-все-экономические-рычаги-в-молдове/a-80221518?maca=rus-rss-ru-eu-4384-rdf",
-      "date": "2026-12-14T15:38",
-      "description": "Россия лишилась экономических рычагов давления на Молдову, но продолжает влиять на происходящее в стране через пропаганду. Интервь",
-      "image": ""
+      "region": "США",
+      "source": "NPR News",
+      "title": "Верховный суд оставил в силе законы, требующие соблюдения Десяти заповедей в государственных школах",
+      "link": "https://www.npr.org/2026/12/14/nx-s1-6078503/supreme-court-texas-ten-commandments",
+      "date": "Mon, 14 Dec 2026",
+      "description": "Суд превзошел ожидания, оставив без изменений эти законы в Техасе и Луизиане. В Техасе закон требует соблюдения заповедей c",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8640x5760+0+0/resize/8640x5760!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff9%2F50%2F1db79b904a8cbf987c760a9ae2fb%2Fgettyimages-2308858961.jpg"
     },
     {
       "region": "США",
@@ -216,17 +225,17 @@
       "title": "В меню появляется мясо, выращенное из клеток животных. Что это такое?",
       "link": "https://www.npr.org/2026/12/14/nx-s1-6071930/chicken-lab-meat-cultivated-cells",
       "date": "Mon, 14 Dec 2026",
-      "description": "Культивированное мясо, которое выращивается в лаборатории без живых животных, поступает в некоторые рестораны для потребления, но также встречается",
+      "description": "Культивированное мясо, которое выращивается в лаборатории без живых животных, поступает в некоторые рестораны для потребления, но также и встречается.",
       "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2070x1449+0+0/resize/2070x1449!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe8%2F16%2Ff00b62954b77957c12de13581c6b%2Fgettyimages-164848272.jpg"
     },
     {
-      "region": "США",
-      "source": "NPR News",
-      "title": "Отец вспоминает, как сын погиб в стрельбе в мечети Милуоки",
-      "link": "https://www.npr.org/2026/12/14/nx-s1-6077427/father-remembers-son-killed-in-milwaukee-mosque-shooting",
-      "date": "Mon, 14 Dec 2026",
-      "description": "Лейла Фадель разговаривает с Ясином Доминеком, чей сын был убит, охраняя Исламский центр Дава в Милуоки.",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1024x683+0+0/resize/1024x683!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff5%2F08%2F5c4d09634140b7a80987920b0568%2Fgettyimages-2309011847-1.jpg"
+      "region": "Азия",
+      "source": "Straits Times",
+      "title": "Северная Корея пересматривает планы наращивания ядерного потенциала и называет Японию целью",
+      "link": "https://www.straitstimes.com/asia/east-asia/north-korea-to-revise-nuclear-buildup-plans-names-japan-as-target",
+      "date": "Tue, 15 Dec 2026",
+      "description": "Чиновник предупредил, что враги Северной Кореи станут свидетелями «невообразимых радикальных перемен».",
+      "image": ""
     },
     {
       "region": "Азия",
@@ -240,16 +249,7 @@
     {
       "region": "Азия",
       "source": "Straits Times",
-      "title": "Золото, гольф и поджарка для Путина: выводы из саммита Трампа G20 во Флориде",
-      "link": "https://www.straitstimes.com/asia/gold-golf-and-a-grilling-for-putin-takeaways-from-trumps-g20-summit-in-florida",
-      "date": "Tue, 15 Dec 2026",
-      "description": "ДОРАЛ, Флорида, 14 декабря – Президент США Дональд Трамп в понедельник принял мировых лидеров в своем обширном гольф-клубе во Флориде для группы",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Straits Times",
-      "title": "Двое индийских моряков пропали без вести после нападения на корабль у берегов Омана",
+      "title": "Двое индийских моряков пропали без вести после нападения на судно у берегов Омана",
       "link": "https://www.straitstimes.com/asia/two-indian-seafarers-missing-after-attack-on-ship-off-oman-coast",
       "date": "Mon, 14 Dec 2026",
       "description": "14 декабря – Двое из 11 индийских моряков остаются пропавшими без вести после того, как судно под флагом ОАЭ подверглось нападению у побережья Омана в воскресенье, Индия",
@@ -339,6 +339,15 @@
     {
       "region": "Таиланд",
       "source": "The Thaiger",
+      "title": "Погода в Таиланде сегодня, 15 декабря: грозы в 29 провинциях",
+      "link": "https://thethaiger.com/hot-news/weather/thailand-weather-today-15-december-2026",
+      "date": "Mon, 14 Dec 2026",
+      "description": "Метеорологический департамент Таиланда прогнозирует сегодня сильный дождь в 29 провинциях, который сильнее всего ударит по северу и югу, а Бангкок",
+      "image": "https://thethaiger.com/wp-content/uploads/2026/09/weather-today-storm.jpg"
+    },
+    {
+      "region": "Таиланд",
+      "source": "The Thaiger",
       "title": "TikTok Shop, Lazada и Shopee требуют заморозить комиссию",
       "link": "https://thethaiger.com/news/business/shopee-lazada-tiktok-shop-asked-to-hold-online-seller-fees",
       "date": "Mon, 14 Dec 2026",
@@ -360,7 +369,7 @@
       "title": "26 граждан Вьетнама задержаны в ходе рейда на вечеринку наркоторговцев в караоке-баре Бангкока",
       "link": "https://thethaiger.com/news/bangkok/26-vietnamese-nationals-held-in-bangkok-drug-party-raid",
       "date": "Mon, 14 Dec 2026",
-      "description": "Полиция по борьбе с наркотиками арестовала 26 граждан Вьетнама в караоке-баре на Рамкхамхенг Роуд в Банг Капи и изъяла кетамин и экст",
+      "description": "Полиция по борьбе с наркотиками арестовала 26 граждан Вьетнама в караоке-баре на Рамкхамхенг Роуд в Банг Капи и конфисковала кетамин и экст",
       "image": "https://thethaiger.com/wp-content/uploads/2026/12/Thaiger-News-Cover-Picture-with-Template-2026-12-14T162120.381.jpg"
     },
     {
@@ -378,17 +387,8 @@
       "title": "Кандидат назначен на должность генерального директора Thai Airways",
       "link": "https://thethaiger.com/news/business/warangkana-to-become-first-female-ceo-for-thai-airways",
       "date": "Mon, 14 Dec 2026",
-      "description": "Отборочная комиссия Thai Airways выбрала главу авиационного бизнеса Варангкану Луэройвонга на пост генерального директора, и правление проголосует 25 декабря",
+      "description": "Отборочная комиссия Thai Airways выбрала главу авиационного бизнеса Варангкану Луэройвонга на пост генерального директора, и правление проголосует 25 декабря.",
       "image": "https://thethaiger.com/wp-content/uploads/2026/12/Thaiger-News-Cover-Picture-with-Template-2026-12-14T145335.210.jpg"
-    },
-    {
-      "region": "Таиланд",
-      "source": "The Thaiger",
-      "title": "Экипаж Пхукета, занимающийся морскими видами спорта, помогает россиянину-инвалиду насладиться отдыхом на лодке-диване",
-      "link": "https://thethaiger.com/news/phuket/phuket-sea-sport-crew-helps-disabled-russian-enjoy-sofa-boat",
-      "date": "Mon, 14 Dec 2026",
-      "description": "Сотрудники команды по водным видам спорта на пляже Карон подняли россиянку, которая не может дойти до лодки-дивана, буксируемую гидроциклом, чтобы она могла покататься на ней.",
-      "image": "https://thethaiger.com/wp-content/uploads/2026/12/Thaiger-News-Cover-Picture-with-Template-2026-12-14T142031.658.jpg"
     },
     {
       "region": "Таиланд",
@@ -438,56 +438,101 @@
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Дмитриев отметил роль Путина и Трампа в договоренностях по Украине",
-      "link": "https://lenta.ru/news/2026/12/15/dmitriev-otmetil-rol-putina-i-trampa-v-dogovorennostyah-po-ukraine/",
+      "title": "Бернем предупредил об угрозе «опасного инцидента» в ближайшие недели",
+      "link": "https://lenta.ru/news/2026/12/15/bernem-predupredil-ob-ugroze-opasnogo-intsidenta-v-blizhayshie-nedeli/",
       "date": "Tue, 15 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/15/00/20261215003612080/pic_a9f083cc0045df1e84abf9528f411541.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/15/02/20261215025438862/pic_93d500310a8c3b2b0e378805f0635567.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Трамп подтвердил решение Турции отказаться от российских С-400",
-      "link": "https://lenta.ru/news/2026/12/15/tramp-podtverdil-reshenie-turtsii-otkazatsya-ot-rossiyskih-s-400/",
+      "title": "Трамп демонстративно отреагировал на речь фон дер Ляйен на G20",
+      "link": "https://lenta.ru/news/2026/12/15/tramp-demonstrativno-otreagiroval-na-rech-fon-der-lyayen-na-g20/",
       "date": "Tue, 15 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/15/00/20261215003801381/pic_e6e7cc8a16162a075c02dfb1b8238b46.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/15/02/20261215025433435/pic_e0d584fc0e5231486f75c45c32952c6e.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Состояние Украины описали словами «начинает рассыпаться»",
-      "link": "https://lenta.ru/news/2026/12/15/sostoyanie-ukrainy-opisali-slovami/",
+      "title": "Румыния опять захотела вернуть вывезенное в Россию золото",
+      "link": "https://lenta.ru/news/2026/12/15/rumyniya-opyat-zahotela-vernut-vyvezennoe-v-rossiyu-zoloto/",
       "date": "Tue, 15 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/15/00/20261215003621069/pic_3ca4723be73fe79a6847614bc3019db6.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/15/02/20261215022123653/pic_f7a57b7bf6c6c721cea4c72b82a717ac.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Раскрыты неочевидные последствия употребления популярного вида масла",
-      "link": "https://lenta.ru/news/2026/12/15/raskryty-neochevidnye-posledstviya-upotrebleniya-populyarnogo-vida-masla/",
+      "title": "«Клинический случай». В России ответили Мерцу на критику участия Путина в саммите «Большой двадцатки»",
+      "link": "https://lenta.ru/news/2026/12/15/long-merz/",
       "date": "Tue, 15 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/14/14/20261214142804208/pic_a9a230a1bdb3dda290fe673af2bed068.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/15/02/20261215023423880/pic_593be6cc37d18403d5b8331946f54273.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Стали известны сексуальные извращения некоторых знаменитостей и политиков",
-      "link": "https://lenta.ru/news/2026/12/15/stali-izvestny-seksualnye-izvrascheniya-nekotoryh-znamenitostey-i-politikov/",
+      "title": "Необычная находка на распродаже развеселила пользователей сети",
+      "link": "https://lenta.ru/news/2026/12/15/neobychnaya-nahodka-na-rasprodazhe-razveselila-polzovateley-seti/",
       "date": "Tue, 15 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/14/11/20261214114142825/pic_ad659bc5482c2cc5758d5dee2761ed39.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/14/17/20261214174022496/pic_51df1860bb0f25628395ae1937f2058f.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Иран объявил о начале прорыва американской блокады",
-      "link": "https://lenta.ru/news/2026/12/15/iran-ob-yavil-o-nachale-proryva-amerikanskoy-blokady/",
+      "title": "Стало известно о необычных подарках Трампа на саммите G20 в Майами",
+      "link": "https://lenta.ru/news/2026/12/15/stalo-izvestno-o-neobychnyh-podarkah-trampa-na-sammite-g20-v-mayami/",
       "date": "Tue, 15 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/15/00/20261215002705635/pic_a6e5ec8fbaf40161f7820f5e7bc1e0a4.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/15/02/20261215020646164/pic_d6faf7002b7761d44219acfb452ac650.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "Полный штиль. Как сейчас выглядит закрытый парк \"Солнечный ветер\" в Барнауле",
+      "link": "https://www.amic.ru/news/polnyy-shtil-kak-seychas-vyglyadit-park-solnechnyy-veter-v-barnaule-598777",
+      "date": "Tue, 15 Dec 2026",
+      "description": "Аттракционы уже убрали, а за ограждением остались лишь отдельные фигуры и напоминания о прежней жизни парка",
+      "image": "https://www.amic.ru/images/news/news/598777_size2.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "\"В войнах не бывает победителей\". Важные заявления Владимира Путина на саммите G20",
+      "link": "https://www.amic.ru/news/v-voynah-ne-byvaet-pobediteley-vazhnye-zayavleniya-vladimira-putina-na-sammite-g20-598833",
+      "date": "Tue, 15 Dec 2026",
+      "description": "В видеообращении из Валдая президент России обозначил позицию по конфликтам, санкциям, экономике, ИИ и роли Африки",
+      "image": "https://www.amic.ru/images/news/news/598833_size2.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "Меняйте тактику. Астрологический прогноз для каждого знака зодиака на 15 декабря",
+      "link": "https://www.amic.ru/news/menyayte-taktiku-astrologicheskiy-prognoz-dlya-kazhdogo-znaka-zodiaka-na-15-dekabrya-598653",
+      "date": "Tue, 15 Dec 2026",
+      "description": "Если метод не приносит результата, не упорствуйте — ищите другой путь",
+      "image": "https://www.amic.ru/images/news/news/598653_size2.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "\"Не превращайте праздник в испытание\". Как подготовить ребенка к приходу Деда Мороза",
+      "link": "https://www.amic.ru/news/ne-prevraschayte-prazdnik-v-ispytanie-kak-podgotovit-rebenka-k-prihodu-deda-moroza-598806",
+      "date": "Tue, 15 Dec 2026",
+      "description": "Amic.ru выяснил, как избежать детских слез и сделать встречу с зимним волшебником приятной для всей семьи",
+      "image": "https://www.amic.ru/images/news/news/375648_size2.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "До -19. Какую погоду ждать в Алтайском крае 15 декабря",
+      "link": "https://www.amic.ru/news/do--19-kakuyu-pogodu-zhdat-v-altayskom-krae-15-dekabrya-598822",
+      "date": "Tue, 15 Dec 2026",
+      "description": "В некоторых районах ожидается снег",
+      "image": "https://www.amic.ru/images/news/news/452014_size2.jpg"
     },
     {
       "region": "Барнаул",
@@ -497,51 +542,6 @@
       "date": "Mon, 14 Dec 2026",
       "description": "О главных событиях России и Алтайского края за 14 декабря",
       "image": "https://www.amic.ru/images/news/news/598828_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "Для школ и детских садов Крыма закупили более 450 генераторов в этом году",
-      "link": "https://www.amic.ru/news/dlya-shkol-i-detskih-sadov-kryma-zakupili-466-generatorov-v-etom-godu-598830",
-      "date": "Mon, 14 Dec 2026",
-      "description": "В 2027-м администрацией города Ялты планируется закупить еще 24",
-      "image": "https://www.amic.ru/images/news/news/538933_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "В Барнауле подросток получил срок за диверсию",
-      "link": "https://www.amic.ru/news/v-barnaule-podrostok-poluchil-srok-za-diversiyu-598821",
-      "date": "Mon, 14 Dec 2026",
-      "description": "Суд также озвучил приговор и его знакомому",
-      "image": "https://www.amic.ru/images/news/news/598821_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "В России утвердили Стратегию сохранения биоразнообразия на ближайшие годы",
-      "link": "https://www.amic.ru/news/v-rossii-utverdili-strategiyu-sohraneniya-bioraznoobraziya-na-blizhayshie-gody-598825",
-      "date": "Mon, 14 Dec 2026",
-      "description": "Программа рассчитана до 2036 года",
-      "image": "https://www.amic.ru/images/news/news/598825_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "В Роскомнадзоре опровергли сообщения о массовом аннулировании регистрации телеграм-каналов",
-      "link": "https://www.amic.ru/news/v-roskomnadzore-oprovergli-soobscheniya-o-massovom-annulirovanii-registracii-telegram-kanalov-598831",
-      "date": "Mon, 14 Dec 2026",
-      "description": "Информация о недоступности просмотра регистрации каналов появилась 14 декабря",
-      "image": "https://www.amic.ru/images/news/news/545421_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "В Алтайском крае пригородные поезда перешли на зимнее расписание",
-      "link": "https://www.amic.ru/news/v-altayskom-krae-prigorodnye-poezda-pereshli-na-zimnee-raspisanie-598824",
-      "date": "Mon, 14 Dec 2026",
-      "description": "Схему движения поменяли 11 составов",
-      "image": "https://www.amic.ru/images/news/news/549630_size2.jpg"
     }
   ]
 }
