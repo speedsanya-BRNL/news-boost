@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17 01:01",
+  "updated": "2026-12-17 03:01",
   "categories": [
     "Мир",
     "Европа",
@@ -15,56 +15,65 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Сафонов завоевал десятый трофей в составе ПСЖ",
-      "link": "https://tass.ru/sport/28424983",
+      "title": "Умер чемпион Европы по баскетболу 1969 года Александр Кульков",
+      "link": "https://tass.ru/sport/28425143",
       "date": "Wed, 16 Dec 2026",
-      "description": "",
+      "description": "Бывшему баскетболисту ЦСКА было 83 года",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Сафонов во второй раз подряд выиграл Межконтинентальный кубок в составе ПСЖ",
-      "link": "https://tass.ru/sport/28424981",
+      "title": "Свидетель по делу о \"Северных потоках\" заявил о вывозе груза с яхты из порта Вик",
+      "link": "https://tass.ru/mezhdunarodnaya-panorama/28425137",
       "date": "Wed, 16 Dec 2026",
-      "description": "",
+      "description": "В Высшем земельном суде Гамбурга ранее состоялось 15-е заседание по делу о подрыве трубопроводов",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Обстановка на ЗАЭС после атаки ВСУ остается стабильной",
-      "link": "https://tass.ru/proisshestviya/28424979",
+      "title": "В Техасе произошел пожар на нефтехимическом заводе",
+      "link": "https://tass.ru/proisshestviya/28425139",
       "date": "Wed, 16 Dec 2026",
-      "description": "",
+      "description": "Информация о пострадавших не сообщалась",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Число убитых миротворцев при обстреле поста ООН в Сирии возросло до четырех",
-      "link": "https://tass.ru/proisshestviya/28424977",
+      "title": "В Дагестане шесть сотрудников «Россетей» стали фигурантами дела о взятке",
+      "link": "https://tass.ru/proisshestviya/28425135",
       "date": "Wed, 16 Dec 2026",
-      "description": "ЦАХАЛ заявил, что снаряд, выпущенный израильскими силами в ходе оперативной деятельности в зоне безопасности на юге страны, случай",
+      "description": "Предположительно, они получили более 21,5 млн рублей от бизнесменов",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Мадьяр: Венгрия сохранит забор от нелегальных мигрантов на границе с Сербией",
-      "link": "https://tass.ru/mezhdunarodnaya-panorama/28424967",
+      "title": "В Краснодарском крае после аварии восстановили подачу электроэнергии",
+      "link": "https://tass.ru/proisshestviya/28425127",
       "date": "Wed, 16 Dec 2026",
-      "description": "Премьер-министр отметил, что его правительство \"не будет смягчать правовые нормы, касающиеся нелегальной миграции\"",
+      "description": "Всех потребителей запитали",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "ВСУ ударили по учебно-тренировочному центру ЗАЭС",
-      "link": "https://tass.ru/proisshestviya/28424969",
+      "title": "Парламент Франции отклонил четыре резолюции о недоверии правительству",
+      "link": "https://tass.ru/mezhdunarodnaya-panorama/28425129",
       "date": "Wed, 16 Dec 2026",
-      "description": "Там расположен не имеющий аналогов в мире тренажер реакторного оборудования",
+      "description": "Инициаторами выступили представители левой партии \"Неподчинившаяся Франция\", коммунисты, \"Экологисты\" и социалисты",
       "image": ""
+    },
+    {
+      "region": "Мир",
+      "source": "BBC World",
+      "title": "Three UN peacekeepers killed by Israeli artillery in southern Syria, Nepal says",
+      "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+      "date": "Wed, 16 Dec 2026",
+      "description": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d609/live/c5bcdb40-f97e-11f1-857b-116d6e26972c.jpg"
     },
     {
       "region": "Мир",
@@ -87,15 +96,6 @@
     {
       "region": "Мир",
       "source": "BBC World",
-      "title": "Two UN peacekeepers killed by Israeli artillery fire in southern Syria, Guterres says",
-      "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-      "date": "Wed, 16 Dec 2026",
-      "description": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN facility.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/17a6/live/ed326f20-f963-11f1-86f1-6bc2a33d8627.jpg"
-    },
-    {
-      "region": "Мир",
-      "source": "BBC World",
       "title": "France's National Rally criticised over plan to attend tribute to Auschwitz survivor",
       "link": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss",
       "date": "Wed, 16 Dec 2026",
@@ -105,11 +105,11 @@
     {
       "region": "Мир",
       "source": "BBC World",
-      "title": "Florida couple charged after pet raccoon kills baby at nursery",
-      "link": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo?at_medium=RSS&at_campaign=rss",
+      "title": "Minnesota seeks arrest of immigration agent charged over Alex Pretti's death",
+      "link": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
       "date": "Wed, 16 Dec 2026",
-      "description": "Police allege the raccoon, which will be euthanised, was left \"free to roam\" at the home-operated nursery.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f744/live/f8322e00-f964-11f1-a11e-7d1d67700488.jpg"
+      "description": "A nationwide arrest warrant has been issued for Jesus Ochoa, who has been charged with murder over the killing of the US citizen.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c2b8/live/3ce58280-f975-11f1-be5f-ddde268a644a.jpg"
     },
     {
       "region": "Мир",
@@ -125,8 +125,35 @@
       "source": "DW Европа",
       "title": "DW",
       "link": "https://www.dw.com/russian/?maca=rus-rss-ru-eu-4384-rdf",
-      "date": "2026-12-16T17:13",
+      "date": "2026-12-16T19:21",
       "description": "News, Analysis and Service from Germany and Europe - in 30 Languages",
+      "image": ""
+    },
+    {
+      "region": "Европа",
+      "source": "DW Европа",
+      "title": "Шаг к диктатуре? Почему в Грузии протестуют зоозащитники",
+      "link": "https://www.dw.com/ru/шаг-к-диктатуре-почему-в-грузии-протестуют-зоозащитники/a-80245200?maca=rus-rss-ru-eu-4384-rdf",
+      "date": "2026-12-16T19:13",
+      "description": "Принятые правительством Грузии законодательные поправки, касающиеся управления популяцией беспризорных собак, вызвали в обществе в",
+      "image": ""
+    },
+    {
+      "region": "Европа",
+      "source": "DW Европа",
+      "title": "Игорь Додик стал премьером Республики Сербской в составе БиГ",
+      "link": "https://www.dw.com/ru/игорь-додик-стал-премьером-республики-сербской-в-составе-биг/a-80242184?maca=rus-rss-ru-eu-4384-rdf",
+      "date": "2026-12-16T17:57",
+      "description": "Сын бывшего президента Республики Сербской Милорада Додика, Игорь Додик, принес присягу и вступил в должность премьер-министра это",
+      "image": ""
+    },
+    {
+      "region": "Европа",
+      "source": "DW Европа",
+      "title": "ЕС готовится принять 22-й пакет санкций против России",
+      "link": "https://www.dw.com/ru/ес-готовится-принять-22-й-пакет-санкций-против-россии/a-80241652?maca=rus-rss-ru-eu-4384-rdf",
+      "date": "2026-12-16T17:13",
+      "description": "ЕС готовится ужесточить меры против российских банков, энергетики и \"теневого флота\" и ввести визовый запрет для участников войны ",
       "image": ""
     },
     {
@@ -148,31 +175,13 @@
       "image": ""
     },
     {
-      "region": "Европа",
-      "source": "DW Европа",
-      "title": "Новые санкции ЕС против Беларуси затронут торговлю и спорт",
-      "link": "https://www.dw.com/ru/новые-санкции-ес-против-беларуси-затронут-торговлю-и-спорт/a-80240880?maca=rus-rss-ru-eu-4384-rdf",
-      "date": "2026-12-16T14:28",
-      "description": "Часть мер 22-го санкционного пакета ЕС в отношении России затронет и Беларусь. Речь идет об ограничениях в торговле и спорте. Форм",
-      "image": ""
-    },
-    {
-      "region": "Европа",
-      "source": "DW Европа",
-      "title": "Вице-председатель МУС призвал ЕС защитить суд от санкций США",
-      "link": "https://www.dw.com/ru/вице-председатель-мус-призвал-ес-защитить-суд-от-санкций-сша/a-80234417?maca=rus-rss-ru-eu-4384-rdf",
-      "date": "2026-12-15T20:00",
-      "description": "Первый вице-президент МУС Розарио Сальваторе Айтала в интервью DW призвал ЕС принять меры для защиты суда от американских санкций.",
-      "image": ""
-    },
-    {
-      "region": "Европа",
-      "source": "DW Европа",
-      "title": "Мерц на саммите G20: громкие слова и ограниченные возможности Европы",
-      "link": "https://www.dw.com/ru/мерц-на-саммите-g20-громкие-слова-и-ограниченные-возможности-европы/a-80232140?maca=rus-rss-ru-eu-4384-rdf",
-      "date": "2026-12-15T18:10",
-      "description": "На саммите G20 в Майами канцлер ФРГ Мерц раскритиковал Путина, даже заслужив похвалу от Трампа. Но на возможности Европы в мировой",
-      "image": ""
+      "region": "США",
+      "source": "NPR News",
+      "title": "A blue 5-gallon bucket went viral over the weekend. Yep, a bucket",
+      "link": "https://www.npr.org/2026/12/16/nx-s1-6079958/bucket-viral-bluesky-multipail",
+      "date": "Wed, 16 Dec 2026",
+      "description": "When 26-year-old Carter Nelson&apos;s dad saw a problem with the classic 5-gallon bucket, Nelson, an entrepreneur in Minneapolis,",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5101x6608+0+0/resize/5101x6608!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F5b%2Fe5%2F5c8383e74123966b326a5543470b%2Fphoto-apr-29-2026-8-47-01-am.jpg"
     },
     {
       "region": "США",
@@ -218,15 +227,6 @@
       "date": "Wed, 16 Dec 2026",
       "description": "This is the first time a federal agent has faced criminal charges for the killing of Alex Pretti. And, after the G20 summit ended,",
       "image": "undefined"
-    },
-    {
-      "region": "США",
-      "source": "NPR News",
-      "title": "What creates a successful entrepreneur? Early work experience may matter more than startup money",
-      "link": "https://www.npr.org/sections/planet-money/2026/12/16/g-s1-158956/what-creates-a-successful-entrepreneur-early-work-experience-may-matter-more-than-startup-money",
-      "date": "Wed, 16 Dec 2026",
-      "description": "A sweeping study of nearly 10 million American founders suggests early-career experience may matter more than financing in determi",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6251x4168+0+0/resize/6251x4168!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6a%2Fad%2F93b6ff644feb8f8710300c8697fd%2Fgettyimages-1312281262.jpg"
     },
     {
       "region": "Азия",
@@ -438,56 +438,56 @@
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Северный олень припарковался в центре Москвы и попал на видео",
-      "link": "https://lenta.ru/news/2026/12/16/severnyy-olen-priparkovalsya-v-tsentre-moskvy-i-popal-na-video/",
+      "title": "Российский боец рассказал о своих мыслях во время пребывания в украинском плену",
+      "link": "https://lenta.ru/news/2026/12/17/rossiyskiy-boets-rasskazal-o-svoih-myslyah-vo-vremya-prebyvaniya-v-ukrainskom-plenu/",
       "date": "Wed, 16 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/16/20/20261216205640550/pic_87d590e3d2dae681f02c2a501fbbc512.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/16/22/20261216225715880/pic_b0ddbdf2074b6ff9f357afc6c0aae91a.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Объяснено участие США в обменах пленными между Россией и Украиной",
-      "link": "https://lenta.ru/news/2026/12/16/ob-yasneno-uchastie-ssha-v-obmenah-plennymi-mezhdu-rossiey-i-ukrainoy/",
+      "title": "Стало известно о требовании ЕС не проводить президентские выборы в Грузии",
+      "link": "https://lenta.ru/news/2026/12/17/stalo-izvestno-o-trebovanii-es-ne-provodit-prezidentskie-vybory-v-gruzii/",
       "date": "Wed, 16 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/16/20/20261216205228834/pic_ed3127acc232440de40572005c719255.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/16/22/20261216225114301/pic_f3d0d626ff341d839999c11a12cbd53c.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Самолет сменил курс из-за запершегося в туалете с женой пассажира",
-      "link": "https://lenta.ru/news/2026/12/16/samolet-smenil-kurs-iz-za-zapershegosya-v-tualete-s-zhenoy-passazhira/",
+      "title": "Зеленский передумал уходить в отставку",
+      "link": "https://lenta.ru/news/2026/12/16/zelenskiy-peredumal-uhodit-v-otstavku/",
       "date": "Wed, 16 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/16/11/20261216114833885/pic_d5f7dd1380eb21b252efda6425ffb6b9.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/16/22/20261216225123149/pic_5247e8566fd1a3dda67066be4493ab51.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Социолог раскрыл роли двух человек в обменах пленными между Россией и Украиной",
-      "link": "https://lenta.ru/news/2026/12/16/sotsiolog-raskryl-roli-dvuh-chelovek-v-obmenah-plennymi-mezhdu-rossiey-i-ukrainoy/",
+      "title": "Гостиница в Египте опровергла госпитализацию россиянки и ее дочери из-за отравления",
+      "link": "https://lenta.ru/news/2026/12/16/gostinitsa-v-egipte-otvergla-gospitalizatsiyu-rossiyanki-i-ee-docheri-iz-za-otravleniya/",
       "date": "Wed, 16 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/16/20/20261216204118398/pic_63e4dedd104a2daca91ebdac193283b8.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/16/22/20261216225403658/pic_290df9c01ba59e465984c9527587cdd5.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Предсказан выбор Банка России между жестким и очень жестким заявлением по ставке",
-      "link": "https://lenta.ru/news/2026/12/16/predskazan-vybor-banka-rossii-mezhdu-zhestkim-i-ochen-zhestkim-zayavleniem-po-stavke/",
+      "title": "Зеленский вновь отказался от поездки в Москву",
+      "link": "https://lenta.ru/news/2026/12/17/zelenskiy-vnov-otkazalsya-ot-poezdki-v-moskvu/",
       "date": "Wed, 16 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/16/20/20261216201600018/pic_781cd4e481717f4b9ac56c07e6d65e09.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/16/22/20261216224119015/pic_ee93d63699f354c21fc622a1ec744492.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Алеся Кафельникова без штанов пришла на рождественский ужин",
-      "link": "https://lenta.ru/news/2026/12/16/alesya-kafelnikova-bez-shtanov-prishla-na-rozhdestvenskiy-uzhin/",
+      "title": "Взрыв и пожар произошли на одном из крупнейших нефтехимических заводов в США",
+      "link": "https://lenta.ru/news/2026/12/16/vzryv-i-pozhar-proizoshli-na-odnom-iz-krupneyshih-neftehimicheskih-zavodov-v-ssha/",
       "date": "Wed, 16 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/16/10/20261216103844644/pic_c50e0535d87e6172bb739ac7b9392283.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/16/22/20261216224656184/pic_b575e4cb31f6475b85fb5f21ed22917d.jpg"
     },
     {
       "region": "Барнаул",
