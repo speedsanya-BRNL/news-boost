@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16 17:01",
+  "updated": "2026-12-16 19:01",
   "categories": [
     "Мир",
     "Европа",
@@ -15,44 +15,26 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "WSJ: в США начали поиски \"синей слизи\" в двигателях легкомоторных самолетов",
-      "link": "https://tass.ru/ekonomika/28423077",
+      "title": "Сигнал о бомбе на борту самолета \"Победы\" оказался ложным",
+      "link": "https://tass.ru/proisshestviya/28423707",
       "date": "Wed, 16 Dec 2026",
-      "description": "Проверки проводят владельцы частных самолетов, летные школы, одно из подразделений ВВС Соединенных Штатов и зарубежные регулирующи",
+      "description": "Рейс совершил посадку около 14:00 по местному времени",
+      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20261216/9651341.jpg"
+    },
+    {
+      "region": "Мир",
+      "source": "ТАСС",
+      "title": "Нетаньяху в агитационном ролике пообещал вернуться к власти",
+      "link": "https://tass.ru/mezhdunarodnaya-panorama/28423715",
+      "date": "Wed, 16 Dec 2026",
+      "description": "Бывший премьер-министр Израиля предстал в образе Терминатора",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Создана ИИ-технология для поддержания интереса школьников к математике",
-      "link": "https://tass.ru/nauka/28423103",
-      "date": "Wed, 16 Dec 2026",
-      "description": "При диалоге с пользователем и оценке его решений нейросеть определяет уровень понимания материала и мотивации учащегося",
-      "image": ""
-    },
-    {
-      "region": "Мир",
-      "source": "ТАСС",
-      "title": "В Крыму национализировали бывшую дачу экс-президента Украины Януковича",
-      "link": "https://tass.ru/ekonomika/28423139",
-      "date": "Wed, 16 Dec 2026",
-      "description": "Речь идет о резиденции в Ялте",
-      "image": ""
-    },
-    {
-      "region": "Мир",
-      "source": "ТАСС",
-      "title": "В Москве начался посвященный деловому туризму форум",
-      "link": "https://tass.ru/ekonomika/28423153",
-      "date": "Wed, 16 Dec 2026",
-      "description": "Во время мероприятия состоятся 25 сессий, тренингов и дискуссий, посвященных важным для отрасли вопросам",
-      "image": ""
-    },
-    {
-      "region": "Мир",
-      "source": "ТАСС",
-      "title": "Посол России в Белоруссии отправился в Гомель",
-      "link": "https://tass.ru/politika/28423141",
+      "title": "Уиткофф и Кушнер наблюдают за обменом военнопленными между РФ и Украиной",
+      "link": "https://tass.ru/mezhdunarodnaya-panorama/28423741",
       "date": "Wed, 16 Dec 2026",
       "description": "",
       "image": ""
@@ -60,10 +42,28 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Правозащитники призвали власти Литвы отказаться от дискриминации детей по языку",
-      "link": "https://tass.ru/mezhdunarodnaya-panorama/28422887",
+      "title": "Уральца приговорили к 20 годам за убийство и надругательство над девочкой",
+      "link": "https://tass.ru/proisshestviya/28423731",
       "date": "Wed, 16 Dec 2026",
-      "description": "Авторы обращения назвали вызывающим тревогу то, что языковые вопросы все чаще увязывают с ситуацией в сфере нацбезопасности, а не ",
+      "description": "С него также взыскали 3 млн рублей компенсации",
+      "image": ""
+    },
+    {
+      "region": "Мир",
+      "source": "ТАСС",
+      "title": "Новак поручил проконтролировать темпы введения новых установок на НПЗ",
+      "link": "https://tass.ru/ekonomika/28423729",
+      "date": "Wed, 16 Dec 2026",
+      "description": "",
+      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20250212/8058509.jpg"
+    },
+    {
+      "region": "Мир",
+      "source": "ТАСС",
+      "title": "В России к началу 2027 года планируют расширить портовую инфраструктуру",
+      "link": "https://tass.ru/ekonomika/28423721",
+      "date": "Wed, 16 Dec 2026",
+      "description": "",
       "image": ""
     },
     {
@@ -73,7 +73,7 @@
       "link": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
       "date": "Wed, 16 Dec 2026",
       "description": "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1c6c/live/f1524de0-f932-11f1-a177-cdd300155b36.jpg"
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a2b/live/785240d0-f937-11f1-8195-9b194497d3ab.jpg"
     },
     {
       "region": "Мир",
@@ -177,6 +177,24 @@
     {
       "region": "США",
       "source": "NPR News",
+      "title": "&apos;Screwed-up situation&apos;: Firm tied to Lutnick has secretive, Pentagon-funded customer",
+      "link": "https://www.npr.org/2026/12/16/nx-s1-6050906/rare-earth-lutnick-commerce-mine",
+      "date": "Wed, 16 Dec 2026",
+      "description": "With funding from Lutnick&apos;s Department of Commerce, and money raised by his former firm on Wall Street, USA Rare Earth vaulte",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8060x5373+0+0/resize/8060x5373!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F2c%2F17%2Fcf034ca94f669830b3f203731122%2Fap26344759228710.jpg"
+    },
+    {
+      "region": "США",
+      "source": "NPR News",
+      "title": "Border Patrol agent charged with murder in killing of Alex Pretti",
+      "link": "https://www.npr.org/2026/12/16/nx-s1-6080240/border-patrol-agent-charged-with-murder-in-killing-of-alex-pretti",
+      "date": "Wed, 16 Dec 2026",
+      "description": "A Border Patrol agent has been charged in the killing of Alex Pretti during the Trump administration&apos;s aggressive immigration",
+      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6080240"
+    },
+    {
+      "region": "США",
+      "source": "NPR News",
       "title": "Morning news brief",
       "link": "https://www.npr.org/2026/12/16/nx-s1-6075970/morning-news-brief",
       "date": "Wed, 16 Dec 2026",
@@ -211,27 +229,45 @@
       "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4867x3000+0+0/resize/4867x3000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fdc%2F4f%2F3709d86a4ee095d7a8eea1338a90%2Fgettyimages-1230452000.jpg"
     },
     {
-      "region": "США",
-      "source": "NPR News",
-      "title": "Tired of bailouts and tariff losses, farmers want a Farm Bill that delivers long term stability",
-      "link": "https://www.npr.org/2026/12/15/nx-s1-6068123/tired-of-bailouts-and-tariff-losses-farmers-want-a-farm-bill-that-delivers-long-term-stability",
-      "date": "Tue, 15 Dec 2026",
-      "description": "Farmers are pressing Congress to pass a five year Farm Bill by the end of the week. But some think the bi-partisan agreement doesn",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5712x4284+0+0/resize/5712x4284!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff5%2F8d%2F94867f794b6c8c17f3ddda227a03%2Ffarm-pic.jpg"
-    },
-    {
-      "region": "США",
-      "source": "NPR News",
-      "title": "Saddam Hussein&apos;s interrogator reveals intimate details about the fallen dictator",
-      "link": "https://www.npr.org/2026/12/15/nx-s1-6078298/saddam-hussein-iterrogation-george-piro",
-      "date": "Tue, 15 Dec 2026",
-      "description": "FBI agent George Piro spent six months in Iraq with Saddam. His memoir paints a portrait of a complicated man who wrote poetry and",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2500x1406+0+130/resize/2500x1406!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F57%2F6c%2F870ef171411b812ffe4f34b0661b%2Fgettyimages-1801849818.jpg"
+      "region": "Азия",
+      "source": "Straits Times",
+      "title": "Indian flyers want more airline options as disruptions leave them stranded again",
+      "link": "https://www.straitstimes.com/asia/south-asia/indian-flyers-want-more-airline-options-as-disruptions-leave-them-stranded-again",
+      "date": "Wed, 16 Dec 2026",
+      "description": "The chaos reflects the dangers of relying on only a few operators, whether in aviation or IT.",
+      "image": ""
     },
     {
       "region": "Азия",
       "source": "Straits Times",
-      "title": "No lawyer, just ChatGPT: Korean woman beats insurance giant in court",
+      "title": "Nearly 55,000 Malaysians give up citizenship to make ties with Singapore permanent",
+      "link": "https://www.straitstimes.com/asia/se-asia/nearly-55000-malaysians-give-up-citizenship-to-make-ties-with-singapore-permanent",
+      "date": "Wed, 16 Dec 2026",
+      "description": "Singapore accounted for 94% of Malaysians who renounced citizenship between 2022 and November 2026.",
+      "image": ""
+    },
+    {
+      "region": "Азия",
+      "source": "Straits Times",
+      "title": "All remaining people evacuated from Pakistan mine after militant attack, memo says",
+      "link": "https://www.straitstimes.com/asia/south-asia/barrick-evacuates-all-remaining-people-from-reko-diq-mine-after-militant-attack-memo-says",
+      "date": "Wed, 16 Dec 2026",
+      "description": "Eight people died during the militant attack earlier in December.",
+      "image": ""
+    },
+    {
+      "region": "Азия",
+      "source": "Straits Times",
+      "title": "Indonesian police probe Presidential Palace circle in treason case",
+      "link": "https://www.straitstimes.com/asia/se-asia/indonesian-police-probe-presidential-palace-circle-in-treason-case",
+      "date": "Wed, 16 Dec 2026",
+      "description": "The latest development brings the total number of suspects in the case to nine.",
+      "image": ""
+    },
+    {
+      "region": "Азия",
+      "source": "Straits Times",
+      "title": "No lawyer, just ChatGPT: South Korean woman beats insurance giant in court",
       "link": "https://www.straitstimes.com/asia/east-asia/no-lawyer-just-chatgpt-korean-woman-beats-insurance-giant-in-court",
       "date": "Wed, 16 Dec 2026",
       "description": "The Incheon District Court ordered the insurer to pay the woman the full 4.88 million won (S$4,688).",
@@ -244,42 +280,6 @@
       "link": "https://www.straitstimes.com/asia/east-asia/north-korea-fires-short-range-ballistic-missiles-off-its-west-coast-seoul-says",
       "date": "Wed, 16 Dec 2026",
       "description": "North Korea fired the missiles at around 4.20pm from the Jongju area in North Phyongan province.",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Straits Times",
-      "title": "US Basketball player Shaw arrives home after release from Indonesian jail on humanitarian grounds",
-      "link": "https://www.straitstimes.com/asia/se-asia/basketballer-shaw-arrives-back-in-us-after-release-from-indonesian-jail-on-humanitarian-grounds",
-      "date": "Wed, 16 Dec 2026",
-      "description": "Jarred Shaw had been jailed in Indonesia for possession of medicinal cannabis.",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Straits Times",
-      "title": "China to strengthen warnings for extreme weather in 2027",
-      "link": "https://www.straitstimes.com/asia/east-asia/china-to-strengthen-warnings-for-extreme-weather-in-2027",
-      "date": "Wed, 16 Dec 2026",
-      "description": "Authorities will conduct ongoing monitoring and assessments of El Nino events through 2027.",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Straits Times",
-      "title": "France circulates final Lebanon resolution eyeing Thursday UN vote",
-      "link": "https://www.straitstimes.com/asia/france-circulates-final-lebanon-resolution-eyeing-thursday-un-vote",
-      "date": "Wed, 16 Dec 2026",
-      "description": "PARIS, Dec 16 - The UN Security Council could vote as early as Thursday on a revised resolution setting out the final stages of th",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Straits Times",
-      "title": "How India is racing to reach workers trapped in a coal mine",
-      "link": "https://www.straitstimes.com/asia/how-india-is-racing-to-reach-workers-trapped-in-a-coal-mine",
-      "date": "Wed, 16 Dec 2026",
-      "description": "NEW DELHI, Dec 16 - Authorities in India are racing to reach dozens of workers who have been trapped for nearly three days in a co",
       "image": ""
     },
     {
@@ -339,6 +339,24 @@
     {
       "region": "Таиланд",
       "source": "The Thaiger",
+      "title": "Sweden holds royal ceremony on Queen Sirikit cremation day",
+      "link": "https://thethaiger.com/news/national/sweden-holds-royal-ceremony-on-queen-sirikit-cremation-day",
+      "date": "Wed, 16 Dec 2026",
+      "description": "The Swedish Royal Court will hold a one-hour Seraphim Toll in honour of Her Majesty Queen Sirikit, The Queen Mother, on December 1",
+      "image": "https://thethaiger.com/wp-content/uploads/2026/12/Thaiger-News-Cover-Picture-with-Template-2026-12-16T170542.404.jpg"
+    },
+    {
+      "region": "Таиланд",
+      "source": "The Thaiger",
+      "title": "5 things to do in Bangkok this weekend (December 18 to 20)",
+      "link": "https://thethaiger.com/guides/best-of/things-to-do/things-to-do-bangkok-december-18-to-20",
+      "date": "Wed, 16 Dec 2026",
+      "description": "From a rooftop flea market and the OTOP City fair to a free Khlong San art trail and ICONSIAM's Christmas tree, here is what's on",
+      "image": "https://thethaiger.com/wp-content/uploads/2026/12/things-do-do-bkk-dec.jpg"
+    },
+    {
+      "region": "Таиланд",
+      "source": "The Thaiger",
       "title": "SRT approves 957.6m baht for Airport Rail Link takeover",
       "link": "https://thethaiger.com/news/national/srt-approves-957-6m-baht-airport-rail-link-takeover",
       "date": "Wed, 16 Dec 2026",
@@ -348,7 +366,7 @@
     {
       "region": "Таиланд",
       "source": "The Thaiger",
-      "title": "GrabFood delivery rider says he faces discrimination at Bangkok mall food court",
+      "title": "Delivery rider says he faces discrimination at Bangkok mall food court",
       "link": "https://thethaiger.com/news/bangkok/grabfood-delivery-rider-says-he-faces-discrimination-at-bangkok-mall-food-court",
       "date": "Wed, 16 Dec 2026",
       "description": "A GrabFood delivery rider prompted an online debate after claiming he was told to remove his delivery uniform and limit his time i",
@@ -374,21 +392,12 @@
     },
     {
       "region": "Таиланд",
-      "source": "The Thaiger",
-      "title": "Foreigner chased in Pattaya after car drags songthaew driver",
-      "link": "https://thethaiger.com/news/pattaya/pattaya-foreigner-songthaew-driver-chase",
+      "source": "Khaosod English",
+      "title": "Wild elephant kills man cutting grass at Surat Thani rubber plantation",
+      "link": "https://www.khaosodenglish.com/news/2026/12/16/wild-elephant-kills-man-cutting-grass-at-surat-thani-rubber-plantation/",
       "date": "Wed, 16 Dec 2026",
-      "description": "A video showing more than 10 motorcyclists chasing a foreign driver through Pattaya following a collision and physical altercation",
-      "image": "https://thethaiger.com/wp-content/uploads/2026/12/สำเนาของ-23-34-2026-12-16T144123.168.jpg"
-    },
-    {
-      "region": "Таиланд",
-      "source": "The Thaiger",
-      "title": "Phuket and Indonesia seek closer tourism and trade ties",
-      "link": "https://thethaiger.com/news/phuket/phuket-indonesia-tourism-trade-ties",
-      "date": "Wed, 16 Dec 2026",
-      "description": "Phuket and Indonesia are looking to strengthen ties in tourism, economics, culture and education following talks between Phuket Go",
-      "image": "https://thethaiger.com/wp-content/uploads/2026/12/สำเนาของ-23-34-2026-12-16T140552.185.jpg"
+      "description": "SURAT THANI — 16 December 2026, A 60-year-old man was killed in a suspected wild elephant attack while cutting grass at a rubber p",
+      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/Wild-elephant-kills-man-cutting-grass-at-Surat-Thani-rubber-plantation.jpg"
     },
     {
       "region": "Таиланд",
@@ -427,121 +436,112 @@
       "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/0-feat-25.jpg"
     },
     {
-      "region": "Таиланд",
-      "source": "Khaosod English",
-      "title": "Why royal Brahmin priests let their hair down during royal funeral processions",
-      "link": "https://www.khaosodenglish.com/life/2026/12/16/why-royal-brahmin-priests-let-their-hair-down-during-royal-funeral-processions/",
+      "region": "Россия",
+      "source": "Лента.ру",
+      "title": "Россиян предупредили о тяжелых пневмониях у молодых пациентов",
+      "link": "https://lenta.ru/news/2026/12/16/rossiyan-predupredili-o-tyazhelyh-pnevmoniyah-u-molodyh-patsientov/",
       "date": "Wed, 16 Dec 2026",
-      "description": "BANGKOK — 16 December 2026, Among the distinctive features of the royal funeral processions for Her Majesty Queen Sirikit The Quee",
-      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/Why-royal-Brahmin-priests-let-their-hair-down-during-royal-funeral-processions.jpg"
+      "description": "",
+      "image": "https://icdn.lenta.ru/images/2026/12/16/14/20261216145531655/pic_df69e045f67f6228344cd5b85b7a301a.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Эстония ощутила последствия закрытия границы с Россией",
-      "link": "https://lenta.ru/news/2026/12/16/estoniya-oschutila-posledstviya-zakrytiya-granitsy-s-rossiey/",
+      "title": "В РПЦ выступили против возвращения памятника Дзержинскому на Лубянку",
+      "link": "https://lenta.ru/news/2026/12/16/v-rpts-vystupili-protiv-vozvrascheniya-pamyatnika-dzerzhinskomu-na-lubyanku/",
       "date": "Wed, 16 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/16/12/20261216125022672/pic_026a6ff7ba430b3ea5066989a7b9dcc8.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/16/14/20261216144516466/pic_ce7fb2e54e38039358ad2cc852b09e1b.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Появилась информация о втором погибшем под завалами в Верхней Салде",
-      "link": "https://lenta.ru/news/2026/12/16/poyavilas-informatsiya-o-vtorom-pogibshem-pod-zavalami-v-verhney-salde/",
+      "title": "Жена Олега Газманова высказалась о своей внешности",
+      "link": "https://lenta.ru/news/2026/12/16/zhena-olega-gazmanova-vyskazalas-o-svoey-vneshnosti/",
       "date": "Wed, 16 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/16/12/20261216122738903/pic_9772e09e31064911b362e2d04d92a278.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/15/19/20261215192317759/pic_4fb5e82cb1b8e2bdfc0db1159ef89e81.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Раскрыта личность скончавшейся в полицейской камере Таиланда россиянки",
-      "link": "https://lenta.ru/news/2026/12/16/raskryta-lichnost-skonchavsheysya-v-politseyskoy-kamere-tailanda-rossiyanki/",
+      "title": "Лолита назвала причину смерти Сергея Соседова",
+      "link": "https://lenta.ru/news/2026/12/16/lolita-nazvala-prichinu-smerti-sergeya-sosedova/",
       "date": "Wed, 16 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/16/12/20261216125432895/pic_dba4cb9a763dce5915c6a0f10a8b4a10.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/16/11/20261216113919697/pic_47e1600e178c14c884f899db8a0b31ba.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Дочь Пескова показала снимки в прозрачном платье во время беременности",
-      "link": "https://lenta.ru/news/2026/12/16/doch-peskova-pokazala-snimki-v-prozrachnom-platie-vo-vrem-beremennosti/",
+      "title": "Назван мощный способ убеждения жителей Европы в необходимости войны с Россией",
+      "link": "https://lenta.ru/news/2026/12/16/nazvan-moschnyy-sposob-ubezhdeniya-zhiteley-evropy-v-neobhodimosti-voyny-s-rossiey/",
       "date": "Wed, 16 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/16/12/20261216123014964/pic_836d883f2efe64af18baf64df69f5ee3.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/16/14/20261216145128913/pic_d034e7d503bcfdc771ba3b75dbd5c655.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Кремль высказался о тайной европейской сети для операций против России",
-      "link": "https://lenta.ru/news/2026/12/16/kreml-vyskazalsya-o-taynoy-evropeyskoy-seti-dlya-operatsiy-protiv-rossii/",
+      "title": "Огромный питон разбил стеклянный террариум и уполз на глазах у напуганного хозяина",
+      "link": "https://lenta.ru/news/2026/12/16/ogromnyy-piton-razbil-steklyannyy-terrarium-i-upolz-na-glazah-u-napugannogo-hozyaina/",
       "date": "Wed, 16 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/16/12/20261216125235397/pic_ff7d12fa4c2ba3e911c8f1d8d40e8604.jpg"
-    },
-    {
-      "region": "Россия",
-      "source": "Лента.ру",
-      "title": "В стране ЕАЭС запустили самую мощную солнечную электростанцию в Центральной Азии",
-      "link": "https://lenta.ru/news/2026/12/16/v-strane-eaes-zapustili-samuyu-moschnuyu-solnechnuyu-elektrostantsiyu-v-tsentralnoy-azii/",
-      "date": "Wed, 16 Dec 2026",
-      "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/16/12/20261216125459623/pic_b55eb519fa7e96e93c30bd1273159fbb.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/16/11/20261216110416485/pic_09b64435091a81516b589ff4bfc3c776.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "TikTok анонсировал передачу персональных данных пользователей в США с 14 января",
-      "link": "https://www.amic.ru/news/tiktok-anonsiroval-peredachu-personalnyh-dannyh-polzovateley-v-ssha-s-14-yanvarya-598963",
+      "title": "Не только Дед Мороз: в России растет спрос на костюмы козы",
+      "link": "https://www.amic.ru/news/ne-tolko-ded-moroz-v-rossii-rastet-spros-na-kostyumy-kozy-598970",
       "date": "Wed, 16 Dec 2026",
-      "description": "Речь идет о сведениях, которые платформа собирает в рамках своей политики конфиденциальности",
-      "image": "https://www.amic.ru/images/news/news/598963_size2.jpg"
+      "description": "Спрос на тематические наряды набирает обороты в преддверии Нового года",
+      "image": "https://www.amic.ru/images/news/news/598970_size2.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "Когда уйдут морозы и придет тепло в Алтайский край?",
-      "link": "https://www.amic.ru/news/kogda-uydut-morozy-i-pridet-teplo-v-altayskiy-kray-598955",
+      "title": "В Госдуме стартовала новогодняя акция \"Елка желаний\"",
+      "link": "https://www.amic.ru/news/v-gosdume-startovala-novogodnyaya-akciya-elka-zhelaniy-598968",
       "date": "Wed, 16 Dec 2026",
-      "description": "Потепление, похолодание, потепление — такой погодный сценарий ожидает нас до конца года",
-      "image": "https://www.amic.ru/images/news/news/494247_size2.jpg"
+      "description": "В этом году участниками акции традиционно становятся дети, нуждающиеся в особой поддержке",
+      "image": "https://www.amic.ru/images/news/news/597851_size2.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "От 30 тысяч рублей: няня в новогоднюю ночь стоит в разы дороже обычного",
-      "link": "https://www.amic.ru/news/ot-30-tysyach-rubley-nyanya-v-novogodnyuyu-noch-stoit-v-razy-dorozhe-obychnogo-598956",
+      "title": "Россиянам рассказали о самых дорогих турах на новогодние праздники",
+      "link": "https://www.amic.ru/news/rossiyanam-raskryli-samye-dorogie-tury-na-novogodnie-prazdniki-598962",
       "date": "Wed, 16 Dec 2026",
-      "description": "Если в обычное время почасовая оплата няни может составлять 300–600 рублей, то в новогоднюю ночь ценник кратно увеличивается",
-      "image": "https://www.amic.ru/images/news/news/586172_size2.jpg"
+      "description": "Самый дорогой тур — на Мальдивы, самый востребованный зарубежный маршрут — Египет",
+      "image": "https://www.amic.ru/images/news/news/583352_size2.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "Путин не огласит послание Федеральному собранию до конца года",
-      "link": "https://www.amic.ru/news/putin-ne-oglasit-poslanie-federalnomu-sobraniyu-do-konca-goda-598964",
+      "title": "Синоптики предупреждают о морозах ниже -30 градусов в Алтайском крае",
+      "link": "https://www.amic.ru/news/sinoptiki-preduprezhdayut-o-morozah-nizhe--30-gradusov-v-altayskom-krae-598976",
       "date": "Wed, 16 Dec 2026",
-      "description": "Сроки зависят от решения президента, отметил его пресс-секретарь",
-      "image": "https://www.amic.ru/images/news/news/598964_size2.jpg"
+      "description": "Холода ожидаются в ближайшие ночи",
+      "image": "https://www.amic.ru/images/news/news/552246_size2.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "В России выступили за бессрочную программу маткапитала",
-      "link": "https://www.amic.ru/news/v-rossii-vystupili-za-bessrochnuyu-programmu-matkapitala-598950",
+      "title": "Самолет из Новосибирска приземлился в Турции после сообщений о бомбе",
+      "link": "https://www.amic.ru/news/samolet-iz-novosibirska-prizemlilsya-v-turcii-posle-soobscheniy-o-bombe-598974",
       "date": "Wed, 16 Dec 2026",
-      "description": "Сейчас действие меры поддержки законодательно ограничено по срокам — ее регулярно продлевают отдельными решениями, и семьи нередко",
-      "image": "https://www.amic.ru/images/news/news/579035_size2.jpg"
+      "description": "Как позже выяснилось, информация об угрозе была ложной",
+      "image": "https://www.amic.ru/images/news/news/584788_size2.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "Какой будет погода в новогоднюю ночь – 2027?",
-      "link": "https://www.amic.ru/news/kakoy-budet-pogoda-v-novogodnyuyu-noch--2027-598958",
+      "title": "Более 8,3 млн Пушкинских карт выдали в России в 2026 году",
+      "link": "https://www.amic.ru/news/bolee-83-mln-pushkinskih-kart-vydali-v-rossii-v-2026-godu-598966",
       "date": "Wed, 16 Dec 2026",
-      "description": "Сильных морозов пока Алтайскому краю не обещают",
-      "image": "https://www.amic.ru/images/news/news/555717_size2.jpg"
+      "description": "Молодые россияне потратили по ним свыше 10 млрд рублей, в том числе 3 млрд — на походы в кино",
+      "image": "https://www.amic.ru/images/news/news/519119_size2.jpg"
     }
   ]
 }
