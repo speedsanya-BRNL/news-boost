@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17 23:01",
+  "updated": "2026-12-18 01:01",
   "categories": [
     "Мир",
     "Европа",
@@ -15,35 +15,8 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "На Кубани ввели льготное посещение театров и музеев для участников СВО",
-      "link": "https://tass.ru/obschestvo/28429259",
-      "date": "Thu, 17 Dec 2026",
-      "description": "Мера поддержки также распространяется на членов их семей",
-      "image": ""
-    },
-    {
-      "region": "Мир",
-      "source": "ТАСС",
-      "title": "Минкультуры не получало запроса на прокатное удостоверение для \"Мстителей\"",
-      "link": "https://tass.ru/kultura/28429107",
-      "date": "Thu, 17 Dec 2026",
-      "description": "Также в министерство не поступало заявок на прокат фильмов \"Дюна: Часть третья\", \"Джуманджи: Великий побег\" и \"Angry Birds 3\"",
-      "image": ""
-    },
-    {
-      "region": "Мир",
-      "source": "ТАСС",
-      "title": "На Белгородчине ввели новый механизм выплат за поврежденные ВСУ машины",
-      "link": "https://tass.ru/obschestvo/28429175",
-      "date": "Thu, 17 Dec 2026",
-      "description": "Он ускорит поступление средств на счета, заявил губернатор Александр Шуваев",
-      "image": ""
-    },
-    {
-      "region": "Мир",
-      "source": "ТАСС",
-      "title": "СКА обыграл \"Авангард\" в матче Континентальной хоккейной лиги",
-      "link": "https://tass.ru/sport/28429427",
+      "title": "Александру Чайко присвоили звание генерала армии",
+      "link": "https://tass.ru/armiya-i-opk/28429743",
       "date": "Thu, 17 Dec 2026",
       "description": "",
       "image": ""
@@ -51,82 +24,136 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Кабмин отметил важность для отрасли заказа \"Аэрофлотом\" 90 МС-21",
-      "link": "https://tass.ru/ekonomika/28428563",
+      "title": "Хакеры потребовали $1,55 млн от четырех модных домов за файлы меньше 18 Мб",
+      "link": "https://tass.ru/mezhdunarodnaya-panorama/28429725",
       "date": "Thu, 17 Dec 2026",
-      "description": "Это обеспечило долгосрочную загрузку заводов",
+      "description": "В частности, архив Gucci объемом 6,9 МБ содержит более 32,5 тыс. аккаунтов, 6,9 тыс. записей о банковских картах, 4,9 тыс. заказов",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Жителя Ярославля приговорили к 16 годам колонии за госизмену",
-      "link": "https://tass.ru/proisshestviya/28429411",
+      "title": "Новый глава МИД Израиля свой первый зарубежный визит совершил в ОАЭ",
+      "link": "https://tass.ru/mezhdunarodnaya-panorama/28429731",
       "date": "Thu, 17 Dec 2026",
-      "description": "Мужчина собирал и передавал сведения о критически важных объектах региона",
+      "description": "Яир Лапид был приглашен в Объединенные Арабские Эмираты как гость министра иностранных дел Абдаллы бен Заида Аль Нахайяна",
+      "image": ""
+    },
+    {
+      "region": "Мир",
+      "source": "ТАСС",
+      "title": "Появление беспилотных авто на дорогах России ожидают в конце 2028 года",
+      "link": "https://tass.ru/ekonomika/28429715",
+      "date": "Thu, 17 Dec 2026",
+      "description": "Для оценки безопасности эксплуатации беспилотного транспорта АО \"ГЛОНАСС\" развивает единую систему идентификации, отметил генераль",
+      "image": ""
+    },
+    {
+      "region": "Мир",
+      "source": "ТАСС",
+      "title": "Филиппо: вступление Украины в ЕС обернется адом для Франции",
+      "link": "https://tass.ru/mezhdunarodnaya-panorama/28429733",
+      "date": "Thu, 17 Dec 2026",
+      "description": "Политик уточнил, этот шаг повлечет огромные бюджетные расходы и приведет к росту конкуренции в сельском хозяйстве для французских ",
+      "image": ""
+    },
+    {
+      "region": "Мир",
+      "source": "ТАСС",
+      "title": "Расходы бюджета Кубани на 2027 год запланированы в объеме 575,8 млрд рублей",
+      "link": "https://tass.ru/ekonomika/28429729",
+      "date": "Thu, 17 Dec 2026",
+      "description": "На финансирование социально-культурной сферы будет предусмотрено 399,3 млрд рублей",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "BBC World",
-      "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
+      "title": "Сара Дутерте отстранена от должности вице-президента Филиппин и отстранена от политики",
       "link": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
       "date": "Thu, 17 Dec 2026",
-      "description": "The Senate impeachment court convicts the 48-year-old of unexplained wealth.",
+      "description": "Сенатский суд по импичменту признал 48-летнего мужчину виновным в необъяснимом богатстве.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/26b7/live/b3cd85f0-fa29-11f1-89f2-4ff09550d950.jpg"
     },
     {
       "region": "Мир",
       "source": "BBC World",
-      "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
-      "link": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
-      "date": "Thu, 17 Dec 2026",
-      "description": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3fcd/live/900e16b0-fa0c-11f1-83aa-1be806eb3ef7.jpg"
-    },
-    {
-      "region": "Мир",
-      "source": "BBC World",
-      "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
+      "title": "Новое правительство Израиля осуждено за продвижение планов по строительству 3000 домов для поселенцев",
       "link": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
       "date": "Thu, 17 Dec 2026",
-      "description": "Palestinians and Israeli peace groups criticise Israel's new defence minister, who says the government is \"committed to strengthen",
+      "description": "Палестинцы и израильские миротворческие группы критикуют нового министра обороны Израиля, который заявляет, что правительство «привержено укреплению",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a5b/live/4d625130-fa2c-11f1-857b-116d6e26972c.jpg"
     },
     {
       "region": "Мир",
       "source": "BBC World",
-      "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
+      "title": "Трамп говорит, что Украина не хочет мирного соглашения, это «нонсенс», говорит Зеленский",
+      "link": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
+      "date": "Thu, 17 Dec 2026",
+      "description": "Украинский президент заявил, что высказывания Трампа на саммите G20 в Майами показали, что он «принимает сторону России».",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3fcd/live/900e16b0-fa0c-11f1-83aa-1be806eb3ef7.jpg"
+    },
+    {
+      "region": "Мир",
+      "source": "BBC World",
+      "title": "TikTok оштрафовали на 1,9 миллиарда евро и приказали прекратить использование «функций, вызывающих привыкание»",
       "link": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
       "date": "Thu, 17 Dec 2026",
-      "description": "The social media platform said it strongly disagreed with the decision and would be appealing.",
+      "description": "Платформа социальных сетей заявила, что категорически не согласна с этим решением и будет обжаловать.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a40/live/f452a7a0-fa19-11f1-83aa-1be806eb3ef7.jpg"
     },
     {
       "region": "Мир",
       "source": "BBC World",
-      "title": "Teacher fined for taping children's mouths in Swedish preschool class",
-      "link": "https://www.bbc.co.uk/news/articles/c6vg229zdqk1o?at_medium=RSS&at_campaign=rss",
+      "title": "Сицилия предложит 500 евро в месяц, чтобы остановить отъезд молодых людей",
+      "link": "https://www.bbc.co.uk/news/articles/cmp3vvkwred1o?at_medium=RSS&at_campaign=rss",
       "date": "Thu, 17 Dec 2026",
-      "description": "The teacher was also found to have placed sticky notes on two of the children’s foreheads.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2ace/live/2a1d1b00-fa0f-11f1-9bd3-41cc38a77406.jpg"
+      "description": "Эта мера является последним стимулом, направленным на сдерживание эмиграции из одного из беднейших регионов Италии.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/224b/live/890139e0-fa2c-11f1-89f2-4ff09550d950.jpg"
     },
     {
       "region": "Мир",
       "source": "BBC World",
-      "title": "Pilots were warned of bad weather before fatal Florida jet crash",
-      "link": "https://www.bbc.co.uk/news/articles/c51k99vy4dgjo?at_medium=RSS&at_campaign=rss",
+      "title": "Пять стран первыми получат денежные средства из фонда ООН по борьбе с климатическими потерями и ущербом",
+      "link": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
       "date": "Thu, 17 Dec 2026",
-      "description": "A new report also reveals the Learjet was plummeting at more than 50,000 feet per minute seconds before the crash.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/92d8/live/95e82af0-fa0f-11f1-9bd3-41cc38a77406.jpg"
+      "description": "Армения, Кот-д'Ивуар, Ямайка, Сомали и Вануату выбраны фондом ООН из числа 119 стран.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8809/live/ea58a180-fa2f-11f1-83aa-1be806eb3ef7.jpg"
     },
     {
       "region": "Европа",
       "source": "DW Европа",
-      "title": "DW",
+      "title": "ДВ",
       "link": "https://www.dw.com/russian/?maca=rus-rss-ru-eu-4384-rdf",
+      "date": "2026-12-17T17:27",
+      "description": "Новости, аналитика и услуги из Германии и Европы – на 30 языках",
+      "image": ""
+    },
+    {
+      "region": "Европа",
+      "source": "DW Европа",
+      "title": "\"Ковчег\": Счета в Европе разрешили открывать всем россиянам-резидентам",
+      "link": "https://www.dw.com/ru/ковчег-счета-в-европе-разрешили-открывать-всем-россиянам-резидентам/a-80258936?maca=rus-rss-ru-eu-4384-rdf",
+      "date": "2026-12-17T17:04",
+      "description": "В очередном пакете санкций ЕС появилось уточнение, которое \"Ковчег\" трактует как разрешение на открытие банковских счетов всем лег",
+      "image": ""
+    },
+    {
+      "region": "Европа",
+      "source": "DW Европа",
+      "title": "Польский энергоконцерн Orlen подвергся масштабной кибератаке",
+      "link": "https://www.dw.com/ru/польский-энергоконцерн-orlen-подвергся-масштабной-кибератаке/a-80256708?maca=rus-rss-ru-eu-4384-rdf",
+      "date": "2026-12-17T16:08",
+      "description": "",
+      "image": ""
+    },
+    {
+      "region": "Европа",
+      "source": "DW Европа",
+      "title": "ЕС ввел санкции против Росмолодежи и главы ассоциации бокса",
+      "link": "https://www.dw.com/ru/ес-ввел-санкции-против-росмолодежи-и-главы-ассоциации-бокса/a-80255369?maca=rus-rss-ru-eu-4384-rdf",
       "date": "2026-12-17T14:35",
-      "description": "News, Analysis and Service from Germany and Europe - in 30 Languages",
+      "description": "В санкционный список ЕС вошел президент Международной ассоциации бокса Умар Кремлев. Под ограничения также попали Росмолодежь и др",
       "image": ""
     },
     {
@@ -148,162 +175,135 @@
       "image": ""
     },
     {
-      "region": "Европа",
-      "source": "DW Европа",
-      "title": "ЕС откроет последние кластеры переговоров с Украиной и Молдовой",
-      "link": "https://www.dw.com/ru/ес-откроет-последние-кластеры-переговоров-с-украиной-и-молдовой/a-80246526?maca=rus-rss-ru-eu-4384-rdf",
-      "date": "2026-12-17T09:38",
-      "description": "Разблокировано открытие 4 и 5 переговорных кластеров о вступлении Украины в ЕС. Речь идет о сельскохозяйственной и экологической п",
-      "image": ""
-    },
-    {
-      "region": "Европа",
-      "source": "DW Европа",
-      "title": "Латвия выиграла спор о санкциях против Фридмана и Авена",
-      "link": "https://www.dw.com/ru/латвия-выиграла-спор-о-санкциях-против-фридмана-и-авена/a-80246189?maca=rus-rss-ru-eu-4384-rdf",
-      "date": "2026-12-17T09:02",
-      "description": "Латвия попыталась через Суд ЕС восстановить санкции против Михаила Фридмана и Петра Авена, отмененные задним числом в 2024 году. С",
-      "image": ""
-    },
-    {
-      "region": "Европа",
-      "source": "DW Европа",
-      "title": "Главой ЕЦБ назначен испанский экономист Пабло Эрнандес де Кос",
-      "link": "https://www.dw.com/ru/главой-ецб-назначен-испанский-экономист-пабло-эрнандес-де-кос/a-80246450?maca=rus-rss-ru-eu-4384-rdf",
-      "date": "2026-12-17T01:52",
-      "description": "Глава Банка международных расчетов Пабло Эрнандес де Кос года сменит на посту председателя Европейского центробанка уходящую в отс",
-      "image": ""
+      "region": "США",
+      "source": "NPR News",
+      "title": "Рост населения США резко замедляется, поскольку в 17 штатах и ​​Вашингтоне, округ Колумбия, наблюдается снижение",
+      "link": "https://www.npr.org/2026/12/17/nx-s1-6078621/census-us-population-growth-slows",
+      "date": "Thu, 17 Dec 2026",
+      "description": "Новый отчет переписи населения показал, что население США немного выросло к середине 2026 года, но в стране также наблюдалось самое большое число",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4000x2666+0+0/resize/4000x2666!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fcc%2F3e%2Feb2bc6184ddd92139b9e587d45c9%2Fap26308662633955.jpg"
     },
     {
       "region": "США",
       "source": "NPR News",
-      "title": "Trump vetoes Epstein bill. And, SCOTUS to hear DOJ&apos;s appeal of E. Jean Carroll&apos;s case",
+      "title": "После приема таблеток для прерывания беременности большинство тех, кто обращается к врачу, хотят знать, что лекарства подействовали",
+      "link": "https://www.npr.org/2026/12/17/nx-s1-6070804/abortion-mifepristone-misoprostol-guttmacher",
+      "date": "Thu, 17 Dec 2026",
+      "description": "Новое исследование бросает вызов ключевому утверждению защитников прав на аборты о последующем уходе после доступа к телемедицинскому аборту.",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5223x3081+0+0/resize/5223x3081!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F45%2Fb7%2F00d7a337498c952d662d8ebd2992%2Fgettyimages-2286563968.jpg"
+    },
+    {
+      "region": "США",
+      "source": "NPR News",
+      "title": "Трамп наложил вето на законопроект Эпштейна. И SCOTUS рассмотрит апелляцию Министерства юстиции по делу Э. Джин Кэрролл",
       "link": "https://www.npr.org/2026/12/17/g-s1-159899/up-first-newsletter-jeffrey-epstein-transparency-bill-trump-e-jean-carroll-howard-lutnick",
       "date": "Thu, 17 Dec 2026",
-      "description": "President Trump&apos;s veto came just before the transparency bill would have become law. And, Trump says the U.S. should replace",
+      "description": "Вето президента Трампа было наложено незадолго до того, как законопроект о прозрачности должен был стать законом. И Трамп говорит, что США должны заменить",
       "image": "undefined"
     },
     {
       "region": "США",
       "source": "NPR News",
-      "title": "How to stop trying to fix yourself and unlock contentment",
+      "title": "Забудьте о резолюциях. 5 смен, которые откроют радость",
       "link": "https://www.npr.org/2026/12/17/nx-s1-5996691/2027-resolutions-happiness-mindset-robert-waldinger",
       "date": "Thu, 17 Dec 2026",
-      "description": "This New Year&apos;s instead of trying to optimize your life, learn what it means to \"rest in what you already have.\" Here&apos;s",
+      "description": "В этот Новый год вместо того, чтобы пытаться оптимизировать свою жизнь, узнайте, что значит «оставаться в том, что у вас уже есть». Вот",
       "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2002x1330+0+0/resize/2002x1330!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fb5%2Fd0%2F1de45c44484087a3ea82554f57af%2Fsol-cotti-stop-fixing.jpg"
     },
     {
       "region": "США",
       "source": "NPR News",
-      "title": "Philippine senators find Sara Duterte guilty of having unexplained wealth",
+      "title": "Филиппинские сенаторы признали Сару Дутерте виновной в необъяснимом богатстве",
       "link": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial",
       "date": "Thu, 17 Dec 2026",
-      "description": "Philippine senators, acting as impeachment judges, on Thursday found Vice President Sara Duterte guilty of amassing unexplained we",
+      "description": "Филиппинские сенаторы, выступающие в качестве судей по делу об импичменте, в четверг признали вице-президента Сару Дутерте виновной в необъяснимом скоплении мы",
       "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7716x5144+0+0/resize/7716x5144!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6c%2F8a%2F253293e14c5eb74f2061084ab2a7%2Fap26350344681522.jpg"
     },
     {
       "region": "США",
       "source": "NPR News",
-      "title": "&apos;Walking soccer&apos; keeps athletes on the field into old age",
+      "title": "«Ходячий футбол» удерживает спортсменов на поле до самой старости",
       "link": "https://www.npr.org/2026/12/17/nx-s1-6078883/walking-soccer-senior-athletes-old-age-movement-aging",
       "date": "Thu, 17 Dec 2026",
-      "description": "The sport, which has now caught on worldwide, is designed to reap all the benefits of soccer (the exercise, social connections, an",
+      "description": "Этот вид спорта, который сейчас завоевал популярность во всем мире, создан для того, чтобы воспользоваться всеми преимуществами футбола (физические упражнения, социальные связи,",
       "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2492x1662+0+0/resize/2492x1662!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa2%2F04%2F3713880e4f40996e693dd611c6bb%2Fmf-speedwalkingsoccer12.jpg"
     },
     {
-      "region": "США",
-      "source": "NPR News",
-      "title": "The &apos;China Shock&apos; led to mass layoffs in the 2000s. How can the U.S. better prepare for AI?",
-      "link": "https://www.npr.org/2026/12/17/nx-s1-6003539/china-shock-layoffs-lessons-for-ai",
-      "date": "Thu, 17 Dec 2026",
-      "description": "Offshoring jobs to China led to mass layoffs in the 2000s and helped trigger a decade of political upheaval. How can the U.S. bett",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5709x3640+0+0/resize/5709x3640!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fac%2Ff7%2Ffed4037a4fc1bca589c307dd099d%2Fgettyimages-1230808048.jpg"
-    },
-    {
-      "region": "США",
-      "source": "NPR News",
-      "title": "Kids who migrate alone are entitled to protection. The U.S. deported 30,000 in 2026",
-      "link": "https://www.npr.org/2026/12/17/nx-s1-6012813/kids-who-migrate-alone-are-entitled-to-protection-the-u-s-deported-30-000-in-2026",
-      "date": "Thu, 17 Dec 2026",
-      "description": "The system to protect children who enter the U.S. alone crumbled this summer. Since then, children have been deported at unprecede",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5456x3637+0+0/resize/5456x3637!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fee%2F42%2F06a18b26488699664bb5b1ace96e%2Fgettyimages-2288466180-2.jpg"
-    },
-    {
       "region": "Азия",
       "source": "Straits Times",
-      "title": "Japan’s defence minister Koizumi battles charges of cover-up as 5 arrested for fatal soldier hazing",
+      "title": "Министр обороны Японии Коидзуми оспаривает обвинения в сокрытии фактов ареста пятерых солдат за неуставные отношения со смертельным исходом",
       "link": "https://www.straitstimes.com/asia/east-asia/japans-defence-minister-koizumi-battles-resignation-calls-as-five-men-arrested-for-fatal-soldier",
       "date": "Thu, 17 Dec 2026",
-      "description": "The unfolding controversy comes on the eve of expected sweeping updates to Japan’s security strategy.",
+      "description": "Развернувшаяся полемика возникла накануне ожидаемых радикальных обновлений стратегии безопасности Японии.",
       "image": ""
     },
     {
       "region": "Азия",
       "source": "Straits Times",
-      "title": "Japan’s Nagano ski resorts suffer snowless seasons due to warm weather",
+      "title": "Горнолыжные курорты Нагано в Японии страдают от бесснежных сезонов из-за теплой погоды",
       "link": "https://www.straitstimes.com/asia/east-asia/japans-nagano-ski-resorts-suffer-snowless-seasons-due-to-warm-weather",
       "date": "Thu, 17 Dec 2026",
-      "description": "The meteorological office says snow may stay poor through year-end, which could hurt the local economy.",
+      "description": "Метеорологическая служба сообщает, что снег может оставаться плохим до конца года, что может нанести ущерб местной экономике.",
       "image": ""
     },
     {
       "region": "Азия",
       "source": "Straits Times",
-      "title": "Sara Duterte out of 2028 race: Takeaways from Philippines impeachment trial",
+      "title": "Сара Дутерте выходит из предвыборной гонки 2028 года: выводы из процесса по импичменту на Филиппинах",
       "link": "https://www.straitstimes.com/asia/sara-duterte-out-of-2028-race-takeaways-from-philippines-impeachment-trial",
       "date": "Thu, 17 Dec 2026",
-      "description": "MANILA, Dec 17 - The Philippine Senate, sitting as an impeachment court, barred Vice President Sara Duterte from government on Thu",
+      "description": "МАНИЛА, 17 декабря – Сенат Филиппин, заседая в качестве суда по импичменту, отстранил вице-президента Сару Дутерте от участия в правительстве в четверг",
       "image": ""
     },
     {
       "region": "Азия",
       "source": "Straits Times",
-      "title": "India PM Modi meets Ukraine's Zelenskiy in Brussels",
+      "title": "Премьер-министр Индии Моди встретился с украинским Зеленским в Брюсселе",
       "link": "https://www.straitstimes.com/asia/india-pm-modi-meets-ukraines-zelenskiy-in-brussels",
       "date": "Thu, 17 Dec 2026",
-      "description": "NEW DELHI/KYIV, Dec 17 - Indian Prime Minister Narendra Modi met Ukrainian President Volodymyr Zelenskiy in Brussels on Thursday,",
+      "description": "НЬЮ-ДЕЛИ/КИЕВ, 17 декабря – Премьер-министр Индии Нарендра Моди встретился в четверг в Брюсселе с президентом Украины Владимиром Зеленским",
       "image": ""
     },
     {
       "region": "Азия",
       "source": "Straits Times",
-      "title": "Malaysian police to step up surveillance over alleged Israeli land buying near Thai border",
+      "title": "Полиция Малайзии усилит наблюдение за предполагаемой покупкой Израилем земли возле границы с Таиландом",
       "link": "https://www.straitstimes.com/asia/se-asia/malaysian-police-to-step-up-surveillance-over-alleged-israeli-land-buying-near-thai-border",
       "date": "Thu, 17 Dec 2026",
-      "description": "Malaysia has raised its concerns with Thailand over many Israeli nationals entering the country.",
+      "description": "Малайзия ранее выражала свою обеспокоенность по поводу количества граждан Израиля, въезжающих в Таиланд.",
       "image": ""
     },
     {
       "region": "Азия",
       "source": "Straits Times",
-      "title": "EU sanctions Kyrgyzstan's biggest private bank over Russia sanctions evasion",
+      "title": "ЕС ввел санкции против крупнейшего частного банка Кыргызстана из-за уклонения России от санкций",
       "link": "https://www.straitstimes.com/asia/eu-sanctions-kyrgyzstans-biggest-private-bank-over-russia-sanctions-evasion",
       "date": "Thu, 17 Dec 2026",
-      "description": "BRUSSELS/BISHKEK, Dec 17 - The European Union banned transactions with Kyrgyzstan's largest private bank, MBank, and all transacti",
+      "description": "БРЮССЕЛЬ/БИШКЕК, 17 декабря – Европейский Союз запретил операции с крупнейшим частным банком Кыргызстана MBank и все транзакции.",
       "image": ""
     },
     {
       "region": "Китай",
       "source": "CGTN Китай",
-      "title": "Senior Chinese official attends Thai royal cremation ceremony",
+      "title": "Высокопоставленный китайский чиновник присутствовал на церемонии кремации тайской королевской семьи",
       "link": "https://news.cgtn.com/news/2026-12-17/Senior-Chinese-official-attends-Thai-royal-cremation-ceremony--1SWjuq2cF3y/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
       "date": "Thu, 17 Dec 2026",
-      "description": "Chinese President Xi Jinping's Special Envoy and State Councilor Shen Yiqin attended the royal cremation ceremony of Her Majesty Q",
+      "description": "Специальный посланник президента Китая Си Цзиньпина и член Госсовета Шэнь Ицинь присутствовал на церемонии кремации Ее Величества Цю",
       "image": "https://news.cgtn.com/news/2026-12-17/Senior-Chinese-official-attends-Thai-royal-cremation-ceremony--1SWjuq2cF3y/img/6b3399a06f8c4a838edb66e41db4f2a5/6b3399a06f8c4a838edb66e41db4f2a5-750.png"
     },
     {
       "region": "Китай",
       "source": "CGTN Китай",
-      "title": "'Once Upon a Time in the Middle East' joins Oscar shortlist",
+      "title": "«Однажды на Ближнем Востоке» вошел в шорт-лист «Оскара»",
       "link": "https://news.cgtn.com/news/2026-12-16/-Once-Upon-a-Time-in-the-Middle-East-joins-Oscar-shortlist-1SV7KFH2ZfG/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
       "date": "Wed, 16 Dec 2026",
-      "description": "Chinese film \"Once Upon a Time in the Middle East\" was named among the 15 films in the Best International Feature Film category of",
+      "description": "Китайский фильм «Однажды на Ближнем Востоке» вошел в число 15 фильмов в категории «Лучший международный художественный фильм»",
       "image": "https://news.cgtn.com/news/2026-12-16/-Once-Upon-a-Time-in-the-Middle-East-joins-Oscar-shortlist-1SV7KFH2ZfG/img/790a7c4f942d480a9f78e1124bbbf865/790a7c4f942d480a9f78e1124bbbf865-1280.png"
     },
     {
       "region": "Китай",
       "source": "CGTN Китай",
-      "title": "Home runners sweep four Group 1 titles as Ka Ying Rising makes history",
+      "title": "Хоумраннеры завоевали четыре титула в группе 1, а Ка Ин Рисинг вошла в историю",
       "link": "https://news.cgtn.com/news/2026-12-15/Home-runners-sweep-four-Group-1-titles-as-Ka-Ying-Rising-makes-history-1STnFBlomxW/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
       "date": "Tue, 15 Dec 2026",
       "description": "",
@@ -312,25 +312,25 @@
     {
       "region": "Китай",
       "source": "CGTN Китай",
-      "title": "China vows to safeguard rights, interests amid US tech export controls",
+      "title": "Китай обещает защитить права и интересы на фоне контроля США за экспортом технологий",
       "link": "https://news.cgtn.com/news/2026-12-15/China-vows-to-safeguard-rights-interests-amid-US-tech-export-controls-1SSXfgn6gak/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
       "date": "Tue, 15 Dec 2026",
-      "description": "China will thoroughly assess the impact of new US export controls on quantum and semiconductor-related items and take necessary me",
+      "description": "Китай тщательно оценит влияние новых экспортных мер США на квантовую и полупроводниковую продукцию и примет необходимые меры",
       "image": "https://news.cgtn.com/news/2026-12-15/China-vows-to-safeguard-rights-interests-amid-US-tech-export-controls-1SSXfgn6gak/img/5e50c32483ef4927ac53492e6b01ed43/5e50c32483ef4927ac53492e6b01ed43-1920.png"
     },
     {
       "region": "Китай",
       "source": "CGTN Китай",
-      "title": "Full text of President Xi's remarks at Session II of 21st G20 Summit",
+      "title": "Полный текст выступления председателя Си Цзиньпина на второй сессии 21-го саммита G20",
       "link": "https://news.cgtn.com/news/2026-12-16/Full-text-of-President-Xi-s-remarks-at-Session-II-of-21st-G20-Summit-1SUJ9C1FTqg/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
       "date": "Wed, 16 Dec 2026",
-      "description": "Chinese President Xi Jinping on Tuesday delivered a speech at the second session of the 21st G20 Summit in Miami under the title \"",
+      "description": "Председатель Китая Си Цзиньпин во вторник выступил с речью на второй сессии 21-го саммита G20 в Майами под названием «",
       "image": "https://news.cgtn.com/news/2026-12-16/Full-text-of-President-Xi-s-remarks-at-Session-II-of-21st-G20-Summit-1SUJ9C1FTqg/img/5ee91b70353d4d9a978efd8578eaa6ce/5ee91b70353d4d9a978efd8578eaa6ce-1280.png"
     },
     {
       "region": "Китай",
       "source": "CGTN Китай",
-      "title": "Experts: Global development challenges call for stronger cooperation",
+      "title": "Эксперты: Проблемы глобального развития требуют более тесного сотрудничества",
       "link": "https://news.cgtn.com/news/2026-12-16/Experts-Global-development-challenges-call-for-stronger-cooperation-1STSfMDpPNK/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
       "date": "Wed, 16 Dec 2026",
       "description": "",
@@ -339,155 +339,182 @@
     {
       "region": "Таиланд",
       "source": "The Thaiger",
-      "title": "Thailand VAT hike can wait for recovery, economist warns",
+      "title": "Повышение НДС в Таиланде может подождать восстановления, предупреждает экономист",
       "link": "https://thethaiger.com/hot-news/economy/thailand-vat-rise-8-percent-2027-economist-warns",
       "date": "Thu, 17 Dec 2026",
-      "description": "The rector of the University of the Thai Chamber of Commerce says a VAT rise should wait until growth reaches 4% to 5%, after the",
+      "description": "Ректор Университета Тайской торговой палаты говорит, что с повышением НДС следует подождать, пока рост не достигнет 4–5%, после",
       "image": "https://thethaiger.com/wp-content/uploads/2026/12/thailand-vat-1.jpg"
     },
     {
       "region": "Таиланд",
       "source": "The Thaiger",
-      "title": "British tourist injured in Pattaya Beach clash with foreign couple",
+      "title": "Британский турист ранен в столкновении на пляже Паттайи с иностранной парой",
       "link": "https://thethaiger.com/news/pattaya/british-tourist-injured-pattaya-beach-clash-foreign-couple",
       "date": "Thu, 17 Dec 2026",
-      "description": "A British tourist was taken to hospital after suffering leg injuries during a late-night altercation with a foreign couple on Patt",
+      "description": "Британский турист был доставлен в больницу после травмы ноги во время ночной ссоры с иностранной парой на острове Патт",
       "image": "https://thethaiger.com/wp-content/uploads/2026/12/สำเนาของ-23-34-2026-12-17T170532.674.jpg"
     },
     {
       "region": "Таиланд",
       "source": "The Thaiger",
-      "title": "Thai man&#8217;s sex experiment leaves metal bearing stuck on penis",
+      "title": "В результате сексуального эксперимента тайского мужчины к пенису застрял металлический подшипник",
       "link": "https://thethaiger.com/news/national/thai-man-metal-bearing-stuck-penis",
       "date": "Thu, 17 Dec 2026",
-      "description": "Rescue workers in Suphan Buri spent more than an hour cutting a metal bearing ring off a man&#8217;s penis today, December 17, aft",
+      "description": "Сегодня, 17 декабря, спасатели в Супханбури более часа срезали металлическое подшипниковое кольцо с полового члена мужчины",
       "image": "https://thethaiger.com/wp-content/uploads/2026/12/สำเนาของ-23-34-2026-12-17T164728.041.jpg"
     },
     {
       "region": "Таиланд",
       "source": "The Thaiger",
-      "title": "Buriram girl, 14, risks deformed ear after getting cheap piercing",
+      "title": "14-летняя девочка Бурирам рискует деформировать ухо из-за дешевого пирсинга",
       "link": "https://thethaiger.com/news/national/buriram-girl-risks-deformed-ear-cheap-piercing",
       "date": "Thu, 17 Dec 2026",
-      "description": "A teenage girl in Buriram is at risk of a deformed ear after developing a cartilage infection following a 140 baht ear piercing at",
+      "description": "Девочка-подросток в Бурираме рискует получить деформацию уха из-за инфекции хряща после пирсинга уха за 140 бат в",
       "image": "https://thethaiger.com/wp-content/uploads/2026/12/สำเนาของ-23-34-2026-12-17T160240.684.jpg"
     },
     {
       "region": "Таиланд",
       "source": "The Thaiger",
-      "title": "Russian illegal masseur arrested after tourist reports groping",
+      "title": "Российский нелегальный массажист арестован после туристических репортажей о нащупывании",
       "link": "https://thethaiger.com/news/national/russian-illegal-massage-koh-pha-ngan-groping",
       "date": "Thu, 17 Dec 2026",
-      "description": "Tourist police arrested a Russian man running an illegal tantric massage business from his home on Koh Pha Ngan, Surat Thani, afte",
+      "description": "Туристическая полиция арестовала россиянина, который вел нелегальный бизнес по тантрическому массажу из своего дома на острове Ко Пханган, Сураттхани, после",
       "image": "https://thethaiger.com/wp-content/uploads/2026/12/สำเนาของ-23-34-2026-12-17T150856.256.jpg"
     },
     {
       "region": "Таиланд",
       "source": "The Thaiger",
-      "title": "Where to celebrate New Year in Bangkok 2027",
+      "title": "Где встретить Новый год в Бангкоке 2027",
       "link": "https://thethaiger.com/guides/best-of/things-to-do/where-to-celebrate-new-year-in-bangkok-2025",
       "date": "Thu, 17 Dec 2026",
-      "description": "Can you believe it? 2026 is ending, and the countdown to 2027 is officially on! It’s that time of year again to reflect on the pas",
+      "description": "Можете ли вы в это поверить? 2026 год подходит к концу, и обратный отсчет до 2027 года официально начался! Это снова то время года, чтобы поразмышлять о прошлом.",
       "image": "https://thethaiger.com/wp-content/uploads/2024/12/where-to-celebrate-new-year-in-bangkok-2027.jpg"
     },
     {
       "region": "Таиланд",
       "source": "Khaosod English",
-      "title": "Philippine senators remove Vice President Sara Duterte from office over unexplained wealth",
+      "title": "Филиппинские сенаторы отстранили вице-президента Сару Дутерте от должности из-за необъяснимого богатства",
       "link": "https://www.khaosodenglish.com/news/international/2026/12/17/philippine-senators-remove-vice-president-sara-duterte-from-office-over-unexplained-wealth/",
       "date": "Thu, 17 Dec 2026",
-      "description": "MANILA, Philippines (AP) — The Philippine Senate found Vice President Sara Duterte guilty on Thursday of amassing unexplained weal",
+      "description": "МАНИЛА, Филиппины (AP) – Сенат Филиппин признал в четверг вице-президента Сару Дутерте виновной в накоплении необъяснимого богатства",
       "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/830.jpg"
     },
     {
       "region": "Таиланд",
       "source": "Khaosod English",
-      "title": "Six gold urns honour Queen Mother’s legacy of supporting Thai crafts",
+      "title": "Шесть золотых урн чтят наследие королевы-матери по поддержке тайских ремесел",
       "link": "https://www.khaosodenglish.com/life/arts/2026/12/17/six-gold-urns-honour-queen-mothers-legacy-of-supporting-thai-crafts/",
       "date": "Thu, 17 Dec 2026",
-      "description": "BANGKOK — Six gold urns made to hold the royal relics of Queen Sirikit, the Queen Mother, combine traditional craftsmanship with d",
+      "description": "БАНГКОК – Шесть золотых урн, изготовленных для хранения королевских реликвий королевы Сирикит, королевы-матери, сочетают в себе традиционное мастерство и d",
       "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/iii325075-scaled.jpg"
     },
     {
       "region": "Таиланд",
       "source": "Khaosod English",
-      "title": "Christmas Eve supermoon to light up Thai skies, NARIT offers free stargazing",
+      "title": "Суперлуна в канун Рождества осветит небо Таиланда, NARIT предлагает бесплатное наблюдение за звездами",
       "link": "https://www.khaosodenglish.com/life/2026/12/17/christmas-eve-supermoon-to-light-up-thai-skies-narit-offers-free-stargazing/",
       "date": "Thu, 17 Dec 2026",
-      "description": "Thailand&#8217;s National Astronomical Research Institute (NARIT) is inviting the public to witness the closest full moon of 2026",
+      "description": "Национальный институт астрономических исследований Таиланда (NARIT) приглашает общественность стать свидетелями ближайшего полнолуния 2026 года",
       "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/Christmas-Eve-supermoon-to-light-up-Thai-skies-NARIT-offers-free-stargazing.jpg"
     },
     {
       "region": "Таиланд",
       "source": "Khaosod English",
-      "title": "22-year-old woman killed after argument with husband over 500 baht in Chonburi",
+      "title": "22-летняя женщина убита после ссоры с мужем на сумму более 500 бат в Чонбури",
       "link": "https://www.khaosodenglish.com/news/2026/12/17/22-year-old-woman-killed-after-argument-with-husband-over-500-baht-in-chonburi/",
       "date": "Thu, 17 Dec 2026",
-      "description": "CHONBURI — 17 December 2026, A 22-year-old woman died after being attacked with a cutter knife at a house in Si Racha district, Ch",
+      "description": "ЧОНБУРИ — 17 декабря 2026 г. 22-летняя женщина умерла после нападения с ножом в доме в районе Си Рача, Ch",
       "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/husband-stabs-wife-web-1.jpg"
     },
     {
       "region": "Таиланд",
       "source": "Khaosod English",
-      "title": "Brutal poaching gang arrested at Khao Yai with deer carcass and guns seized",
+      "title": "Жестокая браконьерская банда арестована в Кхао Яй с конфискацией туши оленя и оружия",
       "link": "https://www.khaosodenglish.com/news/2026/12/17/brutal-poaching-gang-arrested-at-khao-yai-with-deer-carcass-and-guns-seized/",
       "date": "Thu, 17 Dec 2026",
-      "description": "NAKHON RATCHASIMA — 17 December 2026, A butchered deer, guns and three men in custody: a suspected ruthless poaching gang hunting",
+      "description": "НАКХОН РАТЧАСИМА — 17 декабря 2026 г. Зарезанный олень, оружие и трое мужчин под стражей: подозреваемая в безжалостной браконьерской охоте",
       "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/web-brutal-poaching-gang-1.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Кэти Перри без макияжа попала в объективы папарацци",
-      "link": "https://lenta.ru/news/2026/12/17/keti-perri-bez-makiyazha-popala-v-ob-ektivy-paparatstsi/",
+      "title": "Банду попрошаек раскрыли в московском метро",
+      "link": "https://lenta.ru/news/2026/12/17/bandu-poproshaek-raskryli-v-moskovskom-metro/",
       "date": "Thu, 17 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/15/19/20261215194953154/pic_4ae3dd394fd0f70e24723e5d13a09b15.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/17/20/20261217205644840/pic_298beae9f7b5f73f0ab9c2654873a66f.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Путин рассказал о боях возле ставшей целью Генштаба и подконтрольной ВСУ столицы региона",
-      "link": "https://lenta.ru/news/2026/12/17/putin-rasskazal-o-boyah-vozle-stavshey-tselyu-genshtaba-i-podkontrolnoy-vsu-stolitse-regiona/",
+      "title": "Россиянам перечислили необычные места для встречи Нового года",
+      "link": "https://lenta.ru/news/2026/12/17/rossiyanam-perechislili-neobychnye-mesta-dlya-vstrechi-novogo-goda/",
       "date": "Thu, 17 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/17/18/20261217184937739/pic_5dc66584293be767515d5dec6bacded5.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/17/20/20261217204437202/pic_16bf9704d9e735c2b87a8e8584e6fa4c.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Путин объяснил смысл СВО",
-      "link": "https://lenta.ru/news/2026/12/17/putin-raskryl-smysl-svo/",
+      "title": "Москвичей предупредили о мокром снеге",
+      "link": "https://lenta.ru/news/2026/12/17/moskvichey-predupredili-o-mokrom-snege/",
       "date": "Thu, 17 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/17/18/20261217184745643/pic_fc49e7f6e78f1eabaefcaf6963f4d220.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/17/20/20261217204106908/pic_41775b62cf20cb806fcb4d9378ec4c5a.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Путин назвал условие сотрудничества России с Западом",
-      "link": "https://lenta.ru/news/2026/12/17/putin/",
+      "title": "Еще одна ключевая страна Европы допустила отправку солдат на Украину",
+      "link": "https://lenta.ru/news/2026/12/17/esche-odna-klyuchevaya-strana-evropy-dopustila-otpravku-soldat-na-ukrainu/",
       "date": "Thu, 17 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/17/18/20261217184420771/pic_a1635705dbb31b0e22b47ca1b4f4f857.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/17/20/20261217203110357/pic_557826e1bf8f5c8bac56441d6adb9830.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "В Подмосковье коммунальщики приехали устранять последствия пожара и устроили второй",
-      "link": "https://lenta.ru/news/2026/12/17/v-podmoskovie-kommunalschiki-priehali-ustranyat-posledstviya-pozhara-i-ustroili-vtoroy/",
+      "title": "53-летняя Хайди Клум пришла на премьеру новой части «Мстителей» в оголяющем тело платье",
+      "link": "https://lenta.ru/news/2026/12/17/53-letnyaya-haydi-klum-prishla-na-premieru-novoy-chasti-mstiteley-v-ogolyayuschem-telo-platie/",
       "date": "Thu, 17 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/17/18/20261217180932325/pic_d0180239d343acccfb9c810ec835fb86.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/17/18/20261217181017546/pic_d0679b6939c67a8567f864bcb088b912.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Стало известно о недвижимости Сергея Безрукова",
-      "link": "https://lenta.ru/news/2026/12/17/stalo-izvestno-o-nedvizhimosti-sergeya-bezrukova/",
+      "title": "Мировые цены на нефть резко выросли",
+      "link": "https://lenta.ru/news/2026/12/17/mirovye-tseny-na-neft-rezko-vyrosli/",
       "date": "Thu, 17 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/17/17/20261217175725180/pic_001c3a245a3904f7286b898dd46a0d13.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/17/20/20261217202722510/pic_68e65cedc8bae275c25fa9d76e149683.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "Такой день. Запрет на продажу вейпов в Алтайском крае и создание реестра проституток",
+      "link": "https://www.amic.ru/news/takoy-den-zapret-na-prodazhu-veypov-v-altayskom-krae-i-sozdanie-reestra-prostitutok-599053",
+      "date": "Thu, 17 Dec 2026",
+      "description": "О главных событиях России и Алтайского края за 17 декабря",
+      "image": "https://www.amic.ru/images/news/news/573295_size2.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "Киберспортсмен из Барнаула вышел в плей-офф чемпионата мира без единого поражения",
+      "link": "https://www.amic.ru/news/kibersportsmen-iz-barnaula-vyshel-v-pley-off-chempionata-mira-bez-edinogo-porazheniya-599052",
+      "date": "Thu, 17 Dec 2026",
+      "description": "В чемпионате принимают участие представители 97 стран",
+      "image": "https://www.amic.ru/images/news/news/599052_size2.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "Родителям напомнили о штрафах за рискованное катание детей на тюбингах",
+      "link": "https://www.amic.ru/news/roditelyam-napomnili-pro-shtrafy-za-riskovannoe-katanie-detey-na-tyubingah-599045",
+      "date": "Thu, 17 Dec 2026",
+      "description": "В зимний сезон резко растет число травм из-за неконтролируемого спуска с горок",
+      "image": "https://www.amic.ru/images/news/news/599045_size2.jpg"
     },
     {
       "region": "Барнаул",
@@ -515,33 +542,6 @@
       "date": "Thu, 17 Dec 2026",
       "description": "Для посетителей организуют ярмарку подарков, гастрономические площадки и чайные зоны с бесплатной дегустацией алтайских напитков",
       "image": "https://www.amic.ru/images/news/news/534300_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "Хуснуллин: в приграничных регионах устранят перекосы в начислениях за ЖКХ",
-      "link": "https://www.amic.ru/news/husnullin-v-prigranichnyh-regionah-ustranyat-perekosy-v-nachisleniyah-za-zhkh-599038",
-      "date": "Thu, 17 Dec 2026",
-      "description": "Ведется работа над тем, чтобы исключить начисления за фактически не оказанные коммунальные услуги — в частности, в ситуациях, когд",
-      "image": "https://www.amic.ru/images/news/news/562924_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "В Барнауле проверили четыре автобусных маршрута и обнаружили нарушения на двух",
-      "link": "https://www.amic.ru/news/v-barnaule-proverili-chetyre-avtobusnyh-marshruta-i-obnaruzhili-narusheniya-na-dvuh-599049",
-      "date": "Thu, 17 Dec 2026",
-      "description": "Проверку организовали на конечной остановке \"Площадь Победы\"",
-      "image": "https://www.amic.ru/images/news/news/599049_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "Комитет Госдумы одобрил штрафы до двух миллионов рублей за использование ЦОДов под майнинг",
-      "link": "https://www.amic.ru/news/komitet-gosdumy-odobril-shtrafy-do-dvuh-millionov-rubley-za-ispolzovanie-codov-pod-mayning-599044",
-      "date": "Thu, 17 Dec 2026",
-      "description": "Мера направлена на пресечение нецелевого использования критически важной инфраструктуры",
-      "image": "https://www.amic.ru/images/news/news/561220_size2.jpg"
     }
   ]
 }
