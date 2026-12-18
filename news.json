@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18 21:01",
+  "updated": "2026-12-18 23:01",
   "categories": [
     "Мир",
     "Европа",
@@ -15,26 +15,44 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Жителя Курганской области осудили за изнасилование и убийство подростка",
-      "link": "https://tass.ru/proisshestviya/28433093",
+      "title": "Путин призвал приблизить принятие законопроекта о мастер-планах в Арктике",
+      "link": "https://tass.ru/politika/28432977",
       "date": "Fri, 18 Dec 2026",
-      "description": "Мужчина получил 12 лет колонии строгого режима",
+      "description": "Вице-премьер РФ Марат Хуснуллин пояснил, что соответствующий документ уже внесен в Госдуму",
+      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20260709/9211489.jpg"
+    },
+    {
+      "region": "Мир",
+      "source": "ТАСС",
+      "title": "В ОНФ сообщили о росте числа жалоб на закрытие роддомов и женских консультаций",
+      "link": "https://tass.ru/obschestvo/28432975",
+      "date": "Fri, 18 Dec 2026",
+      "description": "При этом беременные зачастую сталкиваются с трудностями при получении компенсации транспортных расходов и отказываются от обследов",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Шевалье выйдет в стартовом составе ПСЖ вместо Сафонова в матче Кубка Франции",
-      "link": "https://tass.ru/sport/28433115",
+      "title": "Гитарист The Rolling Stones призывал Блэра не отказываться от вторжения в Ирак",
+      "link": "https://tass.ru/mezhdunarodnaya-panorama/28433643",
       "date": "Fri, 18 Dec 2026",
-      "description": "Встреча с клубом \"Сен-Пьер Милизак\" пройдет 19 декабря",
+      "description": "Неизвестно, ответил ли премьер-министр Великобритании Киту Ричардсу",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Герасимов: ВСУ активно используют американскую связь \"Старлинк\"",
-      "link": "https://tass.ru/armiya-i-opk/28433117",
+      "title": "Народный фронт отметил снижение числа обращений многодетных семей к Путину",
+      "link": "https://tass.ru/obschestvo/28433203",
+      "date": "Fri, 18 Dec 2026",
+      "description": "Видна большая работа, которая делается под руководством вице-премьера Татьяны Голиковой, заявил руководитель исполкома организации",
+      "image": ""
+    },
+    {
+      "region": "Мир",
+      "source": "ТАСС",
+      "title": "ЦПК: на модуле \"Звезда\" МКС падения давления не наблюдается",
+      "link": "https://tass.ru/kosmos/28433653",
       "date": "Fri, 18 Dec 2026",
       "description": "",
       "image": ""
@@ -42,52 +60,34 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Герасимов: ВС РФ расширяют полосу безопасности в приграничных районах Сумской области",
-      "link": "https://tass.ru/armiya-i-opk/28433099",
+      "title": "Минюст внес американскую \"Зону свободы\" в список нежелательных",
+      "link": "https://tass.ru/obschestvo/28433231",
       "date": "Fri, 18 Dec 2026",
-      "description": "",
-      "image": ""
-    },
-    {
-      "region": "Мир",
-      "source": "ТАСС",
-      "title": "Герасимов: глубина зоны безопасности в Харьковской области увеличилась до 30 км",
-      "link": "https://tass.ru/armiya-i-opk/28433111",
-      "date": "Fri, 18 Dec 2026",
-      "description": "",
-      "image": ""
-    },
-    {
-      "region": "Мир",
-      "source": "ТАСС",
-      "title": "Резервы ЦБ в золоте в ноябре сократились на 0,1 млн тройских унций",
-      "link": "https://tass.ru/ekonomika/28433081",
-      "date": "Fri, 18 Dec 2026",
-      "description": "Это минимальное значение с ноября 2019 года",
+      "description": "Организация США вошла в соответствующий реестр",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "BBC World",
-      "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
-      "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
-      "date": "Fri, 18 Dec 2026",
-      "description": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to lega",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4580/live/080e3b20-fa64-11f1-8fdb-85c4c29a2888.jpg"
-    },
-    {
-      "region": "Мир",
-      "source": "BBC World",
-      "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
       "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
       "date": "Fri, 18 Dec 2026",
-      "description": "Train services were temporarily suspended following the strikes but the extent of the damage is unclear.",
+      "description": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg"
     },
     {
       "region": "Мир",
       "source": "BBC World",
-      "title": "German states back commission to assess possible AfD ban",
+      "title": "Justin Timberlake tells documentary he was abused as a toddler",
+      "link": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss",
+      "date": "Fri, 18 Dec 2026",
+      "description": "A TV series about the pop star and actor says the abuse took place at a Baptist day care centre.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5177/live/39b86280-faf6-11f1-b462-6bbda1ac84cb.jpg"
+    },
+    {
+      "region": "Мир",
+      "source": "BBC World",
+      "title": "German states back commission to assess possible ban on far-right AfD",
       "link": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
       "date": "Fri, 18 Dec 2026",
       "description": "Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution.",
@@ -105,11 +105,11 @@
     {
       "region": "Мир",
       "source": "BBC World",
-      "title": "Luigi Mangione faces up to life in prison at Friday sentencing",
-      "link": "https://www.bbc.co.uk/news/articles/cm3eglnlvn8po?at_medium=RSS&at_campaign=rss",
+      "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
+      "link": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
       "date": "Fri, 18 Dec 2026",
-      "description": "The sentencing will close one chapter of a legal saga that has dominated US headlines for two years.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f411/live/d4d5ac80-fa8a-11f1-bcc1-a7cb12f72d56.jpg"
+      "description": "Lawyers for the disgraced former Theranos CEO have alleged evidence \"central to Holmes' defence\" was \"suppressed\" by prosecutors.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/67e9/live/3f1e8540-fab7-11f1-911a-e113cdce18ed.jpg"
     },
     {
       "region": "Мир",
@@ -177,6 +177,42 @@
     {
       "region": "США",
       "source": "NPR News",
+      "title": "Is cheaper gasoline on the way? Congress votes to make E15 legal year-round",
+      "link": "https://www.npr.org/2026/12/18/nx-s1-5823849/e15-cheaper-gasoline-ethanol-farm-bill",
+      "date": "Fri, 18 Dec 2026",
+      "description": "The provision that makes up part of the 2026 farm bill could slightly lower gasoline costs; it&apos;s also a boost for the agricul",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4032x3024+0+0/resize/4032x3024!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fb0%2Fda%2F41ebdbca4a5e8633033378aace9c%2Fap26344037965924.jpg"
+    },
+    {
+      "region": "США",
+      "source": "NPR News",
+      "title": "In the fight over the Epstein files, Thomas Massie gets the last word over Trump",
+      "link": "https://www.npr.org/2026/12/18/nx-s1-6084816/thomas-massie-epstein-files-trump-veto-override",
+      "date": "Fri, 18 Dec 2026",
+      "description": "The Kentucky Republican was praised by colleagues on both sides of the aisle for his efforts to release the files in the Jeffrey E",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5345x3563+0+0/resize/5345x3563!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F33%2Fb1%2F33f0a673421abced253109f519fc%2Fgettyimages-2307880501.jpg"
+    },
+    {
+      "region": "США",
+      "source": "NPR News",
+      "title": "Whistleblower warns FAA&apos;s &apos;hasty&apos; rollout of AI tool puts flying public at risk",
+      "link": "https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk",
+      "date": "Fri, 18 Dec 2026",
+      "description": "A longtime air traffic controller alleges the FAA&apos;s rushed implementation of a new AI-enhanced software system puts air trave",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1024x683+0+0/resize/1024x683!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F87%2Fc3%2F4917b815415c8da5a3cd826fe4ad%2Fgettyimages-2306835412.jpg"
+    },
+    {
+      "region": "США",
+      "source": "NPR News",
+      "title": "&apos;Artificial,&apos; ChatGPT&apos;s origin story, is the year&apos;s funniest horror or scariest comedy",
+      "link": "https://www.npr.org/2026/12/18/nx-s1-6078300/artificial-review-ai-chatgpt",
+      "date": "Fri, 18 Dec 2026",
+      "description": "Luca Guadagnino&apos;s film shrewdly packages this AI tale as a tech-bro frat-house comedy — replete with coding, gaming, trash ta",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F93%2F75%2Fd4500bc14afebfc353deb5bf5f8b%2Fandrew-garfield-as-sam-altman-and-yura-borisov-as-ilya-sutskever-in-artificial-courtesy-of-neon.jpg"
+    },
+    {
+      "region": "США",
+      "source": "NPR News",
       "title": "Remembering artist, writer and filmmaker Frank Miller",
       "link": "https://www.npr.org/2026/12/18/nx-s1-6083906/remembering-artist-writer-and-filmmaker-frank-miller",
       "date": "Fri, 18 Dec 2026",
@@ -193,48 +229,12 @@
       "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2688x1792+0+0/resize/2688x1792!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F09%2F39%2F421c84f24b11ac7265341093ee1d%2Fap26352049240273.jpg"
     },
     {
-      "region": "США",
-      "source": "NPR News",
-      "title": "Congress overrides Trump&apos;s Epstein bill veto. And, Luigi Mangione faces sentencing",
-      "link": "https://www.npr.org/2026/12/18/g-s1-160229/up-first-newsletter-epstein-bill-veto-luigi-mangione-jacky-liang-lutnick-testimony",
-      "date": "Fri, 18 Dec 2026",
-      "description": "Congress voted to override a veto and pass a bill to compel the release of more Epstein documents. And, Luigi Mangione could face",
-      "image": "undefined"
-    },
-    {
-      "region": "США",
-      "source": "NPR News",
-      "title": "How does parental leave affect consumption habits?",
-      "link": "https://www.npr.org/sections/planet-money/2026/12/18/nx-s1-6081713/how-does-parental-leave-affect-consumption-habits",
-      "date": "Fri, 18 Dec 2026",
-      "description": "How do babies change their parent&apos;s consumption habits? A new paper takes a look at what their baby might mean for their spen",
-      "image": "undefined"
-    },
-    {
-      "region": "США",
-      "source": "NPR News",
-      "title": "Secretary-General António Guterres bids farewell to the U.N. &apos;deeply troubled&apos;",
-      "link": "https://www.npr.org/2026/12/18/nx-s1-6081624/un-secretary-general-antonio-guterres",
-      "date": "Fri, 18 Dec 2026",
-      "description": "António Guterres says he&apos;s \"deeply troubled by the state of our world,\" but keeps an \"abiding faith in the power of multilate",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7500x5000+0+0/resize/7500x5000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F3e%2F85%2Fc0dd2dcd439ebe70562363b983a8%2Fgettyimages-2296022629.jpg"
-    },
-    {
-      "region": "США",
-      "source": "NPR News",
-      "title": "Washington ditched a plan to teach kids to read. New research suggests it was working",
-      "link": "https://www.npr.org/2026/12/18/nx-s1-6069541/reading-first-worked-phonics-literacy",
-      "date": "Fri, 18 Dec 2026",
-      "description": "The program, Reading First, was abandoned by Congress over concerns about its effectiveness. Years later, some researchers have a",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5520x3339+0+0/resize/5520x3339!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F65%2Fe4%2F2ae18f6a436cb27a3093964e70f4%2Fgettyimages-494330475.jpg"
-    },
-    {
       "region": "Азия",
       "source": "Straits Times",
-      "title": "Mauritius PM says roadmap agreed for Chagos solution within two months",
-      "link": "https://www.straitstimes.com/asia/mauritius-pm-says-roadmap-agreed-for-chagos-solution-within-two-months",
+      "title": "Tsunami threat lifted after magnitude 7.1 earthquake strikes near Hokkaido, Japan",
+      "link": "https://www.straitstimes.com/asia/tsunami-threat-lifted-after-magnitude-7-1-earthquake-strikes-near-hokkaido-japan",
       "date": "Fri, 18 Dec 2026",
-      "description": "PORT LOUIS, Dec 18 - Mauritius and Britain have agreed to a roadmap to resolve the status of the Chagos Islands within the next tw",
+      "description": "Dec 18 - A magnitude 7.1 earthquake struck Japan's Hokkaido region on Friday, the US Geological Survey said. The quake was at a de",
       "image": ""
     },
     {
@@ -249,19 +249,19 @@
     {
       "region": "Азия",
       "source": "Straits Times",
-      "title": "How Japan’s updated security strategy rewrites its postwar role in Asia",
+      "title": "How Japan’s updated security strategy rewrites its post-war role in Asia",
       "link": "https://www.straitstimes.com/asia/east-asia/how-japans-updated-security-strategy-rewrites-its-postwar-role-in-asia",
       "date": "Fri, 18 Dec 2026",
-      "description": "Tokyo pledges 66.3 trillion yen over five years to deter China and appease the US without breaking the bank.",
+      "description": "Japan is no longer content to be a passive actor sheltered by the defence shield of the US.",
       "image": ""
     },
     {
       "region": "Азия",
       "source": "Straits Times",
-      "title": "7.2-magnitude quake shakes eastern Hokkaido; no tsunami warnings",
+      "title": "7.2-magnitude quake shakes eastern Hokkaido; S’poreans in Japan urged to stay alert",
       "link": "https://www.straitstimes.com/asia/east-asia/7-2-magnitude-quake-shakes-eastern-hokkaido-no-tsunami-warnings",
       "date": "Fri, 18 Dec 2026",
-      "description": "The epicentre was in the sea off the Shikotan Island, and the depth of the focus was 40km.",
+      "description": "Japan said ministries and agencies are working together and \"will make every effort to respond”.",
       "image": ""
     },
     {
@@ -438,56 +438,92 @@
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Кэмерон Диас и Дрю Бэрримор повторили легендарный кадр спустя 23 года",
-      "link": "https://lenta.ru/news/2026/12/18/kemeron-dias-i-dryu-berrimor-povtorili-legendarnyy-kadr/",
+      "title": "Зеленский выступил с предложением к Трампу по новогоднему перемирию",
+      "link": "https://lenta.ru/news/2026/12/18/zelenskiy-vystupil-s-predlozheniem-k-trampu-po-novogodnemu-peremiriyu/",
       "date": "Fri, 18 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/16/20/20261216201056007/pic_b480433ea707d09a2277c16742f8f5e2.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/18/18/20261218184906423/pic_5ff123295d16b9134379d3882531ba06.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "На Украине испугались российских атак на банковскую систему",
-      "link": "https://lenta.ru/news/2026/12/18/na-ukraine-ispugalis-rossiyskih-atak-na-bankovskuyu-sistemu/",
+      "title": "Путин потребовал жестче контролировать переводы денег",
+      "link": "https://lenta.ru/news/2026/12/18/zhestche/",
       "date": "Fri, 18 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/18/16/20261218165350590/pic_df6b37113439b45c21d90b551c8eaac7.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/18/18/20261218183921972/pic_2c659db77d7bcb5f3800aa9508d17e60.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Пилот пропавшего в США самолета сбежал в Россию",
-      "link": "https://lenta.ru/news/2026/12/18/pilot-propavshego-v-ssha-samoleta-sbezhal-v-rossiyu/",
+      "title": "Путин рассказал о неконтролируемой занятости в строительстве",
+      "link": "https://lenta.ru/news/2026/12/18/putin-rasskazal-o-nekontroliruemoy-zanyatosti-v-stroitelstve/",
       "date": "Fri, 18 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/18/16/20261218163642684/pic_fa7dcfa0b5f81da2384625fd2903345e.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/18/18/20261218183040517/pic_516c909ea483571e78c7f6e3dd586cef.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Названо условие для доступной ипотеки в России",
-      "link": "https://lenta.ru/news/2026/12/18/nazvano-uslovie-dlya-dostupnoy-ipoteki-v-rossii/",
+      "title": "Спецпредставитель Путина прокомментировал публикацию с критикой Уиткоффа",
+      "link": "https://lenta.ru/news/2026/12/18/spetspredstavitel-putina-prokommentiroval-publikatsiyu-s-kritikoy-uitkoffa/",
       "date": "Fri, 18 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/18/16/20261218163543131/pic_aa8634f8504679596d02d8a3da975353.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/18/18/20261218183854562/pic_c400b11c05ebd556dee277b9ccb4b1b3.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "В Киеве прогремели взрывы",
-      "link": "https://lenta.ru/news/2026/12/18/v-kieve-progremeli-vzryvy/",
+      "title": "Европа внесла изменения в список документов на визу для россиян",
+      "link": "https://lenta.ru/news/2026/12/18/evropa-vnesla-izmeneniya-v-spisok-dokumentov-na-vizu-dlya-rossiyan/",
       "date": "Fri, 18 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/18/16/20261218164335625/pic_fe4d5be0625f601aa26c0e4bf7af93f4.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/18/18/20261218183656236/pic_28004da6ab16202c8ea438bf65a73d39.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Кадыров оставил загадочное послание о завершении начатого",
-      "link": "https://lenta.ru/news/2026/12/18/kadyrov-ostavil-zagadochnoe-poslanie-o-zavershenii-nachatogo/",
+      "title": "Guild Wars 3 получит новый игровой народ вахти",
+      "link": "https://lenta.ru/news/2026/12/18/guild-wars-3/",
       "date": "Fri, 18 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/18/16/20261218164132258/pic_0be89fe5e4e9abffae31ae0bab913348.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/18/18/20261218184459565/pic_cd6fa39991cfcd3e9ce374d78a533112.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "Стали известны даты сдачи ЕГЭ и ОГЭ в 2027 году",
+      "link": "https://www.amic.ru/news/stali-izvestny-daty-sdachi-ege-i-oge-v-2027-godu-599124",
+      "date": "Fri, 18 Dec 2026",
+      "description": "Приказы властей зарегистрированы в Минюсте",
+      "image": "https://www.amic.ru/images/news/news/482533_size2.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "\"Настоящий кот\". Повзрослевшего пуменка Саяна показали в барнаульском зоопарке",
+      "link": "https://www.amic.ru/news/nastoyaschiy-kot-povzroslevshego-pumenka-sayana-pokazali-v-barnaulskom-zooparke-599128",
+      "date": "Fri, 18 Dec 2026",
+      "description": "Горожане умилились его снимкам в соцсетях",
+      "image": "https://www.amic.ru/images/news/news/599128_size2.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "Глава Центробанка назвала главные риски для российской экономики",
+      "link": "https://www.amic.ru/news/glava-centrobanka-nazvala-glavnye-riski-dlya-rossiyskoy-ekonomiki-599129",
+      "date": "Fri, 18 Dec 2026",
+      "description": "Среди них оказались регулируемые тарифы на ЖКХ",
+      "image": "https://www.amic.ru/images/news/news/599129_size2.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "В Алтайском крае юные спортсмены впервые получат губернаторскую стипендию",
+      "link": "https://www.amic.ru/news/v-altayskom-krae-yunye-sportsmeny-vpervye-poluchat-gubernatorskuyu-stipendiyu-599126",
+      "date": "Fri, 18 Dec 2026",
+      "description": "Ее учредили для поддержки талантливых спортсменов региона",
+      "image": "https://www.amic.ru/images/news/news/558640_size2.jpg"
     },
     {
       "region": "Барнаул",
@@ -495,7 +531,7 @@
       "title": "Барнаульский завод извинился перед крановщицей, которую не приняли на работу из-за красоты",
       "link": "https://www.amic.ru/news/barnaulskiy-zavod-izvinilsya-pered-kranovschicey-kotoruyu-ne-prinyali-na-rabotu-iz-za-krasoty-599130",
       "date": "Fri, 18 Dec 2026",
-      "description": "Перед этим в суде защитили права специалистки",
+      "description": "Перед этим в суде защитили права специалиста",
       "image": "https://www.amic.ru/images/news/news/599130_size2.jpg"
     },
     {
@@ -506,42 +542,6 @@
       "date": "Fri, 18 Dec 2026",
       "description": "На преображение учреждений направят более 250 млн рублей",
       "image": "https://www.amic.ru/images/news/news/599117_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "Путин призвал сделать все, чтобы вытащить людей из трущоб",
-      "link": "https://www.amic.ru/news/putin-prizval-sdelat-vse-chtoby-vytaschit-lyudey-iz-truschob-599127",
-      "date": "Fri, 18 Dec 2026",
-      "description": "Президент прокомментировал программу переселения россиян из аварийного жилья",
-      "image": "https://www.amic.ru/images/news/news/599127_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "В Змеиногорске преобразили районный Дом культуры за 144 млн рублей",
-      "link": "https://www.amic.ru/news/v-zmeinogorske-preobrazili-rayonnyy-dom-kultury-za-144-mln-rubley-599121",
-      "date": "Fri, 18 Dec 2026",
-      "description": "Ремонт в здании шел с 2024 года",
-      "image": "https://www.amic.ru/images/news/news/599121_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "Пластический хирург назвал главные риски \"омолаживающих\" операций",
-      "link": "https://www.amic.ru/news/plasticheskiy-hirurg-nazval-glavnye-riski-omolazhivayuschih-operaciy-599116",
-      "date": "Fri, 18 Dec 2026",
-      "description": "Речь не только о рисках осложнений, но и о потере естественной мимики и дисгармонии черт",
-      "image": "https://www.amic.ru/images/news/news/599116_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "\"Как ты сожрешь 20 тысяч?\" Депутат Госдумы отказался покупать икру из-за высоких цен",
-      "link": "https://www.amic.ru/news/kak-ty-sozhresh-20-tysyach-deputat-gosdumy-otkazalsya-pokupat-ikru-iz-za-vysokih-cen-599119",
-      "date": "Fri, 18 Dec 2026",
-      "description": "По словам Милонова, подобная стоимость продукта — \"это неэтично\"",
-      "image": "https://www.amic.ru/images/news/news/595951_size2.jpg"
     }
   ]
 }
