@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19 01:01",
+  "updated": "2026-12-19 03:01",
   "categories": [
     "Мир",
     "Европа",
@@ -15,55 +15,55 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Минцифры предложило доставлять бумажные квитанции за ЖКУ почтой до 5-го числа",
-      "link": "https://tass.ru/ekonomika/28433997",
+      "title": "В аэропорту Саратова ввели ограничения",
+      "link": "https://tass.ru/obschestvo/28434153",
       "date": "Fri, 18 Dec 2026",
-      "description": "",
+      "description": "Они необходимы для обеспечения безопасности полетов",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Посольство РФ в Париже призвало россиян проявлять бдительность во время протестов",
-      "link": "https://tass.ru/politika/28433991",
+      "title": "В Сахалинской области отменили угрозу цунами",
+      "link": "https://tass.ru/proisshestviya/28434151",
       "date": "Fri, 18 Dec 2026",
-      "description": "В диппредставительстве напомнили, что, по оценкам французских властей, массовые акции могут сопровождаться нарушениями общественно",
+      "description": "Землетрясение магнитудой 7,0 было зарегистрировано в акватории Тихого океана",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Гергиев: между Большим и Мариинским театрами нет конкуренции",
-      "link": "https://tass.ru/kultura/28433943",
+      "title": "В подконтрольном Киеву Запорожье произошли взрывы",
+      "link": "https://tass.ru/proisshestviya/28434149",
       "date": "Fri, 18 Dec 2026",
-      "description": "Огромное количество созданных спектаклей делятся между Москвой и Петербургом, отметил народный артист РФ",
+      "description": "В городе объявлена воздушная тревога",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "У Лутфуллина был отек Квинке перед короткой программой на чемпионате России",
-      "link": "https://tass.ru/sport/28433985",
+      "title": "ТАСС: визовые рекомендации ЕК для РФ будут применяться на усмотрение стран ЕС",
+      "link": "https://tass.ru/mezhdunarodnaya-panorama/28434147",
       "date": "Fri, 18 Dec 2026",
-      "description": "Фигурист на турнире в Челябинске занял седьмое место",
-      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20261218/9659479.jpg"
-    },
-    {
-      "region": "Мир",
-      "source": "ТАСС",
-      "title": "На Запорожье при ударах ВСУ пострадали четыре человека",
-      "link": "https://tass.ru/proisshestviya/28433977",
-      "date": "Fri, 18 Dec 2026",
-      "description": "Также уничтожены два автомобиля, повреждения получили фасады, крыши и окна жилых домов",
+      "description": "Реальную информацию о необходимых для получения виз документах распространяет не Еврокомиссия, а консульства страны прибытия, сооб",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Дмитрия Киселева избрали председателем Народного собрания Гагаузии",
-      "link": "https://tass.ru/mezhdunarodnaya-panorama/28433981",
+      "title": "Мостовой считает возможное возвращение Головина в РПЛ безрассудным",
+      "link": "https://tass.ru/sport/28434141",
       "date": "Fri, 18 Dec 2026",
-      "description": "",
+      "description": "С 2018 года полузащитник выступает за \"Монако\"",
+      "image": ""
+    },
+    {
+      "region": "Мир",
+      "source": "ТАСС",
+      "title": "В Дагестане мужчин арестовали за похищение и избиение местного жителя",
+      "link": "https://tass.ru/proisshestviya/28434145",
+      "date": "Fri, 18 Dec 2026",
+      "description": "Их заключили под стражу на два месяца",
       "image": ""
     },
     {
@@ -105,15 +105,6 @@
     {
       "region": "Мир",
       "source": "BBC World",
-      "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
-      "link": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
-      "date": "Fri, 18 Dec 2026",
-      "description": "Lawyers for the disgraced former Theranos CEO have alleged evidence \"central to Holmes' defence\" was \"suppressed\" by prosecutors.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/67e9/live/3f1e8540-fab7-11f1-911a-e113cdce18ed.jpg"
-    },
-    {
-      "region": "Мир",
-      "source": "BBC World",
       "title": "At least 15 migrants dead as dinghy hits rocks off Italian island",
       "link": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
       "date": "Fri, 18 Dec 2026",
@@ -121,12 +112,30 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d0c1/live/43ccbcb0-fb07-11f1-b462-6bbda1ac84cb.jpg"
     },
     {
+      "region": "Мир",
+      "source": "BBC World",
+      "title": "Black man stopped by police nearly a dozen times wins landmark Canada court case",
+      "link": "https://www.bbc.co.uk/news/articles/c64gnge034p7o?at_medium=RSS&at_campaign=rss",
+      "date": "Fri, 18 Dec 2026",
+      "description": "Canada's Supreme Court threw out part of Quebec's highway safety law that allowed random traffic stops, saying it had opened the d",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4b91/live/e2ad5c60-fb00-11f1-ab45-c5c33df3b5a5.jpg"
+    },
+    {
       "region": "Европа",
       "source": "DW Европа",
       "title": "DW",
       "link": "https://www.dw.com/russian/?maca=rus-rss-ru-eu-4384-rdf",
-      "date": "2026-12-18T17:14",
+      "date": "2026-12-18T19:05",
       "description": "News, Analysis and Service from Germany and Europe - in 30 Languages",
+      "image": ""
+    },
+    {
+      "region": "Европа",
+      "source": "DW Европа",
+      "title": "Эксперт: Послабление санкций не изменит отношение банков к россиянам",
+      "link": "https://www.dw.com/ru/эксперт-послабление-санкций-не-изменит-отношение-банков-к-россиянам/a-80264735?maca=rus-rss-ru-eu-4384-rdf",
+      "date": "2026-12-18T17:14",
+      "description": "Смягчение санкций ЕС расширяет возможности россиян пользоваться банковскими услугами. Но европейские банки вряд ли быстро изменят ",
       "image": ""
     },
     {
@@ -163,15 +172,6 @@
       "link": "https://www.dw.com/ru/экс-канцлер-фрг-шрёдер-уйдет-из-гиперглобуса-после-санкций-ес/a-80261064?maca=rus-rss-ru-eu-4384-rdf",
       "date": "2026-12-18T09:55",
       "description": "Бывший канцлер ФРГ Шрёдер покинет наблюдательный совет российского \"Гиперглобуса\", где проработал всего 2,5 месяца. Причиной стал ",
-      "image": ""
-    },
-    {
-      "region": "Европа",
-      "source": "DW Европа",
-      "title": "Преемники? Кто из детей глав постсоветских стран может прийти к власти",
-      "link": "https://www.dw.com/ru/преемники-кто-из-детей-глав-постсоветских-стран-может-прийти-к-власти/a-80230918?maca=rus-rss-ru-eu-4384-rdf",
-      "date": "2026-12-18T03:59",
-      "description": "Чем занимаются дети нынешних глав стран бывшего СССР? Кого из них рассматривают в качестве политических преемников и у кого есть ш",
       "image": ""
     },
     {
@@ -231,15 +231,6 @@
     {
       "region": "Азия",
       "source": "Straits Times",
-      "title": "Iran investigates shooting that killed four at Friday prayers",
-      "link": "https://www.straitstimes.com/asia/iran-investigates-shooting-that-killed-four-at-friday-prayers",
-      "date": "Sat, 19 Dec 2026",
-      "description": "DUBAI, Dec 18 - Iranian authorities were investigating a shooting at Friday prayers in a town near the border with Afghanistan whi",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Straits Times",
       "title": "Tsunami threat lifted after magnitude 7.1 earthquake strikes near Hokkaido, Japan",
       "link": "https://www.straitstimes.com/asia/tsunami-threat-lifted-after-magnitude-7-1-earthquake-strikes-near-hokkaido-japan",
       "date": "Fri, 18 Dec 2026",
@@ -280,6 +271,15 @@
       "link": "https://www.straitstimes.com/asia/east-asia/japan-halts-external-training-activities-after-fatal-soldier-hazing",
       "date": "Fri, 18 Dec 2026",
       "description": "",
+      "image": ""
+    },
+    {
+      "region": "Азия",
+      "source": "Straits Times",
+      "title": "China issues blizzard, freezing alerts as severe weather hits central and eastern regions",
+      "link": "https://www.straitstimes.com/asia/east-asia/china-issues-blizzard-freezing-alerts-as-severe-weather-hits-central-and-eastern-regions",
+      "date": "Fri, 18 Dec 2026",
+      "description": "New snow accumulation is forecast at 5cm to 15cm, with more than 20cm in some localities.",
       "image": ""
     },
     {
@@ -438,56 +438,56 @@
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Настасья Самбурская снялась в наряде с вырезами на ягодицах",
-      "link": "https://lenta.ru/news/2026/12/18/nastasya-samburskaya-snyalas-v-naryade-s-vyrezami-na-yagoditsah/",
+      "title": "Раскрыта причина ужесточения мобилизации на Украине",
+      "link": "https://lenta.ru/news/2026/12/18/raskryta-prichina-uzhestocheniya-mobilizatsii-na-ukraine/",
       "date": "Fri, 18 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/18/17/20261218170447323/pic_4669e4567536b1a5468c5049f4dca539.jpeg"
+      "image": "https://icdn.lenta.ru/images/2026/12/18/22/20261218225626289/pic_5f829be7e631a2e01ccfd2738427d113.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Раскрыта опасность повышенного уровня сахара в крови для здоровья зубных тканей",
-      "link": "https://lenta.ru/news/2026/12/18/raskryta-opasnost-povyshennogo-urovnya-sahara-v-krovi-dlya-zdorovya-zubnyh-tkaney/",
+      "title": "Отрицание Германией нацизма на Украине объяснили",
+      "link": "https://lenta.ru/news/2026/12/18/otritsanie-germaniey-natsizma-na-ukraine-ob-yasnili/",
       "date": "Fri, 18 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/18/12/20261218123552458/pic_2c0b136ca895a6124c6f4dc35a4330ee.jpg"
+      "image": "https://icdn.lenta.ru/assets/webpack/images/lenta_og.8735b949.png"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Перечислены регионы России с самым длинным у жителей сном",
-      "link": "https://lenta.ru/news/2026/12/18/perechisleny-regiony-rossii-s-samym-dlinnym-u-zhiteley-snom/",
+      "title": "Путин предложил решение дилеммы «пушек против масла» для России",
+      "link": "https://lenta.ru/news/2026/12/18/putin-predlozhil-reshenie-dilemmy-pushek-protiv-masla-dlya-rossii/",
       "date": "Fri, 18 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/18/20/20261218203909876/pic_e1ee6b658479f4b5b61950b287c6c62e.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/18/22/20261218225222252/pic_4076ff750fdb2c3fd3640cb6097d719d.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Раскрыты последние минуты жизни найденного бездыханным в бассейне на Бали туриста",
-      "link": "https://lenta.ru/news/2026/12/18/raskryty-poslednie-minuty-zhizni-naydennogo-bezdyhannym-v-basseyne-na-bali-turista/",
+      "title": "Экс-министра обороны Украины уличили в передаче разработок Palantir",
+      "link": "https://lenta.ru/news/2026/12/18/eks-ministra-oborony-ukrainy-ulichili-v-peredache-razrabotok-palantir/",
       "date": "Fri, 18 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/18/14/20261218140601271/pic_cbf5ceab4e545906b3c5b818890e841f.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/18/22/20261218224502355/pic_e7a82989add44baeb78f053b61bce750.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Россия выступила с предложением Сербии после взрывов на военном заводе",
-      "link": "https://lenta.ru/news/2026/12/18/rossiya-vystupila-s-predlozheniem-serbii-posle-vzryvov-na-voennom-zavode/",
+      "title": "Россия и Сербия решили вопрос об утечках военной продукции на Украину",
+      "link": "https://lenta.ru/news/2026/12/18/rossiya-i-serbiya-reshili-vopros-ob-utechkah-voennoy-produktsii-na-ukrainu/",
       "date": "Fri, 18 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/18/20/20261218204022676/pic_36a7b7f7a7ba3ea2f3272530602901a6.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/18/22/20261218225735322/pic_120593e207fad80fe044430ff12d9183.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Россияне смогут увидеть редкое яркое явление в небе",
-      "link": "https://lenta.ru/news/2026/12/18/rossiyane-smogut-uvidet-redkoe-yarkoe-yavlenie-v-nebe/",
+      "title": "«Там уже сложились новые реалии». В Германии сделали заявление о возвращении Донецка и Луганска Украине и антироссийских санкциях",
+      "link": "https://lenta.ru/news/2026/12/18/long-tam-uzhe-slozhilis-novye-realii-v-germanii-sdelali-zayavlenie-o-vozvraschenii-donetska-i-luganska-ukraine-i-antirossiyskih-sanktsiyah/",
       "date": "Fri, 18 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/18/19/20261218192001167/pic_2eeab75df2e4ad3513a5467a8b96160e.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/18/22/20261218220933644/pic_cbbb6beeda0968f603e75c6eaac420bf.jpg"
     },
     {
       "region": "Барнаул",
