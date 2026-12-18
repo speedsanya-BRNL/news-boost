@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18 23:01",
+  "updated": "2026-12-19 01:01",
   "categories": [
     "Мир",
     "Европа",
@@ -15,44 +15,8 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Путин призвал приблизить принятие законопроекта о мастер-планах в Арктике",
-      "link": "https://tass.ru/politika/28432977",
-      "date": "Fri, 18 Dec 2026",
-      "description": "Вице-премьер РФ Марат Хуснуллин пояснил, что соответствующий документ уже внесен в Госдуму",
-      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20260709/9211489.jpg"
-    },
-    {
-      "region": "Мир",
-      "source": "ТАСС",
-      "title": "В ОНФ сообщили о росте числа жалоб на закрытие роддомов и женских консультаций",
-      "link": "https://tass.ru/obschestvo/28432975",
-      "date": "Fri, 18 Dec 2026",
-      "description": "При этом беременные зачастую сталкиваются с трудностями при получении компенсации транспортных расходов и отказываются от обследов",
-      "image": ""
-    },
-    {
-      "region": "Мир",
-      "source": "ТАСС",
-      "title": "Гитарист The Rolling Stones призывал Блэра не отказываться от вторжения в Ирак",
-      "link": "https://tass.ru/mezhdunarodnaya-panorama/28433643",
-      "date": "Fri, 18 Dec 2026",
-      "description": "Неизвестно, ответил ли премьер-министр Великобритании Киту Ричардсу",
-      "image": ""
-    },
-    {
-      "region": "Мир",
-      "source": "ТАСС",
-      "title": "Народный фронт отметил снижение числа обращений многодетных семей к Путину",
-      "link": "https://tass.ru/obschestvo/28433203",
-      "date": "Fri, 18 Dec 2026",
-      "description": "Видна большая работа, которая делается под руководством вице-премьера Татьяны Голиковой, заявил руководитель исполкома организации",
-      "image": ""
-    },
-    {
-      "region": "Мир",
-      "source": "ТАСС",
-      "title": "ЦПК: на модуле \"Звезда\" МКС падения давления не наблюдается",
-      "link": "https://tass.ru/kosmos/28433653",
+      "title": "Минцифры предложило доставлять бумажные квитанции за ЖКУ почтой до 5-го числа",
+      "link": "https://tass.ru/ekonomika/28433997",
       "date": "Fri, 18 Dec 2026",
       "description": "",
       "image": ""
@@ -60,10 +24,46 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Минюст внес американскую \"Зону свободы\" в список нежелательных",
-      "link": "https://tass.ru/obschestvo/28433231",
+      "title": "Посольство РФ в Париже призвало россиян проявлять бдительность во время протестов",
+      "link": "https://tass.ru/politika/28433991",
       "date": "Fri, 18 Dec 2026",
-      "description": "Организация США вошла в соответствующий реестр",
+      "description": "В диппредставительстве напомнили, что, по оценкам французских властей, массовые акции могут сопровождаться нарушениями общественно",
+      "image": ""
+    },
+    {
+      "region": "Мир",
+      "source": "ТАСС",
+      "title": "Гергиев: между Большим и Мариинским театрами нет конкуренции",
+      "link": "https://tass.ru/kultura/28433943",
+      "date": "Fri, 18 Dec 2026",
+      "description": "Огромное количество созданных спектаклей делятся между Москвой и Петербургом, отметил народный артист РФ",
+      "image": ""
+    },
+    {
+      "region": "Мир",
+      "source": "ТАСС",
+      "title": "У Лутфуллина был отек Квинке перед короткой программой на чемпионате России",
+      "link": "https://tass.ru/sport/28433985",
+      "date": "Fri, 18 Dec 2026",
+      "description": "Фигурист на турнире в Челябинске занял седьмое место",
+      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20261218/9659479.jpg"
+    },
+    {
+      "region": "Мир",
+      "source": "ТАСС",
+      "title": "На Запорожье при ударах ВСУ пострадали четыре человека",
+      "link": "https://tass.ru/proisshestviya/28433977",
+      "date": "Fri, 18 Dec 2026",
+      "description": "Также уничтожены два автомобиля, повреждения получили фасады, крыши и окна жилых домов",
+      "image": ""
+    },
+    {
+      "region": "Мир",
+      "source": "ТАСС",
+      "title": "Дмитрия Киселева избрали председателем Народного собрания Гагаузии",
+      "link": "https://tass.ru/mezhdunarodnaya-panorama/28433981",
+      "date": "Fri, 18 Dec 2026",
+      "description": "",
       "image": ""
     },
     {
@@ -114,19 +114,46 @@
     {
       "region": "Мир",
       "source": "BBC World",
-      "title": "At least 14 migrants dead as dinghy hits rocks off Italian island",
+      "title": "At least 15 migrants dead as dinghy hits rocks off Italian island",
       "link": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
       "date": "Fri, 18 Dec 2026",
-      "description": "Eight of them were women and six were children. A further 32 people were rescued, while several others remain missing.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/22c8/live/bdfde9d0-facd-11f1-8681-e74b0f3b9c42.jpg"
+      "description": "Eight of them were women and seven were children. A further 32 people were rescued, while several others remain missing.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d0c1/live/43ccbcb0-fb07-11f1-b462-6bbda1ac84cb.jpg"
     },
     {
       "region": "Европа",
       "source": "DW Европа",
       "title": "DW",
       "link": "https://www.dw.com/russian/?maca=rus-rss-ru-eu-4384-rdf",
-      "date": "2026-12-18T13:29",
+      "date": "2026-12-18T17:14",
       "description": "News, Analysis and Service from Germany and Europe - in 30 Languages",
+      "image": ""
+    },
+    {
+      "region": "Европа",
+      "source": "DW Европа",
+      "title": "ФРГ и семь стран-партнеров обсудили в Берлине свободу судоходства",
+      "link": "https://www.dw.com/ru/фрг-и-семь-стран-партнеров-обсудили-в-берлине-свободу-судоходства/a-80263675?maca=rus-rss-ru-eu-4384-rdf",
+      "date": "2026-12-18T16:26",
+      "description": "В Берлине главы МИД восьми стран призвали к дипломатическому урегулированию войны США против Ирана. Германия также предложила обсу",
+      "image": ""
+    },
+    {
+      "region": "Европа",
+      "source": "DW Европа",
+      "title": "Военные ЕС досмотрели вероятный \"теневой\" танкер РФ в Аденском заливе",
+      "link": "https://www.dw.com/ru/военные-ес-досмотрели-вероятный-теневой-танкер-рф-в-аденском-заливе/a-80263686?maca=rus-rss-ru-eu-4384-rdf",
+      "date": "2026-12-18T16:18",
+      "description": "Силы ЕС, участвующие в миссии Atalanta, досмотрели в Аденском заливе вероятный \"теневой\" танкер РФ MT MD Miranda с целью проверки ",
+      "image": ""
+    },
+    {
+      "region": "Европа",
+      "source": "DW Европа",
+      "title": "Швеция направит Украине 715 млн крон, в том числе на боеприпасы Gripen",
+      "link": "https://www.dw.com/ru/швеция-направит-украине-715-млн-крон-в-том-числе-на-боеприпасы-gripen/a-80262257?maca=rus-rss-ru-eu-4384-rdf",
+      "date": "2026-12-18T13:29",
+      "description": "Швеция выделяет Украине новый пакет военной помощи на 715 млн крон. Большая часть средств пойдет на закупку боеприпасов для истреб",
       "image": ""
     },
     {
@@ -148,31 +175,13 @@
       "image": ""
     },
     {
-      "region": "Европа",
-      "source": "DW Европа",
-      "title": "В Косово вспыхнули протесты после задержания экс-премьера Харадиная",
-      "link": "https://www.dw.com/ru/в-косово-вспыхнули-протесты-после-задержания-экс-премьера-харадиная/a-80260379?maca=rus-rss-ru-eu-4384-rdf",
-      "date": "2026-12-18T03:32",
-      "description": "В столице Косово Приштине вспыхнули беспорядки из-за задержания экс-премьера, а ныне оппозиционного депутата Рамуша Харадиная посл",
-      "image": ""
-    },
-    {
-      "region": "Европа",
-      "source": "DW Европа",
-      "title": "Власти Румынии сообщили о предотвращении организованных РФ диверсий",
-      "link": "https://www.dw.com/ru/власти-румынии-сообщили-о-предотвращении-организованных-рф-диверсий/a-80260352?maca=rus-rss-ru-eu-4384-rdf",
-      "date": "2026-12-18T02:12",
-      "description": "Румынские ведомства, включая МВД и разведку, опубликовали совместное заявление, в котором сообщили о предотвращении нескольких див",
-      "image": ""
-    },
-    {
-      "region": "Европа",
-      "source": "DW Европа",
-      "title": "Как испанская Inditex стала крупнейшим текстильным предприятием мира",
-      "link": "https://www.dw.com/ru/как-испанская-inditex-стала-крупнейшим-текстильным-предприятием-мира/a-80259736?maca=rus-rss-ru-eu-4384-rdf",
-      "date": "2026-12-17T19:33",
-      "description": "Корпорация Inditex стала самым крупным производителем текстиля в мире, обогнав прежнего лидера - компанию LVMH. В чем залог успеха",
-      "image": ""
+      "region": "США",
+      "source": "NPR News",
+      "title": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts",
+      "link": "https://www.npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts",
+      "date": "Fri, 18 Dec 2026",
+      "description": "The legislation includes several other SNAP-related provisions, such as allowing recipients to purchase hot rotisserie chickens us",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5487x3658+0+0/resize/5487x3658!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F17%2F8b%2F1ae6e89644f38796ea6672b7629e%2Fgettyimages-2309933353.jpg"
     },
     {
       "region": "США",
@@ -220,13 +229,13 @@
       "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6083906"
     },
     {
-      "region": "США",
-      "source": "NPR News",
-      "title": "The organization Charlie Kirk founded looks to a post-Trump future",
-      "link": "https://www.npr.org/2026/12/18/nx-s1-6084845/charlie-kirk-americafest-post-trump-future",
-      "date": "Fri, 18 Dec 2026",
-      "description": "An uneasy time for Turning Point USA&apos;s annual event for young conservatives, as Trump suffers setbacks in Washington.",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2688x1792+0+0/resize/2688x1792!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F09%2F39%2F421c84f24b11ac7265341093ee1d%2Fap26352049240273.jpg"
+      "region": "Азия",
+      "source": "Straits Times",
+      "title": "Iran investigates shooting that killed four at Friday prayers",
+      "link": "https://www.straitstimes.com/asia/iran-investigates-shooting-that-killed-four-at-friday-prayers",
+      "date": "Sat, 19 Dec 2026",
+      "description": "DUBAI, Dec 18 - Iranian authorities were investigating a shooting at Friday prayers in a town near the border with Afghanistan whi",
+      "image": ""
     },
     {
       "region": "Азия",
@@ -271,15 +280,6 @@
       "link": "https://www.straitstimes.com/asia/east-asia/japan-halts-external-training-activities-after-fatal-soldier-hazing",
       "date": "Fri, 18 Dec 2026",
       "description": "",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Straits Times",
-      "title": "China issues blizzard, freezing alerts as severe weather hits central and eastern regions",
-      "link": "https://www.straitstimes.com/asia/east-asia/china-issues-blizzard-freezing-alerts-as-severe-weather-hits-central-and-eastern-regions",
-      "date": "Fri, 18 Dec 2026",
-      "description": "New snow accumulation is forecast at 5cm to 15cm, with more than 20cm in some localities.",
       "image": ""
     },
     {
@@ -438,56 +438,74 @@
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Зеленский выступил с предложением к Трампу по новогоднему перемирию",
-      "link": "https://lenta.ru/news/2026/12/18/zelenskiy-vystupil-s-predlozheniem-k-trampu-po-novogodnemu-peremiriyu/",
+      "title": "Настасья Самбурская снялась в наряде с вырезами на ягодицах",
+      "link": "https://lenta.ru/news/2026/12/18/nastasya-samburskaya-snyalas-v-naryade-s-vyrezami-na-yagoditsah/",
       "date": "Fri, 18 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/18/18/20261218184906423/pic_5ff123295d16b9134379d3882531ba06.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/18/17/20261218170447323/pic_4669e4567536b1a5468c5049f4dca539.jpeg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Путин потребовал жестче контролировать переводы денег",
-      "link": "https://lenta.ru/news/2026/12/18/zhestche/",
+      "title": "Раскрыта опасность повышенного уровня сахара в крови для здоровья зубных тканей",
+      "link": "https://lenta.ru/news/2026/12/18/raskryta-opasnost-povyshennogo-urovnya-sahara-v-krovi-dlya-zdorovya-zubnyh-tkaney/",
       "date": "Fri, 18 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/18/18/20261218183921972/pic_2c659db77d7bcb5f3800aa9508d17e60.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/18/12/20261218123552458/pic_2c0b136ca895a6124c6f4dc35a4330ee.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Путин рассказал о неконтролируемой занятости в строительстве",
-      "link": "https://lenta.ru/news/2026/12/18/putin-rasskazal-o-nekontroliruemoy-zanyatosti-v-stroitelstve/",
+      "title": "Перечислены регионы России с самым длинным у жителей сном",
+      "link": "https://lenta.ru/news/2026/12/18/perechisleny-regiony-rossii-s-samym-dlinnym-u-zhiteley-snom/",
       "date": "Fri, 18 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/18/18/20261218183040517/pic_516c909ea483571e78c7f6e3dd586cef.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/18/20/20261218203909876/pic_e1ee6b658479f4b5b61950b287c6c62e.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Спецпредставитель Путина прокомментировал публикацию с критикой Уиткоффа",
-      "link": "https://lenta.ru/news/2026/12/18/spetspredstavitel-putina-prokommentiroval-publikatsiyu-s-kritikoy-uitkoffa/",
+      "title": "Раскрыты последние минуты жизни найденного бездыханным в бассейне на Бали туриста",
+      "link": "https://lenta.ru/news/2026/12/18/raskryty-poslednie-minuty-zhizni-naydennogo-bezdyhannym-v-basseyne-na-bali-turista/",
       "date": "Fri, 18 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/18/18/20261218183854562/pic_c400b11c05ebd556dee277b9ccb4b1b3.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/18/14/20261218140601271/pic_cbf5ceab4e545906b3c5b818890e841f.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Европа внесла изменения в список документов на визу для россиян",
-      "link": "https://lenta.ru/news/2026/12/18/evropa-vnesla-izmeneniya-v-spisok-dokumentov-na-vizu-dlya-rossiyan/",
+      "title": "Россия выступила с предложением Сербии после взрывов на военном заводе",
+      "link": "https://lenta.ru/news/2026/12/18/rossiya-vystupila-s-predlozheniem-serbii-posle-vzryvov-na-voennom-zavode/",
       "date": "Fri, 18 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/18/18/20261218183656236/pic_28004da6ab16202c8ea438bf65a73d39.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/18/20/20261218204022676/pic_36a7b7f7a7ba3ea2f3272530602901a6.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Guild Wars 3 получит новый игровой народ вахти",
-      "link": "https://lenta.ru/news/2026/12/18/guild-wars-3/",
+      "title": "Россияне смогут увидеть редкое яркое явление в небе",
+      "link": "https://lenta.ru/news/2026/12/18/rossiyane-smogut-uvidet-redkoe-yarkoe-yavlenie-v-nebe/",
       "date": "Fri, 18 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/18/18/20261218184459565/pic_cd6fa39991cfcd3e9ce374d78a533112.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/18/19/20261218192001167/pic_2eeab75df2e4ad3513a5467a8b96160e.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "Такой день. Военные итоги года и решение Центробанка по ключевой ставке",
+      "link": "https://www.amic.ru/news/takoy-den-599131",
+      "date": "Fri, 18 Dec 2026",
+      "description": "О главных событиях России и Алтайского края за 18 декабря",
+      "image": "https://www.amic.ru/images/news/news/599131_size2.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "В Барнауле задержали водителя, который дрифтовал на машине в новогоднем городке",
+      "link": "https://www.amic.ru/news/v-barnaule-zaderzhali-voditelya-kotoryy-driftoval-na-mashine-v-novogodnem-gorodke-599125",
+      "date": "Fri, 18 Dec 2026",
+      "description": "Ущерб составил около полумиллиона рублей",
+      "image": "https://www.amic.ru/images/news/news/599125_size2.jpg"
     },
     {
       "region": "Барнаул",
@@ -524,24 +542,6 @@
       "date": "Fri, 18 Dec 2026",
       "description": "Ее учредили для поддержки талантливых спортсменов региона",
       "image": "https://www.amic.ru/images/news/news/558640_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "Барнаульский завод извинился перед крановщицей, которую не приняли на работу из-за красоты",
-      "link": "https://www.amic.ru/news/barnaulskiy-zavod-izvinilsya-pered-kranovschicey-kotoruyu-ne-prinyali-na-rabotu-iz-za-krasoty-599130",
-      "date": "Fri, 18 Dec 2026",
-      "description": "Перед этим в суде защитили права специалиста",
-      "image": "https://www.amic.ru/images/news/news/599130_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "В двух школах Барнаула завершат капитальный ремонт летом 2027 года",
-      "link": "https://www.amic.ru/news/v-dvuh-shkolah-barnaula-zavershat-kapitalnyy-remont-letom-2027-goda-599117",
-      "date": "Fri, 18 Dec 2026",
-      "description": "На преображение учреждений направят более 250 млн рублей",
-      "image": "https://www.amic.ru/images/news/news/599117_size2.jpg"
     }
   ]
 }
