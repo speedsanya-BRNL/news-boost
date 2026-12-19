@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20 01:00",
+  "updated": "2026-12-20 03:00",
   "categories": [
     "Мир",
     "Европа",
@@ -15,55 +15,55 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Дзюдоистка Таймазова рассказала, что потренировала характер на \"Мастерсе\"",
-      "link": "https://tass.ru/sport/28435635",
-      "date": "Sat, 19 Dec 2026",
-      "description": "Спортсменка на турнире в Душанбе завоевала серебряную медаль",
-      "image": ""
-    },
-    {
-      "region": "Мир",
-      "source": "ТАСС",
-      "title": "Российская скелетонистка Феттель завоевала серебро на этапе Кубка Европы",
-      "link": "https://tass.ru/sport/28435629",
-      "date": "Sat, 19 Dec 2026",
-      "description": "Соревнования проходят в Австрии",
-      "image": ""
-    },
-    {
-      "region": "Мир",
-      "source": "ТАСС",
-      "title": "Фигуристка Трусова выиграла чемпионат России в Челябинске",
-      "link": "https://tass.ru/sport/28435625",
+      "title": "В Белгородской области при ударе FPV-дрона по автомобилю погиб человек",
+      "link": "https://tass.ru/proisshestviya/28435773",
       "date": "Sat, 19 Dec 2026",
       "description": "",
+      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20261219/9661207.jpg"
+    },
+    {
+      "region": "Мир",
+      "source": "ТАСС",
+      "title": "В Москве в районе Трехпрудного переулка восстановили движение после пожара",
+      "link": "https://tass.ru/obschestvo/28435767",
+      "date": "Sat, 19 Dec 2026",
+      "description": "Движение перекрывали по Трехпрудному переулку до Благовещенского переулка, а также по Благовещенскому переулку от Тверской улицы",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Сенатор Кунс отметил риск Пентагона не получить финансирования",
-      "link": "https://tass.ru/mezhdunarodnaya-panorama/28435619",
+      "title": "В Северной Осетии в трех населенных пунктах жители остались без света",
+      "link": "https://tass.ru/obschestvo/28435763",
       "date": "Sat, 19 Dec 2026",
-      "description": "Такое может произойти, если администрация президента США Дональда Трампа не проявит гибкость к Украине и Ирану, отметил будущий пр",
+      "description": "Речь идет о селах Сухотское, Нижний Малгобек и Майское",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "В Белгородской области в ДТП с автобусом пострадали девять человек",
-      "link": "https://tass.ru/proisshestviya/28435623",
+      "title": "Трамп раскритиковал генпрокурора США из-за провала дел против его оппонентов",
+      "link": "https://tass.ru/mezhdunarodnaya-panorama/28435761",
       "date": "Sat, 19 Dec 2026",
-      "description": "Всего в салоне автобуса находились 15 человек",
-      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20261219/9661083.jpg"
+      "description": "Американский лидер провел разговор с Тоддом Бланшем и некоторыми другими чиновниками, который длился около 30 минут",
+      "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "В Пентагоне допустили сценарий одновременного противостояния на разных направлениях",
-      "link": "https://tass.ru/mezhdunarodnaya-panorama/28435615",
+      "title": "Около тысячи зрителей посетили премьеру \"Щелкунчика\" в Смоленске",
+      "link": "https://tass.ru/kultura/28435747",
       "date": "Sat, 19 Dec 2026",
-      "description": "Необходимо быть вместе в рамках различных альянсов в Азии, на Ближнем Востоке и в Европе, отметил заместитель американского военно",
+      "description": "Руководителем постановки выступил Михаил Бехтерев, режиссером стала Мария Вилюнова",
+      "image": ""
+    },
+    {
+      "region": "Мир",
+      "source": "ТАСС",
+      "title": "Форвард \"Нью-Джерси\" Грицюк набрал три очка в матче НХЛ с \"Бостоном\"",
+      "link": "https://tass.ru/sport/28435765",
+      "date": "Sat, 19 Dec 2026",
+      "description": "Он продлил свою результативную серию до восьми игр",
       "image": ""
     },
     {
@@ -78,6 +78,15 @@
     {
       "region": "Мир",
       "source": "BBC World",
+      "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+      "link": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
+      "date": "Sat, 19 Dec 2026",
+      "description": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1f24/live/26393c40-fbdf-11f1-8a11-ef5424b11305.jpg"
+    },
+    {
+      "region": "Мир",
+      "source": "BBC World",
       "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
       "link": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
       "date": "Sat, 19 Dec 2026",
@@ -87,11 +96,11 @@
     {
       "region": "Мир",
       "source": "BBC World",
-      "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-      "link": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
-      "date": "Fri, 18 Dec 2026",
-      "description": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killin",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/026f/live/b6169770-fb2d-11f1-8cff-032d5705a4e0.jpg"
+      "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
+      "link": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
+      "date": "Sat, 19 Dec 2026",
+      "description": "Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e886/live/7fcbac60-fbdb-11f1-b462-6bbda1ac84cb.jpg"
     },
     {
       "region": "Мир",
@@ -101,15 +110,6 @@
       "date": "Sat, 19 Dec 2026",
       "description": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg"
-    },
-    {
-      "region": "Мир",
-      "source": "BBC World",
-      "title": "Sydney to host William's environmental Earthshot Prize in 2027",
-      "link": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
-      "date": "Sat, 19 Dec 2026",
-      "description": "The Prince of Wales says the region \"is on the frontline of so many of the challenges our planet faces\".",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/68f9/live/c6b55a90-fb77-11f1-83aa-1be806eb3ef7.jpg"
     },
     {
       "region": "Мир",
@@ -125,8 +125,17 @@
       "source": "DW Европа",
       "title": "DW",
       "link": "https://www.dw.com/russian/?maca=rus-rss-ru-eu-4384-rdf",
-      "date": "2026-12-19T17:05",
+      "date": "2026-12-19T18:58",
       "description": "News, Analysis and Service from Germany and Europe - in 30 Languages",
+      "image": ""
+    },
+    {
+      "region": "Европа",
+      "source": "DW Европа",
+      "title": "Румыния обвинила Россию в нападениях на торговые суда в Черном море",
+      "link": "https://www.dw.com/ru/румыния-обвинила-россию-в-нападениях-на-торговые-суда-в-черном-море/a-80266859?maca=rus-rss-ru-eu-4384-rdf",
+      "date": "2026-12-19T17:05",
+      "description": "На брифинге по вопросам безопасности, посвященном инцидентам в Черном море, президент Румынии Никушор Дан обвинил Россию в соверше",
       "image": ""
     },
     {
@@ -163,15 +172,6 @@
       "link": "https://www.dw.com/ru/взрывы-на-оборонном-заводе-в-сербии-число-погибших-достигло-16/a-80265359?maca=rus-rss-ru-eu-4384-rdf",
       "date": "2026-12-18T23:59",
       "description": "В результате взрывов на оборонном заводе под Белградом в ночь на 12 декабря погибли 16 человек, сообщили местные власти. Среди жер",
-      "image": ""
-    },
-    {
-      "region": "Европа",
-      "source": "DW Европа",
-      "title": "Взлом базы службы финансов: хакеры похитили данные 600 000 бельгийцев",
-      "link": "https://www.dw.com/ru/взлом-базы-службы-финансов-хакеры-похитили-данные-600-000-бельгийцев/a-80265241?maca=rus-rss-ru-eu-4384-rdf",
-      "date": "2026-12-18T20:17",
-      "description": "В Бельгии злоумышленники смогли получить доступ к данным 600 тысяч граждан, взломав компьютерную систему Федеральной государственн",
       "image": ""
     },
     {
@@ -231,6 +231,15 @@
     {
       "region": "США",
       "source": "США (СМИ)",
+      "title": "США считают, что за взрывами на заводе в Сербии стоит военная разведка России",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOFg0cUk0NG5zYkd5ZTdfUDRfRENONWZsVld4ZnhidlNpX1B1Vjd4dTlPWlhlVDE1RWRKLUlIcVNEdk5GZU90ckxaRXpRUDhLQlR1RENvNHltWG95UG5BV2F3TkNMZHFlTkVadzljSmZac1F3M0VNX3dGY0tqTVBqS180NFFJMUVyZUdQM0ZZV1BlNUxISUFzc3FJUE9YMDl0UzZSZ0tuOHVyTHgyRTFsdEN2b2xwd9IBuwFBVV95cUxPOWs5bW4xNVJ6R2JlZ2pFanFmVjBVRkZidU9mNkE3WFdjMEVpRHlmVzE2dVZUSkV5RzJ5VmQ0aC1kTGhrOFNZVzdPLTlKR3RiMzdUcC1xSXo0a1ZFczNmMkJmVzVuRS1fMWlEUmhOOEFEeGdjanVNUmNlZ1R1enhPeTlaSjBmQmFyMVFKRXp3TDkxV2hxbzRyNnlmMmdCNEQ5bkM3SjRLQmg2bVphZElVNkp3R2x1WTFTaV9Z?oc=5",
+      "date": "Sat, 19 Dec 2026",
+      "description": "",
+      "image": ""
+    },
+    {
+      "region": "США",
+      "source": "США (СМИ)",
       "title": "В США заявили о «большой ошибке» в переговорах по Украине и предложили замену Уиткоффу и Кушнеру",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQeXdwd05fM1drNlE3X2ZXUlpObnFia1otWm1NVDI2cklYbTd0TXlVSVRqRER0Y2xQQ2hRcTBZcXNEU25KNGlQNXRYcG1FeW1LWU5xODYzMmt0UUFJdFpEQjkxd2RNS0xDU2EyYWFhTWhxYUJ1RnJ0UUFmTFNKc29PUHgtXzNmNER6UW53R0d6S3BmUmpSQXFTSG1NNzYyMFg5dzI2Zmx5Qy1RMUV3Y29TT1BBX3JtTkZhcFJ4VXk4NUNrREF4YjVV?oc=5",
       "date": "Fri, 18 Dec 2026",
@@ -240,36 +249,18 @@
     {
       "region": "США",
       "source": "США (СМИ)",
-      "title": "Тайная война США с наркокартелями может привести к смене власти в Мексике",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTzNvWGNSMHliVUl3dENGQW9GRklJalowT05SWEMzWEwxQmJRam9EcktYTW9YTU90MHo4cVlLSEpscE9nNThQaHJqQUtGWFFxYU12czN4alBmdjNpWVVyLVoxZUpKQ19jTHZiTzZyb0hzejM5TldNTk5YUDk1Q1I3ckctRnB5d3NaUkJTa0txQUR0QTRFUjVab0cwV1AzazB6T1E0aUJMX1ZSZw?oc=5",
-      "date": "Sat, 19 Dec 2026",
+      "title": "В США нашли новый вид наземных млекопитающих",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5icGdQbFNDai1wNm1QRmdJNXF6QVZXTzRHb2Jqa3VFMy1SZ29PejZZYUI3b2dkOHZ2YU9ma0FySUNRX0FnUjVnRTdqNVpxS0hIaUtCcVFNVlpIUmZDbF93QkYtUzB4cjAwU0hVQ19NMk11aTJQQmtNZ2hmQkxrYUXSAUJBVV95cUxQQV9lYXlwR3l0MU9kYXVXbGhSbTdWWkthLVUyc2xFR1Rjcml3Qi15blBsblRFX2VMRG9qaU9ndVhZamc?oc=5",
+      "date": "Thu, 17 Dec 2026",
       "description": "",
       "image": ""
     },
     {
       "region": "США",
       "source": "США (СМИ)",
-      "title": "«Как он допустил»: в Сенате США намерены выяснить, почему Трамп начал войну с Ираном",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObDR2WXlucFcwVi1JOXVGS05MRG02NEx3ejc5all1ZGJhTTlKYXc5Zml5UG1WUnlTZGVuUGhfYmhxc3dqa1lhVUdxQ09sbVlBUzNVcXVjZ0hrdmF3MDl1YXpkQkVaZXppakwxaFcyd1ZJVElidF94Y05kLXpDX0N2bmRQRHhFZ2xYSXNJMWtuRGVUVHJRcUtJSTZZaG9vRmUzdWFNb0o5WDVLaF9tcVNyS093?oc=5",
+      "title": "CNN: США готовят военную операцию на Кубе",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9DeUVnTlFWcEtyMS00WTQyeVJIZ24ydHBSNWJQeGMzWVR5R1dPRlZEQVZLLTh6Wk5TUEdTTXVsdDVTeGViRmxJNl9xVTNCZWFOVkJjZE5FN3Y3LWZZS0FidzNTdTdrSG1NR1RyNDExekxCeFBkdy1v?oc=5",
       "date": "Sat, 19 Dec 2026",
-      "description": "",
-      "image": ""
-    },
-    {
-      "region": "США",
-      "source": "США (СМИ)",
-      "title": "Трамп пригрозил вывести войска США из Южной Кореи из‑за торгового дисбаланса и расходов на оборону",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1KOS0yWWVUMUV6WnlxN3d0X0dZazF0cGhUdDJjelBSejVucGNDUURDZXVsck9SLXg4Vy01ZkhBNkxjaU9LdENYRlBBa3pxNThJQWlRQkxuc3Rmck1rZWNHcmN3b0VQc3NiMS1wN3pB?oc=5",
-      "date": "Sat, 19 Dec 2026",
-      "description": "",
-      "image": ""
-    },
-    {
-      "region": "США",
-      "source": "США (СМИ)",
-      "title": "Конгресс США принял запрет на китайские автомобили",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1ZdE1KV05EYWhPZWZxc0pidkdSYTF5RWt6SmJJeE5hWHVaQWdOQ2FmQW1qRi1UOHhyU082ZDBJejJSX21DTk5vNG9NWldwTURnUnJmZFRFQmE3eURGUHhkUFFmU1hZS1JmQlpfa3JnbnNGR0RVRHNVOdIBQkFVX3lxTFBhZURJQ0VSN1dJc1ctZk1qYnRMUGtsV2pWMElDTWhoaHJaLXh1Mnp3RkRoMTRhdEttTVZ1NGk4VFlLZw?oc=5",
-      "date": "Fri, 18 Dec 2026",
       "description": "",
       "image": ""
     },
@@ -278,6 +269,15 @@
       "source": "США (СМИ)",
       "title": "США увеличили импорт российского шоколада: максимум с ноября, выпечка, вафли и изделия из сахара",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaHlmUFFvbmRYdGU2bjBkSGlfdHZYUzRlQXNZVmRSaWdGTGo1U01RcEZONGpvWUVkUUI1RGJoT205MXBzOXRSeTRyNndxSk5LUDhQdmROWXVLT3VoOFFLOF9ZSzlrYWpmN2ZsMG1jNTYxOE9BbnNOTjFINFZsYmVESk5sX05QZ3p0VjJMNVJaeUU1SmZjZHltY1M0bVlyQXQ0Y2NlcktMTGlkOTQ?oc=5",
+      "date": "Sat, 19 Dec 2026",
+      "description": "",
+      "image": ""
+    },
+    {
+      "region": "США",
+      "source": "США (СМИ)",
+      "title": "GENIUS Act: как США могут превратить стейблкоины в инструмент финансирования государственного долга?",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNdW1IX3NCVkR6dlB5dEFMY04zS2t2c2J0MDhMMFB2bWRadFo3dE5admtXZnM0QmwxU2FNMWQ2ajVnVk5TNHNfNVN6M2MxNjJBV3BmSldLVFZ1YVVPQ2NvTVZnSWtzejk3bXlaWS00UXlFcmllN19fX3didUQ4M0xQUjBsMHFCbzlpcGxBeUdUdmZIMFhOMVFqaGctTnNwUFROWVdmOWtSYTkyUVZCakJ3LXAzcUMwTHM2SEQwMk9nTFdFSUUwN2xXT2tYXzE4ODJhZzN4bktYQUpfWFdNYUVwV0R5Vy1RVEdh?oc=5",
       "date": "Sat, 19 Dec 2026",
       "description": "",
       "image": ""
@@ -375,18 +375,18 @@
     {
       "region": "Азия",
       "source": "Азия (СМИ)",
-      "title": "Армения может стать транзитным узлом между Азией и Европой благодаря «Маршруту Трампа» - DW - АМИ \"Новости-Армения\"",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZ3pBanRFMURWckhXVUdsdFFvMURkZzRuYk5LNDc4SFB3QWg5TTlCV1N4NVp0OUVtXzV5WlhHQmtUaER6Rk1RcHZUQXY4RmttOFFWVlRzT1pIQlpPOE9CQkdtMzQ0d2NUanc4Sk5uS093YmFlZDd6NVlIcjFwRzU5OFdDMjRBaVk5UjhLMEZmcjVhUXh0azJCZWRxenNTbDBia1FrbUZzY1RMUGtEVnZodC0wdEExRTB3Zmp1VFFDMENkTUhfbnNz?oc=5",
-      "date": "Fri, 18 Dec 2026",
+      "title": "Красную книгу Центральной Азии могут издать в 2027 году",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWDUwM2s2UnIzdlBHVVVHdXR0dWt4VUpRZ0VicDV6cEhGSkZ5SjJMRUZ3ZkwxT1FPSUdpNHotdzNsbW9NemN2YWdsUHkxZHcyM3NzQXZCVjlnOW1CZkswNmpkVmJVRjd1M0VrcUhsejJELUpRTEF0UmhwTzNLTFVjQkxjUHNwXzh6S0dncUc2cTFfcC0t?oc=5",
+      "date": "Sat, 19 Dec 2026",
       "description": "",
       "image": ""
     },
     {
       "region": "Азия",
       "source": "Азия (СМИ)",
-      "title": "Авербух объяснил, почему фигурному катанию не нужен переход в Азию",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9nVHZEVGp6VTIzRTZVdHF4Tmw2dFVvY0RUTXdneDE4R2w1Y1hINDJabC1mUENhQllBUlNhcUVfSWVtdDVpZlcxRjJxVzBnWkNoY3FYOXF2b242ZjNRS2RBWlNsTzVMWGNwUnhuYjZ30gFzQVVfeXFMT0xYYmhZVFpVeE90MUZKVzd5dmVJQVJQNFhna19Jb2FtTzZnakFpRGV6LTQtSkpyZDBTUUJieTM2WnNxdjFKcHpoX1lTVGZ2UFVRSExQcE1mT0ZFQzVvemhYdlVoUnpPNm1iaHl3cUZ2N21Maw?oc=5",
-      "date": "Thu, 17 Dec 2026",
+      "title": "Армения может стать транзитным узлом между Азией и Европой благодаря «Маршруту Трампа» - DW - АМИ \"Новости-Армения\"",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZ3pBanRFMURWckhXVUdsdFFvMURkZzRuYk5LNDc4SFB3QWg5TTlCV1N4NVp0OUVtXzV5WlhHQmtUaER6Rk1RcHZUQXY4RmttOFFWVlRzT1pIQlpPOE9CQkdtMzQ0d2NUanc4Sk5uS093YmFlZDd6NVlIcjFwRzU5OFdDMjRBaVk5UjhLMEZmcjVhUXh0azJCZWRxenNTbDBia1FrbUZzY1RMUGtEVnZodC0wdEExRTB3Zmp1VFFDMENkTUhfbnNz?oc=5",
+      "date": "Fri, 18 Dec 2026",
       "description": "",
       "image": ""
     },
@@ -456,8 +456,8 @@
     {
       "region": "Китай",
       "source": "Китай (СМИ)",
-      "title": "Китай хотел включить в заявление Путина, Трампа и Си пункт об альянсе против Японии во время Второй мировой войны",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPQ1hRQUJfbjdvRjN1MUJOTmdtVkZRMTVJQkxGcVpfWDJZSXZjWUJBUWJIcDgzc1Iyc0FwS3lla1NHUWNTdGl5TFh2WWdBNTVTMWY3SkQ5ZGN3M3JIYXJVZnJTcGRtUHdKZ0pTanN6dHMxWEQwM2FkelJBdktsWkhZeGJobVdvUDhibmRPa3lpb01zWGJSNy1KQVZEanpURmVkZGRqd2VBeWp4WnM0d2RoaU81TU9ObzVhYV9wcHhNUHVJblNKM2VkMDlOSjhlNUhnOUZlQWRNd3FBMDg?oc=5",
+      "title": "В США создали «рубильник смерти» для окирпичивания видеокарт в Китае",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNckhFeklROW94ZlFJM09tTXJRNU12ZmcyMHFfVXJ4eVJCM1k4ZkZQb3NCdEE1eENVMGxRZjVhWGpKcU51M1ZwS3JRLXBXdDFrekJPWDhWajdXRXlJYnRERDhUR1ItNE5hLU1qSkx1R3JiQnBTRjV0VWdTN2N6Rm9hN2FDU1JVclJEYW9uZG1EaHh0WmNFbTEyM2lTdmw2Z25EX09SU3R5V3E4dVpVdFHSAbMBQVVfeXFMTUcxd2p5cVV5X3JNbGF2MnJGVnE5bjM2ck5uX3gzTVhLNDZTamxFcHVVRXZQaktmdjVhSTdVZ29zaVZuY2tSZ202ZWJEZnlUR1lBbUh0TnkxWTItaUl4LTROUE5CS2hVcUtkTG50UzJObXFQbFQ0bDlCZVQ0XzlSTjlxTGNZQTNubEZicVAtMklZdGJJQ0NaUXJmTXNabUY2cEc3TXN1YjVtYnkzMkZiMl9pYVE?oc=5",
       "date": "Fri, 18 Dec 2026",
       "description": "",
       "image": ""
@@ -474,8 +474,17 @@
     {
       "region": "Китай",
       "source": "Китай (СМИ)",
-      "title": "В Китае отменили премьеру новой «Дюны» из-за сходства костюма Тимоти Шаламе с одеждой «сепаратиста» далай-ламы",
-      "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9qdEx5QU8zWFAtWFZ0enFxU3NTRi1TcEI4N0dnZTl3NW5meVBFeU8yLTdPZnp0ejVwS2tUa1RYeWFGTkE?oc=5",
+      "title": "В Китае выразили протест из-за содержания обновленных Японией документов о безопасности",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE12YnVZVzU5NGI3RFV3bkQ2TFNjTlozRXFBaldWQXlxM05yME00cHpEWkd4WFRnN3VObDYwSlZSU0tRYjAwbWQzc05MVUR0d9IBS0FVX3lxTFBYUDU3T3JQR1RZN3M5Q0xscmo3ZGpvTnZlTUxXdjdQRThLbWtJTTFmdmdmczk3cVR6WHJubG45ODJjTXQwbmRVMXZfSQ?oc=5",
+      "date": "Fri, 18 Dec 2026",
+      "description": "",
+      "image": ""
+    },
+    {
+      "region": "Китай",
+      "source": "Китай (СМИ)",
+      "title": "В Китае отменили показы «Дюны» из-за Далай-ламы. Художник по костюмам рассказала, что вдохновлялась его нарядом для образа героя Тимоти Шаламе",
+      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNRkRvTF9oNFFMaUs3bEhlQ2xvU0tjRXdrV1hXU2lTaTg4Vkt4ejhZbWVoanZlY05EWUwzeGw3NWlxWTdvZHRIQk1RN0F3RmdCenoyMFhaNlVwWU1RWmxETzgwYnI0VUI2REl3VW9sT3BoS1BuQ2dzSXdGdUJZY1VXN3hoeV81Tmdkc2RnZDJWc0JpSEtfZTlPWnd3Mk9hT3A4cXZNUG9XSU1NSVlRdkItUFJ4QWVJSVpucm9WZEVZd29oajlQRFpsMEYweU1jTng2Vk1NSVZMWXBlS2UtcjI4Y245MlZxb2RxQ1ZMbjlEZU40NUVNNktlVkhUZ1UzSXZBc2tOTkFfUlB4cDFm0gGSAkFVX3lxTE9LUnUtRWhYVmVnWjJZTmpUTlJWdWd6ZGVkYk11TE83dDQ3bloxTTMxc2RDNVBYa3lmajlIRzI2NjdxRk4yLWdyamo5ZWhEb2VlS0VhWEJSMW5aa1hPR0ZJbVBxV05GajNRX1FlM0llM0RGb3NzeklwM0hrSDFyc2xCX0pBZFlXVW56bjlHQUkwTEVaMGFsM3YtT0diRk41alNnX1pwVUY2UUZFZ2N2ai1qZXJxVTRhUk9rNFd1ZmRJbW5pbndELUEtR1djRnlxOGxmd2VJNnFBYV9vUC1LQWJkeHpvYlc3M0NhVGpodlgtd0kwdGw4WlY1cnVsLWxaWDdOek1ndHo2MXpvbDhOMVNFY2c?oc=5",
       "date": "Sat, 19 Dec 2026",
       "description": "",
       "image": ""
@@ -483,18 +492,9 @@
     {
       "region": "Китай",
       "source": "Китай (СМИ)",
-      "title": "«Дюну 3» отменяют в Китае — дело в дизайне костюмов",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTUl1UjMzTGZ4elN1UGVXTTF1SmpncUtFSWNfczJYMU84UC05T3hMMjJQZkE0UkhnMGdfdklzTi1hb3NkSmZzdnlucEo4UUhmZlZFUkJXT08zVVJ4aldnRGZGM014bExmSEpIYmZLY1hIRzBSVUZ2ZmRPOHVtSWswWURyX1hwWmZl?oc=5",
-      "date": "Fri, 18 Dec 2026",
-      "description": "",
-      "image": ""
-    },
-    {
-      "region": "Китай",
-      "source": "Китай (СМИ)",
-      "title": "В Китае отменили предпремьеру «Дюны: Часть третья» из-за слов художника по костюмам",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUlNNdzBiTTlmMUhXMmNqdXBMVGZpNHl2OTZXYXhNTEZhQjhvSS02LV9hTUFwN0F1cldaemVnQ0ZPa1A3a3VhOWlDMXVXQlR5YUlTQ2FYSkdSeDN4LTgxZHlJZGhYaHZwOUxkV0VSQWNZM2ZVY2ZCTzRKNW5RYmxJc0wzRS1RTHJBWEdGV2VKSlhfdWtONnhma00zbHRLT1VBNUt3czNPY0RFWEpLYWc?oc=5",
-      "date": "Fri, 18 Dec 2026",
+      "title": "В Китае отменили премьеру новой «Дюны» из-за сходства костюма Тимоти Шаламе с одеждой «сепаратиста» далай-ламы",
+      "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9qdEx5QU8zWFAtWFZ0enFxU3NTRi1TcEI4N0dnZTl3NW5meVBFeU8yLTdPZnp0ejVwS2tUa1RYeWFGTkE?oc=5",
+      "date": "Sat, 19 Dec 2026",
       "description": "",
       "image": ""
     },
@@ -645,9 +645,9 @@
     {
       "region": "Таиланд",
       "source": "Таиланд (СМИ)",
-      "title": "Россиянка пропала после ретрита в Таиланде",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYlNtQlRZS2Z1Nm42TEVSMWZUVFdBOUZPcmRwNE9mbDFBOGp6T2I5Z0NIMlQwSlBTS21MNHpZZjhaV2d3X3JqQVg3NzNPaU1KNW1nWG5IQWxoXzZvQlh3NDRFNWtoUFVHclVnQmw0UUtPUzFiRENzdXZ3OTY2T21xVXBEUmJEWFZQ?oc=5",
-      "date": "Sat, 19 Dec 2026",
+      "title": "Семья из России за 28 дней добралась до Таиланда по суше через Новосибирск",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdW02SEhDZzVqY1Nlc3VoNDM3SUh2OFhhN2lBYklIOXNlZzFUMjE3eC1GQW9VYzdIN0theUxhenk2LUNYdkNkTTF6SGxmQzVSQTRCeVNlUERKMGJOc0U1cVV2b0dBcXRRQ050d2JOOTRrb1Rlb0dmZVdMYjRJaEVuS0hGYWdiWTE5NkFSSUZIYlZxZkdTUU5FOHR4RF9qNDlMbE1ZUkZDb254dzEzeXg5eXBTTzNoX3NJZTV2Uw?oc=5",
+      "date": "Fri, 18 Dec 2026",
       "description": "",
       "image": ""
     },
@@ -708,56 +708,56 @@
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Чемпион мира по летнему биатлону погиб в зоне СВО",
-      "link": "https://lenta.ru/news/2026/12/19/chempion-mira-po-letnemu-biatlonu-pogib-v-zone-svo/",
+      "title": "На Западе сообщили об изменении подхода Британии к России",
+      "link": "https://lenta.ru/news/2026/12/19/na-zapade-soobschili-ob-izmenenii-podhoda-britanii-k-rossii/",
       "date": "Sat, 19 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/19/20/20261219205210099/pic_8bbfee9dbe97b3f0526fca36c3ff45ae.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/19/22/20261219225145306/pic_187d3005bb74d24f937f647568f7795a.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Раздача косметики в Казахстане переросла в давку",
-      "link": "https://lenta.ru/news/2026/12/19/v-kazahstane/",
+      "title": "Снимок с Путиным включили в подборку главных фото 2026 года",
+      "link": "https://lenta.ru/news/2026/12/19/snimok-s-putinym-vklyuchili-v-podborku-glavnyh-foto-2026-goda/",
       "date": "Sat, 19 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/19/20/20261219203315130/pic_a60db8c88515aeead6e4cd721b50cb43.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/19/22/20261219224322524/pic_65620394229a1420e8103637448f0325.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Стало известно о планах Залужного бросить вызов Зеленскому",
-      "link": "https://lenta.ru/news/2026/12/19/stalo-izvestno-o-planah-zaluzhnogo-brosit-vyzov-zelenskomu/",
+      "title": "Глава Palantir оценил попытки помочь Европе в кибербезопасности",
+      "link": "https://lenta.ru/news/2026/12/20/glava-palantir-nazval-bessmyslennymi-popytki-pomoch-evrope-v-kiberbezopasnosti/",
       "date": "Sat, 19 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/19/20/20261219203920224/pic_ec7fe5fe51ab20675e03ce9a2d40d160.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/19/22/20261219223202205/pic_126816d532c8f1f37f32c5d5c1d4accd.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Минобороны России раскрыло количество уничтоженных за день БПЛА",
-      "link": "https://lenta.ru/news/2026/12/19/minoborony-rossii-raskrylo-kolichestvo-unichtozhennyh-za-den-bpla/",
+      "title": "В Финляндии оценили лишение страны международного турнира из-за недопуска россиян",
+      "link": "https://lenta.ru/news/2026/12/19/v-finlyandii-otsenili-lishenie-strany-mezhdunarodnogo-turnira-iz-za-nedopuska-rossiyan/",
       "date": "Sat, 19 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/19/20/20261219203802090/pic_f9e6529bdd4df0fe47a6eb7c05c57ba0.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/19/22/20261219221418347/pic_6c2a27ab8d88c2b831f0c6a4bdd59d48.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Стало известно о контактах Залужного с Уиткоффом",
-      "link": "https://lenta.ru/news/2026/12/19/stalo-izvestno-o-kontaktah-zaluzhnogo-s-uitkoffom/",
+      "title": "В ДНР ликвидировали командира взвода ВСУ",
+      "link": "https://lenta.ru/news/2026/12/19/v-dnr-likvidirovali-komandira-vzvoda-vsu/",
       "date": "Sat, 19 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/19/20/20261219200859009/pic_ced30fcd65175051dc695bfc07113d4e.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/19/22/20261219222912029/pic_92f37393296777c950dea7ea704aba0f.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Россиянам перечислили плохо сочетающиеся с алкоголем продукты",
-      "link": "https://lenta.ru/news/2026/12/19/rossiyanam-perechislili-ploho-sochetayuschiesya-s-alkogolem-produkty/",
+      "title": "Названа возможная причина пожара в ресторане на Патриарших прудах",
+      "link": "https://lenta.ru/news/2026/12/19/nazvana-vozmozhnaya-prichina-pozhara-v-restorane-na-patriarshih-prudah/",
       "date": "Sat, 19 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/18/17/20261218170223829/pic_b159df8f6606ec4fa01a3bc37bee64e1.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/19/22/20261219220942631/pic_cef527cf40de032b043d203f5c3de24f.jpg"
     },
     {
       "region": "Барнаул",
@@ -816,8 +816,8 @@
     {
       "region": "Барнаул",
       "source": "Катунь 24",
-      "title": "Губернатор Алтайского края Виктор Томенко принял участие в открытии Центра симуляционного обучения врачей Алтайского медицинского университета",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1jSEs4SnUwTFJnbzNoTDB5UFpvTmY3dU02dlBfMjRibzQ0VTBCV0hIVGhHMm9UNXducUZyMHFOWlljb21ydkl2bDlwNl90QQ?oc=5",
+      "title": "Торжественную церемонию вступления в должность губернатора Алтайского края Виктора Томенко покажут в прямом эфире",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1ZTmhILTFudzlPV083aDFSNGlFel9ORDBQeWc5RUpSNEVUbFdOUGlBVkoyczRGSERVYVd2SUc2elJSTGRTLXlDZzlsMjBDSUk?oc=5",
       "date": "Sat, 19 Dec 2026",
       "description": "",
       "image": ""
@@ -843,6 +843,15 @@
     {
       "region": "Барнаул",
       "source": "Катунь 24",
+      "title": "Александр Карлин. Новейшая история. Глава 7: строительство",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9hUlRnM240ZGNGYkxrTU9YOW45RktxWlNFei1La0RmV0V0cnVtbVpSSXY5V3ExV0p5NnZDczQ5N3JrVjA1V3hNSlZVNnU?oc=5",
+      "date": "Sat, 19 Dec 2026",
+      "description": "",
+      "image": ""
+    },
+    {
+      "region": "Барнаул",
+      "source": "Катунь 24",
       "title": "Армения и Россия обсудили экономическое сотрудничество",
       "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBUM3dVTEdHUE9XYUFqbkZVaDQ2bDJBUGt4dTF0N2J4enB6ay0wSU1lZHdCQ1E3VG1WSm5IZlQxUHVVT2RobE1XeHFXVW9rZw?oc=5",
       "date": "Sat, 19 Dec 2026",
@@ -855,15 +864,6 @@
       "title": "Жительница Ельцовского района обманула пенсионера с помощью фальшивых денег",
       "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE93UW52QkZ6cW8tVHY3OFNLYnNVMW4xb084WWlqX2ZWNWpibWt5bFdIVHBvc0VhVWstakRpamdTc2ZTeC0zSzlIMkxBcmJSdw?oc=5",
       "date": "Wed, 23 Sep 2026",
-      "description": "",
-      "image": ""
-    },
-    {
-      "region": "Барнаул",
-      "source": "Катунь 24",
-      "title": "Какие альтернативные виды отдыха для детей существуют на Алтае",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE16Qzk2cGRSM29aWlVYS3pOdUpHWTNidFhxYWZDUVBGSHZzUFJWaFJDaDZ3Z3pGNXY0bElabVBtXzljRHVCZUhPSWdUSk9Vdw?oc=5",
-      "date": "Sat, 19 Dec 2026",
       "description": "",
       "image": ""
     },
@@ -951,8 +951,8 @@
     {
       "region": "Барнаул",
       "source": "Барнаул (СМИ)",
-      "title": "На Гордона, Барановскую и Первый канал подали в суд. Подробности",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPYmpoZnN6aEoyenpPMEJKZW1hb0FCUmlqN2hpRVNGT280R3ZwTFgyQVI1WGt5MHhscTlySHdLTHlkdFlYTkhDS2dWV1lOTkd4VE80b0xqQ2J1YlRZQVVwWlJOWFBUVTViVlJYSjNGNmZkakR1NkZCM3pNVl9FMmgwbmZDQ1lkWTQyZ3lRVkNFYVZ1c3l5UzhpSVFhNUlJdw?oc=5",
+      "title": "В Барнауле открыли памятники двум легендарным разведчикам",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTlpFSjRyMGhVRG5fOXRTZUhSeHBKeDJYTmRKOVM5SUwzT0xnLWJ1WHpMb2drUUxnYVQ3enlGek8tdDBvM29YMVZLamtNNk5rRnlEWGNCRWUxRklCQU1GRmEza1A3UHFyM3hSb0s0dllySVFvZGVfYndTVlpQRnpZcTQxTmJYVlNfcEdwUzZEYi1lNkJiVVZhVGZoNNIBoAFBVV95cUxQdFNTM1Q4SV9rcDlpNVBtbmNhV09mbUkzc1ZFV3RfX212YUc4WjlnX3VaVmJVbHkxV1IwRHRGOG9HQkt2UVBYalhqWEtzN0VLUkh5eEEtM1otT0V5WWNtZGpOVVpNa2EwcVRHdXJkbXIxSVh3dTBLR1Zrdkd4ZGdhOFlqeGdtRjZZSlR1Rmhqa3FJOWllZGpPNXl2LUJCR25a?oc=5",
       "date": "Sat, 19 Dec 2026",
       "description": "",
       "image": ""
@@ -960,18 +960,18 @@
     {
       "region": "Барнаул",
       "source": "Барнаул (СМИ)",
-      "title": "Дело матери бойца СВО, грозившей взорвать пункт полиции, завернули в суде в Барнауле",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1ncXdkUHZ0TTAyZkxON2VzSDRvanBtZ2lpQUFSMEV4cjZ5TE9zZkx2YXNpcDBVQkQwSFVYVkJrV1B5WDYtSWU3MlBTTQ?oc=5",
-      "date": "Fri, 18 Dec 2026",
+      "title": "Памятники знаменитым разведчикам открыли в Барнауле",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNaXVnNi1YM05SWUQ1YTZXeWFtNzZ3clBzTmxJUkljUHYtR3pDeTJDdG9Bd2tBUHl1ekg1cGdvaEFRRFNTNXN6eURZRHZwa0VlSG1VZC1ETTE5V0o5T1VBTnZsckQ0Q1RNY2dfcU91YVV1MFllQXp4TjUxc2V0WlpXNldqdw?oc=5",
+      "date": "Sat, 19 Dec 2026",
       "description": "",
       "image": ""
     },
     {
       "region": "Барнаул",
       "source": "Барнаул (СМИ)",
-      "title": "Суд арестовал счета основателя Granmulino по иску фирмы индийца из Барнаула",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTWtGemI5SS1SVXFoMjZLODRheF9taWRKbXZTTUVvbHlnMy1NZFVWWTNJM0RYV2RvMFZrQ3o2SkNrTnUxTmlBOUV3cTkxQ2V3TFN3RGFtdG1jaTVfZ01KdmwzSHVfMl9vX0hja1djc1hJckJWYTNUX3FhYk1QcnJ1ZEJmSEw4ZjVNdmN5YWs3MlFEM2QxYUJMZTVVMndONjhLMmVjRmxvek5jZ0hZNFHSAUtBVV95cUxOa2E0SU0wOEhJeWRRT1pOblNkWm5kR0dKcmtweDZjVktVM2hmanNTal9laUlEWkxzak5fMVJpTXI3cnZJaFRDdkdFWm8?oc=5",
-      "date": "Thu, 17 Dec 2026",
+      "title": "В Барнауле открыли памятники разведчикам Виталию Павлову и Людмиле Нуйкиной",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTTFIczVtMVlwa3pUVHVwcTJyUzhxOTZmTlBTM0tMQUY2MFNsTk1DemJqd1FvUUJ0T3FpWXZIWWxSZlNHMkR5MmNXb1hSaFpLM2NwOE4wNVlOTlZEajlUQklwMUktTWd5d09YcS1PN3hlQlF1bERBTWh4SXc2akRWQnV5SDNWOTBHNUtPTzNCOEdmVGw1QlFQT29qbHh6MkxoQ182QWpBZnQtRFdaY05RWNIBS0FVX3lxTFBtWWdPeWJ2QkdxZjFndHhvOFlMOVNpVlBKaUpuYTFIWWo3eGJRSlhZYzgyUFFpNTIxeW5UbXRaWEpWZE9fTWxHa293aw?oc=5",
+      "date": "Sat, 19 Dec 2026",
       "description": "",
       "image": ""
     }
