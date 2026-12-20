@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20 05:01",
+  "updated": "2026-12-20 07:01",
   "categories": [
     "Мир",
     "Европа",
@@ -15,26 +15,8 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "В аэропорту Краснодара ввели ограничения",
-      "link": "https://tass.ru/ekonomika/28435863",
-      "date": "Sun, 20 Dec 2026",
-      "description": "Они необходимы для обеспечения безопасности полетов",
-      "image": ""
-    },
-    {
-      "region": "Мир",
-      "source": "ТАСС",
-      "title": "В Турции произошло землетрясение магнитудой 5,3",
-      "link": "https://tass.ru/proisshestviya/28435859",
-      "date": "Sun, 20 Dec 2026",
-      "description": "Информации о пострадавших и разрушениях не поступало",
-      "image": ""
-    },
-    {
-      "region": "Мир",
-      "source": "ТАСС",
-      "title": "Поддержка семей стала одним из приоритетов ответственного бизнеса Липецкой области",
-      "link": "https://tass.ru/obschestvo/28435861",
+      "title": "Пушилин: попытки Запада блокировать Калининград приведут к войне с ядерной державой",
+      "link": "https://tass.ru/politika/28435913",
       "date": "Sun, 20 Dec 2026",
       "description": "",
       "image": ""
@@ -42,8 +24,17 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "В аэропорту Нижнего Новгорода ввели ограничения",
-      "link": "https://tass.ru/ekonomika/28435855",
+      "title": "FT: Зеленский предлагал Залужному пост посла в США за отказ от участия в выборах",
+      "link": "https://tass.ru/mezhdunarodnaya-panorama/28435907",
+      "date": "Sun, 20 Dec 2026",
+      "description": "Бывшего главкома ВСУ это предложение не заинтересовало, сообщила газета",
+      "image": ""
+    },
+    {
+      "region": "Мир",
+      "source": "ТАСС",
+      "title": "Временно ограничена работа аэропорта Кирова",
+      "link": "https://tass.ru/ekonomika/28435911",
       "date": "Sun, 20 Dec 2026",
       "description": "",
       "image": ""
@@ -51,19 +42,28 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "В аэропорту Чебоксар ввели ограничения",
-      "link": "https://tass.ru/ekonomika/28435853",
+      "title": "В аэропортах Пензы и Тамбова сняли ограничения",
+      "link": "https://tass.ru/ekonomika/28435909",
       "date": "Sun, 20 Dec 2026",
-      "description": "Они необходимы для обеспечения безопасности полетов",
+      "description": "",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "В Тель-Авиве при разгоне сторонников Нетаньяху пострадали шесть полицейских",
-      "link": "https://tass.ru/mezhdunarodnaya-panorama/28435849",
+      "title": "В ГД предложили повысить лимит стоимости подарков учителям",
+      "link": "https://tass.ru/obschestvo/28435903",
       "date": "Sun, 20 Dec 2026",
-      "description": "Участники акции бросаются камнями, используют пиротехнику и разводят костры на проезжей части, сообщили правоохранители",
+      "description": "Нынешнюю сумму в 3 тыс. рублей нужно ежегодно индексировать с учетом инфляции, отметила первый зампред комитета Госдумы по защите ",
+      "image": ""
+    },
+    {
+      "region": "Мир",
+      "source": "ТАСС",
+      "title": "Эксперт Быстров назвал неэффективные способы проверки натуральности икры",
+      "link": "https://tass.ru/obschestvo/28435901",
+      "date": "Sun, 20 Dec 2026",
+      "description": "В частности, определить подлинность продукта нельзя ни при помощи горячей водой, ни йода, сообщил кандидат технических наук",
       "image": ""
     },
     {
@@ -177,6 +177,15 @@
     {
       "region": "США",
       "source": "NPR News",
+      "title": "«Наберитесь терпения», - говорит DOT, поскольку штормы угрожают поездкам в отпуск",
+      "link": "https://www.npr.org/2026/12/19/nx-s1-6086304/storms-holiday-travel-forecast",
+      "date": "Sat, 19 Dec 2026",
+      "description": "Снег, ветер и сильные грозы могут затруднить воздушное и дорожное движение миллионов людей в центральной и восточной части США, начиная со вторника.",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2200x1700+0+0/resize/2200x1700!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F92%2F1a%2Faf704eb540988f4740c805386874%2Fhazards-d3-7-contours.png"
+    },
+    {
+      "region": "США",
+      "source": "NPR News",
       "title": "Рубио говорит, что сомалийские беженцы представляют собой «угрозу», и предлагает депортировать тысячи людей",
       "link": "https://www.npr.org/2026/12/19/nx-s1-6086253/rubio-somali-refugees-threat",
       "date": "Sat, 19 Dec 2026",
@@ -216,17 +225,8 @@
       "title": "Комиссар MLB Роб Манфред разослал клубам памятку о том, что специальная форма Pride Night больше не разрешена",
       "link": "https://www.npr.org/2026/12/19/g-s1-160537/mlb-commissioner-rob-manfred-sends-memo-to-clubs-that-special-pride-night-uniforms-no-longer-allowed",
       "date": "Sat, 19 Dec 2026",
-      "description": "Высшая бейсбольная лига больше не позволит клубам носить специальную форму или шляпы на праздновании Ночи гордости, поскольку Лос-Анджелес",
+      "description": "Высшая лига бейсбола больше не позволит клубам носить специальную форму или шляпы на праздновании Ночи гордости, как в Лос-Анджелесе.",
       "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4189x2793+0+0/resize/4189x2793!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fee%2F14%2Fed833b764e7ca5630d1c6f741df2%2Fap26353068022257.jpg"
-    },
-    {
-      "region": "США",
-      "source": "NPR News",
-      "title": "Комиссия по этике Палаты представителей направила члена палаты представителей Кори Миллса на уголовное расследование",
-      "link": "https://www.npr.org/2026/12/18/nx-s1-6085720/cory-mills-investigation-doj-ethics-cash",
-      "date": "Fri, 18 Dec 2026",
-      "description": "Комитет по этике Палаты представителей направил Миллса на уголовное расследование после широкомасштабного расследования его финансов, поездок и",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5572x3714+0+0/resize/5572x3714!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe6%2Fc4%2F4759928d42b3b2fca6f40c33cc9e%2Fgettyimages-2272586695.jpg"
     },
     {
       "region": "Азия",
@@ -339,6 +339,15 @@
     {
       "region": "Таиланд",
       "source": "The Thaiger",
+      "title": "Погода в Таиланде сегодня, 20 декабря: грозы в 35 провинциях",
+      "link": "https://thethaiger.com/hot-news/weather/thailand-weather-today-20-december-2026",
+      "date": "Sat, 19 Dec 2026",
+      "description": "В бюллетене TMD от 20 декабря 2026 года грозы ожидаются в 35 провинциях. Бангкок: переменная облачность, сильный ветер и понижение температуры на 2-3 °C",
+      "image": "https://thethaiger.com/wp-content/uploads/2026/09/weather-today-storm.jpg"
+    },
+    {
+      "region": "Таиланд",
+      "source": "The Thaiger",
       "title": "Thai AirAsia запускает билеты на рейс Бангкок-Лаос и автобусы по цене от 2500 бат",
       "link": "https://thethaiger.com/hot-news/transport/thai-airasia-bks-bus-to-air-laos-vientiane-pakse",
       "date": "Sat, 19 Dec 2026",
@@ -375,20 +384,11 @@
     {
       "region": "Таиланд",
       "source": "The Thaiger",
-      "title": "Полиция Паттайи разыскивает водителя мотоциклетного такси за проезд за 250 бат для китайского влиятельного лица",
+      "title": "Полиция Паттайи разыскивает водителя мототакси за проезд в 250 бат для китайского влиятельного лица",
       "link": "https://thethaiger.com/news/pattaya/pattaya-motorbike-taxi-250-baht-chinese-influencer",
       "date": "Sat, 19 Dec 2026",
       "description": "Полиция планирует три обвинения в нарушении правил дорожного движения против водителя мотоциклетного такси в Паттайе, который, как сообщается, взял с китайского влиятельного лица 250 бат за",
       "image": "https://thethaiger.com/wp-content/uploads/2026/12/thaiger-250-baht-for-300-metres.jpg"
-    },
-    {
-      "region": "Таиланд",
-      "source": "The Thaiger",
-      "title": "Двое вьетнамских беглецов разыскиваются за азартные игры в Хуахине",
-      "link": "https://thethaiger.com/news/central-thailand/vietnamese-fugitives-gambling-held-hua-hin",
-      "date": "Sat, 19 Dec 2026",
-      "description": "Иммиграционная полиция обнаружила двух вьетнамцев, разыскиваемых Интерполом в Ханое, в отеле Хуахина, предъявив одному обвинение в 260-дневном просрочке пребывания.",
-      "image": "https://thethaiger.com/wp-content/uploads/2026/12/thaiger-Interpol-traces-fugitives-to-Hua-Hin.jpg"
     },
     {
       "region": "Таиланд",
@@ -438,56 +438,83 @@
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "В СК рассказали о планах Усольцевых перед пропажей в Красноярском крае",
-      "link": "https://lenta.ru/news/2026/12/20/sk-rasskazali-o-planah-usoltsevyh-pered-propazhey-v-krasnoyarskom-krae/",
+      "title": "Кремлевская елка вошла в ТОП-5 самых высоких в мире",
+      "link": "https://lenta.ru/news/2026/12/20/kremlevskaya-elka-voshla-v-top-5-samyh-vysokih-v-mire/",
       "date": "Sun, 20 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/20/00/20261220005302000/pic_e883debee820748d1f8e82da6c56a0e2.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/20/02/20261220025623921/pic_b518d975a2cf71bd5f48b87e9051ecb9.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "В Тель-Авиве начались беспорядки",
-      "link": "https://lenta.ru/news/2026/12/20/v-tel-avive-nachalis-besporyadki/",
+      "title": "Стало известно об опасениях Запада насчет конфликта с Россией",
+      "link": "https://lenta.ru/news/2026/12/20/stalo-izvestno-ob-opaseniyah-zapada-naschet-konflikta-s-rossiey/",
       "date": "Sun, 20 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/20/00/20261220004831814/pic_e04f47721ed9182d0e22f00a28ebad4c.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/20/02/20261220024906836/pic_43bde20913351490b3caf41ef1a8241a.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Путин заявил о желании зарубежных спецслужб подорвать суверенитет России",
-      "link": "https://lenta.ru/news/2026/12/20/putin-zayavil-o-zhelanii-zarubezhnyh-spetssluzhb-podorvat-suverenitet-rossii/",
+      "title": "Нетаньяху обвинил заместителя премьера Израиля в фашизме",
+      "link": "https://lenta.ru/news/2026/12/20/netanyahu-obvinil-zamestitelya-premiera-izrailya-v-fashizme/",
       "date": "Sun, 20 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/20/00/20261220003225364/pic_31d7d34fb18920585b891f8ab9c705ba.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/20/02/20261220024927061/pic_9359f450abc299bbc2421bd081fa7c79.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "НАТО призывает крупные компании готовиться к войне. От каких корпораций альянс требует необходимых технологий?",
-      "link": "https://lenta.ru/news/2026/12/20/long-nato-prizyvaet-krupnye-kompanii-gotovitsya-k-voyne-ot-kakih-korporatsiy-alyans-trebuet-neobhodimyh-tehnologiy/",
+      "title": "Стало известно о визите Дмитриева в Ватикан",
+      "link": "https://lenta.ru/news/2026/12/20/stalo-izvestno-o-vizite-dmitrieva-v-vatikan/",
       "date": "Sun, 20 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/20/00/20261220002718511/pic_fd637f8b3292c013fe6a19c203286f75.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/20/02/20261220023540635/pic_8df7e3457cd48e5037ab59c5a2537b1c.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Путин отметил повышение требований к спецслужбам",
-      "link": "https://lenta.ru/news/2026/12/20/putin-otmetil-povyshenie-trebovaniy-k-spetssluzhbam/",
+      "title": "IIHF вынесла решение по апелляции на допуск России к турнирам",
+      "link": "https://lenta.ru/news/2026/12/20/iihf-vynesla-reshenie-po-apellyatsii-na-dopusk-rossii-k-turniram/",
       "date": "Sun, 20 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/20/00/20261220002354668/pic_e005e9b2c269b32bd33a87ed1b205cf2.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/20/02/20261220022545930/pic_e76bece82e68f291acd3e40e48b9de80.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Мотоциклист украл телефон журналистки и транслировал свое бегство на ТВ",
-      "link": "https://lenta.ru/news/2026/12/20/mototsiklist-ukral-telefon-zhurnalistki-i-transliroval-svoe-begstvo-na-tv/",
+      "title": "Россиянам ответили на вопрос о бенгальских огнях в квартире",
+      "link": "https://lenta.ru/news/2026/12/20/rossiyanam-otvetili-na-vopros-o-bengalskih-ognyah-v-kvartire/",
       "date": "Sun, 20 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/20/00/20261220004138298/pic_9de32aafadbc31fe27b9f54136ef37d4.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/20/02/20261220022145299/pic_4768bbc137e1f25d6e982c1253a73a30.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "Что и как есть на Новый год, чтобы не переесть и не оказаться в больнице?",
+      "link": "https://www.amic.ru/news/chto-i-kak-est-na-novyy-god-chtoby-ne-pereest-i-ne-okazatsya-v-bolnice-599108",
+      "date": "Sun, 20 Dec 2026",
+      "description": "Алтайские врачи о том, как составить праздничное меню, сколько можно хранить оливье и почему не стоит садиться за стол голодным",
+      "image": "https://www.amic.ru/images/news/news/599108_size2.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "Пора упорядочить мысли. Астрологический прогноз для каждого знака зодиака на 20 декабря",
+      "link": "https://www.amic.ru/news/pora-uporyadochit-mysli-astrologicheskiy-prognoz-dlya-kazhdogo-znaka-zodiaka-na-20-dekabrya-599081",
+      "date": "Sun, 20 Dec 2026",
+      "description": "Разложив все по полочкам в голове, вы станете продуктивнее в делах",
+      "image": "https://www.amic.ru/images/news/news/599081_size2.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "Небольшой снег. Какую погоду ждать в Алтайском крае 20 декабря",
+      "link": "https://www.amic.ru/news/nebolshoy-sneg-kakuyu-pogodu-zhdat-v-altayskom-krae-20-dekabrya-599145",
+      "date": "Sun, 20 Dec 2026",
+      "description": "В регионе также ожидаются метели",
+      "image": "https://www.amic.ru/images/news/news/555219_size2.jpg"
     },
     {
       "region": "Барнаул",
@@ -515,33 +542,6 @@
       "date": "Sat, 19 Dec 2026",
       "description": "Женщина проживала в Хабаровском крае",
       "image": "https://www.amic.ru/images/news/news/599161_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "Один человек погиб во время пожара во флигеле особняка Шехтеля в Москве",
-      "link": "https://www.amic.ru/news/odin-chelovek-pogib-vo-vremya-pozhara-vo-fligele-osobnyaka-shehtelya-v-moskve-599164",
-      "date": "Sat, 19 Dec 2026",
-      "description": "Пострадали семь человек, включая двух детей",
-      "image": "https://www.amic.ru/images/news/news/599164_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "В Барнауле открыли памятники разведчикам Виталию Павлову и Людмиле Нуйкиной",
-      "link": "https://www.amic.ru/news/v-barnaule-otkryli-pamyatniki-razvedchikam-vitaliyu-pavlovu-i-lyudmile-nuykinoy-599160",
-      "date": "Sat, 19 Dec 2026",
-      "description": "Инициаторами установки выступили краевое управление ФСБ и совет ветеранов Алтайского края",
-      "image": "https://www.amic.ru/images/news/news/599160_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "Россия вошла в топ-5 стран по количеству долларовых миллиардеров в 2026 году",
-      "link": "https://www.amic.ru/news/rossiya-voshla-v-top-5-stran-po-kolichestvu-dollarovyh-milliarderov-v-2026-godu-599158",
-      "date": "Sat, 19 Dec 2026",
-      "description": "РФ заняла пятое место в рейтинге",
-      "image": "https://www.amic.ru/images/news/news/561165_size2.jpg"
     }
   ]
 }
