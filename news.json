@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20 21:01",
+  "updated": "2026-12-20 23:01",
   "categories": [
     "Мир",
     "Европа",
@@ -15,56 +15,74 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "В Северной Осетии муниципалитетам направили почти 12 млрд рублей",
-      "link": "https://tass.ru/ekonomika/28436769",
+      "title": "Reuters: рост производства текилы привел к загрязнению водоемов Мексики",
+      "link": "https://tass.ru/proisshestviya/28436851",
       "date": "Sun, 20 Dec 2026",
-      "description": "Деньги выделили на социальное обеспечение населения, образование, культуру, ЖКХ, благоустройство, дорожного, сельского хозяйства и",
+      "description": "Несколько миллионов литров отходов вылились из очистных сооружений в воды реки, вызвав массовую гибель рыбы в Эль-Муэрто, сообщает",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "\"Автомобилист\" обыграл \"Металлург\" в матче КХЛ благодаря хет-трику Спронга",
-      "link": "https://tass.ru/sport/28436763",
+      "title": "\"Оттава\" обыграла \"Чикаго\" в вынесенном матче НХЛ в Германии",
+      "link": "https://tass.ru/sport/28436853",
       "date": "Sun, 20 Dec 2026",
-      "description": "Екатеринбуржцы продлили победную серию до 4 матчей",
+      "description": "Встреча прошла в Дюссельдорфе",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Рябков заявил, что БРИКС не закрывает двери для новых членов",
-      "link": "https://tass.ru/politika/28436761",
+      "title": "Дзюдоист Бифов назвал серебро \"Мастерса\" очередной ступенью на пути к Олимпиаде",
+      "link": "https://tass.ru/sport/28436847",
       "date": "Sun, 20 Dec 2026",
-      "description": "При этом вопрос расширения группы стал менее актуален, уточнил замглавы МИД России",
-      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20250605/8275193.jpg"
-    },
-    {
-      "region": "Мир",
-      "source": "ТАСС",
-      "title": "Мирошник сообщил о более 130 атакованных ВСУ машинах скорой помощи за год",
-      "link": "https://tass.ru/proisshestviya/28436757",
-      "date": "Sun, 20 Dec 2026",
-      "description": "Посол по особым поручениям МИД РФ отметил, что, согласно принципам международного гуманитарного права, такие способы ведения войны",
-      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20260925/9421199.jpg"
-    },
-    {
-      "region": "Мир",
-      "source": "ТАСС",
-      "title": "В Севастополе восстанавливают электроснабжение социально значимых объектов",
-      "link": "https://tass.ru/obschestvo/28436741",
-      "date": "Sun, 20 Dec 2026",
-      "description": "Во все районы города подали напряжение",
+      "description": "В финальной схватке в весовой категории до 100 кг российский спортсмен уступил грузину Илие Суламанидзе",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Дзюдоист Бифов завоевал серебро на турнире \"Мастерс\" в Душанбе",
-      "link": "https://tass.ru/sport/28436755",
+      "title": "ТАСС: в Бейруте в столкновениях после митинга \"Хезболлах\" погиб человек",
+      "link": "https://tass.ru/mezhdunarodnaya-panorama/28436841",
       "date": "Sun, 20 Dec 2026",
-      "description": "В финале российский спортсмен уступил грузину Илие Суламанидзе",
-      "image": ""
+      "description": "По данным источника, еще три человека пострадали",
+      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20261220/9662097.jpg"
+    },
+    {
+      "region": "Мир",
+      "source": "ТАСС",
+      "title": "Расчеты \"Рубикона тараном сбили тяжелые дроны-камикадзе ВСУ",
+      "link": "https://tass.ru/armiya-i-opk/28436835",
+      "date": "Sun, 20 Dec 2026",
+      "description": "В частности, российские войска сбили беспилотники \"Рубака\" и B-2",
+      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20261220/9662093.jpg"
+    },
+    {
+      "region": "Мир",
+      "source": "ТАСС",
+      "title": "Тимур Иванов признался, что совмещал госслужбу и бизнес",
+      "link": "https://tass.ru/obschestvo/28436837",
+      "date": "Sun, 20 Dec 2026",
+      "description": "Бывший заместитель министра обороны РФ заявил, что раскаивается в этом, \"понимая, что подвел семью и не оправдал оказанное ему выс",
+      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20261220/9662087.jpg"
+    },
+    {
+      "region": "Мир",
+      "source": "BBC World",
+      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+      "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+      "date": "Sun, 20 Dec 2026",
+      "description": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b7b1/live/0cedb9d0-fc77-11f1-857b-116d6e26972c.jpg"
+    },
+    {
+      "region": "Мир",
+      "source": "BBC World",
+      "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+      "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+      "date": "Sun, 20 Dec 2026",
+      "description": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg"
     },
     {
       "region": "Мир",
@@ -87,24 +105,6 @@
     {
       "region": "Мир",
       "source": "BBC World",
-      "title": "Jordan executes three men over deadly church shooting",
-      "link": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
-      "date": "Sun, 20 Dec 2026",
-      "description": "They were executed alongside six others in what is the country's biggest mass execution in nearly a decade.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8316/live/0ba106a0-fc58-11f1-857b-116d6e26972c.jpg"
-    },
-    {
-      "region": "Мир",
-      "source": "BBC World",
-      "title": "Vance calls out hecklers as he's booed at conservative conference",
-      "link": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
-      "date": "Sun, 20 Dec 2026",
-      "description": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend C",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a0dc/live/052d4110-fc6e-11f1-83aa-1be806eb3ef7.jpg"
-    },
-    {
-      "region": "Мир",
-      "source": "BBC World",
       "title": "Maldives says it has documents showing historic claim to Chagos Islands",
       "link": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss",
       "date": "Sun, 20 Dec 2026",
@@ -114,19 +114,28 @@
     {
       "region": "Мир",
       "source": "BBC World",
-      "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
-      "link": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
+      "title": "Jordan executes three men over deadly church shooting",
+      "link": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
       "date": "Sun, 20 Dec 2026",
-      "description": "A number of organisations have been impacted by a string of cyber-attacks across the country in recent weeks.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dbe6/live/4726de50-fc32-11f1-9af4-f919084a1bc2.jpg"
+      "description": "They were executed alongside six others in what is the country's biggest mass execution in nearly a decade.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8316/live/0ba106a0-fc58-11f1-857b-116d6e26972c.jpg"
     },
     {
       "region": "Европа",
       "source": "DW Европа",
       "title": "DW",
       "link": "https://www.dw.com/russian/?maca=rus-rss-ru-eu-4384-rdf",
-      "date": "2026-12-20T10:23",
+      "date": "2026-12-20T14:04",
       "description": "News, Analysis and Service from Germany and Europe - in 30 Languages",
+      "image": ""
+    },
+    {
+      "region": "Европа",
+      "source": "DW Европа",
+      "title": "Сербия привлечет зарубежных экспертов к расследованию взрывов",
+      "link": "https://www.dw.com/ru/сербия-привлечет-зарубежных-экспертов-к-расследованию-взрывов/a-80267500?maca=rus-rss-ru-eu-4384-rdf",
+      "date": "2026-12-20T10:23",
+      "description": "После взрывов на оборонном заводе Prva Iskra в Сербии, унесших 16 жизней, к расследованию подключится Евроюст. США и Великобритани",
       "image": ""
     },
     {
@@ -166,13 +175,22 @@
       "image": ""
     },
     {
-      "region": "Европа",
-      "source": "DW Европа",
-      "title": "Румыния обвинила Россию в нападениях на торговые суда в Черном море",
-      "link": "https://www.dw.com/ru/румыния-обвинила-россию-в-нападениях-на-торговые-суда-в-черном-море/a-80266859?maca=rus-rss-ru-eu-4384-rdf",
-      "date": "2026-12-19T17:05",
-      "description": "На брифинге по вопросам безопасности, посвященном инцидентам в Черном море, президент Румынии Никушор Дан обвинил Россию в соверше",
-      "image": ""
+      "region": "США",
+      "source": "NPR News",
+      "title": "Senate burns the midnight oil in last gasp of 119th Congress",
+      "link": "https://www.npr.org/2026/12/20/nx-s1-6086783/senate-burns-the-midnight-oil-in-last-gasp-of-119th-congress",
+      "date": "Sun, 20 Dec 2026",
+      "description": "The Senate wrapped up work for the year in the early hours of Sunday morning. They approved a federal overhaul for college sports",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5504x3669+0+0/resize/5504x3669!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Faf%2F73%2F5be1c0364538ba84cc795b65a564%2Fgettyimages-2309420741.jpg"
+    },
+    {
+      "region": "США",
+      "source": "NPR News",
+      "title": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
+      "link": "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine",
+      "date": "Sun, 20 Dec 2026",
+      "description": "Leo made the comments at the close of his weekly Sunday noon blessing, his last before he presides over the Vatican&apos;s festive",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2570x1713+0+0/resize/2570x1713!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fda%2Fd3%2F0af0b854425a85af190303c336bd%2Fap26354417616161.jpg"
     },
     {
       "region": "США",
@@ -186,20 +204,20 @@
     {
       "region": "США",
       "source": "NPR News",
-      "title": "4 million Americans have no vote in Congress. Who represents them?",
-      "link": "https://www.npr.org/2026/12/20/nx-s1-6043192/nonvoting-members-congress",
-      "date": "Sun, 20 Dec 2026",
-      "description": "Residents of Guam, American Samoa, Northern Mariana Islands, U.S. Virgin Islands, Puerto Rico and Washington, D.C., contribute to",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3983x2530+0+0/resize/3983x2530!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F45%2F46%2F98b7b1b344ca8d92fca91effcaf8%2F2026-1118-nonvotingrepresentatives-egillis-5-copy.jpg"
-    },
-    {
-      "region": "США",
-      "source": "NPR News",
       "title": "What to know about Trump Accounts — and its $1,000 gift",
       "link": "https://www.npr.org/2026/12/20/nx-s1-6082814/what-to-know-about-trump-accounts-and-its-1-000-gift",
       "date": "Sun, 20 Dec 2026",
       "description": "Some parents are leaving accounts unclaimed because of the association with President Trump and privacy concerns.",
       "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4032x3024+0+0/resize/4032x3024!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F82%2Fab%2F8f27a6524bfb9f0bc072a42420ae%2F3.jpeg"
+    },
+    {
+      "region": "США",
+      "source": "NPR News",
+      "title": "4 million Americans have no vote in Congress. Who represents them?",
+      "link": "https://www.npr.org/2026/12/20/nx-s1-6043192/nonvoting-members-congress",
+      "date": "Sun, 20 Dec 2026",
+      "description": "Residents of Guam, American Samoa, Northern Mariana Islands, U.S. Virgin Islands, Puerto Rico and Washington, D.C., contribute to",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3983x2530+0+0/resize/3983x2530!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F45%2F46%2F98b7b1b344ca8d92fca91effcaf8%2F2026-1118-nonvotingrepresentatives-egillis-5-copy.jpg"
     },
     {
       "region": "США",
@@ -211,22 +229,22 @@
       "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5156x3438+0+0/resize/5156x3438!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F30%2Fba%2Fcc840e3344f2bbf17269e62a2f9a%2Fap26354125165327.jpg"
     },
     {
-      "region": "США",
-      "source": "NPR News",
-      "title": "Thousands gather for Israel&apos;s biggest protest yet since Prime Minister Eisenkot took office",
-      "link": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot",
+      "region": "Азия",
+      "source": "Straits Times",
+      "title": "Malaysian Armed Forces on highest alert round the clock against cyberthreats: Chief of defence force",
+      "link": "https://www.straitstimes.com/asia/se-asia/malaysian-armed-forces-on-highest-alert-round-the-clock-against-cyberthreats-chief-of-defence-force",
       "date": "Sun, 20 Dec 2026",
-      "description": "Thousands of anti-government protesters in Israel blocked a major highway and lit bonfires on Saturday night in their largest rall",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3017x2011+0+0/resize/3017x2011!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6b%2F1d%2F72945155483a9fc009e6daac44a3%2Fap26353854561422.jpg"
+      "description": "He said cross-border threat intelligence sharing and joint exercises are also being held.",
+      "image": ""
     },
     {
-      "region": "США",
-      "source": "NPR News",
-      "title": "A U.S. soldier was convicted of fraud over Maduro raid bets. Here&apos;s what to know",
-      "link": "https://www.npr.org/2026/12/19/nx-s1-6086265/fraud-maduro-raid-bets-polymarket",
-      "date": "Sat, 19 Dec 2026",
-      "description": "Gannon Van Dyke faces up to 20 years in federal prison for a single count of wire fraud after using classified information to prof",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4000x2668+0+0/resize/4000x2668!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Feb%2Fca%2Fa40ed0b64ce19ec59ee6b6e60800%2Fgettyimages-2309769556.jpg"
+      "region": "Азия",
+      "source": "Straits Times",
+      "title": "China approves arrests of 15 suspects in Harbin sick-pig meat probe",
+      "link": "https://www.straitstimes.com/asia/east-asia/china-approves-arrests-of-15-suspects-in-harbin-sick-pig-meat-probe",
+      "date": "Sun, 20 Dec 2026",
+      "description": "Chinese authorities also said 60 people had been placed under “criminal compulsory measures”.",
+      "image": ""
     },
     {
       "region": "Азия",
@@ -234,7 +252,7 @@
       "title": "Tokyo sees season’s first snowfall",
       "link": "https://www.straitstimes.com/asia/east-asia/tokyo-sees-seasons-first-snowfall",
       "date": "Sun, 20 Dec 2026",
-      "description": "It arrived 14 days earlier than the seasonal average and 13 days earlier than last year.",
+      "description": "It arrived 14 days earlier than the seasonal average and 13 days earlier than in 2025.",
       "image": ""
     },
     {
@@ -243,7 +261,7 @@
       "title": "Japanese officer who died was allegedly penalised for telling family about unofficial ‘training’",
       "link": "https://www.straitstimes.com/asia/east-asia/japanese-officer-who-died-after-unofficial-training-was-penalised-for-telling-family-about-drills",
       "date": "Sun, 20 Dec 2026",
-      "description": "He paid more than 1 million yen (S$8,065) to one of the alleged organisers.",
+      "description": "He paid more than one million yen (S$8,065) to one of the alleged 'training' organisers.",
       "image": ""
     },
     {
@@ -262,24 +280,6 @@
       "link": "https://www.straitstimes.com/asia/south-asia/india-and-pakistan-summon-diplomats-over-border-gunfire-incident",
       "date": "Sun, 20 Dec 2026",
       "description": "Pakistan says India killed an unarmed farmer; India says he was an armed intruder with narcotics.",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Straits Times",
-      "title": "Over 120 migrants from Myanmar, Bangladesh found on Thai island, sparking human trafficking probe",
-      "link": "https://www.straitstimes.com/asia/se-asia/over-120-migrants-from-myanmar-bangladesh-found-on-thai-island-sparking-human-trafficking-probe",
-      "date": "Sun, 20 Dec 2026",
-      "description": "They were found on a small island off southern Thailand’s popular tourist destination Krabi.",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Straits Times",
-      "title": "Banking system safe, no savings stolen after temporary $3,000 transfer cap, says Malaysian minister",
-      "link": "https://www.straitstimes.com/asia/se-asia/banking-system-safe-no-savings-stolen-after-temporary-3000-transfer-cap-says-malaysian-minister",
-      "date": "Sun, 20 Dec 2026",
-      "description": "The measure was intended to prevent scam syndicates from transferring excessively large sums of money.",
       "image": ""
     },
     {
@@ -438,110 +438,56 @@
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Трусова выступит на чемпионате Европы в 2027 году",
-      "link": "https://lenta.ru/news/2026/12/20/trusova-vystupit-na-chempionate-evropy-v-2027-godu/",
+      "title": "Кушнер назвал цель США в отношении России и Европы",
+      "link": "https://lenta.ru/news/2026/12/20/wsj/",
       "date": "Sun, 20 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/20/16/20261220165455436/pic_f47c8366c153afd5cea9bc88e12df32c.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/20/18/20261220182536472/pic_dbb2f94e0aac7ca46acce0679755fa40.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Крупнейшая экономика Европы оказалась на пороге «большого взрыва»",
-      "link": "https://lenta.ru/news/2026/12/20/krupneyshaya-ekonomika-evropy-okazalas-na-poroge-bolshogo-vzryva/",
+      "title": "Пьяный российский водолаз с батоном хлеба напал на полицейского",
+      "link": "https://lenta.ru/news/2026/12/20/pyanyy-rossiyskiy-vodolaz-s-bulkoy-hleba-napal-na-politseyskogo/",
       "date": "Sun, 20 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/20/16/20261220164243327/pic_5f3f644f4d7ca20d1e853e8190414c0f.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/20/18/20261220183452512/pic_26023a9c163f3fe1bf98d569c50e6660.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Раскрыты детали о компании задержанной после пожара в ресторане на Патриарших прудах",
-      "link": "https://lenta.ru/news/2026/12/20/raskryty-detali-o-kompanii-zaderzhannoy-posle-pozhara-v-restorane-na-patriarshih-prudah/",
+      "title": "Собака помогла хозяину выиграть в лотерею 83 миллиона рублей",
+      "link": "https://lenta.ru/news/2026/12/18/sobaka-pomogla-hozyainu-vyigrat-v-lotereyu-83-milliona-rubley/",
       "date": "Sun, 20 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/20/16/20261220162633248/pic_0c9fec4a2649a842865edcae5e2d4570.jpeg"
+      "image": "https://icdn.lenta.ru/images/2026/12/18/12/20261218121005285/pic_283a81c44ea549f3c5dd184c7da9b282.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Руководитель агентства сделала признание по делу о пожаре в московском ресторане",
-      "link": "https://lenta.ru/news/2026/12/20/rukovoditel-agentstva-sdelala-priznanie-po-delu-o-pozhare-v-moskovskom-restorane/",
+      "title": "В МИД России заявили о полученном Зеленским разрешении на терроризм",
+      "link": "https://lenta.ru/news/2026/12/20/v-mid-rossii-zayavili-o-poluchennom-zelenskim-razreshenii-na-terrorizm/",
       "date": "Sun, 20 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/20/16/20261220164326632/pic_0c34f3557fdbc61819a5911f65461e03.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/20/18/20261220182859804/pic_ca2b9f6a72887c1400cc76c559f10f58.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Наступающий Новый год оказался в российских психбольницах самым грустным",
-      "link": "https://lenta.ru/news/2026/12/20/nastupayuschiy-novyy-god-okazalsya-v-rossiyskih-psihbolnitsah-samym-grustnym/",
+      "title": "Брекоткин из «Уральских пельменей» объяснил отказ вести соцсети",
+      "link": "https://lenta.ru/news/2026/12/20/brekotkin/",
       "date": "Sun, 20 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/20/15/20261220154504956/pic_7e39b5fd88c4abcd544cb10ceef7ce03.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/20/18/20261220180701243/pic_2a42667fca1d6b564d6915f815e6a0b4.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Раскрыта личность задержанной после пожара в ресторане на Патриарших прудах",
-      "link": "https://lenta.ru/news/2026/12/20/raskryta-lichnost-zaderzhannoy-posle-pozhara-v-restorane-na-patriarshih-prudah/",
+      "title": "В Европе заявили о попытке сделать Меркель козлом отпущения",
+      "link": "https://lenta.ru/news/2026/12/20/v-evrope-zayavili-o-popytke-sdelat-merkel-kozlom-otpuscheniya/",
       "date": "Sun, 20 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/20/16/20261220160947955/pic_1f0e11638eb597c5744ec19195e8f1b6.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "Такой день. Новая атака ВСУ на Крымский мост и алтайский антирекорд по медведям-шатунам",
-      "link": "https://www.amic.ru/news/takoy-den-novaya-ataka-vsu-na-krymskiy-most-i-altayskiy-antirekord-po-medvedyam-shatunam-599195",
-      "date": "Sun, 20 Dec 2026",
-      "description": "Главные новости Алтайского края и России за 20 декабря",
-      "image": "https://www.amic.ru/images/news/news/571702_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "Hyundai подала заявки на регистрацию товарных знаков в России",
-      "link": "https://www.amic.ru/news/hyundai-podala-zayavki-na-registraciyu-tovarnyh-znakov-v-rossii-599193",
-      "date": "Sun, 20 Dec 2026",
-      "description": "Заявки в Роспатент нужны для защиты от подделок и сохранения репутации бренда",
-      "image": "https://www.amic.ru/images/news/news/585785_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "Россельхознадзор запретил ввоз 20 тонн форели из Казахстана в Алтайском крае",
-      "link": "https://www.amic.ru/news/rosselhoznadzor-zapretil-vvoz-20-tonn-foreli-iz-kazahstana-v-altayskom-krae-599192",
-      "date": "Sun, 20 Dec 2026",
-      "description": "Партию рыбы, следовавшую в Красноярский край, вернули из‑за нарушений в документах",
-      "image": "https://www.amic.ru/images/news/news/599192_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "В Ростове у подводника спустя пять лет после ныряния нашли гигантскую опухоль",
-      "link": "https://www.amic.ru/news/v-rostove-u-podvodnika-spustya-pyat-let-posle-nyryaniya-nashli-gigantskuyu-opuhol-599191",
-      "date": "Sun, 20 Dec 2026",
-      "description": "Поставить диагноз удалось только после серии обследований",
-      "image": "https://www.amic.ru/images/news/news/554625_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "Психолог раскрыла причину стресса россиян перед Новым годом",
-      "link": "https://www.amic.ru/news/psiholog-raskryla-prichinu-stressa-rossiyan-pered-novym-godom-599189",
-      "date": "Sun, 20 Dec 2026",
-      "description": "Доцент РГПУ Юлия Пежемская рассказала о факторах напряжения в конце декабря",
-      "image": "https://www.amic.ru/images/news/news/573773_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "Волна лютого мороза до -28 °C надвигается на Алтайский край",
-      "link": "https://www.amic.ru/news/volna-lyutogo-moroza-do-28-c-nadvigaetsya-na-altayskiy-kray-599188",
-      "date": "Sun, 20 Dec 2026",
-      "description": "Пик похолодания придется на ночь 23 декабря",
-      "image": "https://www.amic.ru/images/news/news/555293_size2.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/20/17/20261220174215972/pic_1d1953ae02305e312708a22a31c62419.jpg"
     }
   ]
 }
