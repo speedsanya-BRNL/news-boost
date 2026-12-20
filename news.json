@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20 13:01",
+  "updated": "2026-12-20 15:01",
   "categories": [
     "Мир",
     "Европа",
@@ -15,55 +15,55 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Аксенов: ВСУ атаковали Крымский мост",
-      "link": "https://tass.ru/proisshestviya/28436157",
+      "title": "Мэр Собянин сообщил о завершении реконструкции Воробьевского путепровода",
+      "link": "https://tass.ru/obschestvo/28436335",
       "date": "Sun, 20 Dec 2026",
-      "description": "Всего противник выпустил более 200 дронов и ракет",
+      "description": "Демонтаж вели методом канатной алмазной резки",
+      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20250221/8078785.jpg"
+    },
+    {
+      "region": "Мир",
+      "source": "ТАСС",
+      "title": "Хуситы атаковали беспилотником газовую компанию в Джидде",
+      "link": "https://tass.ru/mezhdunarodnaya-panorama/28436331",
+      "date": "Sun, 20 Dec 2026",
+      "description": "Атаке подверглось предприятие \"Хазин\", сообщил официальный представитель аравийской коалиции Турки аль-Малики",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Движение транспорта по Крымскому мосту приостановили",
-      "link": "https://tass.ru/proisshestviya/28436159",
+      "title": "В Москве состоялась премьера документального сериала о российской моде",
+      "link": "https://tass.ru/kultura/28436329",
       "date": "Sun, 20 Dec 2026",
-      "description": "",
+      "description": "Проект состоит из четырех серий, каждая из которых посвящена современным российским дизайнерам",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "ТАСС: ВСУ направили в Сумы укомплектованную ограниченно годными бригаду",
-      "link": "https://tass.ru/armiya-i-opk/28436155",
+      "title": "В Благовещенске завели дело после аварии на теплосетях",
+      "link": "https://tass.ru/proisshestviya/28436325",
       "date": "Sun, 20 Dec 2026",
-      "description": "Набор военных туда проводили через интернет, сообщили в российских силовых структурах",
+      "description": "Без теплоснабжения остаются 39 домов и 6 соцучреждений",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Поставки российской нефти в КНР в январе",
-      "link": "https://tass.ru/ekonomika/28436153",
+      "title": "Kyodo: более половины японцев против атомных подлодок у военных",
+      "link": "https://tass.ru/mezhdunarodnaya-panorama/28436313",
       "date": "Sun, 20 Dec 2026",
-      "description": "Импорт составил 107,37 млн тонн",
+      "description": "По данным агентства, в поддержку такого шага выступают 42,4% опрошенных",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "В АИРР заявили о возможности достижения технологического суверенитета в сфере ИИ",
-      "link": "https://tass.ru/obschestvo/28436151",
+      "title": "В Севастополе приостановили отправку автобусов в сторону Крымского моста",
+      "link": "https://tass.ru/obschestvo/28436323",
       "date": "Sun, 20 Dec 2026",
-      "description": "Для этого необходимы сами модели искусственного интеллекта, вычислительные мощности и оборудование, программная инфраструктура, да",
-      "image": ""
-    },
-    {
-      "region": "Мир",
-      "source": "ТАСС",
-      "title": "В Пензе при пожаре в многоквартирном доме погиб мужчина",
-      "link": "https://tass.ru/proisshestviya/28436147",
-      "date": "Sun, 20 Dec 2026",
-      "description": "Для тушения привлекали 5 единиц техники и 17 человек личного состава",
+      "description": "Движение поездов также приостановили",
       "image": ""
     },
     {
@@ -177,6 +177,15 @@
     {
       "region": "США",
       "source": "NPR News",
+      "title": "Thousands gather for Israel&apos;s biggest protest yet since Prime Minister Eisenkot took office",
+      "link": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot",
+      "date": "Sun, 20 Dec 2026",
+      "description": "Thousands of anti-government protesters in Israel blocked a major highway and lit bonfires on Saturday night in their largest rall",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3017x2011+0+0/resize/3017x2011!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6b%2F1d%2F72945155483a9fc009e6daac44a3%2Fap26353854561422.jpg"
+    },
+    {
+      "region": "США",
+      "source": "NPR News",
       "title": "A U.S. soldier was convicted of fraud over Maduro raid bets. Here&apos;s what to know",
       "link": "https://www.npr.org/2026/12/19/nx-s1-6086265/fraud-maduro-raid-bets-polymarket",
       "date": "Sat, 19 Dec 2026",
@@ -220,13 +229,40 @@
       "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x3375+0+0/resize/6000x3375!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F9c%2Ff3%2Fd48328d341429e8243e5b5017aa0%2Fap26104735491384.jpg"
     },
     {
-      "region": "США",
-      "source": "NPR News",
-      "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
-      "link": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
-      "date": "Sat, 19 Dec 2026",
-      "description": "In lawsuit filings, former employees detailed how company leadership relaxed their safety commitments and revealed new information",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2400x1350+0+0/resize/2400x1350!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fb9%2Fb5%2F168df2524b74a57b8193e84a8b3c%2F3-images-2.png"
+      "region": "Азия",
+      "source": "Straits Times",
+      "title": "Bangladesh deploys security personnel after protest deaths",
+      "link": "https://www.straitstimes.com/asia/south-asia/bangladesh-deploys-security-personnel-after-protest-deaths",
+      "date": "Sun, 20 Dec 2026",
+      "description": "The country has been on the boil.",
+      "image": ""
+    },
+    {
+      "region": "Азия",
+      "source": "Straits Times",
+      "title": "Japan’s Don Quijote operator reports data leak affecting over 748,000 customers",
+      "link": "https://www.straitstimes.com/asia/east-asia/japans-don-quijote-operator-reports-data-leak-affecting-over-748000-customers",
+      "date": "Sun, 20 Dec 2026",
+      "description": "Credit card, passport and bank account numbers are among the information exposed in the breach.",
+      "image": ""
+    },
+    {
+      "region": "Азия",
+      "source": "Straits Times",
+      "title": "India probes opposition’s Sonia Gandhi over alleged 1980 voter roll violation",
+      "link": "https://www.straitstimes.com/asia/south-asia/india-probes-oppositions-sonia-gandhi-over-voter-roll-claim",
+      "date": "Sun, 20 Dec 2026",
+      "description": "Gandhi, 80, acquired Indian citizenship in 1983, according to public records.",
+      "image": ""
+    },
+    {
+      "region": "Азия",
+      "source": "Straits Times",
+      "title": "Thai queen mother’s ornate crematorium opens for three-day public viewing",
+      "link": "https://www.straitstimes.com/asia/se-asia/thai-queen-mothers-ornate-crematorium-opens-for-three-day-public-viewing",
+      "date": "Sun, 20 Dec 2026",
+      "description": "The crematorium will be reused for Princess Bajrakitiyabha before being dismantled, with parts kept.",
+      "image": ""
     },
     {
       "region": "Азия",
@@ -244,42 +280,6 @@
       "link": "https://www.straitstimes.com/asia/east-asia/japan-weather-agency-warns-of-snow-highway-sections-closed-as-precaution",
       "date": "Sun, 20 Dec 2026",
       "description": "Tokyo’s 23 central wards are expected to record up to 5cm of snow.",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Straits Times",
-      "title": "South Korean customers refuse to let their favourite bubble tea chain disappear",
-      "link": "https://www.straitstimes.com/asia/east-asia/south-korean-customers-refuse-to-let-their-favourite-bubble-tea-chain-disappear",
-      "date": "Sun, 20 Dec 2026",
-      "description": "The chain has struggled with rising operating costs and intensifying competition.",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Straits Times",
-      "title": "Australia’s Home Affairs hit by cyberattack on online services",
-      "link": "https://www.straitstimes.com/asia/australianz/australias-home-affairs-hit-by-cyberattack-on-online-services",
-      "date": "Sun, 20 Dec 2026",
-      "description": "The department said the cyberattack had hit a \"limited number of non-core online services\".",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Straits Times",
-      "title": "Britain’s Prince William takes his Earthshot Prize to Australia in 2027",
-      "link": "https://www.straitstimes.com/asia/australianz/britains-prince-william-takes-his-earthshot-prize-to-australia-in-2027",
-      "date": "Sun, 20 Dec 2026",
-      "description": "The goal of the prize is to find innovations to combat climate change and other green issues.",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Straits Times",
-      "title": "Malaysia’s RM10,000 transaction cap could disrupt businesses, especially SMEs, say industry players",
-      "link": "https://www.straitstimes.com/asia/se-asia/malaysias-rm10000-transaction-cap-could-disrupt-businesses-especially-smes-say-industry-players",
-      "date": "Sun, 20 Dec 2026",
-      "description": "The transaction limit was introduced amid increasing cyber threats against the financial sector.",
       "image": ""
     },
     {
@@ -339,6 +339,24 @@
     {
       "region": "Таиланд",
       "source": "The Thaiger",
+      "title": "Thailand offers free vehicle checks before New Year travel",
+      "link": "https://thethaiger.com/hot-news/transport/thailand-free-vehicle-checks-new-year-december-31",
+      "date": "Sun, 20 Dec 2026",
+      "description": "Cars, motorcycles and electric vehicles can get a free check of more than 20 items at service centres nationwide until December 31",
+      "image": "https://thethaiger.com/wp-content/uploads/2026/12/thaiger-Free-car-check-nationwide.jpg"
+    },
+    {
+      "region": "Таиланд",
+      "source": "The Thaiger",
+      "title": "CP All disinfects 7-Eleven dispenser after viral nozzle-licking clip",
+      "link": "https://thethaiger.com/news/national/cp-all-disinfects-7-eleven-dispenser-viral-clip",
+      "date": "Sun, 20 Dec 2026",
+      "description": "The 7-Eleven operator apologised and said it is gathering facts for possible legal action after a young customer was filmed lickin",
+      "image": "https://thethaiger.com/wp-content/uploads/2026/12/thaiger-CP-All-eyes-legal-action.jpg"
+    },
+    {
+      "region": "Таиланд",
+      "source": "The Thaiger",
       "title": "PM2.5 dust costs Thailand 1.5 trillion baht a year, TPSO says",
       "link": "https://thethaiger.com/hot-news/economy/pm25-dust-costs-thailand-1-5-trillion-baht",
       "date": "Sun, 20 Dec 2026",
@@ -374,21 +392,12 @@
     },
     {
       "region": "Таиланд",
-      "source": "The Thaiger",
-      "title": "Australian man&#8217;s drunken behaviour exposes 153-day overstay",
-      "link": "https://thethaiger.com/news/national/australian-153-day-overstay-nakhon-phanom",
+      "source": "Khaosod English",
+      "title": "Missing Pai capybara walks home after nearly four days",
+      "link": "https://www.khaosodenglish.com/life/2026/12/20/missing-pai-capybara-walks-home-after-nearly-four-days/",
       "date": "Sun, 20 Dec 2026",
-      "description": "Immigration police arrested an Australian man in Nakhon Phanom on December 18 over a 153-day overstay after complaints from reside",
-      "image": "https://thethaiger.com/wp-content/uploads/2026/12/สำเนาของ-23-34-4-1.jpg"
-    },
-    {
-      "region": "Таиланд",
-      "source": "The Thaiger",
-      "title": "Russian ambassador asks for time to check Thais allegedly recruited to fight",
-      "link": "https://thethaiger.com/news/national/russian-ambassador-thais-recruited-army-checks",
-      "date": "Sun, 20 Dec 2026",
-      "description": "Evgeny Tomikhin said Moscow is checking Thailand's list of 33 nationals and claimed Russian law bars foreigners from its army, but",
-      "image": "https://thethaiger.com/wp-content/uploads/2026/12/thaiger-Russian-envoy-denies-broker-recruitment-in-Thailand.jpg"
+      "description": "MAE HONG SON — 20 December 2026, A capybara that escaped from its home in Pai district has walked back on its own after nearly fou",
+      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/0-feat-40.jpg"
     },
     {
       "region": "Таиланд",
@@ -427,67 +436,94 @@
       "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/0-feat-37.jpg"
     },
     {
-      "region": "Таиланд",
-      "source": "Khaosod English",
-      "title": "Chinese sea goddess Mazu flies to Thailand with her own boarding pass and VIP treatment",
-      "link": "https://www.khaosodenglish.com/life/arts/2026/12/19/chinese-sea-goddess-mazu-flies-to-thailand-with-her-own-boarding-pass-and-vip-treatment/",
-      "date": "Sat, 19 Dec 2026",
-      "description": "BANGKOK — A statue of Mazu, the Chinese goddess of the sea, from her original shrine on Meizhou Island in China’s Fujian province",
-      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/936786911_1143185988349191_9145983586676716773_n.jpg"
+      "region": "Россия",
+      "source": "Лента.ру",
+      "title": "ФСБ пресекла диверсии в Крыму",
+      "link": "https://lenta.ru/news/2026/12/20/fsb-presekli-diversii-v-krymu/",
+      "date": "Sun, 20 Dec 2026",
+      "description": "",
+      "image": "https://icdn.lenta.ru/images/2026/12/20/10/20261220105427965/pic_ec9433561cd665ef38ed22a5ba28ff9b.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Стомотолог рассказал о настоящем влиянии кофе на здоровье зубов",
-      "link": "https://lenta.ru/news/2026/12/20/stomotolog-rasskazal-o-nastoyaschem-vliyanii-kofe-na-zdorovie-zubov/",
+      "title": "Россиянам сообщили о возможном подорожании иномарок в 2027 году",
+      "link": "https://lenta.ru/news/2026/12/20/rossiyanam-soobschili-o-vozmozhnom-podorozhanii-inomarok-v-2027-godu/",
       "date": "Sun, 20 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/17/17/20261217170517458/pic_089ec1c13ad1d6f06d3bd45121c31f97.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/20/10/20261220100954221/pic_75908c1723b5d347a8eec43538354926.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Названы полезные альтернативы майонезным салатам",
-      "link": "https://lenta.ru/news/2026/12/20/nazvany-poleznye-alternativy-mayoneznym-salatam/",
+      "title": "Россиян предупредили о новой схеме мошенников",
+      "link": "https://lenta.ru/news/2026/12/20/rossiyan-predupredili-o-novoy-sheme-moshennikov/",
       "date": "Sun, 20 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/18/17/20261218174855120/pic_3757ea58679ca88061fa20951ba5bb4c.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/20/10/20261220103716540/pic_a155609e0f6ba8d80e25b4f835380448.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "МИД Британии выступил с требованием к России",
-      "link": "https://lenta.ru/news/2026/12/20/mid-britanii-vystupil-s-trebovaniem-k-rossii/",
+      "title": "Россиянин выпал из окна и застрял на дереве",
+      "link": "https://lenta.ru/news/2026/12/20/rossiyanin-vypal-iz-okna-i-zastryal-na-dereve/",
       "date": "Sun, 20 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/20/08/20261220084455028/pic_50b63f2e5a31377923bdc926374cc79e.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/20/10/20261220102905322/pic_b19748d58c918f9fb00e69b86ccb92b4.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "В США сообщили о превращении Украины в один из центров сексуальной эксплуатации детей",
-      "link": "https://lenta.ru/news/2026/12/20/v-ssha-soobschili-o-prevraschenii-ukrainy-v-odin-iz-tsentrov-seksualnoy-ekspluatatsii-detey/",
+      "title": "Россиянка описала поездку в Таиланд словами «нам отменили жилье за неделю до приезда»",
+      "link": "https://lenta.ru/news/2026/12/20/rossiyanka-opisala-poezdku-v-tailand-slovami-nam-otmenili-zhilie-za-nedelyu-do-priezda/",
       "date": "Sun, 20 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/20/08/20261220084534996/pic_1470e1749d7479fcb10c7955502735c4.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/19/09/20261219090850763/pic_2f83320ed9888f748b8b0e0735bd8e7c.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "В России отказались рассматривать Канаду как военного противника",
-      "link": "https://lenta.ru/news/2026/12/20/v-rossii-otkazalis-rassmatrivat-kanadu-kak-voennogo-protivnika/",
+      "title": "В МИД России ответили на требование Британии",
+      "link": "https://lenta.ru/news/2026/12/20/v-mid-rossii-otvetili-na-trebovanie-britanii/",
       "date": "Sun, 20 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/20/08/20261220083722912/pic_f2b8a130801a70ede6f66dfc51cc43c7.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/20/10/20261220103137049/pic_aeac0dd770db9cb0a7c57344721bfb06.jpg"
     },
     {
-      "region": "Россия",
-      "source": "Лента.ру",
-      "title": "Журналист жестко раскритиковал позицию Мерца по Украине",
-      "link": "https://lenta.ru/news/2026/12/20/zhurnalist-zhestko-raskritikoval-pozitsiyu-mertsa-po-ukraine/",
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "ВСУ вновь атаковали Крымский мост более чем 200 дронами и ракетами",
+      "link": "https://www.amic.ru/news/vsu-vnov-atakovali-krymskiy-most-bolee-chem-200-dronami-i-raketami-599180",
       "date": "Sun, 20 Dec 2026",
-      "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/20/08/20261220083646219/pic_73be7fbf4075f252c9645fc3aeff78e5.jpg"
+      "description": "Движение по нему в настоящий момент приостановлено",
+      "image": "https://www.amic.ru/images/news/news/587418_size2.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "В ГАИ объяснили, кому нужно заменить водительские права в 2027 году",
+      "link": "https://www.amic.ru/news/v-gai-obyasnili-komu-nuzhno-zamenit-voditelskie-prava-v-2027-godu-599178",
+      "date": "Sun, 20 Dec 2026",
+      "description": "Речь о тех водителях, чьи удостоверения истекли в 2024‑м и были продлены на 3 года, и о тех, у кого заканчивается десятилетний сро",
+      "image": "https://www.amic.ru/images/news/news/434819_size2.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "Аномалия в тайге. Алтайский край возглавил рейтинг по медведям‑шатунам",
+      "link": "https://www.amic.ru/news/anomaliya-v-tayge-altayskiy-kray-vozglavil-reyting-po-medvedyamshatunam-599177",
+      "date": "Sun, 20 Dec 2026",
+      "description": "В регионе зафиксировали четырех неспящих косолапых - это рекорд для Сибири",
+      "image": "https://www.amic.ru/images/news/news/573036_size2.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "В России в 14 раз вырастет штраф за неявку свидетеля в налоговую",
+      "link": "https://www.amic.ru/news/v-rossii-v-14-raz-vyrastet-shtraf-za-neyavku-svidetelya-v-nalogovuyu-599176",
+      "date": "Sun, 20 Dec 2026",
+      "description": "Эксперт рассказала, когда санкций можно избежать",
+      "image": "https://www.amic.ru/images/news/news/581986_size2.jpg"
     },
     {
       "region": "Барнаул",
@@ -504,44 +540,8 @@
       "title": "Сергей Миронов предложил ввести федеральный стандарт уборки снега",
       "link": "https://www.amic.ru/news/sergey-mironov-predlozhil-vvesti-federalnyy-standart-uborki-snega-599174",
       "date": "Sun, 20 Dec 2026",
-      "description": "Инициатива охватывает муниципальные службы, объекты ж/д‑инфраструктуры и торговые площадки",
+      "description": "Инициатива охватывает муниципальные службы, объекты ж/д инфраструктуры и торговые площадки",
       "image": "https://www.amic.ru/images/news/news/378690_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "В России предложили ввести штрафы за отказ уступать место пожилым в транспорте",
-      "link": "https://www.amic.ru/news/v-rossii-predlozhili-vvesti-shtrafy-za-otkaz-ustupat-mesto-pozhilym-v-transporte-599173",
-      "date": "Sun, 20 Dec 2026",
-      "description": "Председатель Совета отцов России выступил с инициативой введения системы прогрессивных санкций и механизм фиксации нарушений",
-      "image": "https://www.amic.ru/images/news/news/542614_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "Вирусолог объяснил, чем грипп отличается от других ОРВИ",
-      "link": "https://www.amic.ru/news/virusolog-obyasnil-chem-gripp-otlichaetsya-ot-drugih-orvi-599172",
-      "date": "Sun, 20 Dec 2026",
-      "description": "Эксперт рассказал, на что обратить внимание и когда срочно нужна помощь",
-      "image": "https://www.amic.ru/images/news/news/598433_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "Мэр Барнаула поздравил работников органов госбезопасности с профессиональным праздником",
-      "link": "https://www.amic.ru/news/mer-barnaula-pozdravil-rabotnikov-organov-gosbezopasnosti-s-professionalnym-prazdnikom-599171",
-      "date": "Sun, 20 Dec 2026",
-      "description": "Вячеслав Франк поблагодарил сотрудников за защиту национальных интересов и противодействие серьезным угрозам",
-      "image": "https://www.amic.ru/images/news/news/575392_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "Россиянам объяснили, как получить 260 тысяч рублей за ремонт квартиры",
-      "link": "https://www.amic.ru/news/rossiyanam-obyasnili-kak-poluchit-260-tysyach-rubley-za-remont-kvartiry-599170",
-      "date": "Sun, 20 Dec 2026",
-      "description": "Депутат Госдумы разъяснил условия налогового вычета за отделочные материалы",
-      "image": "https://www.amic.ru/images/news/news/592987_size2.jpg"
     }
   ]
 }
