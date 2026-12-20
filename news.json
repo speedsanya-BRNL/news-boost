@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20 11:01",
+  "updated": "2026-12-20 13:01",
   "categories": [
     "Мир",
     "Европа",
@@ -15,65 +15,92 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "В НАТО призвали крупные компании \"готовиться к войне\"",
-      "link": "https://tass.ru/mezhdunarodnaya-panorama/28435743",
+      "title": "Аксенов: ВСУ атаковали Крымский мост",
+      "link": "https://tass.ru/proisshestviya/28436157",
       "date": "Sun, 20 Dec 2026",
-      "description": "Заместитель помощника генсека альянса по инновациям, гибридным угрозам и кибербезопасности Джеймс Аппатурай добавил, что рассматри",
+      "description": "Всего противник выпустил более 200 дронов и ракет",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Синоптик Макарова назвала диаметр ледяных отложений, при котором гололед считают опасным",
-      "link": "https://tass.ru/obschestvo/28436015",
+      "title": "Движение транспорта по Крымскому мосту приостановили",
+      "link": "https://tass.ru/proisshestviya/28436159",
       "date": "Sun, 20 Dec 2026",
-      "description": "По словам ведущего сотрудника Гидрометцентра, это 2 см и более",
+      "description": "",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "В ГД предложили закрепить принцип отсутствия домашних заданий на каникулы",
-      "link": "https://tass.ru/obschestvo/28436021",
+      "title": "ТАСС: ВСУ направили в Сумы укомплектованную ограниченно годными бригаду",
+      "link": "https://tass.ru/armiya-i-opk/28436155",
       "date": "Sun, 20 Dec 2026",
-      "description": "Самостоятельная работа школьников важна, однако у любой учебной нагрузки должны быть разумные границы, считает председатель комите",
+      "description": "Набор военных туда проводили через интернет, сообщили в российских силовых структурах",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Движение пригородных поездов между Керчью и Таманью приостановили",
-      "link": "https://tass.ru/obschestvo/28436023",
+      "title": "Поставки российской нефти в КНР в январе",
+      "link": "https://tass.ru/ekonomika/28436153",
       "date": "Sun, 20 Dec 2026",
-      "description": "О причинах не сообщили",
+      "description": "Импорт составил 107,37 млн тонн",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Командир Курск сообщил об уничтожении трех машин ВСУ",
-      "link": "https://tass.ru/armiya-i-opk/28436017",
+      "title": "В АИРР заявили о возможности достижения технологического суверенитета в сфере ИИ",
+      "link": "https://tass.ru/obschestvo/28436151",
       "date": "Sun, 20 Dec 2026",
-      "description": "Российские бойцы нарушили логистику противника на сумском направлении, отметил военнослужащий",
+      "description": "Для этого необходимы сами модели искусственного интеллекта, вычислительные мощности и оборудование, программная инфраструктура, да",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "В Ровно произошел взрыв",
-      "link": "https://tass.ru/proisshestviya/28436011",
+      "title": "В Пензе при пожаре в многоквартирном доме погиб мужчина",
+      "link": "https://tass.ru/proisshestviya/28436147",
       "date": "Sun, 20 Dec 2026",
-      "description": "В Ровненской области действует желтый уровень воздушной тревоги",
+      "description": "Для тушения привлекали 5 единиц техники и 17 человек личного состава",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "BBC World",
-      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-      "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-      "date": "Sat, 19 Dec 2026",
-      "description": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0da7/live/b6d4dbf0-fbbd-11f1-9370-d5018922a27d.jpg"
+      "title": "Dozens injured as Israel anti-government protests turn violent",
+      "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+      "date": "Sun, 20 Dec 2026",
+      "description": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9f49/live/02e01730-fc36-11f1-a04b-0790bf298aef.jpg"
+    },
+    {
+      "region": "Мир",
+      "source": "BBC World",
+      "title": "Serbia seeks international help to investigate factory explosion",
+      "link": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+      "date": "Sun, 20 Dec 2026",
+      "description": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Ru",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7944/live/23d48cf0-fc0e-11f1-857b-116d6e26972c.jpg"
+    },
+    {
+      "region": "Мир",
+      "source": "BBC World",
+      "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+      "link": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
+      "date": "Sun, 20 Dec 2026",
+      "description": "A number of organisations have been impacted by a string of cyber-attacks across the country in recent weeks.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dbe6/live/4726de50-fc32-11f1-9af4-f919084a1bc2.jpg"
+    },
+    {
+      "region": "Мир",
+      "source": "BBC World",
+      "title": "Vance calls out hecklers as he's booed at conservative conference",
+      "link": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+      "date": "Sun, 20 Dec 2026",
+      "description": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend C",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f7a9/live/c1b48f10-fc13-11f1-b5bf-2ffb2826065f.jpg"
     },
     {
       "region": "Мир",
@@ -87,38 +114,11 @@
     {
       "region": "Мир",
       "source": "BBC World",
-      "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
-      "link": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+      "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
       "date": "Sat, 19 Dec 2026",
-      "description": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0990/live/75b8f320-fbba-11f1-8aa7-cd9aa2e3332e.jpg"
-    },
-    {
-      "region": "Мир",
-      "source": "BBC World",
-      "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
-      "link": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
-      "date": "Sat, 19 Dec 2026",
-      "description": "Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e886/live/7fcbac60-fbdb-11f1-b462-6bbda1ac84cb.jpg"
-    },
-    {
-      "region": "Мир",
-      "source": "BBC World",
-      "title": "US says thousands of Somali refugees could be deported",
-      "link": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
-      "date": "Sat, 19 Dec 2026",
-      "description": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d5f1/live/c31d2760-fb71-11f1-ac4f-8f30bb2726a5.jpg"
-    },
-    {
-      "region": "Мир",
-      "source": "BBC World",
-      "title": "Fiji extends state of disaster as El Niño fuels severe drought",
-      "link": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
-      "date": "Sat, 19 Dec 2026",
-      "description": "Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9e4d/live/5a9eb7f0-fb51-11f1-99a4-bff8334eb232.jpg"
+      "description": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0da7/live/b6d4dbf0-fbbd-11f1-9370-d5018922a27d.jpg"
     },
     {
       "region": "Европа",
@@ -232,9 +232,9 @@
       "region": "Азия",
       "source": "Straits Times",
       "title": "Army divers join India coal mine rescue, scant hope of survivors a week on",
-      "link": "https://www.straitstimes.com/asia/army-divers-join-india-coal-mine-rescue-scant-hope-of-survivors-a-week-on",
+      "link": "https://www.straitstimes.com/asia/south-asia/army-divers-join-india-coal-mine-rescue-scant-hope-of-survivors-a-week-on",
       "date": "Sun, 20 Dec 2026",
-      "description": "ASANSOL, India, Dec 20 - Indian army divers joined rescuers searching for coal miners on Sunday in the last leg of operations, a w",
+      "description": "The authorities have scant hope of finding anyone alive.",
       "image": ""
     },
     {
@@ -339,6 +339,42 @@
     {
       "region": "Таиланд",
       "source": "The Thaiger",
+      "title": "PM2.5 dust costs Thailand 1.5 trillion baht a year, TPSO says",
+      "link": "https://thethaiger.com/hot-news/economy/pm25-dust-costs-thailand-1-5-trillion-baht",
+      "date": "Sun, 20 Dec 2026",
+      "description": "The Commerce Ministry's trade policy office cites a World Bank estimate as Chai Nat stays at orange level into a second week and t",
+      "image": "https://thethaiger.com/wp-content/uploads/2026/12/thaiger-Thailands-1.54-trillion-baht-dust-bill-1.jpg"
+    },
+    {
+      "region": "Таиланд",
+      "source": "The Thaiger",
+      "title": "Thai broker arrested after workers tricked into mercenary jobs in Russia",
+      "link": "https://thethaiger.com/hot-news/crime/thai-broker-arrested-mercenary-jobs-russia",
+      "date": "Sun, 20 Dec 2026",
+      "description": "Police in Buriram have arrested a job broker after Thai workers reportedly ended up as mercenaries in Russia despite being promise",
+      "image": "https://thethaiger.com/wp-content/uploads/2026/12/สำเนาของ-23-34-10-1.jpg"
+    },
+    {
+      "region": "Таиланд",
+      "source": "The Thaiger",
+      "title": "Illegal Nakhon Pathom nightclub busted with 143 underage clubgoers",
+      "link": "https://thethaiger.com/news/national/nakhon-pathom-nightclub-raid-143-underage-clubgoers",
+      "date": "Sun, 20 Dec 2026",
+      "description": "Officers raided an unlicensed nightclub in Nakhon Pathom last night, December 19, discovering 143 underage patrons inside the esta",
+      "image": "https://thethaiger.com/wp-content/uploads/2026/12/สำเนาของ-23-34-6-1.jpg"
+    },
+    {
+      "region": "Таиланд",
+      "source": "The Thaiger",
+      "title": "Chiang Mai wildfire plan offers villages 50,000 baht for no fires",
+      "link": "https://thethaiger.com/news/chiang-mai/chiang-mai-wildfire-plan-2027-villages-reward",
+      "date": "Sun, 20 Dec 2026",
+      "description": "Chiang Mai's 2027 plan pays forest-edge villages to stop burning and puts hotspot data online from January 1, as officials warn a",
+      "image": "https://thethaiger.com/wp-content/uploads/2026/12/thaiger-Chiang-Mai-pays-for-clean-air.jpg"
+    },
+    {
+      "region": "Таиланд",
+      "source": "The Thaiger",
       "title": "Australian man&#8217;s drunken behaviour exposes 153-day overstay",
       "link": "https://thethaiger.com/news/national/australian-153-day-overstay-nakhon-phanom",
       "date": "Sun, 20 Dec 2026",
@@ -356,39 +392,12 @@
     },
     {
       "region": "Таиланд",
-      "source": "The Thaiger",
-      "title": "Foreign youth arrested over theft from French tourists in Pattaya",
-      "link": "https://thethaiger.com/news/pattaya/pattaya-theft-french-tourists-foreign-youth-arrested",
+      "source": "Khaosod English",
+      "title": "Nakhon Pathom pub raid finds 143 young people inside",
+      "link": "https://www.khaosodenglish.com/news/2026/12/20/nakhon-pathom-pub-raid-finds-143-young-people-inside/",
       "date": "Sun, 20 Dec 2026",
-      "description": "Tourist Police arrested a foreign suspect in Bangkok on December 18 for allegedly stealing cash from two French tourists in Pattay",
-      "image": "https://thethaiger.com/wp-content/uploads/2026/12/สำเนาของ-23-34-25.jpg"
-    },
-    {
-      "region": "Таиланд",
-      "source": "The Thaiger",
-      "title": "Bangkok, Nonthaburi and Samut Prakan face 26 planned power cuts today",
-      "link": "https://thethaiger.com/news/bangkok/bangkok-nonthaburi-samut-prakan-26-power-cuts-december-20",
-      "date": "Sun, 20 Dec 2026",
-      "description": "The Metropolitan Electricity Authority is switching off supply on roads from Yaowarat to Bang Na today, December 20, to carry out",
-      "image": "https://thethaiger.com/wp-content/uploads/2026/12/thaiger-Power-off-across-Bangkok.jpg"
-    },
-    {
-      "region": "Таиланд",
-      "source": "The Thaiger",
-      "title": "Thailand weather today, 20 December: thundershowers in 35 provinces",
-      "link": "https://thethaiger.com/hot-news/weather/thailand-weather-today-20-december-2026",
-      "date": "Sat, 19 Dec 2026",
-      "description": "TMD's bulletin of 20 December 2026 expects thundershowers in 35 provinces. Bangkok: partly cloudy with strong winds and 2-3 °c dro",
-      "image": "https://thethaiger.com/wp-content/uploads/2026/09/weather-today-storm.jpg"
-    },
-    {
-      "region": "Таиланд",
-      "source": "The Thaiger",
-      "title": "Thai AirAsia launches Bangkok-Laos flight and coach tickets from 2,500 baht",
-      "link": "https://thethaiger.com/hot-news/transport/thai-airasia-bks-bus-to-air-laos-vientiane-pakse",
-      "date": "Sat, 19 Dec 2026",
-      "description": "Thai AirAsia and BKS will sell single flight and coach tickets from Don Mueang to Vientiane and Pakse from February 1, 2027, with",
-      "image": "https://thethaiger.com/wp-content/uploads/2026/12/thaiger-Fly-then-coach-to-Laos.jpg"
+      "description": "NAKHON PATHOM — 20 December 2026, Department of Provincial Administration officers found 143 minors inside a pub during a late-nig",
+      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/korntompub2012699998.jpg"
     },
     {
       "region": "Таиланд",
@@ -427,67 +436,94 @@
       "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/936786911_1143185988349191_9145983586676716773_n.jpg"
     },
     {
-      "region": "Таиланд",
-      "source": "Khaosod English",
-      "title": "Russian ambassador says law forbids foreigners from joining Russian army, checks on Thais underway",
-      "link": "https://www.khaosodenglish.com/news/2026/12/19/russian-ambassador-says-law-forbids-foreigners-from-joining-russian-army-checks-on-thais-underway/",
-      "date": "Sat, 19 Dec 2026",
-      "description": "BANGKOK — Russian Ambassador to Thailand Evgeny Tomikhin said Russian authorities were checking reports of Thai nationals being de",
-      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/6621dbbe-e92b-43f3-9c60-262c6c853eb6-scaled.jpg"
+      "region": "Россия",
+      "source": "Лента.ру",
+      "title": "Стомотолог рассказал о настоящем влиянии кофе на здоровье зубов",
+      "link": "https://lenta.ru/news/2026/12/20/stomotolog-rasskazal-o-nastoyaschem-vliyanii-kofe-na-zdorovie-zubov/",
+      "date": "Sun, 20 Dec 2026",
+      "description": "",
+      "image": "https://icdn.lenta.ru/images/2026/12/17/17/20261217170517458/pic_089ec1c13ad1d6f06d3bd45121c31f97.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Трамп анонсировал публикацию «крайне чувствительных документов»",
-      "link": "https://lenta.ru/news/2026/12/20/tramp-anonsiroval-publikatsiyu-krayne-chuvstvitelnyh-dokumentov/",
+      "title": "Названы полезные альтернативы майонезным салатам",
+      "link": "https://lenta.ru/news/2026/12/20/nazvany-poleznye-alternativy-mayoneznym-salatam/",
       "date": "Sun, 20 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/20/06/20261220065811367/pic_d4083dff437e7770de19c919f68e0466.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/18/17/20261218174855120/pic_3757ea58679ca88061fa20951ba5bb4c.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Россиянам напомнили об одном правиле при выборе новогодних подарков учителю и врачу",
-      "link": "https://lenta.ru/news/2026/12/20/rossiyanam-napomnili-ob-odnom-pravile-pri-vybore-novogodnih-podarkov-uchiteli-i-vrachu/",
+      "title": "МИД Британии выступил с требованием к России",
+      "link": "https://lenta.ru/news/2026/12/20/mid-britanii-vystupil-s-trebovaniem-k-rossii/",
       "date": "Sun, 20 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/18/17/20261218174225360/pic_4e875a9da21b54fe7109c145f49af31c.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/20/08/20261220084455028/pic_50b63f2e5a31377923bdc926374cc79e.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Названы факторы риска развития послеродовой депрессии",
-      "link": "https://lenta.ru/news/2026/12/19/nazvany-faktory-riska-razvitiya-poslerodovoy-depressii/",
+      "title": "В США сообщили о превращении Украины в один из центров сексуальной эксплуатации детей",
+      "link": "https://lenta.ru/news/2026/12/20/v-ssha-soobschili-o-prevraschenii-ukrainy-v-odin-iz-tsentrov-seksualnoy-ekspluatatsii-detey/",
       "date": "Sun, 20 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/18/16/20261218165027893/pic_053efe2efde1021a7e054dae704786a8.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/20/08/20261220084534996/pic_1470e1749d7479fcb10c7955502735c4.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Россиянам назвали способ отличить грипп от ОРВИ",
-      "link": "https://lenta.ru/news/2026/12/20/rossiyanam-nazvali-sposob-otlichit-gripp-ot-orvi/",
+      "title": "В России отказались рассматривать Канаду как военного противника",
+      "link": "https://lenta.ru/news/2026/12/20/v-rossii-otkazalis-rassmatrivat-kanadu-kak-voennogo-protivnika/",
       "date": "Sun, 20 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/20/06/20261220064507845/pic_8b052be1cca552360f999c68c16d6b1e.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/20/08/20261220083722912/pic_f2b8a130801a70ede6f66dfc51cc43c7.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Двум категориям водителей напомнили о необходимости замены прав в 2027 году",
-      "link": "https://lenta.ru/news/2026/12/20/dvum-kategoriyam-voditeley-napomnili-o-neobhodimosti-zameny-prav-v-2027-godu/",
+      "title": "Журналист жестко раскритиковал позицию Мерца по Украине",
+      "link": "https://lenta.ru/news/2026/12/20/zhurnalist-zhestko-raskritikoval-pozitsiyu-mertsa-po-ukraine/",
       "date": "Sun, 20 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/20/06/20261220064505106/pic_ad096eb29a88450eb6603d3ef919689a.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/20/08/20261220083646219/pic_73be7fbf4075f252c9645fc3aeff78e5.jpg"
     },
     {
-      "region": "Россия",
-      "source": "Лента.ру",
-      "title": "Подсчитаны потери Украины за пять месяцев простоя портов",
-      "link": "https://lenta.ru/news/2026/12/20/podschitany-poteri-ukrainy-za-pyat-mesyatsev-prostoya-portov/",
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "В Алтайском крае выставили на торги два ветеринарных объекта",
+      "link": "https://www.amic.ru/news/v-altayskom-krae-vystavili-na-torgi-dva-veterinarnyh-obekta-599175",
       "date": "Sun, 20 Dec 2026",
-      "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/20/06/20261220064004192/pic_f4d7e80ede19493886b8713f3fa574c2.jpg"
+      "description": "Общая стартовая стоимость лотов составляет почти 8 млн рублей",
+      "image": "https://www.amic.ru/images/news/news/599175_size2.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "Сергей Миронов предложил ввести федеральный стандарт уборки снега",
+      "link": "https://www.amic.ru/news/sergey-mironov-predlozhil-vvesti-federalnyy-standart-uborki-snega-599174",
+      "date": "Sun, 20 Dec 2026",
+      "description": "Инициатива охватывает муниципальные службы, объекты ж/д‑инфраструктуры и торговые площадки",
+      "image": "https://www.amic.ru/images/news/news/378690_size2.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "В России предложили ввести штрафы за отказ уступать место пожилым в транспорте",
+      "link": "https://www.amic.ru/news/v-rossii-predlozhili-vvesti-shtrafy-za-otkaz-ustupat-mesto-pozhilym-v-transporte-599173",
+      "date": "Sun, 20 Dec 2026",
+      "description": "Председатель Совета отцов России выступил с инициативой введения системы прогрессивных санкций и механизм фиксации нарушений",
+      "image": "https://www.amic.ru/images/news/news/542614_size2.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "Вирусолог объяснил, чем грипп отличается от других ОРВИ",
+      "link": "https://www.amic.ru/news/virusolog-obyasnil-chem-gripp-otlichaetsya-ot-drugih-orvi-599172",
+      "date": "Sun, 20 Dec 2026",
+      "description": "Эксперт рассказал, на что обратить внимание и когда срочно нужна помощь",
+      "image": "https://www.amic.ru/images/news/news/598433_size2.jpg"
     },
     {
       "region": "Барнаул",
@@ -506,42 +542,6 @@
       "date": "Sun, 20 Dec 2026",
       "description": "Депутат Госдумы разъяснил условия налогового вычета за отделочные материалы",
       "image": "https://www.amic.ru/images/news/news/592987_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "В России бесплатную прививку от ВПЧ получат девочки до 15 лет",
-      "link": "https://www.amic.ru/news/v-rossii-besplatnuyu-privivku-ot-vpch-poluchat-devochki-do-15-let-599169",
-      "date": "Sun, 20 Dec 2026",
-      "description": "Это должно снизить риски онкозаболеваний",
-      "image": "https://www.amic.ru/images/news/news/441770_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "Восемь военных из Алтайского края вернулись домой в ходе масштабного обмена пленными",
-      "link": "https://www.amic.ru/news/vosem-voennyh-iz-altayskogo-kraya-vernulis-domoy-v-hode-masshtabnogo-obmena-plennymi-599168",
-      "date": "Sun, 20 Dec 2026",
-      "description": "Бойцов, часть из которых провела в плену более двух лет, направили на лечение и реабилитацию",
-      "image": "https://www.amic.ru/images/news/news/595565_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "Умер математик-пророк Григорий Кваша, который предсказал окончание СВО в 2025 году",
-      "link": "https://www.amic.ru/news/umer-matematik-prorok-grigoriy-kvasha-kotoryy-predskazal-okonchanie-svo-v-2025-godu-599167",
-      "date": "Sun, 20 Dec 2026",
-      "description": "Он скончался 13 ноября от аутоиммунного заболевания",
-      "image": "https://www.amic.ru/images/news/news/599167_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "СК завел дело после пожара в госпитале в Волгограде, где погибли семь военных",
-      "link": "https://www.amic.ru/news/sk-zavel-delo-posle-pozhara-v-gospitale-v-volgograde-gde-pogibli-sem-voennyh-599166",
-      "date": "Sun, 20 Dec 2026",
-      "description": "Пожар в изоляторе унес жизни контрактников",
-      "image": "https://www.amic.ru/images/news/news/536985_size2.jpg"
     }
   ]
 }
