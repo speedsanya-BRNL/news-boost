@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21 07:01",
+  "updated": "2026-12-21 09:01",
   "categories": [
     "Мир",
     "Европа",
@@ -15,56 +15,56 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "UKMTO сообщил о пожаре на сухогрузе после обстрела в Ормузском проливе",
-      "link": "https://tass.ru/mezhdunarodnaya-panorama/28437173",
+      "title": "Счетчик калорий Yazio подтвердил утечку данных пользователей",
+      "link": "https://tass.ru/obschestvo/28437245",
       "date": "Mon, 21 Dec 2026",
-      "description": "Информации о пострадавших нет, название судна и порт его приписки не уточняются",
+      "description": "Компания не назвала общее число пострадавших",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "FT: на рождественские и новогодние праздники ожидается рекорд авиаперевозок",
-      "link": "https://tass.ru/ekonomika/28437169",
+      "title": "В ГД рассказали, кто может не выходить на работу в новогодние каникулы",
+      "link": "https://tass.ru/obschestvo/28437243",
       "date": "Mon, 21 Dec 2026",
-      "description": "С 14 декабря по 3 января перелеты должны совершить 311 млн человек из 40 государств с наибольшим объемом воздушного сообщения, соо",
+      "description": "В праздники нельзя привлекать к работе беременных и несовершеннолетних даже при их согласии, за исключением творческих профессий, ",
+      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20261221/9662581.jpg"
+    },
+    {
+      "region": "Мир",
+      "source": "ТАСС",
+      "title": "Аэропорт Краснодара возобновил прием и выпуск самолетов",
+      "link": "https://tass.ru/ekonomika/28437241",
+      "date": "Mon, 21 Dec 2026",
+      "description": "Ограничения вводили для обеспечения безопасности полетов",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "ЛДПР предложила ввести приоритет для россиян при зачислении в детсады",
-      "link": "https://tass.ru/obschestvo/28437171",
+      "title": "Цивилева рассказала, когда может проводиться остеоинтеграция протеза",
+      "link": "https://tass.ru/obschestvo/28437237",
       "date": "Mon, 21 Dec 2026",
-      "description": "",
+      "description": "Ее можно провести при нехватке объема культи, сообщила статс-секретарь - замминистра обороны РФ, председатель фонда \"Защитники Оте",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "В Тбилиси прошла акция против закона о бездомных животных",
-      "link": "https://tass.ru/obschestvo/28437167",
+      "title": "Эксперт Кузнецова рассказала, как правильно хранить открытое игристое",
+      "link": "https://tass.ru/obschestvo/28437201",
       "date": "Mon, 21 Dec 2026",
-      "description": "Участники марша у парламента Грузии выступили против ужесточения законодательства, сообщает телеканал \"Рустави-2\"",
+      "description": "По словам преподавателя кафедры пищевой безопасности Университета РОСБИОТЕХ, хранение открытой бутылки в вертикальном положении в ",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Аравийская коалиция заявила об атаке хуситов на порт Джизана",
-      "link": "https://tass.ru/mezhdunarodnaya-panorama/28437159",
+      "title": "В Иркутске из-за аварии 28 многоквартирных домов остались без света",
+      "link": "https://tass.ru/obschestvo/28437233",
       "date": "Mon, 21 Dec 2026",
-      "description": "Представитель коалиции Турки аль-Малики подчеркнул, что военные дадут решительный ответ на любые атаки повстанцев на мирных жителе",
+      "description": "В них проживают более 2,4 тыс. человек",
       "image": ""
-    },
-    {
-      "region": "Мир",
-      "source": "ТАСС",
-      "title": "Эксперт Сафонов назвал специалистов, которым проиндексируют зарплату в 2027 году",
-      "link": "https://tass.ru/ekonomika/28437157",
-      "date": "Mon, 21 Dec 2026",
-      "description": "Выплаты увеличат педагогам, медикам, работникам культуры и соцслужб, а также военнослужащим, рассказал профессор Финансового униве",
-      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20261221/9662525.jpg"
     },
     {
       "region": "Мир",
@@ -125,8 +125,17 @@
       "source": "DW Европа",
       "title": "DW",
       "link": "https://www.dw.com/russian/?maca=rus-rss-ru-eu-4384-rdf",
-      "date": "2026-12-20T14:04",
+      "date": "2026-12-21T00:46",
       "description": "News, Analysis and Service from Germany and Europe - in 30 Languages",
+      "image": ""
+    },
+    {
+      "region": "Европа",
+      "source": "DW Европа",
+      "title": "Перемирие в Рождество: папа Лев XIV призвал к прочному миру в Украине",
+      "link": "https://www.dw.com/ru/перемирие-в-рождество-папа-лев-xiv-призвал-к-прочному-миру-в-украине/a-80267998?maca=rus-rss-ru-eu-4384-rdf",
+      "date": "2026-12-20T14:04",
+      "description": "В своем обращении папа римский Лев XIV выразил надежду на прочный мир между Россией и Украиной, путь к которому проложит краткосро",
       "image": ""
     },
     {
@@ -166,13 +175,13 @@
       "image": ""
     },
     {
-      "region": "Европа",
-      "source": "DW Европа",
-      "title": "NYT: Разведка США считает РФ ответственной за взрывы в Сербии",
-      "link": "https://www.dw.com/ru/nyt-разведка-сша-считает-рф-ответственной-за-взрывы-в-сербии/a-80267035?maca=rus-rss-ru-eu-4384-rdf",
-      "date": "2026-12-19T18:58",
-      "description": "Ответственность за взрывы на оборонном заводе Prva iskra под Белградом несет Главное управление Генштаба ВС РФ, сообщила газета Th",
-      "image": ""
+      "region": "США",
+      "source": "NPR News",
+      "title": "Many Americans balk at AI in a new poll; Timothée Chalamet is right there with them",
+      "link": "https://www.npr.org/2026/12/20/nx-s1-6087209/timothee-chalamet-snl-ai",
+      "date": "Sun, 20 Dec 2026",
+      "description": "The actor pleaded for AI guardrails on Saturday Night Live. On Sunday, a Washington Post-Ipsos poll found that 70% of Americans be",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6372x4249+0+0/resize/6372x4249!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F5c%2F86%2Fe4f049684e68812945da44249f27%2Fgettyimages-2308470653.jpg"
     },
     {
       "region": "США",
@@ -220,13 +229,31 @@
       "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4032x3024+0+0/resize/4032x3024!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F82%2Fab%2F8f27a6524bfb9f0bc072a42420ae%2F3.jpeg"
     },
     {
-      "region": "США",
-      "source": "NPR News",
-      "title": "4 million Americans have no vote in Congress. Who represents them?",
-      "link": "https://www.npr.org/2026/12/20/nx-s1-6043192/nonvoting-members-congress",
-      "date": "Sun, 20 Dec 2026",
-      "description": "Residents of Guam, American Samoa, Northern Mariana Islands, U.S. Virgin Islands, Puerto Rico and Washington, D.C., contribute to",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3983x2530+0+0/resize/3983x2530!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F45%2F46%2F98b7b1b344ca8d92fca91effcaf8%2F2026-1118-nonvotingrepresentatives-egillis-5-copy.jpg"
+      "region": "Азия",
+      "source": "Straits Times",
+      "title": "Former Thai PM Thaksin rules out a return to politics, denies corruption allegations",
+      "link": "https://www.straitstimes.com/asia/se-asia/former-thai-pm-thaksin-rules-out-a-return-to-politics-denies-corruption-allegations",
+      "date": "Mon, 21 Dec 2026",
+      "description": "Thaksin denied acting corruptly or causing any harm, saying no one had yet established what the damage was.",
+      "image": ""
+    },
+    {
+      "region": "Азия",
+      "source": "Straits Times",
+      "title": "Malaysia’s BN withdraws support for PM Anwar’s unity government, Cabinet reps quit",
+      "link": "https://www.straitstimes.com/asia/se-asia/malaysias-bn-withdraws-support-for-pm-anwars-unity-government-cabinet-reps-quit",
+      "date": "Mon, 21 Dec 2026",
+      "description": "BN chairman Ahmad Zahid Hamidi accused Anwar of attempting to create divisions within UMNO’s top leadership.",
+      "image": ""
+    },
+    {
+      "region": "Азия",
+      "source": "Straits Times",
+      "title": "How pride and politics contributed to Nepal’s flood catastrophe",
+      "link": "https://www.straitstimes.com/asia/south-asia/how-pride-and-politics-contributed-to-nepals-flood-catastrophe",
+      "date": "Mon, 21 Dec 2026",
+      "description": "Wedged between India and China, Nepal is wary of outside aid overtures out of fear that it masks foreign meddling.",
+      "image": ""
     },
     {
       "region": "Азия",
@@ -253,33 +280,6 @@
       "link": "https://www.straitstimes.com/asia/east-asia/china-approves-arrests-of-15-suspects-in-harbin-sick-pig-meat-probe",
       "date": "Sun, 20 Dec 2026",
       "description": "Chinese authorities also said 60 people had been placed under “criminal compulsory measures”.",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Straits Times",
-      "title": "Tokyo sees season’s first snowfall",
-      "link": "https://www.straitstimes.com/asia/east-asia/tokyo-sees-seasons-first-snowfall",
-      "date": "Sun, 20 Dec 2026",
-      "description": "It arrived 14 days earlier than the seasonal average and 13 days earlier than in 2025.",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Straits Times",
-      "title": "Japanese officer who died was allegedly penalised for telling family about unofficial ‘training’",
-      "link": "https://www.straitstimes.com/asia/east-asia/japanese-officer-who-died-after-unofficial-training-was-penalised-for-telling-family-about-drills",
-      "date": "Sun, 20 Dec 2026",
-      "description": "He paid more than one million yen (S$8,065) to one of the alleged 'training' organisers.",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Straits Times",
-      "title": "Air India files police complaint against staff over theft of safety-critical plane parts",
-      "link": "https://www.straitstimes.com/asia/south-asia/air-india-files-police-complaint-against-staff-over-theft-of-safety-critical-plane-parts",
-      "date": "Sun, 20 Dec 2026",
-      "description": "Nine current or former Air India employees are among those named in the complaint.",
       "image": ""
     },
     {
@@ -438,110 +438,110 @@
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "В российских школах появится спецкурс английского языка",
-      "link": "https://lenta.ru/news/2026/12/21/v-rossiyskih-shkolah-poyavitsya-spetskurs-angliyskogo-yazyka/",
+      "title": "Россиян предупредили о рабочих субботах в 2027 году",
+      "link": "https://lenta.ru/news/2026/12/21/rossiyan-predupredili-o-rabochih-subbotah-v-2027-godu/",
       "date": "Mon, 21 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/21/02/20261221024837793/pic_520ae3e30983ea53fe47a753620e15d6.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/21/04/20261221045206945/pic_2181eb88c87616265878eb0dd30bebd9.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Британии ответили на требование к России по Черному морю поговоркой",
-      "link": "https://lenta.ru/news/2026/12/21/britanii-otvetili-na-trebovanie-k-rossii-po-chernomu-moryu-pogovorkoy-o-korove/",
+      "title": "Министр обороны Эстонии высказался о судьбе России после завершения СВО",
+      "link": "https://lenta.ru/news/2026/12/21/ministr-oborony-estonii-vyskazalsya-o-sudbe-rossii-posle-zaversheniya-svo/",
       "date": "Mon, 21 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/21/02/20261221023410260/pic_199d55ecf2f146969f1ac8068a737cde.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/21/04/20261221043832728/pic_25fc6319309135d02720cf8efce5e411.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Расставшаяся с бойфрендом после 16 лет отношений женщина рассказала о мерзкой мысли",
-      "link": "https://lenta.ru/news/2026/12/21/rasstavshayasya-s-boyfrendom-posle-16-let-otnosheniy-zhenschina-rasskazala-o-merzkoy-mysli/",
+      "title": "Apple похоронила популярные iPhone",
+      "link": "https://lenta.ru/news/2026/12/21/iphone-rip/",
       "date": "Mon, 21 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/18/16/20261218165340054/pic_7db219c3a2e382c98845191bdec8fc56.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/18/14/20261218145803063/pic_1e43e47c5c8079e2e418add249759fab.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Названа причина помощи Запада в организации атаки на Крымский мост",
-      "link": "https://lenta.ru/news/2026/12/21/nazvana-prichina-pomoschi-zapada-v-organizatsii-ataki-na-krymskiy-most/",
+      "title": "В Китае обратили внимание на «ход Путина» в отношении Японии",
+      "link": "https://lenta.ru/news/2026/12/21/v-kitae-obratili-vnimanie-na-hod-putina-v-otnoshenii-yaponii/",
       "date": "Mon, 21 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/21/02/20261221021404156/pic_48a0cb1d5511c0e182e0153cc9753019.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/21/04/20261221041245372/pic_a9da1220e4ad5281c3c4c36e036e05d2.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Сбежавший из США радиотехник рассказал о впечатлениях от России",
-      "link": "https://lenta.ru/news/2026/12/21/sbezhavshiy-iz-ssha-radiotehnik-rasskazal-o-vpechatleniyah-ot-rossii/",
+      "title": "В России встревожились из-за концентрации ВСУ у одного региона",
+      "link": "https://lenta.ru/news/2026/12/21/v-rossii-vstrevozhilis-iz-za-kontsentratsii-vsu-u-odnogo-regiona/",
       "date": "Mon, 21 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/21/02/20261221021926331/pic_dbd9340784ec6144f02ff9bb2ec84976.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/21/04/20261221040910591/pic_0ea98be6fcc0eee8e85c18ea26cb65bb.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "В Сербии раскрыли масштаб разрушений после взрыва на военном заводе",
-      "link": "https://lenta.ru/news/2026/12/21/v-serbii-raskryli-masshtab-razrusheniy-posle-vzryva-na-voennom-zavode/",
+      "title": "Одна из самых красивых баскетболисток мира без штанов прокатилась на лошади",
+      "link": "https://lenta.ru/news/2026/12/21/odna-iz-samyh-krasivyh-basketbolistok-mira-bez-shtanov-prokatilas-na-loshadi/",
       "date": "Mon, 21 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/21/02/20261221021153806/pic_870ccab6a860344d8ab0f84de22b5940.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/18/16/20261218163116596/pic_a4a5392ca742bcbabb9b36a708bbed31.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "Как мы работаем 30 декабря 2026-го и когда выходим на работу после Нового года?",
-      "link": "https://www.amic.ru/news/kak-my-rabotaem-30-dekabrya-2026-go-i-kogda-vyhodim-na-rabotu-posle-novogo-goda-599115",
+      "title": "Россиян попросили не соглашаться на навязанную оплату наличными",
+      "link": "https://www.amic.ru/news/rossiyan-poprosili-ne-soglashatsya-na-navyazannuyu-oplatu-nalichnymi-599197",
       "date": "Mon, 21 Dec 2026",
-      "description": "Последняя рабочая неделя уходящего года продлится всего три дня",
-      "image": "https://www.amic.ru/images/news/news/599115_size2.jpg"
+      "description": "С марта 2027 года торговые площадки будут отвечать за применение ККТ продавцами и серые схемы с выручкой должны стать невыгодными",
+      "image": "https://www.amic.ru/images/news/news/555255_size2.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "Не оставляйте \"хвостов\". Астрологический прогноз для каждого знака зодиака на 21 декабря",
-      "link": "https://www.amic.ru/news/ne-ostavlyayte-hvostov-astrologicheskiy-prognoz-dlya-kazhdogo-znaka-zodiaka-na-21-dekabrya-599084",
+      "title": "В Запорожской области разрешили вступать в брак с 14 лет",
+      "link": "https://www.amic.ru/news/v-zaporozhskoy-oblasti-razreshili-vstupat-v-brak-s-14-let-599194",
       "date": "Mon, 21 Dec 2026",
-      "description": "Нужно приложить максимум усилий для завершения важных дел",
-      "image": "https://www.amic.ru/images/news/news/599084_size2.jpg"
+      "description": "По закону, подписанному губернатором региона, разрешение дают при беременности невесты или наличии общего ребенка",
+      "image": "https://www.amic.ru/images/news/news/537667_size2.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "На грани катастрофы. Эксперты назвали amic.ru главные итоги уходящего тревожного года",
-      "link": "https://www.amic.ru/news/na-grani-katastrofy-eksperty-nazvali-amicru-glavnye-itogi-uhodyaschego-trevozhnogo-goda-598973",
+      "title": "\"К точке невозврата\". Эксперты оценили решение ЦБ в очередной раз сохранить ставку \"ключа\"",
+      "link": "https://www.amic.ru/news/k-tochke-nevozvrata-eksperty-ocenili-reshenie-cb-v-ocherednoy-raz-sohranit-stavku-klyucha-599190",
       "date": "Mon, 21 Dec 2026",
-      "description": "В 2026 году мир избежал большой бойни, гегемон Запада признал многополярность, а Россия начала вести СВО \"без белых перчаток\"",
-      "image": "https://www.amic.ru/images/news/news/598973_size2.jpg"
+      "description": "Банк России советует бизнесу не надеяться на улучшение ситуации, однако финансовая политика может резко измениться, сообщили специ",
+      "image": "https://www.amic.ru/images/news/news/564031_size2.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "До -15 и ветер. Какую погоду ждать в Алтайском крае 21 декабря",
-      "link": "https://www.amic.ru/news/do--20-i-veter-kakuyu-pogoda-zhdat-v-altayskom-krae-21-dekabrya-599184",
+      "title": "Как гадать в новогоднюю ночь, чтобы заглянуть в будущее и узнать свою судьбу?",
+      "link": "https://www.amic.ru/news/kak-gadat-v-novogodnyuyu-noch-chtoby-zaglyanut-v-buduschee-i-uznat-svoyu-sudbu-574477",
       "date": "Mon, 21 Dec 2026",
-      "description": "В регионе ожидается похолодание и осадки",
-      "image": "https://www.amic.ru/images/news/news/552475_size2.jpg"
+      "description": "Новогоднюю ночь считают волшебным временем, когда исполняются самые заветные желания",
+      "image": "https://www.amic.ru/images/news/news/574477_size2.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "Такой день. Новая атака ВСУ на Крымский мост и алтайский антирекорд по медведям-шатунам",
-      "link": "https://www.amic.ru/news/takoy-den-novaya-ataka-vsu-na-krymskiy-most-i-altayskiy-antirekord-po-medvedyam-shatunam-599195",
-      "date": "Sun, 20 Dec 2026",
-      "description": "Главные новости Алтайского края и России за 20 декабря",
-      "image": "https://www.amic.ru/images/news/news/571702_size2.jpg"
+      "title": "Движение поездов по Крымскому мосту приостановили до окончания проверки",
+      "link": "https://www.amic.ru/news/dvizhenie-poezdov-po-krymskomu-mostu-priostanovili-do-okonchaniya-proverki-599196",
+      "date": "Mon, 21 Dec 2026",
+      "description": "Транспортный поток перераспределен, водителей просят избегать ночных поездок",
+      "image": "https://www.amic.ru/images/news/news/587418_size2.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "Hyundai подала заявки на регистрацию товарных знаков в России",
-      "link": "https://www.amic.ru/news/hyundai-podala-zayavki-na-registraciyu-tovarnyh-znakov-v-rossii-599193",
-      "date": "Sun, 20 Dec 2026",
-      "description": "Заявки в Роспатент нужны для защиты от подделок и сохранения репутации бренда",
-      "image": "https://www.amic.ru/images/news/news/585785_size2.jpg"
+      "title": "Россиянам объяснили, каких сотрудников запрещено отзывать из отпуска",
+      "link": "https://www.amic.ru/news/rossiyanam-obyasnili-kakih-sotrudnikov-zaprescheno-otzyvat-iz-otpuska-599185",
+      "date": "Mon, 21 Dec 2026",
+      "description": "Трудовой кодекс защищает несовершеннолетних, беременных, а также граждан, занятых на опасных работах",
+      "image": "https://www.amic.ru/images/news/news/581442_size2.jpg"
     }
   ]
 }
