@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22 13:01",
+  "updated": "2026-12-22 15:01",
   "categories": [
     "Мир",
     "Европа",
@@ -15,55 +15,55 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "В Русском доме в Ханое открылась выставка, посвященная крымским сокровищам",
-      "link": "https://tass.ru/kultura/28441187",
+      "title": "Росимущество передаст Горному Алтаю земли Томского госуниверситета",
+      "link": "https://tass.ru/ekonomika/28441581",
       "date": "Tue, 22 Dec 2026",
-      "description": "Особое место в экспозиции занимают снимки драгоценных изделий III-II веков до нашей эры, обнаруженные на территории Усть-Альминско",
+      "description": "Площадь составляет порядка 14 тыс. га",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "В Приморье госпитализировали пострадавшего из-за прорыва трубы мальчика",
-      "link": "https://tass.ru/proisshestviya/28441179",
+      "title": "Банки поддержали предложенный ЦБ подход в сборе отчетности",
+      "link": "https://tass.ru/ekonomika/28441579",
       "date": "Tue, 22 Dec 2026",
-      "description": "Он находится в удовлетворительном состоянии",
+      "description": "Вместо агрегированной отчетности в перспективе организации будут передавать ЦБ наборы детальных данных, связанных между собой един",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Россияне рассказали, решение каких жизненных вопросов готовы отдать ИИ",
-      "link": "https://tass.ru/ekonomika/28441181",
+      "title": "В Пензе нашли способ поддержать кровообращение у ждущих пересадки сердца",
+      "link": "https://tass.ru/nauka/28441511",
       "date": "Tue, 22 Dec 2026",
-      "description": "По данным опроса ВТБ, нейросети чаще всего помогают подобрать меню и рецепты и разобраться в вопросах здоровья",
+      "description": "Для математического моделирования использовали данные 50 пациентов с низкой фракцией выброса сердца",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "ТАСС: смертный приговор убийцам россиян в Паттайе не является окончательным",
-      "link": "https://tass.ru/obschestvo/28441185",
+      "title": "Более 10 тыс. алжирцев посетили российские культурные мероприятия в 2026 году",
+      "link": "https://tass.ru/kultura/28441563",
       "date": "Tue, 22 Dec 2026",
-      "description": "",
+      "description": "Посол РФ в Алжире Алексей Соломатин также обратил внимание на растущий интерес жителей республики к изучению русского языка",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Захарова: Фон дер Ляйен своим видео пугает людей, но добро победит",
-      "link": "https://tass.ru/politika/28441177",
+      "title": "В Адыгее осудили избившего ребенка в компьютерном клубе",
+      "link": "https://tass.ru/proisshestviya/28441539",
       "date": "Tue, 22 Dec 2026",
-      "description": "Речь идет о рождественском видео, где глава ЕК зажигает свечи, а после задувает спичку",
-      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20260427/9007095.jpg"
+      "description": "Его приговорили к принудительным работам на один год",
+      "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Мерц считает почти очевидной связь взрыва в Сербии с конфликтом на Украине",
-      "link": "https://tass.ru/mezhdunarodnaya-panorama/28441175",
+      "title": "Bild: АдГ готовится к сценарию возможных досрочных выборов в ФРГ в 2027 году",
+      "link": "https://tass.ru/mezhdunarodnaya-panorama/28441575",
       "date": "Tue, 22 Dec 2026",
-      "description": "Канцлер Германии добавил, что \"конкретные обстоятельства и виновники\" пока неизвестны",
+      "description": "Федеральное правительство консервативного блока Христианско-демократического и Христианско-социального союзов и социал-демократов ",
       "image": ""
     },
     {
@@ -72,8 +72,17 @@
       "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
       "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
       "date": "Tue, 22 Dec 2026",
-      "description": "The European Commission criticised the bill saying it runs counter to shared goals of \"ensuring economic security\".",
+      "description": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if t",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg"
+    },
+    {
+      "region": "Мир",
+      "source": "BBC World",
+      "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
+      "link": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
+      "date": "Tue, 22 Dec 2026",
+      "description": "Rights groups say Iran has intensified its use of torture against detainees since the January crackdown.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7143/live/ac9a9320-f94f-11f1-a11e-7d1d67700488.jpg"
     },
     {
       "region": "Мир",
@@ -110,15 +119,6 @@
       "date": "Mon, 21 Dec 2026",
       "description": "The animals, thought to be mother and cub, were shot as they were \"unpredictable predators\", police said.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/407e/live/fa308d90-fd6b-11f1-b462-6bbda1ac84cb.jpg"
-    },
-    {
-      "region": "Мир",
-      "source": "BBC World",
-      "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
-      "link": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
-      "date": "Mon, 21 Dec 2026",
-      "description": "As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8ad7/live/c531a1d0-fd19-11f1-83aa-1be806eb3ef7.jpg"
     },
     {
       "region": "Европа",
@@ -177,6 +177,15 @@
     {
       "region": "США",
       "source": "NPR News",
+      "title": "2 SpaceX shares arrive in millions of Trump Accounts for children",
+      "link": "https://www.npr.org/2026/12/22/nx-s1-6088651/spacex-shares-children",
+      "date": "Tue, 22 Dec 2026",
+      "description": "President Donald Trump made the announcement Monday in Mar-a-Lago. The rocket company SpaceX said it would donate one share to eac",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7987x5325+0+0/resize/7987x5325!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F26%2F26%2Fc3530c7e41aab913e718761d4398%2Fap26355750394839.jpg"
+    },
+    {
+      "region": "США",
+      "source": "NPR News",
       "title": "Congress just made it harder to sell Nvidia chips to China. Here&apos;s what&apos;s in the bill",
       "link": "https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill",
       "date": "Mon, 21 Dec 2026",
@@ -220,18 +229,36 @@
       "image": "undefined"
     },
     {
-      "region": "США",
-      "source": "NPR News",
-      "title": "Trump calls Taiwan chips &apos;made in China,&apos; raising U.S. policy questions",
-      "link": "https://www.npr.org/2026/12/21/g-s1-160660/trump-calls-taiwan-chips-made-in-china-raising-u-s-policy-questions",
-      "date": "Mon, 21 Dec 2026",
-      "description": "Chinese state media sees this as aligning with Beijing&apos;s view that Taiwan is part of China. Taiwan&apos;s Foreign Ministry in",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4078x2719+0+0/resize/4078x2719!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F3e%2F81%2F490549ac43faa0b6eaef1b23e7fa%2Fap26355254916548.jpg"
+      "region": "Азия",
+      "source": "Straits Times",
+      "title": "Japan defence minister faces scrutiny over death of soldier in suspected beating",
+      "link": "https://www.straitstimes.com/asia/japan-defence-minister-faces-scrutiny-over-death-of-soldier-in-suspected-beating",
+      "date": "Tue, 22 Dec 2026",
+      "description": "TOKYO, Dec 17 - Japan's defence minister said on Tuesday he did not initially have enough information to understand what caused th",
+      "image": ""
     },
     {
       "region": "Азия",
       "source": "Straits Times",
-      "title": "Chinese movie-goers still hoping to see Dune after Dalai Lama costume clash",
+      "title": "Malaysia’s safe-bet status under threat from political strains, US chip curbs",
+      "link": "https://www.straitstimes.com/asia/se-asia/malaysias-safe-bet-status-under-threat-from-political-strains-us-chip-curbs",
+      "date": "Tue, 22 Dec 2026",
+      "description": "Net inflows into stocks and bonds remain positive, but analysts warn uncertainty could reverse them.",
+      "image": ""
+    },
+    {
+      "region": "Азия",
+      "source": "Straits Times",
+      "title": "China calls new US chip export restrictions ‘egregious’",
+      "link": "https://www.straitstimes.com/asia/east-asia/china-calls-new-us-chip-export-restrictions-egregious",
+      "date": "Tue, 22 Dec 2026",
+      "description": "Beijing vowed to take countermeasures.",
+      "image": ""
+    },
+    {
+      "region": "Азия",
+      "source": "Straits Times",
+      "title": "Chinese moviegoers still hoping to see Dune after Dalai Lama costume clash",
       "link": "https://www.straitstimes.com/asia/east-asia/chinese-movie-goers-still-hoping-to-see-dune-after-dalai-lama-costume-clash",
       "date": "Tue, 22 Dec 2026",
       "description": "The movie joins a list of foreign films that have faced Beijing’s scrutiny over political sensitivities.",
@@ -243,7 +270,7 @@
       "title": "Philippine watchdog flags chemical risks in toys ahead of Christmas",
       "link": "https://www.straitstimes.com/asia/se-asia/philippine-watchdog-flags-chemical-risks-in-toys-ahead-of-christmas",
       "date": "Tue, 22 Dec 2026",
-      "description": "195 out of 200 samples examined registered readings for at least two elements of concern.",
+      "description": "Of the 200 samples examined, 195 registered readings for at least two elements of concern.",
       "image": ""
     },
     {
@@ -253,33 +280,6 @@
       "link": "https://www.straitstimes.com/asia/east-asia/china-removes-300000-short-videos-in-crackdown-on-ai-misuse",
       "date": "Tue, 22 Dec 2026",
       "description": "The country’s top internet regulator said the accounts had been penalised in accordance with laws and regulations.",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Straits Times",
-      "title": "Japan to revise Fukushima decommissioning road map by next summer",
-      "link": "https://www.straitstimes.com/asia/east-asia/japan-to-revise-fukushima-decommissioning-road-map-by-next-summer",
-      "date": "Tue, 22 Dec 2026",
-      "description": "An estimated 880 tonnes of fuel debris remain in the plant’s No. 1 to No. 3 reactors.",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Straits Times",
-      "title": "New Zealand city official sparks outrage with ‘swanocide’ plans",
-      "link": "https://www.straitstimes.com/asia/australianz/new-zealand-city-official-sparks-outrage-with-swanocide-plans",
-      "date": "Tue, 22 Dec 2026",
-      "description": "Swans are protected and can be killed only with permission from the Department of Conservation.",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Straits Times",
-      "title": "China’s securities regulator vows to step up efforts against AI risks, state media says",
-      "link": "https://www.straitstimes.com/asia/east-asia/chinas-securities-regulator-vows-to-step-up-efforts-against-ai-risks-state-media-says",
-      "date": "Tue, 22 Dec 2026",
-      "description": "The use of artificial intelligence has increased data breach risks.",
       "image": ""
     },
     {
@@ -339,56 +339,56 @@
     {
       "region": "Таиланд",
       "source": "The Thaiger",
-      "title": "Hun Sen mourns late Thai ex-PM Chavalit as &#8216;elder brother&#8217;",
-      "link": "https://thethaiger.com/news/national/hun-sen-tribute-chavalit-yongchaiyudh-elder-brother",
+      "title": "Two sentenced to death over Russian siblings and Thai family murders",
+      "link": "https://thethaiger.com/news/pattaya/pattaya-court-death-sentences-russian-siblings-thai-family-murders",
       "date": "Tue, 22 Dec 2026",
-      "description": "Hun Sen, president of the Cambodian Senate, has paid tribute to General Chavalit Yongchaiyudh, saying he respected the late Thai p",
-      "image": "https://thethaiger.com/wp-content/uploads/2026/12/hun-sen.jpg"
+      "description": "Pattaya Provincial Court has sentenced two men to death for the murder of two Russian siblings and a Thai family of three, five vi",
+      "image": "https://thethaiger.com/wp-content/uploads/2026/12/pattaya-court-death-sentence-russian-siblings-thai-family.jpg"
     },
     {
       "region": "Таиланд",
       "source": "The Thaiger",
-      "title": "Thailand&#8217;s most searched destinations are booming, arrivals are not",
-      "link": "https://thethaiger.com/hot-news/tourism/thailand-most-searched-destinations-2026-booking-searches-arrivals",
+      "title": "Vietnam overtakes Thailand on purchasing power to rank ninth in Asia",
+      "link": "https://thethaiger.com/news/business/vietnam-overtakes-thailand-asia-ninth-largest-economy-purchasing-power",
       "date": "Tue, 22 Dec 2026",
-      "description": "",
-      "image": "https://thethaiger.com/wp-content/uploads/2026/12/thailand-most-searched-destinations-2026-cover.jpg"
+      "description": "Vietnam has overtaken Thailand to become Asia&#8217;s ninth largest economy when size is measured by purchasing power, according t",
+      "image": "https://thethaiger.com/wp-content/uploads/2026/12/vietnam-overtakes-thailand-ninth-largest-economy-asia.jpg"
     },
     {
       "region": "Таиланд",
       "source": "The Thaiger",
-      "title": "Paris Hilton&#8217;s children wear Chud Thai at Wat Arun",
-      "link": "https://thethaiger.com/thai-life/entertainment/paris-hilton-children-chud-thai-wat-arun",
+      "title": "BTS Skytrain to run late on New Year&#8217;s Eve for countdown crowds",
+      "link": "https://thethaiger.com/news/bangkok/bts-green-gold-lines-2am-new-years-eve-2027",
       "date": "Tue, 22 Dec 2026",
-      "description": "Paris Hilton has posted photographs of her two children in Chud Thai at Wat Arun, three weeks after UNESCO added Thailand&#8217;s",
-      "image": "https://thethaiger.com/wp-content/uploads/2026/12/paris-hilton-children-chud-thai-wat-arun.jpg"
+      "description": "BTS Skytrain Sukhumvit, Silom and Gold Line trains will run until 2am on January 1, with the last connecting trains leaving Siam a",
+      "image": "https://thethaiger.com/wp-content/uploads/2026/12/bts-new-year.jpg"
     },
     {
       "region": "Таиланд",
       "source": "The Thaiger",
-      "title": "Phuket van driver helps Filipina escape villa after SOS",
-      "link": "https://thethaiger.com/news/phuket/phuket-van-driver-helps-filipina-escape-villa-after-sos",
+      "title": "Extortion claims from foreigners in Phuket prompt call for probe",
+      "link": "https://thethaiger.com/news/phuket/extortion-claims-from-foreigners-in-phuket-prompt-call-for-probe",
       "date": "Tue, 22 Dec 2026",
-      "description": "A ride-hailing van driver in Phuket answered a booking message from a Filipino tourist who said a foreign man would not let her le",
-      "image": "https://thethaiger.com/wp-content/uploads/2026/12/Thaiger-News-Cover-Picture-with-Template-2026-12-22T113843.477.jpg"
+      "description": "A Thai online influencer called for an investigation into Phuket tourist extortion allegations after three foreign visitors shared",
+      "image": "https://thethaiger.com/wp-content/uploads/2026/12/Thaiger-News-Cover-Picture-with-Template-2026-12-22T141202.754.jpg"
     },
     {
       "region": "Таиланд",
       "source": "The Thaiger",
-      "title": "Thai government offices stop asking for document copies from January 4",
-      "link": "https://thethaiger.com/news/national/thai-government-offices-stop-asking-document-copies-january",
+      "title": "Thai traveller with valid Schengen visa refused boarding at Suvarnabhumi",
+      "link": "https://thethaiger.com/news/national/thai-traveller-schengen-visa-turkish-airlines-refused-boarding",
       "date": "Tue, 22 Dec 2026",
-      "description": "From January 4, Thai government offices cannot ask the public for copies of documents the state has already issued. A national ID",
-      "image": "https://thethaiger.com/wp-content/uploads/2026/12/thai-government-offices.jpg"
+      "description": "A Thai traveller says a graduation trip to Europe cost him more than 100,000 baht in extra tickets after Turkish Airlines ground s",
+      "image": "https://thethaiger.com/wp-content/uploads/2026/12/turkish-airlines-schengen-visa-denied-boarding.jpg"
     },
     {
       "region": "Таиланд",
       "source": "The Thaiger",
-      "title": "Thailand video news &#124; Human Trafficking Network, Former PM Dies, BMW/Baht Bus Crash",
-      "link": "https://thethaiger.com/video-podcasts/thailand-video-news-22-12-2026",
+      "title": "Tony Jaa posts first photo since surgery, thanks Siriraj Hospital",
+      "link": "https://thethaiger.com/news/national/tony-jaa-first-photo-since-cancer-surgery-siriraj",
       "date": "Tue, 22 Dec 2026",
-      "description": "In Thailand&#8217;s video news, police have arrested a woman suspected of supplying food to a human trafficking network that alleg",
-      "image": "https://thethaiger.com/wp-content/uploads/2026/12/WebThumbnail22dec.jpg"
+      "description": "Tony Jaa has posted a photograph of himself outside Siriraj Hospital in Bangkok, his first since surgery for cancer that had sprea",
+      "image": "https://thethaiger.com/wp-content/uploads/2026/12/tony-jaa.jpg"
     },
     {
       "region": "Таиланд",
@@ -438,17 +438,17 @@
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Разработчик ИИ для Пентагона привлек миллионы долларов",
-      "link": "https://lenta.ru/news/2026/12/22/razrabotchik-ii-dlya-pentagona-privlek-milliony-dollarov/",
+      "title": "В России оценили шансы введения санкций новыми властями Сербии",
+      "link": "https://lenta.ru/news/2026/12/21/rastegev-02/",
       "date": "Tue, 22 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/22/08/20261222085939951/pic_193c05b1f2c9714d98b8cd1625920b8a.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/21/15/20261221155637036/pic_0456636c2c75fe1e9d8bb2161dee1aa2.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "В Москве поднялся уровень воды",
-      "link": "https://lenta.ru/news/2026/12/22/v-moskve-podnyalsya-uroven-vody/",
+      "title": "Российский автокластер запустил испытания алюминиевых профилей",
+      "link": "https://lenta.ru/news/2026/12/22/rossiyskiy-avtoklaster-zapustil-ispytaniya-alyuminievyh-profiley/",
       "date": "Tue, 22 Dec 2026",
       "description": "",
       "image": "https://icdn.lenta.ru/assets/webpack/images/lenta_og.8735b949.png"
@@ -456,92 +456,92 @@
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Глава МИД Польши назвал ошибку западных стран в конфликте на Украине",
-      "link": "https://lenta.ru/news/2026/12/22/glava-mid-polshi-nazval-oshibku-zapadnyh-stran-v-konflikte-na-ukraine/",
+      "title": "В Харьковской области начали прятать детей от украинских властей",
+      "link": "https://lenta.ru/news/2026/12/22/v-harkovskoy-oblasti-nachali-pryatat-detey-ot-ukrainskih-vlastey/",
       "date": "Tue, 22 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/22/08/20261222084827241/pic_567e8c26092fea034798dc6237064762.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/22/10/20261222105811984/pic_57e147865577df73871e996456cbc896.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Мерц сделал прогноз по урегулированию конфликта на Украине",
-      "link": "https://lenta.ru/news/2026/12/22/merts-sdelal-prognoz-po-uregulirovaniyu-konflikta-na-ukraine/",
+      "title": "Риски массовых увольнений в России из-за ИИ оценили",
+      "link": "https://lenta.ru/news/2026/12/22/riski-massovyh-uvolneniy-v-rossii-iz-za-ii-otsenili/",
       "date": "Tue, 22 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/22/08/20261222084711447/pic_a4fbc22af19a8d2c7a927e31d5696e69.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/22/10/20261222104344572/pic_798001f023d7e85817b269effe3b3a9b.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Еврокомиссия поставила условие обсуждения безопасности Европы с Россией",
-      "link": "https://lenta.ru/news/2026/12/22/evrokomissiya-postavila-uslovie-obsuzhdeniya-bezopasnosti-evropy-s-rossiey/",
+      "title": "Популярный овощ оказался помощником в борьбе с лишним весом",
+      "link": "https://lenta.ru/news/2026/12/22/populyarnyy-ovosch-okazalsya-pomoschnikom-v-borbe-s-lishnim-vesom/",
       "date": "Tue, 22 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/22/08/20261222084627593/pic_71e7ce9d451957e99c52c28e4e97eb70.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/22/10/20261222101505669/pic_ec27f034e0dad5a40f87a4fd3d25bc3b.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Бывший муж Лерчек погасил гигантский штраф",
-      "link": "https://lenta.ru/news/2026/12/22/byvshiy-muzh-lerchek-pogasil-gigantskiy-shtraf/",
+      "title": "Раскрыт маршрут атаки ВСУ на Россию",
+      "link": "https://lenta.ru/news/2026/12/22/raskryt-marshrut-ataki-vsu-na-rossiyu/",
       "date": "Tue, 22 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/22/08/20261222084301826/pic_123dbc640d83d57be053431cff6080e5.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/22/10/20261222105203011/pic_b756d2a4abbd4174ead5ccef843c8604.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "Замминистра промышленности Алтайского края стал управленец с опытом курирования оборонки",
-      "link": "https://www.amic.ru/news/zamministra-promyshlennosti-altayskogo-kraya-stal-upravlenec-s-opytom-kurirovaniya-oboronki-599294",
+      "title": "В Горно‑Алтайске водитель иномарки проехал на красный и врезался в автобус",
+      "link": "https://www.amic.ru/news/v-gornoaltayske-voditel-inomarki-proehal-na-krasnyy-i-vrezalsya-v-avtobus-599300",
       "date": "Tue, 22 Dec 2026",
-      "description": "Соответствующее распоряжение подписал губернатор Виктор Томенко 22 декабря",
-      "image": "https://www.amic.ru/images/news/news/574471_size2.jpg"
+      "description": "Мужчина за рулем Volkswagen Polo был пьян",
+      "image": "https://www.amic.ru/images/news/news/599300_size2.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "В Барнауле пройдут \"Вечера в опере\" с хитами советской эстрады и популярными мелодиями",
-      "link": "https://www.amic.ru/news/v-barnaule-proydut-vechera-v-opere-s-hitami-sovetskoy-estrady-i-populyarnymi-melodiyami-599289",
+      "title": "С 1 января надбавку к пенсии за сельский стаж начнут назначать автоматически",
+      "link": "https://www.amic.ru/news/s-1-yanvarya-nadbavku-k-pensii-za-selskiy-stazh-nachnut-naznachat-avtomaticheski-599299",
       "date": "Tue, 22 Dec 2026",
-      "description": "Встретьте Новый год с филармонией",
-      "image": "https://www.amic.ru/images/news/news/599289_size2.jpg"
+      "description": "Соцфонд будет получать сведения о сельском стаже граждан от работодателей из числа агропредприятий и из архивов",
+      "image": "https://www.amic.ru/images/news/news/538369_size2.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "В Госдуме напомнили о наказании за продажу пиротехники несовершеннолетним",
-      "link": "https://www.amic.ru/news/v-gosdume-napomnili-o-nakazanii-za-prodazhu-pirotehniki-nesovershennoletnim-599290",
+      "title": "Россиянам перечислили навязанные услуги в квитанциях ЖКХ, за которые можно не платить",
+      "link": "https://www.amic.ru/news/rossiyanam-perechislili-navyazannye-uslugi-v-kvitanciyah-zhkh-za-kotorye-mozhno-ne-platit-599298",
       "date": "Tue, 22 Dec 2026",
-      "description": "Продажа пиротехники детям запрещена законом — и продавцу грозит штраф",
-      "image": "https://www.amic.ru/images/news/news/595811_size2.jpg"
+      "description": "Управляющие компании нередко включают в платежки навязанные услуги — например, радиоточку, общедомовую антенну, охрану и т. п.",
+      "image": "https://www.amic.ru/images/news/news/578919_size2.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "На Алтае \"нечестный ювелир\" похитил у женщины золото и уехал на вахту",
-      "link": "https://www.amic.ru/news/na-altae-nechestnyy-yuvelir-pohitil-u-zhenschiny-zoloto-i-uehal-na-vahtu-599287",
+      "title": "ИИ-профориентолог появится в российских школах в 2027 году",
+      "link": "https://www.amic.ru/news/ii-proforientolog-poyavitsya-v-rossiyskih-shkolah-v-2027-godu-599296",
       "date": "Tue, 22 Dec 2026",
-      "description": "Изготовленные обручальные кольца оказались гораздо легче по весу",
-      "image": "https://www.amic.ru/images/news/news/589674_size2.jpg"
+      "description": "Система на основе искусственного интеллекта будет анализировать интересы, склонности и результаты учеников и подсказывать подходящ",
+      "image": "https://www.amic.ru/images/news/news/523304_size2.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "Российским пенсионерам хотят выплачивать по пять тысяч рублей перед Новым годом",
-      "link": "https://www.amic.ru/news/rossiyskim-pensioneram-hotyat-vyplachivat-po-pyat-tysyach-rubley-pered-novym-godom-599286",
+      "title": "В России предложили абсолютный запрет продажи вейпов и жидкостей к ним",
+      "link": "https://www.amic.ru/news/v-rossii-predlozhili-absolyutnyy-zapret-prodazhi-veypov-i-zhidkostey-k-nim-599295",
       "date": "Tue, 22 Dec 2026",
-      "description": "Деньги предложили перечислять на карту перед праздниками или сразу после них",
-      "image": "https://www.amic.ru/images/news/news/597405_size2.jpg"
+      "description": "Доля контрафактной продукции на российском рынке вейпов достигает 80%",
+      "image": "https://www.amic.ru/images/news/news/596506_size2.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "Многодетная семья из Новосибирской области выиграла суд за жилье после пожара",
-      "link": "https://www.amic.ru/news/mnogodetnaya-semya-iz-novosibirskoy-oblasti-vyigrala-sud-za-zhile-posle-pozhara-599285",
+      "title": "Онищенко рассекретил главный способ остановить рост ожирения в России",
+      "link": "https://www.amic.ru/news/onischenko-rassekretil-glavnyy-sposob-ostanovit-rost-ozhireniya-v-rossii-599292",
       "date": "Tue, 22 Dec 2026",
-      "description": "В ходе разбирательства чиновники проверяли даже переводы бабушки на памперсы, а покупку авто у родственников сочли подозрительной",
-      "image": "https://www.amic.ru/images/news/news/556794_size2.jpg"
+      "description": "Эксперт указал на потерю культуры питания и влияние рафинированных продуктов и фастфуда",
+      "image": "https://www.amic.ru/images/news/news/586245_size2.jpg"
     }
   ]
 }
