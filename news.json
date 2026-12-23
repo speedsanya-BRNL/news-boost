@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23 21:01",
+  "updated": "2026-12-23 23:01",
   "categories": [
     "Мир",
     "Европа",
@@ -15,118 +15,127 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "В Дудинке восстанавливают отопление в 20 домах",
-      "link": "https://tass.ru/obschestvo/28447531",
+      "title": "На Украине в 2027 году ожидают обвала производства железорудной продукции",
+      "link": "https://tass.ru/mezhdunarodnaya-panorama/28447993",
       "date": "Wed, 23 Dec 2026",
-      "description": "Задействованы более 90 специалистов",
+      "description": "Главными причинами кризиса, кроме повреждения оборудования, стали экономические факторы",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "В Казахстане перекрыли канал, по которому за рубеж вывезли дизель на $6,5 млн",
-      "link": "https://tass.ru/proisshestviya/28447507",
+      "title": "Лесная техника с разработанными в Поморье агрегатами успешно прошла испытания",
+      "link": "https://tass.ru/ekonomika/28447901",
       "date": "Wed, 23 Dec 2026",
-      "description": "Сотрудникам МВД республики удалось проследить всю цепочку - от закупки дизельного топлива на местных АЗС до его реализации на терр",
+      "description": "Модули и электронная система управления разработаны и изготавливаются в Архангельской области группой компаний \"Трактородеталь\"",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "В Карелии мошенники пытаются выманить данные семей участников СВО",
-      "link": "https://tass.ru/obschestvo/28447515",
+      "title": "В Китае на территории предприятия произошел взрыв",
+      "link": "https://tass.ru/proisshestviya/28447955",
       "date": "Wed, 23 Dec 2026",
-      "description": "Они представляются сотрудниками администрации главы региона и и приглашают членов семей бойцов на церемонию вручения наград",
+      "description": "После детонации начался сильный пожар, ударной волной выбило стекла в нескольких близлежащих зданиях, сообщило Центральное телевид",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Хоккеист \"Спартака\" Комтуа оштрафован за драку",
-      "link": "https://tass.ru/sport/28447523",
+      "title": "Путин вручил онкологу Каприну звезду Героя Труда",
+      "link": "https://tass.ru/obschestvo/28447987",
       "date": "Wed, 23 Dec 2026",
       "description": "",
-      "image": ""
+      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20251016/8529905.jpg"
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "В Чувашии осудили иностранца за попытку провоза в Татарстан 20 кг наркотиков",
-      "link": "https://tass.ru/proisshestviya/28447499",
+      "title": "Путин пообещал Борису Эйфману, что здание театра танцев построят уже в новом году",
+      "link": "https://tass.ru/kultura/28447977",
       "date": "Wed, 23 Dec 2026",
-      "description": "Его приговорили к 8,5 года колонии",
-      "image": ""
+      "description": "",
+      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20251016/8529899.jpg"
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Заключившему сделку со следствием сооснователю Finiko продлили арест",
-      "link": "https://tass.ru/proisshestviya/28447495",
+      "title": "Путин вручил звезду Героя Труда мэру Москвы Сергею Собянину",
+      "link": "https://tass.ru/politika/28447983",
       "date": "Wed, 23 Dec 2026",
-      "description": "Марат Сабиров признал вину по делу о хищении денег у вкладчиков",
-      "image": ""
+      "description": "",
+      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20251016/8529903.jpg"
     },
     {
       "region": "Мир",
       "source": "BBC World",
-      "title": "Trump confirms deal to sell historic property near White House to his library foundation",
-      "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-      "date": "Wed, 23 Dec 2026",
-      "description": "Critics say the $25m price tag is a fraction of the site's value, but the Trump administration says it followed the law.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb18/live/1f293ae0-fe5f-11f1-87cb-bf3be5f69e8b.jpg"
-    },
-    {
-      "region": "Мир",
-      "source": "BBC World",
-      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-      "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-      "date": "Wed, 23 Dec 2026",
-      "description": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8bb3/live/841edd70-fe9a-11f1-b462-6bbda1ac84cb.jpg"
-    },
-    {
-      "region": "Мир",
-      "source": "BBC World",
-      "title": "Russian strikes kill at least 14 in Ukraine on eve of Christmas ceasefire",
+      "title": "В результате российских ударов в Украине погибли по меньшей мере 14 человек по мере приближения рождественского прекращения огня",
       "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
       "date": "Wed, 23 Dec 2026",
-      "description": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
+      "description": "Среди убитых - мать и две ее дочери в Запорожье, поскольку в результате продолжительной атаки на Киев были отключены электроэнергия для тысяч людей.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c1ad/live/0e0c1990-fed1-11f1-83aa-1be806eb3ef7.jpg"
     },
     {
       "region": "Мир",
       "source": "BBC World",
-      "title": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
+      "title": "Голливуд вспоминает «необыкновенного» Клинта Иствуда после смерти в возрасте 96 лет",
+      "link": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
+      "date": "Wed, 23 Dec 2026",
+      "description": "Арнольд Шварценеггер входит в число голливудских звезд, отдающих дань уважения знаменитому актеру и режиссеру.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9895/live/db09fee0-fee4-11f1-9964-5fae67907ab3.jpg"
+    },
+    {
+      "region": "Мир",
+      "source": "BBC World",
+      "title": "Сторонники «Хезболлы» препятствуют доступу в аэропорт Бейрута из-за усиления протестов",
+      "link": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
+      "date": "Wed, 23 Dec 2026",
+      "description": "Протестующие в Бейруте перекрывают дороги, препятствуя доступу к городскому аэропорту, в ходе демонстраций против разоружения \"Хизбаллы\"",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3344/live/25e24000-febb-11f1-b629-6b90790b66f4.jpg"
+    },
+    {
+      "region": "Мир",
+      "source": "BBC World",
+      "title": "В отчете говорится, что внутренние ИИ-агенты Anthropic могут обмануть средства контроля безопасности",
+      "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+      "date": "Wed, 23 Dec 2026",
+      "description": "Независимые исследователи говорят, что уязвимость является теоретической, но если принять меры, это может увеличить потенциальную будущую «катастрофу» ИИ r",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/585e/live/b37ec420-fed3-11f1-857b-116d6e26972c.jpg"
+    },
+    {
+      "region": "Мир",
+      "source": "BBC World",
+      "title": "Студенческое движение Сербии наконец согласилось с выбором премьер-министра через два месяца после свержения Вучича",
       "link": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
       "date": "Wed, 23 Dec 2026",
-      "description": "As former governor of the National Bank of Serbia, Dejan Šoškić is one of very few from the Student List with experience of runnin",
+      "description": "Деян Шошкич, бывший председатель Национального банка Сербии, является одним из немногих в студенческом списке, имеющих опыт работы",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/31b9/live/90489140-fe36-11f1-b462-6bbda1ac84cb.jpg"
     },
     {
       "region": "Мир",
       "source": "BBC World",
-      "title": "Dozens killed in second deadly mudslide in Peru in a week",
-      "link": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
+      "title": "Нет немедленного плана дальнейших военных действий в Иране, заявил Трамп после встречи в Айзенкоте",
+      "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
       "date": "Wed, 23 Dec 2026",
-      "description": "The mudslides come during increased rain and flooding linked to this year's strongest-ever El Niño phenomenon.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d3d2/live/ee85bb30-fe26-11f1-857b-116d6e26972c.jpg"
-    },
-    {
-      "region": "Мир",
-      "source": "BBC World",
-      "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
-      "link": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
-      "date": "Wed, 23 Dec 2026",
-      "description": "Kenya has had a total of nine cases and two deaths, all linked to the first infection.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b22a/live/43ede250-fec2-11f1-b629-6b90790b66f4.png"
+      "description": "На своей первой встрече с президентом США новый премьер-министр Израиля назвал Трампа «лучшим другом Израиля».",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8bb3/live/841edd70-fe9a-11f1-b462-6bbda1ac84cb.jpg"
     },
     {
       "region": "Европа",
       "source": "DW Европа",
-      "title": "DW",
+      "title": "ДВ",
       "link": "https://www.dw.com/russian/?maca=rus-rss-ru-eu-4384-rdf",
+      "date": "2026-12-23T15:29",
+      "description": "Новости, аналитика и услуги из Германии и Европы – на 30 языках",
+      "image": ""
+    },
+    {
+      "region": "Европа",
+      "source": "DW Европа",
+      "title": "Еврокомиссия намерена ужесточить визовые ограничения для Грузии",
+      "link": "https://www.dw.com/ru/еврокомиссия-намерена-ужесточить-визовые-ограничения-для-грузии/a-80286664?maca=rus-rss-ru-eu-4384-rdf",
       "date": "2026-12-23T13:17",
-      "description": "News, Analysis and Service from Germany and Europe - in 30 Languages",
+      "description": "Еврокомиссия намерена продлить на два года приостановку безвизового режима для обладателей грузинских дипломатических, служебных и",
       "image": ""
     },
     {
@@ -166,171 +175,162 @@
       "image": ""
     },
     {
-      "region": "Европа",
-      "source": "DW Европа",
-      "title": "В ЕС вырос объем СПГ из РФ перед вступлением в силу запрета на закупки",
-      "link": "https://www.dw.com/ru/в-ес-вырос-объем-спг-из-рф-перед-вступлением-в-силу-запрета-на-закупки/a-80282513?maca=rus-rss-ru-eu-4384-rdf",
-      "date": "2026-12-22T22:12",
-      "description": "Незадолго до вступления в силу запрета на ввоз в ЕС российского СПГ, намеченного на 1 января 2027 года, в Евросоюзе фиксируют резк",
-      "image": ""
+      "region": "США",
+      "source": "NPR News",
+      "title": "Репортер, опубликовавший историю Эпштейна, обсуждает Закон II о прозрачности файлов Эпштейна",
+      "link": "https://www.npr.org/2026/12/23/nx-s1-6088943/julie-k-brown-jeffrey-epstein-investigation",
+      "date": "Wed, 23 Dec 2026",
+      "description": "Репортаж Джули К. Браун в Miami Herald привел к аресту Джеффри Эпштейна в 2019 году за торговлю людьми в целях сексуальной эксплуатации. Она говорит: «Эпштейн»",
+      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6088943"
     },
     {
       "region": "США",
       "source": "NPR News",
-      "title": "Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel",
+      "title": "Писатель Уильям Кеннеди, сделавший Олбани своей музой, умер в возрасте 98 лет",
+      "link": "https://www.npr.org/2026/12/23/511471769/william-kennedy-dead",
+      "date": "Wed, 23 Dec 2026",
+      "description": "За свою семидесятилетнюю карьеру Уильям Кеннеди внес свой родной город Олбани, штат Нью-Йорк, на литературную карту. Автор Ножек",
+      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=511471769"
+    },
+    {
+      "region": "США",
+      "source": "NPR News",
+      "title": "Трамп и Айзенкот сигнализируют о новом подходе к войне. И чего ожидать от отпуска",
       "link": "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel",
       "date": "Wed, 23 Dec 2026",
-      "description": "Trump and Eisenkot say they don&apos;t plan to strike Iran any time soon. And, a major winter storm will complicate what FAA says",
+      "description": "Трамп и Айзенкот заявляют, что не планируют в ближайшее время наносить удары по Ирану. А сильный зимний шторм усложнит то, что говорит ФАУ",
       "image": "undefined"
     },
     {
       "region": "США",
       "source": "NPR News",
-      "title": "AI toys this Christmas? Not so fast, Santa. Experts say they&apos;re a bad idea",
-      "link": "https://www.npr.org/2026/12/23/nx-s1-6088076/ai-toys-common-sense-media-child-development",
-      "date": "Wed, 23 Dec 2026",
-      "description": "A new survey finds most parents are uncomfortable with AI toys claiming to be their child&apos;s friend and confidante. Meanwhile,",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/9504x6336+0+0/resize/9504x6336!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F69%2Ff3%2Fc98f86254e76a50bcabf12b209e5%2Fdsc07249.jpeg"
-    },
-    {
-      "region": "США",
-      "source": "NPR News",
-      "title": "Senate Democrats ask watchdog to probe the integrity of U.S. statistics under Trump",
-      "link": "https://www.npr.org/2026/12/23/nx-s1-6089069/gao-data-integrity-labor-statistics-census",
-      "date": "Wed, 23 Dec 2026",
-      "description": "Some Senate Democrats are asking the Government Accountability Office to review the integrity of U.S. jobs numbers, census data an",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5351x3566+0+0/resize/5351x3566!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F31%2F99%2F62fb40544b95bb75865313469c58%2Fgettyimages-2296771994.jpg"
-    },
-    {
-      "region": "США",
-      "source": "NPR News",
-      "title": "Trump upended education in America. What can a new Congress do about it?",
+      "title": "Трамп перевернул систему образования в Америке. Что может сделать с этим новый Конгресс?",
       "link": "https://www.npr.org/2026/12/23/nx-s1-6044234/trump-education-department-democrat-controlled-congress",
       "date": "Wed, 23 Dec 2026",
-      "description": "Here&apos;s what has happened to federal education policy in the last two years and what a Democratic Congress can — and in some c",
+      "description": "Вот что произошло с федеральной политикой в ​​области образования за последние два года и что может сделать Демократический Конгресс – и в некоторых случаях",
       "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x2000+0+0/resize/3000x2000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F7e%2F7d%2Fd096aedb435c9556a50fc5940959%2Ffull-illustration-npr-education.jpg"
     },
     {
       "region": "США",
       "source": "NPR News",
-      "title": "Before patients can get psychedelics, the DEA has to relax its regulations",
-      "link": "https://www.npr.org/2026/12/23/nx-s1-6088899/psilocybin-mdma-dea-schedule",
+      "title": "Игрушки с искусственным интеллектом в это Рождество? Не так быстро, Санта. Эксперты говорят, что это плохая идея",
+      "link": "https://www.npr.org/2026/12/23/nx-s1-6088076/ai-toys-common-sense-media-child-development",
       "date": "Wed, 23 Dec 2026",
-      "description": "Psilocybin could soon come to market as an approved medical treatment, but many restrictions on the substance could remain.",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fb0%2F24%2F7916ac214b89b0c171e17c3dca97%2Fgettyimages-2198739378.jpg"
+      "description": "Новое исследование показало, что большинству родителей не нравится, когда игрушки с искусственным интеллектом претендуют на звание друга и доверенного лица их ребенка. Между тем,",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/9504x6336+0+0/resize/9504x6336!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F69%2Ff3%2Fc98f86254e76a50bcabf12b209e5%2Fdsc07249.jpeg"
     },
     {
       "region": "США",
       "source": "NPR News",
-      "title": "Women are becoming grandmothers later. What that means for families",
-      "link": "https://www.npr.org/2026/12/23/nx-s1-6060467/women-grandmothers-older-families-childcare",
+      "title": "Демократы в Сенате просят надзорный орган проверить достоверность статистики США при Трампе",
+      "link": "https://www.npr.org/2026/12/23/nx-s1-6089069/gao-data-integrity-labor-statistics-census",
       "date": "Wed, 23 Dec 2026",
-      "description": "New research finds older grandmotherhood can mean less time to help care for grandkids and share family history. It&apos;s happeni",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3832x5109+0+0/resize/3832x5109!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F71%2F47%2F69fe4b914e249d6c72234de4a0e7%2Fimg-5926.jpg"
+      "description": "Некоторые демократы в Сенате просят Счетную палату правительства проверить достоверность данных о количестве рабочих мест в США, данных переписи населения и",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5351x3566+0+0/resize/5351x3566!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F31%2F99%2F62fb40544b95bb75865313469c58%2Fgettyimages-2296771994.jpg"
     },
     {
       "region": "Азия",
       "source": "Straits Times",
-      "title": "US chip blacklist widens to second-tier firms, testing Asia’s data-centre hubs",
+      "title": "В Японии у мужчины украли сумку с почти 1 миллионом долларов",
+      "link": "https://www.straitstimes.com/asia/east-asia/man-robbed-of-bag-containing-nearly-1-million-on-street-in-japan",
+      "date": "Wed, 23 Dec 2026",
+      "description": "Его ударили по голове предметом, похожим на стержень, и, очевидно, обрызгали каким-то веществом.",
+      "image": ""
+    },
+    {
+      "region": "Азия",
+      "source": "Straits Times",
+      "title": "Кувейт арестовал двух подозреваемых в причастности к заговору «Исламского государства» и «Аль-Каиды»",
+      "link": "https://www.straitstimes.com/asia/kuwait-arrests-two-suspects-over-islamic-state-al-qaeda-plots",
+      "date": "Wed, 23 Dec 2026",
+      "description": "23 декабря – Кувейт заявил в среду, что его служба государственной безопасности предотвратила два заговора боевиков и арестовала двух граждан с",
+      "image": ""
+    },
+    {
+      "region": "Азия",
+      "source": "Straits Times",
+      "title": "Узбекистан заключил в тюрьму бывшего главу службы безопасности за коррупцию, говорится в докладе",
+      "link": "https://www.straitstimes.com/asia/uzbekistan-jails-former-security-service-chief-for-corruption-report-says",
+      "date": "Wed, 23 Dec 2026",
+      "description": "ТАШКЕНТ, 23 декабря – Узбекский военный суд приговорил бывшего главу госбезопасности Абдусалома Азизова к 15 годам лишения свободы по обвинению",
+      "image": ""
+    },
+    {
+      "region": "Азия",
+      "source": "Straits Times",
+      "title": "Черный список чипов США расширяется и включает в себя фирмы второго эшелона, тестирующие центры обработки данных в Азии",
       "link": "https://www.straitstimes.com/asia/us-chip-blacklist-widens-to-second-tier-firms-testing-asias-data-centre-hubs",
       "date": "Wed, 23 Dec 2026",
-      "description": "Asian chip ecosystem feel the heat as Washington pushes Asian hubs to vet who rents AI compute",
+      "description": "Азиатская экосистема чипов испытывает накал страстей, поскольку Вашингтон заставляет центры региона проверять, кто арендует компьютеры с искусственным интеллектом.",
       "image": ""
     },
     {
       "region": "Азия",
       "source": "Straits Times",
-      "title": "Sarawak government suspends e-payments due to cybersecurity concerns",
+      "title": "Правительство Саравака приостанавливает электронные платежи из-за проблем с кибербезопасностью",
       "link": "https://www.straitstimes.com/asia/se-asia/sarawak-government-suspends-e-payments-due-to-cybersecurity-concerns",
       "date": "Wed, 23 Dec 2026",
-      "description": "In the meantime, payments for services can be made using cash and cheque.",
+      "description": "При этом оплату услуг можно производить наличными и чеками.",
       "image": ""
     },
     {
       "region": "Азия",
       "source": "Straits Times",
-      "title": "Why Japan’s chip industry heavyweights are reeling from proposed US curbs",
+      "title": "Почему тяжеловесы японской индустрии микросхем недовольны предложенными США ограничениями",
       "link": "https://www.straitstimes.com/asia/east-asia/why-japans-chip-industry-heavyweights-are-reeling-from-proposed-us-curbs",
       "date": "Wed, 23 Dec 2026",
-      "description": "US chip export bill threatens unilateral rules on allies, rattling Tokyo and its firms.",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Straits Times",
-      "title": "China expels ex-Chongqing mayor, cites corruption, 'political' books",
-      "link": "https://www.straitstimes.com/asia/china-expels-ex-chongqing-mayor-cites-corruption-political-books",
-      "date": "Wed, 23 Dec 2026",
-      "description": "BEIJING, Dec 23 - China has expelled Hu Henghua, former mayor of the southwestern megacity of Chongqing, from the Communist Party",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Straits Times",
-      "title": "Kingmaker Sarawak’s GPS walks a delicate line after BN exits Anwar’s government",
-      "link": "https://www.straitstimes.com/asia/se-asia/kingmaker-sarawaks-gps-walks-a-delicate-line-after-bns-exit-from-anwars-government",
-      "date": "Wed, 23 Dec 2026",
-      "description": "GPS backs Anwar for now, but a resurgent BN could complicate its political calculations.",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Straits Times",
-      "title": "Cathay Pacific cuts fuel surcharges for second time in December as jet fuel prices ease",
-      "link": "https://www.straitstimes.com/asia/east-asia/cathay-pacific-cuts-fuel-surcharges-for-second-time-in-dec-as-jet-fuel-prices-ease",
-      "date": "Wed, 23 Dec 2026",
-      "description": "Surge on long-haul flights will fall about 18% to HK$975 (S$162) per sector.",
+      "description": "Фирмы сталкиваются с повышенной неопределенностью как в отношении новых продаж, так и в отношении выгодных контрактов на техническое обслуживание после того, как Билл очистил Конгресс.",
       "image": ""
     },
     {
       "region": "Китай",
       "source": "CGTN Китай",
-      "title": "Chinese FM calls on EU to view China objectively, rationally",
+      "title": "Министр иностранных дел Китая призывает ЕС смотреть на Китай объективно и рационально",
       "link": "https://news.cgtn.com/news/2026-12-22/Chinese-FM-holds-phone-talks-with-EU-foreign-policy-chief-1T5A2RbZC48/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
       "date": "Tue, 22 Dec 2026",
-      "description": "Chinese Foreign Minister Wang Yi on Tuesday expressed the hope that the European Union (EU) will view China objectively and ration",
+      "description": "Министр иностранных дел Китая Ван И во вторник выразил надежду, что Европейский Союз (ЕС) будет смотреть на Китай объективно и нормировать",
       "image": "https://news.cgtn.com/news/2026-12-22/Chinese-FM-holds-phone-talks-with-EU-foreign-policy-chief-1T5A2RbZC48/img/652f62dd71bd4241abbd4aa8d24b81c5/652f62dd71bd4241abbd4aa8d24b81c5-1280.png"
     },
     {
       "region": "Китай",
       "source": "CGTN Китай",
-      "title": "Why thousands of fans are going wild for China’s amateur football",
+      "title": "Почему тысячи болельщиков сходят с ума от любительского футбола Китая",
       "link": "https://newsus.cgtn.com/news/2026-12-23/Why-thousands-of-fans-are-going-wild-for-China-s-amateur-football-1T4pbugjNeM/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
       "date": "Tue, 22 Dec 2026",
-      "description": "China’s amateur football players are drawing massive crowds, fueling local economies and uniting communities.",
+      "description": "Китайские футболисты-любители собирают огромные толпы людей, подпитывают местную экономику и объединяют сообщества.",
       "image": "https://newsus.cgtn.com/news/2026-12-23/Why-thousands-of-fans-are-going-wild-for-China-s-amateur-football-1T4pbugjNeM/img/347868c1b70c473eadabbfbc52c058cd/347868c1b70c473eadabbfbc52c058cd-1280.jpeg"
     },
     {
       "region": "Китай",
       "source": "CGTN Китай",
-      "title": "China's top legislator pays official goodwill visit to Indonesia",
+      "title": "Главный законодатель Китая совершил официальный визит доброй воли в Индонезию",
       "link": "https://news.cgtn.com/news/2026-12-19/China-s-top-legislator-pays-official-goodwill-visit-to-Indonesia-1SZCsuPhCLu/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
       "date": "Sat, 19 Dec 2026",
-      "description": "At the invitation of Puan Maharani, speaker of Indonesia's House of Representatives, China's top legislator Zhao Leji paid an offi",
+      "description": "По приглашению Пуана Махарани, спикера Палаты представителей Индонезии, главный законодатель Китая Чжао Лецзи выплатил должное",
       "image": "https://news.cgtn.com/news/2026-12-19/China-s-top-legislator-pays-official-goodwill-visit-to-Indonesia-1SZCsuPhCLu/img/77fbbd532d424b2ca1b5a456cabcaae6/77fbbd532d424b2ca1b5a456cabcaae6-750.png"
     },
     {
       "region": "Китай",
       "source": "CGTN Китай",
-      "title": "CGTN's Within the Turning Tide: The New Wave",
+      "title": "CGTN на переломе: Новая волна",
       "link": "https://news.cgtn.com/news/2026-12-19/CGTN-s-Within-the-Turning-Tide-The-New-Wave-1SYoLjzmiEE/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
       "date": "Fri, 18 Dec 2026",
-      "description": "CGTN Documentary presents \"The New Wave,\" the second episode of Within the Turning Tide, a three-episode series capturing the wisd",
+      "description": "Документальный фильм CGTN представляет «Новую волну», второй эпизод сериала «В повороте», трехсерийного сериала, отражающего мудрость",
       "image": "https://video.cgtn.com/news/2026-12-19/CGTN-s-Within-the-Turning-Tide-The-New-Wave-1SYoLjzmiEE/video/wu_1ka3s0re6m8u141lcge1b18pf3a/wu_1ka3s0re6m8u141lcge1b18pf3a-1920.jpg"
     },
     {
       "region": "Китай",
       "source": "CGTN Китай",
-      "title": "China Weekly News Quiz: December 14-20, 2026",
+      "title": "Викторина по еженедельным новостям Китая: 14–20 декабря 2026 г.",
       "link": "https://news.cgtn.com/news/2026-12-20/China-Weekly-News-Quiz-December-14-20-2026-1T1H1OK3cQM/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
       "date": "Sun, 20 Dec 2026",
-      "description": "Do you know what happened in China last week? Take our weekly news quiz to test your knowledge and get up to speed on the latest d",
+      "description": "Знаете ли вы, что произошло в Китае на прошлой неделе? Пройдите нашу еженедельную викторину, чтобы проверить свои знания и быть в курсе последних новостей",
       "image": "https://news.cgtn.com/news/2026-12-20/China-Weekly-News-Quiz-December-14-20-2026-1T1H1OK3cQM/img/1b2e4e9f6fbc4a25924cdf61bd09286b/1b2e4e9f6fbc4a25924cdf61bd09286b-1280.jpeg"
     },
     {
       "region": "Китай",
       "source": "CGTN Китай",
-      "title": "China says all sides in coordination for 3rd China-Central Asia Summit",
+      "title": "Китай заявил, что все стороны координируют свои действия на третьем саммите Китай-Центральная Азия",
       "link": "https://news.cgtn.com/news/2026-12-22/China-says-all-sides-in-coordination-for-3rd-China-Central-Asia-Summit-1T5c7HkE9fq/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
       "date": "Tue, 22 Dec 2026",
       "description": "",
@@ -339,155 +339,191 @@
     {
       "region": "Таиланд",
       "source": "The Thaiger",
-      "title": "5 things foreigners miss about Thailand, from QR codes to 7-Eleven",
+      "title": "5 вещей, которые иностранцы упускают из виду в Таиланде: от QR-кодов до 7-Eleven",
       "link": "https://thethaiger.com/hot-news/tourism/what-foreigners-miss-about-thailand-qr-codes-7-eleven",
       "date": "Wed, 23 Dec 2026",
-      "description": "The things foreigners miss about Thailand after they fly home are rarely the beaches or the temples. Going by the travellers who p",
+      "description": "После прилета домой иностранцы редко скучают по пляжам или храмам. Проходя мимо путешественников, которые п",
       "image": "https://thethaiger.com/wp-content/uploads/2026/12/what-foreigners-miss-about-thailand-everyday-conveniences.jpg"
     },
     {
       "region": "Таиланд",
       "source": "The Thaiger",
-      "title": "Avengers: Doomsday’s opening song has an old Thai version few expats know",
+      "title": "«Мстители: вступительная песня «Судного дня» имеет старую тайскую версию, о которой знают немногие эмигранты",
       "link": "https://thethaiger.com/thai-life/entertainment/avengers-doomsday-song-the-end-of-the-world-thai-version-sin-rak-sin-lok",
       "date": "Wed, 23 Dec 2026",
-      "description": "The 1962 heartbreak ballad that opens Avengers: Doomsday has a Thai life most foreign moviegoers know nothing about. As Sin Rak Si",
+      "description": "В балладе о разбитом сердце 1962 года, открывающей фильм «Мстители: Судный день», есть тайская жизнь, о которой большинство иностранных кинозрителей ничего не знают. Ас Син Рак Си",
       "image": "https://thethaiger.com/wp-content/uploads/2026/12/cover_eotw.jpg"
     },
     {
       "region": "Таиланд",
       "source": "The Thaiger",
-      "title": "A $4 toll left two tourists walking the last stretch to Siem Reap airport",
+      "title": "Из-за платы за проезд в размере 4 долларов двое туристов дошли до аэропорта Сиемреапа",
       "link": "https://thethaiger.com/news/world/siem-reap-airport-taxi-tourists-walk-road-toll",
       "date": "Wed, 23 Dec 2026",
-      "description": "A video circulating this week shows a taxi stopping short of Siem Reap Angkor International Airport and leaving two foreign travel",
+      "description": "На видео, распространенном на этой неделе, видно, как такси останавливается у международного аэропорта Сиемреап Ангкор и покидает два зарубежных рейса",
       "image": "https://thethaiger.com/wp-content/uploads/2026/12/siem-reap-airport-taxi-tourists-walk-cover.jpg"
     },
     {
       "region": "Таиланд",
       "source": "The Thaiger",
-      "title": "Where to celebrate Christmas in Koh Samui 2026",
+      "title": "Где встретить Рождество на Самуи 2026",
       "link": "https://thethaiger.com/guides/best-of/things-to-do/where-to-celebrate-christmas-in-koh-samui-2024",
       "date": "Wed, 23 Dec 2026",
-      "description": "How do you imagine Christmas in Koh Samui? Tropical breezes, turquoise waters, and an ocean view that makes even the best snow glo",
+      "description": "Каким вы представляете Рождество на Самуи? Тропический бриз, бирюзовая вода и вид на океан, который делает даже самый лучший снег сияющим",
       "image": "https://thethaiger.com/wp-content/uploads/2024/12/christmas-koh-samui-2026.jpg"
     },
     {
       "region": "Таиланд",
       "source": "The Thaiger",
-      "title": "Chinese man arrested in Pattaya for job scam, swindling 32,000 yuan from Chinese woman",
+      "title": "Китаец арестован в Паттайе за мошенничество с трудоустройством и выманил 32 000 юаней у китаянки",
       "link": "https://thethaiger.com/news/pattaya/chinese-man-arrested-in-pattaya-over-job-scam",
       "date": "Wed, 23 Dec 2026",
-      "description": "A 26 year old Chinese man was arrested in Pattaya after he and accomplices lured a Chinese woman to Thailand with a job offer befo",
+      "description": "26-летний китаец был арестован в Паттайе после того, как он и его сообщники заманили китаянку в Таиланд с предложением о работе",
       "image": "https://thethaiger.com/wp-content/uploads/2026/12/Thaiger-News-Cover-Picture-with-Template-2026-12-23T173843.119.jpg"
     },
     {
       "region": "Таиланд",
       "source": "The Thaiger",
-      "title": "5 things to do in Phuket this weekend (December 25 to 27)",
+      "title": "5 вещей, которые стоит сделать на Пхукете в эти выходные (с 25 по 27 декабря)",
       "link": "https://thethaiger.com/guides/best-of/things-to-do/things-to-do-phuket-december-25-to-27",
       "date": "Wed, 23 Dec 2026",
-      "description": "From a free Christmas Day market in Cherng Talay to Mahmut Orhan at Café del Mar, here are five things to do in Phuket from Decemb",
+      "description": "От бесплатного рождественского рынка в Чернгталай до Махмута Орхана в Café del Mar — вот пять вещей, которыми можно заняться на Пхукете с декабря.",
       "image": "https://thethaiger.com/wp-content/uploads/2026/12/TG-Cover-Template-3.jpg"
     },
     {
       "region": "Таиланд",
       "source": "Khaosod English",
-      "title": "Malaysia excludes 7 Olympic sports from 2027 SEA Games programme",
+      "title": "Малайзия исключила семь олимпийских видов спорта из программы Игр ЮВА 2027 года",
       "link": "https://www.khaosodenglish.com/news/sports/2026/12/23/malaysia-excludes-7-olympic-sports-from-2027-sea-games-programme/",
       "date": "Wed, 23 Dec 2026",
-      "description": "Malaysia has excluded seven Olympic sports from the programme for the 2027 Southeast Asian Games, drawing criticism from Thai spor",
+      "description": "Малайзия исключила семь олимпийских видов спорта из программы Игр Юго-Восточной Азии 2027 года, вызвав критику со стороны тайского спорта",
       "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/SEA0.jpg"
     },
     {
       "region": "Таиланд",
       "source": "Khaosod English",
-      "title": "Chinese man arrested for luring Chinese woman to Thailand with fake job offer and extorting her",
+      "title": "Китаец арестован за то, что заманил китаянку в Таиланд фальшивым предложением о работе и вымогал у нее",
       "link": "https://www.khaosodenglish.com/news/2026/12/23/chinese-man-arrested-for-luring-chinese-woman-to-thailand-with-fake-job-offer-and-extorting-her/",
       "date": "Wed, 23 Dec 2026",
-      "description": "CHONBURI — 23 December 2026, Tourist police arrested a 26-year-old Chinese man, 14 days after a Chinese woman reported being lured",
+      "description": "ЧОНБУРИ — 23 декабря 2026 г. Туристическая полиция арестовала 26-летнего китайца через 14 дней после того, как китаянка сообщила, что ее заманили",
       "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/lure-of-Chinese-woman-web-1_0.jpg"
     },
     {
       "region": "Таиланд",
       "source": "Khaosod English",
-      "title": "Siriraj hospital building to house two rail lines under one roof",
+      "title": "В здании больницы Сирирай под одной крышей разместятся две железнодорожные линии",
       "link": "https://www.khaosodenglish.com/tech/2026/12/23/siriraj-hospital-building-to-house-two-rail-lines-under-one-roof/",
       "date": "Wed, 23 Dec 2026",
-      "description": "A new 15-storey hospital building at Siriraj will house stations for two rail lines, in a first for Thailand, and is expected to h",
+      "description": "В новом 15-этажном здании больницы в Сирирадже разместятся станции двух железнодорожных линий (впервые в Таиланде). Ожидается, что оно будет",
       "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/938250591_1200761672437947_2348911701625183498_n-1.jpg"
     },
     {
       "region": "Таиланд",
       "source": "Khaosod English",
-      "title": "&#8220;Wait for me, babe&#8221;: dealer arrested again just 7 months out of prison",
+      "title": "«Подожди меня, детка»: дилера снова арестовали всего через 7 месяцев после тюрьмы",
       "link": "https://www.khaosodenglish.com/news/2026/12/23/wait-for-me-babe-dealer-arrested-again-just-7-months-out-of-prison/",
       "date": "Wed, 23 Dec 2026",
-      "description": "SUPHAN BURI — 23 December 2026, a young, alleged drug dealer hugged his girlfriend goodbye with the words &#8220;Wait for me, babe",
+      "description": "СУФАН БУРИ — 23 декабря 2026 года, молодой предполагаемый торговец наркотиками обнял свою девушку на прощание со словами: «Подожди меня, детка",
       "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/web-Wait-for-me-babe-2.jpg"
     },
     {
       "region": "Таиланд",
       "source": "Khaosod English",
-      "title": "Indian tourist still missing on day 3 after diving off Koh Sak as search continues",
+      "title": "Индийский турист все еще пропал без вести на третий день после погружения с острова Ко Сак, поиски продолжаются",
       "link": "https://www.khaosodenglish.com/featured/2026/12/23/indian-tourist-still-missing-on-day-3-after-diving-off-koh-sak-as-search-continues/",
       "date": "Wed, 23 Dec 2026",
-      "description": "CHONBURI — 23 December 2026, Rescuers began a third day of searching for a 31-year-old Indian tourist who went missing while scuba",
+      "description": "ЧОНБУРИ — 23 декабря 2026 года Спасатели начали третий день поисков 31-летнего индийского туриста, пропавшего без вести во время подводного плавания",
       "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/Indian-tourist-missing-web-1_0.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Ханретти оценил произвольную программу Трусовой",
-      "link": "https://lenta.ru/news/2026/12/23/hanretti-otsenil-proizvolnuyu-programmu-trusovoy/",
+      "title": "Россиянин преодолел 1300 километров пешком до Москвы ради одного дела",
+      "link": "https://lenta.ru/news/2026/12/23/rossiyanin-preodolel-1300-kilometrov-peshkom-i-dobralsya-do-moskvy/",
       "date": "Wed, 23 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/assets/webpack/images/lenta_og.8735b949.png"
+      "image": "https://icdn.lenta.ru/images/2026/12/23/18/20261223182940446/pic_7d2b5beb2e6d56178b1fb28c9bfeac01.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Россиянам дали неутешительный прогноз по ценам на шаурму",
-      "link": "https://lenta.ru/news/2026/12/23/rossiyanam-dali-neuteshitelnyy-prognoz-po-tsenam-na-shaurmu/",
+      "title": "Наташа Королева отказалась от выступлений в новогоднюю ночь",
+      "link": "https://lenta.ru/news/2026/12/23/natasha-koroleva-otkazalas-ot-vystupleniy-v-novogodnyuyu-noch/",
       "date": "Wed, 23 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/23/16/20261223164445087/pic_d35f58a1ebd1890a99d007f6cb41b42e.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/23/18/20261223185454121/pic_ab9509d6dcae18a39e95b512477feb4a.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "iPhone оказались без защиты",
-      "link": "https://lenta.ru/news/2026/12/23/protect/",
+      "title": "В Москве нашли фекальную елку",
+      "link": "https://lenta.ru/news/2026/12/23/v-moskve-nashli-fekalnuyu-elku/",
       "date": "Wed, 23 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/23/10/20261223101306889/pic_2b2243451979212de238d19ddde45e5e.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/23/18/20261223182920759/pic_f7cbb585f656b26945b7474ea52c4a42.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Раскрыт приговор для бравшей «мертвые души» на бюджет экс-ректора российского вуза",
-      "link": "https://lenta.ru/news/2026/12/23/raskryt-prigovor-dlya-bravshey-mertvye-dushi-na-byudzhet-eks-rektor-rossiyskogo-vuza/",
+      "title": "Звезда «Папиных дочек» объяснила отказ от усыновления",
+      "link": "https://lenta.ru/news/2026/12/23/zvezda-papinyh-dochek-ob-yasnila-otkaz-ot-usynovleniya/",
       "date": "Wed, 23 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/23/15/20261223150835708/pic_ac325bea11c84f666d4487a580fd8ddf.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/23/15/20261223153652214/pic_63bf2272bdf6252f484d48ceca2c319b.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Командир ГУР призвал отправить русскоязычных депутатов Рады в тюрьму",
-      "link": "https://lenta.ru/news/2026/12/23/komandir-gur-prizval-otpravit-russkoyazychnyh-deputatov-rady-v-tyurmu/",
+      "title": "Назван самый популярный железнодорожный маршрут на Кавказе",
+      "link": "https://lenta.ru/news/2026/12/23/nazvan-samyy-populyarnyy-zheleznodorozhnyy-marshrut-na-kavkaze/",
       "date": "Wed, 23 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/23/16/20261223163806667/pic_086bf19c11520e46b779f71cd6296867.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/23/18/20261223182536908/pic_7f240dc27cb677f11145d23cb42090c4.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Жителям российского города запретили смывать туалет",
-      "link": "https://lenta.ru/news/2026/12/23/zhitelyam-rossiyskogo-goroda-zapretili-smyvat-tualet/",
+      "title": "Белоусову доложили о наступлении ВС России в направлении столицы региона Украины",
+      "link": "https://lenta.ru/news/2026/12/23/belousovu-dolozhili-o-nastuplenii-vs-rossii-v-napravlenii-stolitsy-regiona-ukrainy/",
       "date": "Wed, 23 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/23/16/20261223161642299/pic_0bf4ad0c9675a90684e81a39b7b12b7d.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/23/18/20261223184312798/pic_39575b5cb7df9feac2b05cdff6a0a30c.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "Мужчина убил экс-сожительницу металлическим совком в Алтайском крае",
+      "link": "https://www.amic.ru/news/muzhchina-ubil-eks-sozhitelnicu-metallicheskim-sovkom-v-altayskom-krae-599418",
+      "date": "Wed, 23 Dec 2026",
+      "description": "Он ударил женщину во время ссоры",
+      "image": "https://www.amic.ru/images/news/news/562178_size2.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "В Горном Алтае встретили редкого дикого манула",
+      "link": "https://www.amic.ru/news/v-gornom-altae-vstretili-dikogo-manula-599417",
+      "date": "Wed, 23 Dec 2026",
+      "description": "Зверя сняли на видео",
+      "image": "https://www.amic.ru/images/news/news/599417_size2.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "В России предложили ввести уголовное наказание за скручивание пробега авто",
+      "link": "https://www.amic.ru/news/v-rossii-predlozhili-vvesti-ugolovnoe-nakazanie-za-skruchivanie-probega-avto-599422",
+      "date": "Wed, 23 Dec 2026",
+      "description": "Идею выдвинули автодилеры",
+      "image": "https://www.amic.ru/images/news/news/543606_size2.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "Известная фигуристка Алина Загитова объявила о завершении карьеры",
+      "link": "https://www.amic.ru/news/izvestnaya-figuristka-alina-zagitova-obyavila-o-zavershenii-karery-599419",
+      "date": "Wed, 23 Dec 2026",
+      "description": "Но олимпийская чемпионка продолжит выступать в ледовых шоу",
+      "image": "https://www.amic.ru/images/news/news/599419_size2.jpg"
     },
     {
       "region": "Барнаул",
@@ -506,42 +542,6 @@
       "date": "Wed, 23 Dec 2026",
       "description": "Чаще всего жители страны желают мирного неба",
       "image": "https://www.amic.ru/images/news/news/553887_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "В Роспотребнадзоре объяснили, как выбрать качественную сельдь",
-      "link": "https://www.amic.ru/news/v-rospotrebnadzore-obyasnili-kak-vybrat-kachestvennuyu-seld-599415",
-      "date": "Wed, 23 Dec 2026",
-      "description": "Один из признаков — четко выраженный рисунок на спине рыбы",
-      "image": "https://www.amic.ru/images/news/news/581455_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "В январе Солнце приблизится к Земле на минимальное расстояние",
-      "link": "https://www.amic.ru/news/v-yanvare-solnce-priblizitsya-k-zemle-na-minimalnoe-rasstoyanie-599404",
-      "date": "Wed, 23 Dec 2026",
-      "description": "В начале января планета проходит перигелий, а в начале июля достигает наиболее удаленной точки — афелия",
-      "image": "https://www.amic.ru/images/news/news/575130_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "Стали известны топ-20 высокооплачиваемых профессий 2026 года в Алтайском крае",
-      "link": "https://www.amic.ru/news/stali-izvestny-top-20-vysokooplachivaemyh-professiy-2026-goda-v-altayskom-krae-599408",
-      "date": "Wed, 23 Dec 2026",
-      "description": "В рейтинг вошли сварщики и геологи",
-      "image": "https://www.amic.ru/images/news/news/572484_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "Академик спрогнозировал рост заболеваемости гриппом и ОРВИ в 2027 году",
-      "link": "https://www.amic.ru/news/akademik-sprognoziroval-rost-zabolevaemosti-grippom-i-orvi-v-2027-godu-599405",
-      "date": "Wed, 23 Dec 2026",
-      "description": "По его словам, новая волна ОРВИ ожидается после новогодних праздников",
-      "image": "https://www.amic.ru/images/news/news/592303_size2.jpg"
     }
   ]
 }
