@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23 05:00",
+  "updated": "2026-12-23 07:01",
   "categories": [
     "Мир",
     "Европа",
@@ -15,8 +15,8 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "\"Лацио\" в шестой раз выиграл Суперкубок Италии по футболу",
-      "link": "https://tass.ru/sport/28444369",
+      "title": "Ограничения на прием и выпуск самолетов отменили в аэропорту Внуково",
+      "link": "https://tass.ru/ekonomika/28444497",
       "date": "Wed, 23 Dec 2026",
       "description": "",
       "image": ""
@@ -24,26 +24,17 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "ИИ-сервис Notta остановил работу из-за кибератаки на два дня",
-      "link": "https://tass.ru/ekonomika/28444365",
+      "title": "Трамп убежден, что Израиль вернет Сирии принадлежащие ей территории",
+      "link": "https://tass.ru/mezhdunarodnaya-panorama/28444489",
       "date": "Wed, 23 Dec 2026",
-      "description": "Специалисты компании продолжают расследование",
+      "description": "Американский лидер считает, что стороны поладят",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Beta назвало возможного победителя первого тура президентских выборов в Сербии",
-      "link": "https://tass.ru/mezhdunarodnaya-panorama/28444357",
-      "date": "Wed, 23 Dec 2026",
-      "description": "Согласно прогнозу агентства, им может стать кандидат от правящего \"Студенческого списка\" академик Радомир Саичич",
-      "image": ""
-    },
-    {
-      "region": "Мир",
-      "source": "ТАСС",
-      "title": "Площадь пожара в Углегорске выросла до 1,2 тыс. кв. м",
-      "link": "https://tass.ru/proisshestviya/28444367",
+      "title": "Куренков: материальный ущерб от ЧС снизился в 2026 году на 25%",
+      "link": "https://tass.ru/obschestvo/28444487",
       "date": "Wed, 23 Dec 2026",
       "description": "",
       "image": ""
@@ -51,19 +42,28 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "В Оманском заливе США вывели из строя сухогруз под флагом Панамы",
-      "link": "https://tass.ru/mezhdunarodnaya-panorama/28444359",
+      "title": "На Камчатке запустили чат-бот для решения вопросов лекарственного обеспечения",
+      "link": "https://tass.ru/obschestvo/28444485",
       "date": "Wed, 23 Dec 2026",
-      "description": "Судно пыталось пересечь региональные воды после выхода из порта Бендер-Аббаса, сообщили в CENTCOM",
+      "description": "",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Роспотребнадзор порекомендовал проверять туроператоров перед покупкой путевок",
-      "link": "https://tass.ru/obschestvo/28444355",
+      "title": "Sun: особняк футболиста \"Челси\" Палмера ограбили во время матча",
+      "link": "https://tass.ru/proisshestviya/28444475",
       "date": "Wed, 23 Dec 2026",
-      "description": "При заключении договора особое внимание следует обратить на общую стоимость тура в рублях, программу пребывания, маршрут, местонах",
+      "description": "По информации газеты, в доме в тот момент находилась девушка футболиста, которая следила за игрой по телевизору",
+      "image": ""
+    },
+    {
+      "region": "Мир",
+      "source": "ТАСС",
+      "title": "Эксперт Шелементьев рассказал, на какие бриллианты растут цены весь XXI век",
+      "link": "https://tass.ru/ekonomika/28444467",
+      "date": "Wed, 23 Dec 2026",
+      "description": "Речь идет о розовых драгоценных камнях, отметил руководитель Геммологического центра МГУ",
       "image": ""
     },
     {
@@ -73,7 +73,7 @@
       "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
       "date": "Tue, 22 Dec 2026",
       "description": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it fo",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1efe/live/892d88d0-fe44-11f1-a1c3-f32b9e31c188.jpg"
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb18/live/1f293ae0-fe5f-11f1-87cb-bf3be5f69e8b.jpg"
     },
     {
       "region": "Мир",
@@ -100,7 +100,7 @@
       "link": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
       "date": "Tue, 22 Dec 2026",
       "description": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/712f/live/882bfd80-fe27-11f1-83aa-1be806eb3ef7.jpg"
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ced0/live/b602eb20-fe1c-11f1-857b-116d6e26972c.jpg"
     },
     {
       "region": "Мир",
@@ -125,8 +125,17 @@
       "source": "DW Европа",
       "title": "DW",
       "link": "https://www.dw.com/russian/?maca=rus-rss-ru-eu-4384-rdf",
-      "date": "2026-12-22T20:30",
+      "date": "2026-12-22T22:12",
       "description": "News, Analysis and Service from Germany and Europe - in 30 Languages",
+      "image": ""
+    },
+    {
+      "region": "Европа",
+      "source": "DW Европа",
+      "title": "В ЕАЭС призвали Армению к референдуму до декабря 2027 года",
+      "link": "https://www.dw.com/ru/в-еаэс-призвали-армению-к-референдуму-до-декабря-2027-года/a-80282356?maca=rus-rss-ru-eu-4384-rdf",
+      "date": "2026-12-22T20:30",
+      "description": "Владимир Путин, Касым Жомарт Токаев, Садыр Жапаров, а также Александр Лукашенко приняли совместное заявление по Армении по итогам ",
       "image": ""
     },
     {
@@ -163,15 +172,6 @@
       "link": "https://www.dw.com/ru/число-жертв-взрывов-на-оборонном-заводе-в-сербии-выросло-до-20-человек/a-80279938?maca=rus-rss-ru-eu-4384-rdf",
       "date": "2026-12-22T15:08",
       "description": "С 16 до 20 человек выросло число погибших в результате взрывов на заводе по производству взрывчатых веществ Prva iskra под Белград",
-      "image": ""
-    },
-    {
-      "region": "Европа",
-      "source": "DW Европа",
-      "title": "Еврокомиссия выделила Киеву транш в 10 млрд евро на оборону и бюджет",
-      "link": "https://www.dw.com/ru/еврокомиссия-выделила-киеву-транш-в-10-млрд-евро-на-оборону-и-бюджет/a-80279661?maca=rus-rss-ru-eu-4384-rdf",
-      "date": "2026-12-22T14:31",
-      "description": "Из общего транша Еврокомиссии в 10 млрд евро 8,37 млрд евро пойдут на оборону, включая закупки БПЛА и систем ПРО, еще 1,45 млрд ев",
       "image": ""
     },
     {
@@ -231,6 +231,15 @@
     {
       "region": "Азия",
       "source": "Straits Times",
+      "title": "North Korea threatens to target Japan over military build-up: KCNA",
+      "link": "https://www.straitstimes.com/asia/east-asia/north-korea-threatens-to-target-japan-over-military-build-up-kcna",
+      "date": "Wed, 23 Dec 2026",
+      "description": "The statement comes days after Japan announced it was overhauling its national security strategy.",
+      "image": ""
+    },
+    {
+      "region": "Азия",
+      "source": "Straits Times",
       "title": "Live and work in Johor? The JS-SEZ, RTS Link are already drawing Singaporeans north",
       "link": "https://www.straitstimes.com/asia/se-asia/live-and-work-in-johor-the-js-sez-rts-link-are-already-drawing-singaporeans-north",
       "date": "Wed, 23 Dec 2026",
@@ -271,15 +280,6 @@
       "link": "https://www.straitstimes.com/asia/sri-lanka-to-crack-down-on-visa-overstays-illegal-tourism-business",
       "date": "Tue, 22 Dec 2026",
       "description": "COLOMBO, Dec 22 - Sri Lanka plans to crack down on people who overstay their tourist visas or run illegal tourism businesses as pa",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Straits Times",
-      "title": "China threatens countermeasures over US chip Bill, but analysts say Beijing may bide its time",
-      "link": "https://www.straitstimes.com/asia/china-threatens-countermeasures-over-us-chip-bill-but-analysts-say-beijing-may-bide-its-time",
-      "date": "Tue, 22 Dec 2026",
-      "description": "Beijing also wants to uphold the security and resilience of global industrial and supply chains.",
       "image": ""
     },
     {
@@ -339,6 +339,24 @@
     {
       "region": "Таиланд",
       "source": "The Thaiger",
+      "title": "Thailand weather today, 23 December: thundershowers in 8 provinces",
+      "link": "https://thethaiger.com/hot-news/weather/thailand-weather-today-23-december-2026",
+      "date": "Tue, 22 Dec 2026",
+      "description": "TMD's bulletin of 23 December 2026 expects thundershowers in 8 provinces. Bangkok: morning light fog and 1-2 °c rise in temperatur",
+      "image": "https://thethaiger.com/wp-content/uploads/2026/09/weather-today-storm.jpg"
+    },
+    {
+      "region": "Таиланд",
+      "source": "The Thaiger",
+      "title": "20 behind-the-scenes facts about HBO&#8217;s Harry Potter before it premieres",
+      "link": "https://thethaiger.com/thai-life/entertainment/hbo-harry-potter-series-behind-the-scenes-facts",
+      "date": "Tue, 22 Dec 2026",
+      "description": "HBO&#8217;s Harry Potter series opens on Friday, 25 December, when the first two episodes of Harry Potter and the Philosopher&#821",
+      "image": "https://thethaiger.com/wp-content/uploads/2026/12/hbo-harry-potter-series-before-you-watch-cover.jpg"
+    },
+    {
+      "region": "Таиланд",
+      "source": "The Thaiger",
       "title": "Laila Barwick brings Thai heritage to HBO&#8217;s Harry Potter as Pansy Parkinson",
       "link": "https://thethaiger.com/thai-life/entertainment/laila-barwick-pansy-parkinson-hbo-harry-potter",
       "date": "Tue, 22 Dec 2026",
@@ -371,24 +389,6 @@
       "date": "Tue, 22 Dec 2026",
       "description": "A Thai circuit board maker that has operated for 39 years before the new year, with its founder saying the business is shutting be",
       "image": "https://thethaiger.com/wp-content/uploads/2026/12/summit-electronic.jpg"
-    },
-    {
-      "region": "Таиланд",
-      "source": "The Thaiger",
-      "title": "SkyFlyers Bangkok: what to know before you ride the 135-metre swing",
-      "link": "https://thethaiger.com/guides/best-of/things-to-do/skyflyers-bangkok-asiatique-guide",
-      "date": "Tue, 22 Dec 2026",
-      "description": "SkyFlyers, the giant swing ride at Asiatique The Riverfront, lifts 24 riders at a time to 135 metres above the Chao Phraya River,",
-      "image": "https://thethaiger.com/wp-content/uploads/2026/12/skyflyers-bangkok-guide-cover.jpg"
-    },
-    {
-      "region": "Таиланд",
-      "source": "The Thaiger",
-      "title": "Chinese man seeks help from Thai highway police, fearing Myanmar trafficking",
-      "link": "https://thethaiger.com/hot-news/crime/chinese-man-flees-car-samut-prakan-rest-stop-myanmar",
-      "date": "Tue, 22 Dec 2026",
-      "description": "A 33 year old Chinese man who said he was smuggled in from Cambodia slipped away from his minders at a highway rest stop and asked",
-      "image": "https://thethaiger.com/wp-content/uploads/2026/12/Thaiger-News-Cover-Picture-with-Template-2026-12-22T162821.354.jpg"
     },
     {
       "region": "Таиланд",
@@ -438,56 +438,101 @@
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "США атаковали судно в Оманском заливе",
-      "link": "https://lenta.ru/news/2026/12/23/ssha-atakovali-sudno-v-omanskom-zalive/",
+      "title": "В МВФ заявили о непосильном долговом бремени Украины",
+      "link": "https://lenta.ru/news/2026/12/23/v-mvf-zayavili-o-neposilnom-dolgovom-bremeni-ukrainy/",
       "date": "Wed, 23 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/23/00/20261223004508083/pic_c16d11a20b26a7af279073b9c3bae043.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/23/02/20261223025333469/pic_c64302a0782596cb9d0e339200ec90c1.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Стали известны подробности о забаррикадировавшемся с детьми мужчине в Самарской области",
-      "link": "https://lenta.ru/news/2026/12/23/stali-izvestny-podrobnosti-o-zabarrikadirovavshemsya-s-detmi-muzhchine-v-samarskoy-oblasti/",
+      "title": "Стало известно о плане Залужного получить гарантии безопасности для Украины",
+      "link": "https://lenta.ru/news/2026/12/23/stalo-izvestno-o-plane-zaluzhnogo-poluchit-garantii-bezopasnosti-dlya-ukrainy/",
       "date": "Wed, 23 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/23/00/20261223004214853/pic_9467a3e7f18897966b0f2a68ffb1b73a.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/23/02/20261223021715162/pic_f9d4f7489ac2785a8c3b28596ebaf835.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "В Европарламенте оценили вероятность вступления Украины в ЕС",
-      "link": "https://lenta.ru/news/2026/12/23/v-evroparlamente-otsenili-veroyatnost-vstupleniya-ukrainy-v-es/",
+      "title": "Раскрыта опасность отключения электроприборов из розетки",
+      "link": "https://lenta.ru/news/2026/12/23/turnoff/",
       "date": "Wed, 23 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/23/00/20261223003038271/pic_f8c810fcdf01f11b84e5ce5c2351b8e9.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/22/11/20261222114741752/pic_fdbcd9e884143928009e53c8f8e68492.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Стали известны последствия ударов ВС России по мостам в Запорожье",
-      "link": "https://lenta.ru/news/2026/12/23/stali-izvestny-posledstviya-udarov-vs-rossii-po-mostam-v-zaporozhie/",
+      "title": "Решивший порадовать бабушку внук спровоцировал хаос в доме престарелых",
+      "link": "https://lenta.ru/news/2026/12/23/reshivshiy-poradovat-babushku-vnuk-sprovotsiroval-haos-v-dome-prestarelyh/",
       "date": "Wed, 23 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/23/00/20261223003104441/pic_8bbe8502f4d4e7ebac1d5c58d3d95d48.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/22/16/20261222160056793/pic_b36671af72ed19ae82bbcacdfcc88c45.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Знаменитого 20-летнего актера арестовали за участие в групповом изнасиловании",
-      "link": "https://lenta.ru/news/2026/12/23/znamenitogo-20-letnego-aktera-arestovali-za-uchastie-v-gruppovom-iznasilovanii/",
+      "title": "Трамп пообещал обсудить с новым премьером Израиля прекращение военной помощи",
+      "link": "https://lenta.ru/news/2026/12/23/tramp-poobeschal-obsudit-s-novym-premierom-izrailya-prekraschenie-voennoy-pomoschi/",
       "date": "Wed, 23 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/21/14/20261221141902238/pic_11782e390e930c925413986e49ece64f.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/23/02/20261223022008665/pic_5c7bb6ee0523d5fd6112d5ea185e9183.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "В новогоднем фрукте нашли вещество против воспаления кишечника",
-      "link": "https://lenta.ru/news/2026/12/23/v-novogodnem-frukte-nashli-veschestvo-protiv-vospaleniya-kishechnika/",
+      "title": "В Самарской области мужчина на сутки забаррикадировался в доме с тремя детьми. При попытке штурма он бросил гранату в бойцов СОБРа",
+      "link": "https://lenta.ru/news/2026/12/23/long-v-samarskoy-oblasti-muzhchina-na-sutki-zabarrikadirovalsya-v-dome-s-tremya-detmi-pri-popytke-shturma-on-brosil-granatu-v-boytsov-sobra/",
       "date": "Wed, 23 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/22/13/20261222135710202/pic_00324c9bfec2b826f1f2ba70b16483ac.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/23/01/20261223010914462/pic_99eef4d7ccdac715dd30333ed2c6ffcb.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "\"Властелин колец\", \"Мстители\" и \"Шрек\". 15 главных фильмов 2027 года",
+      "link": "https://www.amic.ru/news/vlastelin-kolec-mstiteli-i-shrek-15-glavnyh-filmov-2027-goda-599308",
+      "date": "Wed, 23 Dec 2026",
+      "description": "В 2027 году главными релизами года станут по большей части продолжения знакомых франшиз",
+      "image": "https://www.amic.ru/images/news/news/599308_size2.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "Гирлянды у входа и декор в витринах. Фото уютного новогоднего Барнаула",
+      "link": "https://www.amic.ru/news/novogodnee-nastroenie-kak-ukrasili-magaziny-kafe-i-ofisy-barnaula-599301",
+      "date": "Wed, 23 Dec 2026",
+      "description": "Краевая столица примеряет новогодний наряд, а местный бизнес создает праздничное настроение для горожан",
+      "image": "https://www.amic.ru/images/news/news/599301_size2.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "Оцените себя трезво. Астрологический прогноз для каждого знака зодиака на 23 декабря",
+      "link": "https://www.amic.ru/news/ocenite-sebya-trezvo-astrologicheskiy-prognoz-dlya-kazhdogo-znaka-zodiaka-na-23-dekabrya-599234",
+      "date": "Wed, 23 Dec 2026",
+      "description": "Важно понимать, позволят ли ваши способности решить все оставшиеся задачи",
+      "image": "https://www.amic.ru/images/news/news/599234_size2.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "Денежные переводы, выплаты и самокаты. Что изменится в жизни россиян в 2027 году",
+      "link": "https://www.amic.ru/news/denezhnye-perevody-vyplaty-i-samokaty-chto-izmenitsya-v-zhizni-rossiyan-v-2027-godu-599318",
+      "date": "Wed, 23 Dec 2026",
+      "description": "Собрали самые важные законы, которые уже официально приняли",
+      "image": "https://www.amic.ru/images/news/news/599318_size2.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "До -22. Какую погоду ждать в Алтайском крае 23 декабря",
+      "link": "https://www.amic.ru/news/do--22-kakuyu-pogodu-zhdat-v-altayskom-krae-23-dekabrya-599347",
+      "date": "Wed, 23 Dec 2026",
+      "description": "В утренние часы местами возможна изморозь",
+      "image": "https://www.amic.ru/images/news/news/574750_size2.jpg"
     },
     {
       "region": "Барнаул",
@@ -497,51 +542,6 @@
       "date": "Tue, 22 Dec 2026",
       "description": "О главных событиях России и Алтайского края за 22 декабря",
       "image": "https://www.amic.ru/images/news/news/565314_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "+17 в декабре. В Крыму побит температурный рекорд",
-      "link": "https://www.amic.ru/news/17-v-dekabre-v-krymu-pobit-temperaturnyy-rekord-599345",
-      "date": "Tue, 22 Dec 2026",
-      "description": "В последний раз такую высокую температуру в регионе фиксировали зимой 1952 года",
-      "image": "https://www.amic.ru/images/news/news/555004_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "Госдума отклонила законопроект о продаже пива на стадионах",
-      "link": "https://www.amic.ru/news/gosduma-otklonila-zakonoproekt-o-prodazhe-piva-na-stadionah-599348",
-      "date": "Tue, 22 Dec 2026",
-      "description": "Он противоречит политике России по сокращению потребления алкоголя",
-      "image": "https://www.amic.ru/images/news/news/577504_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "Бренд-шеф объяснил, как разумное потребление сделало пельмени главным новогодним блюдом",
-      "link": "https://www.amic.ru/news/brend-shef-obyasnil-kak-razumnoe-potreblenie-sdelalo-pelmeni-glavnym-blyudom-v-novyy-god-599344",
-      "date": "Tue, 22 Dec 2026",
-      "description": "Он отметил, что пельмени на праздничном столе — традиция с Урала и из Сибири",
-      "image": "https://www.amic.ru/images/news/news/527317_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "Россияне признались, что покупают подарки на Новый год из чувства долга",
-      "link": "https://www.amic.ru/news/rossiyane-priznalis-chto-pokupayut-podarki-na-novyy-god-iz-chuvstva-dolga-599336",
-      "date": "Tue, 22 Dec 2026",
-      "description": "Чаще всего это касается презентов для коллег",
-      "image": "https://www.amic.ru/images/news/news/599303_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "Барнаульцы назвали свои главные профессиональные цели на 2027 год",
-      "link": "https://www.amic.ru/news/barnaulcy-nazvali-svoi-glavnye-professionalnye-celi-na-2027-god-599339",
-      "date": "Tue, 22 Dec 2026",
-      "description": "Большинство опрошенных хотят повысить заработок",
-      "image": "https://www.amic.ru/images/news/news/554286_size2.jpg"
     }
   ]
 }
