@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24 11:01",
+  "updated": "2026-12-24 13:01",
   "categories": [
     "Мир",
     "Европа",
@@ -15,8 +15,35 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Мошенники обманывают москвичей перед Новым годом под предлогом покупок билетов на шоу",
-      "link": "https://tass.ru/obschestvo/28448959",
+      "title": "Верховный суд Республики Корея оправдал экс-президента по делу о соцопросах",
+      "link": "https://tass.ru/mezhdunarodnaya-panorama/28449217",
+      "date": "Thu, 24 Dec 2026",
+      "description": "По версии обвинения, политический консультант Мён Тхэ Гюн и его бюро бесплатно организовали в интересах Юн Сок Ёля и его жены 58 о",
+      "image": ""
+    },
+    {
+      "region": "Мир",
+      "source": "ТАСС",
+      "title": "Трамп не видит разницы между позициями Айзенкота и Нетаньяху по Ирану",
+      "link": "https://tass.ru/mezhdunarodnaya-panorama/28449221",
+      "date": "Thu, 24 Dec 2026",
+      "description": "Новый премьер-министр Израиля имеет максимально жесткую позицию по вопросу того, что у исламской республики не может быть ядерного",
+      "image": ""
+    },
+    {
+      "region": "Мир",
+      "source": "ТАСС",
+      "title": "На Урале начали проверку после травмирования младенца его матерью",
+      "link": "https://tass.ru/proisshestviya/28449207",
+      "date": "Thu, 24 Dec 2026",
+      "description": "Ребенок получил закрытую черепно-мозговую травму",
+      "image": ""
+    },
+    {
+      "region": "Мир",
+      "source": "ТАСС",
+      "title": "В Брянской области при ударе украинского БПЛА по дому погиб мужчина",
+      "link": "https://tass.ru/proisshestviya/28449215",
       "date": "Thu, 24 Dec 2026",
       "description": "",
       "image": ""
@@ -24,46 +51,19 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Трое жителей Приморья осуждены за мошенничество с 24 земельными участками",
-      "link": "https://tass.ru/proisshestviya/28448955",
+      "title": "В КНР заявили, что США вынуждают партнеров ограничивать торговлю с Китаем",
+      "link": "https://tass.ru/ekonomika/28449211",
       "date": "Thu, 24 Dec 2026",
-      "description": "",
+      "description": "В качестве примера китайское Минкоммерции привело соглашения о взаимной торговле, заключенные Вашингтоном с Малайзией и Камбоджей",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "В РФ предложили создать портал о планах агрессии Японии против СССР",
-      "link": "https://tass.ru/obschestvo/28448953",
+      "title": "В Кузбассе в ДТП с трактором пострадали четыре человека",
+      "link": "https://tass.ru/proisshestviya/28449205",
       "date": "Thu, 24 Dec 2026",
-      "description": "",
-      "image": ""
-    },
-    {
-      "region": "Мир",
-      "source": "ТАСС",
-      "title": "ТАСС: импорт СПГ Европой в декабре приближается к абсолютному максимуму",
-      "link": "https://tass.ru/ekonomika/28448951",
-      "date": "Thu, 24 Dec 2026",
-      "description": "Суммарно с 1 по 22 декабря страны Евросоюза закупили более 10 млрд куб. м сжиженного природного газа",
-      "image": ""
-    },
-    {
-      "region": "Мир",
-      "source": "ТАСС",
-      "title": "Сладкие подарки на главной новогодней елке выпустят не в форме башен Кремля",
-      "link": "https://tass.ru/obschestvo/28448949",
-      "date": "Thu, 24 Dec 2026",
-      "description": "",
-      "image": ""
-    },
-    {
-      "region": "Мир",
-      "source": "ТАСС",
-      "title": "Мужчина в Туве ранил шесть человек и почти две недели скрывался в тайге",
-      "link": "https://tass.ru/proisshestviya/28448945",
-      "date": "Thu, 24 Dec 2026",
-      "description": "",
+      "description": "Предварительно, трактор выехал на встречную полосу и столкнулся с рейсовым автобусом ПАЗ",
       "image": ""
     },
     {
@@ -125,8 +125,17 @@
       "source": "DW Европа",
       "title": "DW",
       "link": "https://www.dw.com/russian/?maca=rus-rss-ru-eu-4384-rdf",
-      "date": "2026-12-23T16:02",
+      "date": "2026-12-24T04:32",
       "description": "News, Analysis and Service from Germany and Europe - in 30 Languages",
+      "image": ""
+    },
+    {
+      "region": "Европа",
+      "source": "DW Европа",
+      "title": "Еврокомиссия разъяснила DW, когда у россиян могут отозвать визы",
+      "link": "https://www.dw.com/ru/еврокомиссия-разъяснила-dw-когда-у-россиян-могут-отозвать-визы/a-80288584?maca=rus-rss-ru-eu-4384-rdf",
+      "date": "2026-12-23T16:02",
+      "description": "Пересмотр шенгенских виз может коснуться и россиян, не участвовавших в войне против Украины. При проверке виз Еврокомиссия рекомен",
       "image": ""
     },
     {
@@ -163,15 +172,6 @@
       "link": "https://www.dw.com/ru/еврокомиссия-намерена-ужесточить-визовые-ограничения-для-грузии/a-80286664?maca=rus-rss-ru-eu-4384-rdf",
       "date": "2026-12-23T13:17",
       "description": "Еврокомиссия намерена продлить на два года приостановку безвизового режима для обладателей грузинских дипломатических, служебных и",
-      "image": ""
-    },
-    {
-      "region": "Европа",
-      "source": "DW Европа",
-      "title": "Еврокомиссия требует от Сербии проверить выданные россиянам паспорта",
-      "link": "https://www.dw.com/ru/еврокомиссия-требует-от-сербии-проверить-выданные-россиянам-паспорта/a-80286209?maca=rus-rss-ru-eu-4384-rdf",
-      "date": "2026-12-23T11:55",
-      "description": "",
       "image": ""
     },
     {
@@ -231,55 +231,55 @@
     {
       "region": "Азия",
       "source": "Straits Times",
-      "title": "China says US violated WTO obligations in annual compliance report",
-      "link": "https://www.straitstimes.com/asia/east-asia/china-says-us-violated-wto-obligations-in-annual-compliance-report",
+      "title": "YouTube, Facebook, Instagram, TikTok to roll out age verification in Malaysia from 2027",
+      "link": "https://www.straitstimes.com/asia/se-asia/youtube-facebook-instagram-tiktok-to-roll-out-age-verification-in-malaysia-from-2027",
       "date": "Thu, 24 Dec 2026",
-      "description": "It urged the US to fulfil its commitments and return to the rules-based multilateral trading system.",
+      "description": "Malaysia is moving to enforce a minimum age of 16 for users to own accounts.",
       "image": ""
     },
     {
       "region": "Азия",
       "source": "Straits Times",
-      "title": "Japan defends ‘bold’ pivot to drones as navy shrinks",
-      "link": "https://www.straitstimes.com/asia/east-asia/japan-defends-bold-pivot-to-drones-as-navy-shrinks",
+      "title": "Malaysia raises cyberthreat level to caution, urges all to boost data protection",
+      "link": "https://www.straitstimes.com/asia/se-asia/malaysias-national-cyber-threat-level-raised-to-caution-all-urged-to-strengthen-data-protection",
       "date": "Thu, 24 Dec 2026",
-      "description": "TOKYO, Dec 24 - Japan defended on Thursday plans to shrink its navy, saying it must increasingly rely on drones to counter securit",
+      "description": "Malaysia’s National Cyber Threat Level has been raised from \"moderate\" to \"caution\".",
       "image": ""
     },
     {
       "region": "Азия",
       "source": "Straits Times",
-      "title": "South Korea’s top court upholds SK Chairman Chey’s divorce settlement",
-      "link": "https://www.straitstimes.com/asia/east-asia/south-koreas-top-court-upholds-sk-chairman-cheys-divorce-settlement",
+      "title": "Nepal flood death toll reaches 4,568 as hundreds missing declared dead",
+      "link": "https://www.straitstimes.com/asia/nepal-flood-death-toll-reaches-4568-as-hundreds-missing-declared-dead",
       "date": "Thu, 24 Dec 2026",
-      "description": "He has to pay his former wife $917.29 million.",
+      "description": "At least 541 people, including 38 foreigners, are among those declared dead in the latest update.",
       "image": ""
     },
     {
       "region": "Азия",
       "source": "Straits Times",
-      "title": "Malaysia's king orders cabinet ministers who quit to remain in government",
-      "link": "https://www.straitstimes.com/asia/malaysias-king-orders-cabinet-ministers-who-quit-to-remain-in-government",
+      "title": "11 Hong Kong democracy activists cleared to appeal against convictions",
+      "link": "https://www.straitstimes.com/asia/east-asia/11-hong-kong-democracy-activists-cleared-to-appeal-convictions",
       "date": "Thu, 24 Dec 2026",
-      "description": "KUALA LUMPUR, Dec 24 - Malaysia's King Sultan Ibrahim said on Thursday that he has ordered ministers and deputy ministers who rece",
+      "description": "They were jailed in 2024 for organising an unofficial primary election.",
       "image": ""
     },
     {
       "region": "Азия",
       "source": "Straits Times",
-      "title": "Malaysian King decrees for BN ministers, deputy ministers to stay for the sake of country’s stability",
-      "link": "https://www.straitstimes.com/asia/se-asia/malaysian-king-decrees-for-bn-ministers-deputy-ministers-to-stay-for-the-sake-of-countrys-stability",
+      "title": "India rights panel calls for details of coal mine recovery efforts",
+      "link": "https://www.straitstimes.com/asia/india-rights-panel-calls-for-details-of-coal-mine-recovery-efforts",
       "date": "Thu, 24 Dec 2026",
-      "description": "The Anwar administration will now stay until the end of its term.",
+      "description": "Kolkata, INDIA Dec 24 - Rescuers struggled through debris on Thursday and moved heavy equipment closer to the end sections of an e",
       "image": ""
     },
     {
       "region": "Азия",
       "source": "Straits Times",
-      "title": "Nepal counts human cost of UN peacekeeping after Israel strike",
-      "link": "https://www.straitstimes.com/asia/south-asia/nepal-counts-human-cost-of-un-peacekeeping-after-israel-strike",
+      "title": "Royal decree for return to Malaysia Cabinet traps UMNO between obedience and rebellion",
+      "link": "https://www.straitstimes.com/asia/se-asia/royal-decree-for-cabinet-return-traps-umno-between-obedience-and-rebellion",
       "date": "Thu, 24 Dec 2026",
-      "description": "Questions have been raised about the safety of troops deployed in increasingly volatile regions.",
+      "description": "UMNO may make one demand of the administration as it weighs its Cabinet return.",
       "image": ""
     },
     {
@@ -339,6 +339,33 @@
     {
       "region": "Таиланд",
       "source": "The Thaiger",
+      "title": "Police map 12 routes out of Bangkok as New Year rush peaks December 30",
+      "link": "https://thethaiger.com/hot-news/transport/new-year-2027-traffic-alternative-routes-bangkok",
+      "date": "Thu, 24 Dec 2026",
+      "description": "Thailand&#8217;s highway police have mapped 12 alternative routes out of Bangkok for the New Year holiday, as the Transport Minist",
+      "image": "https://thethaiger.com/wp-content/uploads/2026/12/new-year-2027-traffic-routes-cover.jpg"
+    },
+    {
+      "region": "Таиланд",
+      "source": "The Thaiger",
+      "title": "Thailand video news &#124; Phang Nga officer shot dead chasing drug suspect, Doctor&#8217;s cancer bill raises questions over civil servant cover, Taxi driver hands back half a million baht",
+      "link": "https://thethaiger.com/video-podcasts/thailand-video-news-24-12-2026",
+      "date": "Thu, 24 Dec 2026",
+      "description": "In today&#8217;s Thailand video news, Alex covers news stories from across Thailand. The stories include a police officer who is s",
+      "image": "https://thethaiger.com/wp-content/uploads/2026/12/gmt-web-24122026.jpg"
+    },
+    {
+      "region": "Таиланд",
+      "source": "The Thaiger",
+      "title": "Foreign man reportedly rats food leftovers in Chiang Mai",
+      "link": "https://thethaiger.com/news/chiang-mai/foreign-man-reportedly-rats-food-leftovers-in-chiang-mai",
+      "date": "Thu, 24 Dec 2026",
+      "description": "A foreign man prompted calls for government assistance after reportedly eating food left behind by customers at noodle restaurants",
+      "image": "https://thethaiger.com/wp-content/uploads/2026/12/Thaiger-News-Cover-Picture-with-Template-2026-12-24T110454.801.jpg"
+    },
+    {
+      "region": "Таиланд",
+      "source": "The Thaiger",
       "title": "Famous volunteer Gun Jompalang held for alleged donation fraud",
       "link": "https://thethaiger.com/hot-news/crime/famous-volunteer-gun-jompalang-held-for-alleged-donation-fraud",
       "date": "Thu, 24 Dec 2026",
@@ -365,183 +392,156 @@
     },
     {
       "region": "Таиланд",
-      "source": "The Thaiger",
-      "title": "Foreign influencers need Thailand work permit to livestream",
-      "link": "https://thethaiger.com/news/national/foreign-influencers-need-thailand-work-permit-to-livestream",
+      "source": "Khaosod English",
+      "title": "Foreign man found eating customers’ leftover noodles in Chiang Mai",
+      "link": "https://www.khaosodenglish.com/featured/2026/12/24/foreign-man-found-eating-customers-leftover-noodles-in-chiang-mai/",
       "date": "Thu, 24 Dec 2026",
-      "description": "Expats in Thailand cannot rely on a Non-Immigrant B visa alone to livestream for pay, with the Department of Employment saying a w",
-      "image": "https://thethaiger.com/wp-content/uploads/2026/12/thailand-work-permit-1.jpg"
-    },
-    {
-      "region": "Таиланд",
-      "source": "The Thaiger",
-      "title": "Chadchart: Fireworks, sky lanterns, rockets without approval can mean prison",
-      "link": "https://thethaiger.com/hot-news/law/governor-signs-bangkok-fireworks-ban-for-new-year-2027",
-      "date": "Thu, 24 Dec 2026",
-      "description": "Residents, expats and tourists who set off fireworks or release floating lanterns in Bangkok over the New Year holiday without per",
-      "image": "https://thethaiger.com/wp-content/uploads/2026/12/bangkok-firework-ban-1.jpg"
-    },
-    {
-      "region": "Таиланд",
-      "source": "The Thaiger",
-      "title": "Viral post says a Russian tourist robbed on Soi Bangla sleeps on the beach",
-      "link": "https://thethaiger.com/news/phuket/soi-bangla-russian-tourist-viral-post-unconfirmed",
-      "date": "Thu, 24 Dec 2026",
-      "description": "A Facebook post saying a 21 year old Russian tourist was robbed on Soi Bangla and has slept on Patong Beach for four nights has dr",
-      "image": "https://thethaiger.com/wp-content/uploads/2026/12/patong-russian-tourist-beach-cover-v2.jpg"
+      "description": "CHIANG MAI — 23 December 2026, A worker at a noodle shop said in an online post that a foreign man has repeatedly walked in and ea",
+      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/Foreigner-ate-leftover-web-1_0.jpg"
     },
     {
       "region": "Таиланд",
       "source": "Khaosod English",
-      "title": "Kan Jompalang arrested on fraud and money laundering charges, denies allegations",
-      "link": "https://www.khaosodenglish.com/news/crimecourtscalamity/crime-crime/2026/12/24/kan-jompalang-arrested-on-fraud-and-money-laundering-charges-denies-allegations/",
+      "title": "Thailand delivers 12 Sarus cranes to Vietnam for conservation programme marking 50 years of diplomatic relations",
+      "link": "https://www.khaosodenglish.com/life/animal/2026/12/24/thailand-delivers-12-sarus-cranes-to-vietnam-for-conservation-programme-marking-50-years-of-diplomatic-relations/",
       "date": "Thu, 24 Dec 2026",
-      "description": "BANGKOK — 24 December 2026, Kanthas Wongpaiboonwet, the social activist better known as Kan Jompalang, has been arrested on charge",
-      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/0-feat-45.jpg"
+      "description": "BANGKOK — 24 December 2026, Thailand has delivered 12 Eastern Sarus cranes to Vietnam as part of a wildlife conservation partnersh",
+      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/bird.jpg"
     },
     {
       "region": "Таиланд",
       "source": "Khaosod English",
-      "title": "Oil prices fall as Trump signals no imminent action against Iran",
-      "link": "https://www.khaosodenglish.com/news/international/2026/12/24/oil-prices-fall-as-trump-signals-no-imminent-action-against-iran/",
+      "title": "South African ex-Muay Thai star arrested for 365-day visa overstay",
+      "link": "https://www.khaosodenglish.com/news/2026/12/24/south-african-ex-muay-thai-star-arrested-for-365-day-visa-overstay/",
       "date": "Thu, 24 Dec 2026",
-      "description": "West Texas Intermediate (WTI) and Brent crude oil prices fell after US President Donald Trump said Washington had no immediate pla",
-      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/Oil-prices-fall-as-Trump-signals-no-imminent-action-against-Iran.jpg"
+      "description": "PHANG NGA — 24 December 2026, from the ring to police custody: former Muay Thai star Kurt Easton has been arrested in his Khao Lak",
+      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/web-South-African-ex-Muay-Thai-2.jpg"
     },
     {
       "region": "Таиланд",
       "source": "Khaosod English",
-      "title": "Wild elephant turns on tap before raiding kitchen for salt",
-      "link": "https://www.khaosodenglish.com/news/2026/12/24/wild-elephant-turns-on-tap-before-raiding-kitchen-for-salt/",
+      "title": "7 days of silence as Nong Ice&#8217;s killer remains at large",
+      "link": "https://www.khaosodenglish.com/news/2026/12/24/7-days-of-silence-as-nong-ices-killer-remains-at-large/",
       "date": "Thu, 24 Dec 2026",
-      "description": "PRACHIN BURI — 23 December 2026, A wild elephant from Khao Yai National Park surprised residents after wandering into a village la",
-      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/Wild-elephant-turns-on-tap-before-raiding-kitchen-for-salt.jpg"
+      "description": "NAKHON RATCHASIMA — 24 december 2026, a week on, Nong Ice&#8217;s grieving mother has appealed to her daughter&#8217;s spirit to h",
+      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/WEB-Nong-Ice_0.jpg"
     },
     {
       "region": "Таиланд",
       "source": "Khaosod English",
-      "title": "Malaysia excludes 7 Olympic sports from 2027 SEA Games programme",
-      "link": "https://www.khaosodenglish.com/news/sports/2026/12/23/malaysia-excludes-7-olympic-sports-from-2027-sea-games-programme/",
-      "date": "Wed, 23 Dec 2026",
-      "description": "Malaysia has excluded seven Olympic sports from the programme for the 2027 Southeast Asian Games, drawing criticism from Thai spor",
-      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/SEA0.jpg"
-    },
-    {
-      "region": "Таиланд",
-      "source": "Khaosod English",
-      "title": "Chinese man arrested for luring Chinese woman to Thailand with fake job offer and extorting her",
-      "link": "https://www.khaosodenglish.com/news/2026/12/23/chinese-man-arrested-for-luring-chinese-woman-to-thailand-with-fake-job-offer-and-extorting-her/",
-      "date": "Wed, 23 Dec 2026",
-      "description": "CHONBURI — 23 December 2026, Tourist police arrested a 26-year-old Chinese man, 14 days after a Chinese woman reported being lured",
-      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/lure-of-Chinese-woman-web-1_0.jpg"
+      "title": "15-year-old girl rescued in probe of fake modelling agency luring girls into exploitation",
+      "link": "https://www.khaosodenglish.com/news/2026/12/24/15-year-old-girl-rescued-in-probe-of-fake-modelling-agency-luring-girls-into-exploitation/",
+      "date": "Thu, 24 Dec 2026",
+      "description": "BANGKOK — 23 December 2026, police rescued a 15-year-old girl from a hotel after following up the arrest of a woman charged with h",
+      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/human-trafficking-rescue-web-1_0.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Раскрыты лучшие туристические направления на весну",
-      "link": "https://lenta.ru/news/2026/12/24/raskryty-luchshie-turisticheskie-napravleniya-na-vesnu/",
+      "title": "Премьер Грузии сделал заявление о переговорах с Россией",
+      "link": "https://lenta.ru/news/2026/12/24/premier-gruzii-sdelal-zayavlenie-o-peregovorah-s-rossiey/",
       "date": "Thu, 24 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/23/13/20261223130133328/pic_ff235ef4c7ebaab5eeff49a475166204.jpg"
+      "image": "https://icdn.lenta.ru/assets/webpack/images/lenta_og.8735b949.png"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Названы безопасные после 40 лет нагрузки",
-      "link": "https://lenta.ru/news/2026/12/24/nazvany-bezopasnye-posle-40-let-nagruzki/",
+      "title": "Стало известно о планировании США военных действий против Кубы",
+      "link": "https://lenta.ru/news/2026/12/24/stalo-izvestno-o-planirovanii-ssha-voennyh-deystviy-protiv-kuby/",
       "date": "Thu, 24 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/23/13/20261223135914388/pic_5caad647042f08f8a5ead3c7018e23ec.jpg"
+      "image": "https://icdn.lenta.ru/assets/webpack/images/lenta_og.8735b949.png"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "В Харькове начали проверять женщин на наличие брони от мобилизации",
-      "link": "https://lenta.ru/news/2026/12/24/v-harkove-nachali-proveryat-zhenschin-na-nalichie-broni-ot-mobilizatsii/",
+      "title": "На Землю обрушилась магнитная буря",
+      "link": "https://lenta.ru/news/2026/12/24/na-zemlyu-obrushilas-magnitnaya-burya/",
       "date": "Thu, 24 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/24/06/20261224063959573/pic_36d1d93ff0d32af69fdb7cd36007c62c.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/24/08/20261224084409192/pic_35493b68123791d3612ad2f94ee1a1f0.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Экс-советник Трампа обрушился на ЕС и НАТО из-за замалчивания факта о Зеленском",
-      "link": "https://lenta.ru/news/2026/12/24/eks-sovetnik-trampa-obrushilsya-na-es-i-nato-iz-za-zamalchivaniya-fakta-o-zelenskom/",
+      "title": "Власти региона России заявили о возможном отселении населенных пунктов из-за ВСУ",
+      "link": "https://lenta.ru/news/2026/12/24/vlasti-regiona-rossii-zayavili-o-vozmozhnom-otselenii-naselennyh-punktov-iz-za-vsu/",
       "date": "Thu, 24 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/24/06/20261224061047150/pic_398833c58ff93a7fc923499e57f33cba.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/24/08/20261224084659723/pic_3fa45766a11734940376acbf86bdc8d0.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Родившую от школьника учительницу решили выпустить из тюрьмы раньше срока",
-      "link": "https://lenta.ru/news/2026/12/24/rodivshuyu-ot-shkolnika-uchitelnitsu-reshili-vypustit-iz-tyurmy-ranshe-sroka/",
+      "title": "Стал известен актуальный для России формат урегулирования конфликта в Приднестровье",
+      "link": "https://lenta.ru/news/2026/12/24/stal-izvesten-aktualnyy-dlya-rossii-format-uregulirovaniya-konflikta-v-pridnestrovie/",
       "date": "Thu, 24 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/23/15/20261223151237046/pic_d153cf539f5afe4f19c7c350e0f1faef.jpg"
+      "image": "https://icdn.lenta.ru/assets/webpack/images/lenta_og.8735b949.png"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Гинеколог рассказал о тайной фантазии и потерял друзей",
-      "link": "https://lenta.ru/news/2026/12/24/ginekolog-rasskazal-o-taynoy-fantazii-i-poteryal-druzey/",
+      "title": "Россиянам назвали беспроигрышную бюджетную замену красной икре",
+      "link": "https://lenta.ru/news/2026/12/24/rossiyanam-nazvali-besproigryshnuyu-byudzhetnuyu-zamenu-krasnoy-ikre/",
       "date": "Thu, 24 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/23/17/20261223172347341/pic_7d902e581c1801142737d96353b8d2c7.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/23/11/20261223110116490/pic_627dfb7d107d4518f882de2288992663.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "Китай начал проводить специальную морскую операцию к востоку от Тайваня",
-      "link": "https://www.amic.ru/news/kitay-nachal-provodit-specialnuyu-morskuyu-operaciyu-k-vostoku-ot-tayvanya-599435",
+      "title": "Добросовестным плательщикам ЖКУ предложили давать скидку",
+      "link": "https://www.amic.ru/news/dobrosovestnym-platelschikam-zhku-predlozhili-davat-skidku-599444",
       "date": "Thu, 24 Dec 2026",
-      "description": "В акватории проходят мероприятия по обеспечению правопорядка в сфере судоходства и учения по поиску и спасению",
-      "image": "https://www.amic.ru/images/news/news/579028_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "В Госдуме предложили дать регионам право устанавливать нормы тонировки автостекол",
-      "link": "https://www.amic.ru/news/v-gosdume-predlozhili-dat-regionam-pravo-ustanavlivat-normy-tonirovki-avtostekol-599433",
-      "date": "Thu, 24 Dec 2026",
-      "description": "Вице‑спикер Владислав Даванков аргументирует инициативу климатическими различиями регионов",
-      "image": "https://www.amic.ru/images/news/news/579147_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "На Алтае браконьер убил двух косуль в месте, где обычно охотятся на уток",
-      "link": "https://www.amic.ru/news/na-altae-brakoner-ubil-dvuh-kosul-v-meste-gde-obychno-ohotyatsya-na-utok-599431",
-      "date": "Thu, 24 Dec 2026",
-      "description": "Ущерб от незаконной добычи животных составил 80 тысяч рублей",
-      "image": "https://www.amic.ru/images/news/news/599431_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "В Минздраве объяснили, почему жители Алтая массово получают на \"Госуслугах\" меддокументы",
-      "link": "https://www.amic.ru/news/v-minzdrave-obyasnili-pochemu-zhiteli-altaya-massovo-poluchayut-na-gosuslugah-meddokumenty-599430",
-      "date": "Thu, 24 Dec 2026",
-      "description": "В ведомстве края пояснили, что это не мошенничество",
-      "image": "https://www.amic.ru/images/news/news/578914_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "Блогера Лерчек экстренно госпитализировали после сеанса лучевой терапии",
-      "link": "https://www.amic.ru/news/blogera-lerchek-ekstrenno-gospitalizirovali-posle-seansa-luchevoy-terapii-599429",
-      "date": "Thu, 24 Dec 2026",
-      "description": "Врачи рекомендовали стационарное лечение и переливание крови",
-      "image": "https://www.amic.ru/images/news/news/579700_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "В Алтайском крае смягчили правила получения субсидии на ЖКУ",
-      "link": "https://www.amic.ru/news/v-altayskom-krae-smyagchili-pravila-polucheniya-subsidii-na-zhku-599428",
-      "date": "Thu, 24 Dec 2026",
-      "description": "Отсутствие прописки больше не станет единственным поводом для отказа",
+      "description": "В настоящее время система поощрений для ответственных плательщиков практически не развита",
       "image": "https://www.amic.ru/images/news/news/578119_size2.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "Главная новогодняя елка Барнаула вошла в топ самых высоких в России",
+      "link": "https://www.amic.ru/news/glavnaya-novogodnyaya-elka-barnaula-voshla-v-top-samyh-vysokih-v-rossii-599446",
+      "date": "Thu, 24 Dec 2026",
+      "description": "Зеленую \"красавицу\" установили на площади Свободы, а оформление выполнили в единой композиции со световой иллюминацией, фигурами и",
+      "image": "https://www.amic.ru/images/news/news/599446_size2.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "Алтайские полицейские раскрыли мошенничество при продаже автомобиля через интернет",
+      "link": "https://www.amic.ru/news/altayskie-policeyskie-raskryli-moshennichestvo-pri-prodazhe-avtomobilya-cherez-internet-599441",
+      "date": "Thu, 24 Dec 2026",
+      "description": "Машину нашли и изъяли, а в отношении покупательницы возбудили уголовное дело",
+      "image": "https://www.amic.ru/images/news/news/554222_size2.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "Сергей Миронов рассказал о ДТП, после которого его полностью парализовало",
+      "link": "https://www.amic.ru/news/sergey-mironov-rasskazal-o-dtp-posle-kotorogo-ego-polnostyu-paralizovalo-599443",
+      "date": "Thu, 24 Dec 2026",
+      "description": "В результате аварии по дороге в Новосибирскую область политик получил перелом позвоночника",
+      "image": "https://www.amic.ru/images/news/news/565431_size2.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "Эксперт назвал срок оплаты декабрьского счета за ЖКУ",
+      "link": "https://www.amic.ru/news/ekspert-nazval-srok-oplaty-dekabrskogo-scheta-za-zhku-599438",
+      "date": "Thu, 24 Dec 2026",
+      "description": "При отсутствии в квартире свыше пяти дней возможен перерасчет",
+      "image": "https://www.amic.ru/images/news/news/546148_size2.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "Алтайские приставы мотивировали \"злостного уклониста\" выплатить алименты двум дочерям",
+      "link": "https://www.amic.ru/news/altayskie-pristavy-motivirovali-zlostnogo-uklonista-vyplatit-alimenty-dvum-docheryam-599434",
+      "date": "Thu, 24 Dec 2026",
+      "description": "Мужчина оперативно нашел деньги и погасил задолженность в полном объеме",
+      "image": "https://www.amic.ru/images/news/news/541591_size2.jpg"
     }
   ]
 }
