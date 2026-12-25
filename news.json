@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26 03:01",
+  "updated": "2026-12-26 05:01",
   "categories": [
     "Мир",
     "Европа",
@@ -15,74 +15,65 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Александр Григорян возглавил костромской футбольный клуб \"Спартак\"",
-      "link": "https://tass.ru/sport/28455275",
-      "date": "Fri, 25 Dec 2026",
-      "description": "Команда занимает шестое место в Первой лиге",
+      "title": "Российский боец Вартанян госпитализирован после боя в Санкт-Петербурге",
+      "link": "https://tass.ru/sport/28455329",
+      "date": "Sat, 26 Dec 2026",
+      "description": "Спортсмен победил Альберта Туменова единогласным решением судей",
+      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20261226/9682149.jpg"
+    },
+    {
+      "region": "Мир",
+      "source": "ТАСС",
+      "title": "Российский боец Исрапилов попал в больницу после боя на турнире в Санкт-Петербурге",
+      "link": "https://tass.ru/sport/28455327",
+      "date": "Sat, 26 Dec 2026",
+      "description": "Умалат Исрапилов проиграл нокаутом Анатолию Кондратьеву",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "На АЭС \"Руппур\" медобследование прошли около 8 тыс. работников",
-      "link": "https://tass.ru/ekonomika/28455267",
-      "date": "Fri, 25 Dec 2026",
-      "description": "Сотрудников, у которых выявили отклонения от нормы, направили на дополнительное обследование, рассказали в Росатоме",
+      "title": "Действующая в Ираке группировка заявила об ударе по базе США в Кувейте",
+      "link": "https://tass.ru/mezhdunarodnaya-panorama/28455325",
+      "date": "Sat, 26 Dec 2026",
+      "description": "\"Катаиб Хезболлах\" утверждает, что цели атаки \"были достигнуты\"",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Правительство разрешило вносить полную предоплату за услуги \"Гособлака\"",
-      "link": "https://tass.ru/ekonomika/28455271",
-      "date": "Fri, 25 Dec 2026",
-      "description": "Авансовые платежи могут составлять до 100% цены госконтрактов, говорится в постановлении кабмина",
-      "image": ""
+      "title": "Посол Вакунов: Россия готова построить в Киргизии АЭС малой мощности",
+      "link": "https://tass.ru/ekonomika/28455321",
+      "date": "Sat, 26 Dec 2026",
+      "description": "Это предложение уже получило положительный отклик в Бишкеке, заявил дипломат",
+      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20261226/9682137.jpg"
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Школьники Южной Осетии смогут участвовать в конкурсе \"Большая перемена\"",
-      "link": "https://tass.ru/obschestvo/28455073",
-      "date": "Fri, 25 Dec 2026",
-      "description": "Президент республики Марат Камболов отметил, что из 167 заявок жюри выбрало 30 победителей",
-      "image": ""
+      "title": "Российскому бойцу Вартаняну сломали орбитальную кость и челюсть на турнире ACA",
+      "link": "https://tass.ru/sport/28455323",
+      "date": "Sat, 26 Dec 2026",
+      "description": "Эдуард Вартанян победил Альберта Туменова единогласным решением судей и стал чемпионом лиги в полусреднем весе",
+      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20261226/9682133.jpg"
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Невролог И: при сбое режима сна в праздники обостряются мигрень и эпилепсия",
-      "link": "https://tass.ru/obschestvo/28455201",
-      "date": "Fri, 25 Dec 2026",
-      "description": "Врач добавил, что внимательными стоит быть и тем, кто перенес инсульт",
-      "image": ""
-    },
-    {
-      "region": "Мир",
-      "source": "ТАСС",
-      "title": "Экс-помощник Трампа: США давно пора отказаться от поддержки Зеленского",
-      "link": "https://tass.ru/mezhdunarodnaya-panorama/28455263",
-      "date": "Fri, 25 Dec 2026",
-      "description": "Майкл Флинн заявил, что помощь Киеву обошлась американскому бюджету уже в десятки миллиардов долларов",
+      "title": "Роспотребнадзор рассказал, в какой посуде следует хранить новогодние салаты",
+      "link": "https://tass.ru/obschestvo/28455319",
+      "date": "Sat, 26 Dec 2026",
+      "description": "Для этого подойдет стеклянная, керамическая и предназначенная для пищи пластиковая посуда",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "BBC World",
-      "title": "Рождественское перемирие между Россией и Украиной сохраняется, но Кремль сопротивляется призывам продлить его",
-      "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+      "title": "Рождественское перемирие между Россией и Украиной завершилось без сообщений о крупных забастовках",
+      "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
       "date": "Fri, 25 Dec 2026",
-      "description": "Обе стороны обвинили друг друга в нарушениях, но ни одна из них не сообщила о крупных ударах в ходе первого из трех кратковременных перемирий.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c285/live/f7c7f3f0-008a-11f2-857b-116d6e26972c.jpg"
-    },
-    {
-      "region": "Мир",
-      "source": "BBC World",
-      "title": "«Мы находимся в постоянной боевой готовности»: непростое Рождество вблизи линии фронта в Украине, когда начинается прекращение огня",
-      "link": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
-      "date": "Thu, 24 Dec 2026",
-      "description": "Войска под Сумами сообщили Би-би-си, что без колебаний начнут действовать, если окажется, что российские войска готовятся к нападению.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3b83/live/71de7e80-ffe0-11f1-857b-116d6e26972c.jpg"
+      "description": "Кратковременное прекращение огня было первым из трех, заключенных при посредничестве США ранее в этом месяце и касавшихся Рождества, Нового года и православных",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/61da/live/15756a50-008a-11f2-bc93-6998beb19a10.jpg"
     },
     {
       "region": "Мир",
@@ -96,10 +87,10 @@
     {
       "region": "Мир",
       "source": "BBC World",
-      "title": "В результате урагана в США на Рождество более 200 000 человек остались без электричества, а поездки были нарушены",
+      "title": "Штормы в США оставили тысячи людей без электричества, а поездки были нарушены на Рождество",
       "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
       "date": "Fri, 25 Dec 2026",
-      "description": "Сильнее всего пострадал северо-восток: на данный момент более 1800 рейсов задержаны и еще 360 отменены.",
+      "description": "Сильнее всего пострадал северо-восток: на данный момент более 2700 рейсов были задержаны и 400 отменены.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e839/live/d5a194e0-0065-11f2-a06d-cf1182b337bc.png"
     },
     {
@@ -110,6 +101,15 @@
       "date": "Fri, 25 Dec 2026",
       "description": "Понтифик говорил о мрачности продолжающихся конфликтов, а также о том, что переживают одинокие и бездомные.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d563/live/787cf3c0-005d-11f2-b462-6bbda1ac84cb.jpg"
+    },
+    {
+      "region": "Мир",
+      "source": "BBC World",
+      "title": "Южноафриканский влиятельный человек Сбахле Мписане, 33 года, найден мертвым в Йоханнесбурге",
+      "link": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
+      "date": "Fri, 25 Dec 2026",
+      "description": "Полиция сообщает, что Мписане, влиятельная фигура в сфере фитнеса и звезда реалити-шоу, получила ножевое ранение.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ca2c/live/a98329b0-0091-11f2-ab96-45b32b02d0a2.jpg"
     },
     {
       "region": "Мир",
@@ -198,7 +198,7 @@
       "title": "Папа Лев XIV в рождественском послании оплакивает страдания детей в Украине, секторе Газа и Судане",
       "link": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message",
       "date": "Fri, 25 Dec 2026",
-      "description": "Папа Лев XIV призвал к пробуждению мировой совести в своем традиционном рождественском послании, сетуя на «тьму",
+      "description": "Папа Лев XIV призвал к пробуждению мировой совести в своем традиционном рождественском послании, сокрушаясь о «тьме",
       "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2019x1346+0+0/resize/2019x1346!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F99%2F24%2Fe46abc9e45f9b19013849d3251ca%2Fap26359412670323.jpg"
     },
     {
@@ -216,7 +216,7 @@
       "title": "Трамп заявил, что подпишет законопроект, ограничивающий доступ Китая к передовым американским компьютерным чипам",
       "link": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
       "date": "Fri, 25 Dec 2026",
-      "description": "Президент Трамп заявил, что он подпишет закон, который ограничит доступ Китая к компьютерным чипам, но также будет использовать PR",
+      "description": "Президент Трамп заявил, что подпишет закон, который ограничит доступ Китая к компьютерным чипам, но также будет использовать pr",
       "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3532x2355+0+0/resize/3532x2355!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fde%2F88%2Fdc4ab83644fc8f3b155ef19e2803%2Fap26358833896783.jpg"
     },
     {
@@ -240,7 +240,7 @@
     {
       "region": "Азия",
       "source": "Straits Times",
-      "title": "По меньшей мере пять рабочих погибли в результате взрыва угольной шахты в индийском городе Мегхалая, сообщили местные СМИ",
+      "title": "По меньшей мере пять рабочих погибли в результате взрыва угольной шахты в индийском городе Мегхалая, сообщают местные СМИ",
       "link": "https://www.straitstimes.com/asia/at-least-five-workers-killed-in-coal-mine-explosion-in-indias-meghalaya-local-media-reported",
       "date": "Sat, 26 Dec 2026",
       "description": "25 декабря – По меньшей мере пять рабочих погибли, еще несколько человек оказались в ловушке после взрыва на незаконной угольной шахте",
@@ -276,7 +276,7 @@
     {
       "region": "Азия",
       "source": "Straits Times",
-      "title": "Расследование показало, что глава Минобороны Японии не запросил информацию о смерти офицера",
+      "title": "Расследование показало, что министр обороны Японии не запросил информацию о смерти офицера",
       "link": "https://www.straitstimes.com/asia/east-asia/probe-finds-japan-defence-chief-failed-to-seek-info-on-officers-death",
       "date": "Fri, 25 Dec 2026",
       "description": "Несколько военнослужащих были арестованы по подозрению в нападении на офицера.",
@@ -312,7 +312,7 @@
     {
       "region": "Китай",
       "source": "CGTN Китай",
-      "title": "Первый в Испании фестиваль китайского кино представит большой экран в Мадриде",
+      "title": "Первый фестиваль китайского кино в Испании представляет большой экран в Мадриде",
       "link": "https://news.cgtn.com/news/2026-12-22/Spain-s-first-Chinese-film-festival-brings-the-big-screen-to-Madrid-1T55ybMXwbe/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
       "date": "Tue, 22 Dec 2026",
       "description": "В 2025 году китайские фильмы продемонстрировали рекордный десятилетний рост кассовых сборов за рубежом, а в этом году, благодаря блокбастеру «Пегас 3», вышел новый фильм f",
@@ -360,7 +360,7 @@
       "title": "Иностранец подвергся критике за катание детей на Пхукете",
       "link": "https://thethaiger.com/news/phuket/foreign-man-faces-criticism-over-child-riding-in-phuket",
       "date": "Fri, 25 Dec 2026",
-      "description": "Видео, на котором ребенок лет шести или семи лет управляет красным мотоциклом в центре Пхукета, а за ним едет иностранец, вызвало d",
+      "description": "Видео, на котором ребенок лет шести или семи лет управляет красным мотоциклом в центре Пхукета, а за ним едет иностранец, вызвало",
       "image": "https://thethaiger.com/wp-content/uploads/2026/12/Thaiger-News-Cover-Picture-with-Template-2026-12-25T163117.373.jpg"
     },
     {
@@ -414,7 +414,7 @@
       "title": "Монк говорит, что Майбах в храме Пхетчабун стоимостью 8 миллионов фунтов стерлингов был пожертвован на поездки настоятеля в больницу",
       "link": "https://www.khaosodenglish.com/news/2026/12/25/monk-says-%e0%b8%bf8m-maybach-at-phetchabun-temple-was-donated-for-abbots-hospital-trips/",
       "date": "Fri, 25 Dec 2026",
-      "description": "Монах из храма Ват Па Фу Тхап Бук в Пхетчабуне выступил в защиту использования храмом автомобиля Maybach за 8 миллионов фунтов стерлингов, заявив, что преданные пожертвовали l",
+      "description": "Монах из храма Ват Па Фу Тхап Бук в Пхетчабуне выступил в защиту использования в храме автомобиля Maybach за 8 миллионов фунтов стерлингов, заявив, что преданные пожертвовали l",
       "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/page1100-1.jpg"
     },
     {
@@ -438,56 +438,56 @@
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Трампу сделали предупреждение насчет Зеленского",
-      "link": "https://lenta.ru/news/2026/12/25/trampu-sdelali-preduprezhdenie-naschet-zelenskogo/",
-      "date": "Fri, 25 Dec 2026",
+      "title": "Названы сроки запуска российского аналога Starlink «по всему миру»",
+      "link": "https://lenta.ru/news/2026/12/26/nazvany-sroki-zapuska-rossiyskogo-analoga-starlink-po-vsemu-miru/",
+      "date": "Sat, 26 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/25/22/20261225224226545/pic_561fe7a590dcb913e25d50b130a8bd1e.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/26/00/20261226004051050/pic_8b16aafab94a7a62567dd991f130abf4.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "В США указали на проблемы для Зеленского",
-      "link": "https://lenta.ru/news/2026/12/25/v-ssha-ukazali-na-problemy-dlya-zelenskogo/",
-      "date": "Fri, 25 Dec 2026",
+      "title": "Стала известна возможная причина массового ДТП под Воронежем",
+      "link": "https://lenta.ru/news/2026/12/26/stala-izvestna-vozmozhnaya-prichina-massovogo-dtp-pod-voronezhem/",
+      "date": "Sat, 26 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/25/22/20261225222259001/pic_398833c58ff93a7fc923499e57f33cba.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/26/00/20261226004403120/pic_e3ae20a381445b464af9335162736ec7.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Диетолог объяснила причину популярности гречки на Западе",
-      "link": "https://lenta.ru/news/2026/12/25/dietolog-ob-yasnila-prichinu-populyarnosti-grechki-na-zapade/",
-      "date": "Fri, 25 Dec 2026",
+      "title": "В африканской стране более 30 человек умерли от неизвестной болезни",
+      "link": "https://lenta.ru/news/2026/12/26/v-afrikanskoy-strane-bolee-30-chelovek-umerli-ot-neizvestnoy-bolezni/",
+      "date": "Sat, 26 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/25/22/20261225223908439/pic_1fc98e17485f2b31f97fc9085a11c21d.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/26/00/20261226004150918/pic_74ff3147a88f1a711a367c97071fdd15.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Раскрыта история создания ставшей мемом песни про пчелок",
-      "link": "https://lenta.ru/news/2026/12/25/pchelki/",
-      "date": "Fri, 25 Dec 2026",
+      "title": "Стало известно о панике Евросоюза из-за плана Трампа по Украине",
+      "link": "https://lenta.ru/news/2026/12/26/stalo-izvestno-o-panike-evrosoyuza-iz-za-plana-trampa-po-ukraine/",
+      "date": "Sat, 26 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/25/12/20261225122040487/pic_c06daf38bd844e3f99812a6a98e2b23c.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/26/00/20261226001238060/pic_8ec97e824e848a9168a595447f1a97fb.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "В европейской стране за сутки произошло пять землетрясений",
-      "link": "https://lenta.ru/news/2026/12/25/v-evropeyskoy-strane-za-sutki-proizoshlo-pyat-zemletryaseniy/",
-      "date": "Fri, 25 Dec 2026",
+      "title": "Француженка потребовала компенсацию в десятки миллионов евро за царские облигации",
+      "link": "https://lenta.ru/news/2026/12/26/frantsuzhenka-potrebovala-kompensatsiyu-v-desyatki-millionov-evro-za-tsarskie-obligatsii/",
+      "date": "Sat, 26 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/25/22/20261225223418380/pic_5eff2539b66ee2c1194af67bb51dee5b.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/26/00/20261226002908239/pic_02fb4910573dfefc07ea9433113dccfb.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Путин поздравил Трампа с Рождеством",
-      "link": "https://lenta.ru/news/2026/12/26/putin-pozdravil-trampa-s-rozhdestvom/",
-      "date": "Fri, 25 Dec 2026",
+      "title": "Режим прекращения огня между Россией и Украиной завершился",
+      "link": "https://lenta.ru/news/2026/12/26/rezhim-prekrascheniya-ognya-mezhdu-rossiey-i-ukrainoy-zavershilsya/",
+      "date": "Sat, 26 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/25/22/20261225222834582/pic_e83df94a2c6eb353eb03fb76744bbd6f.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/26/00/20261226002219063/pic_afb282221b07139b13308f46970c023f.jpg"
     },
     {
       "region": "Барнаул",
