@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25 05:01",
+  "updated": "2026-12-25 07:01",
   "categories": [
     "Мир",
     "Европа",
@@ -15,8 +15,44 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Епископ Дубинин возглавил рождественскую мессу в кафедральном соборе в Москве",
-      "link": "https://tass.ru/obschestvo/28452175",
+      "title": "В ГД предложили ввести федеральный стандарт новогодних льгот для детей",
+      "link": "https://tass.ru/obschestvo/28452253",
+      "date": "Fri, 25 Dec 2026",
+      "description": "При этом регионы должны сохранить право расширять перечень получателей, отметил председатель комитета по развитию гражданского общ",
+      "image": ""
+    },
+    {
+      "region": "Мир",
+      "source": "ТАСС",
+      "title": "Сенатор Пономаренко призвал различать мошенников и обманутых дропперов",
+      "link": "https://tass.ru/obschestvo/28452247",
+      "date": "Fri, 25 Dec 2026",
+      "description": "Осознанные участники мошеннических схем \"заслуживают более тяжелого наказания\", отметил заместитель председателя комитета СФ по фе",
+      "image": ""
+    },
+    {
+      "region": "Мир",
+      "source": "ТАСС",
+      "title": "The Times: ОАЭ возмущены сменой позиции Британии по кандидату в генсеки ООН",
+      "link": "https://tass.ru/mezhdunarodnaya-panorama/28452241",
+      "date": "Fri, 25 Dec 2026",
+      "description": "Советник британского премьер-министра по национальной безопасности Джонатан Пауэлл заверял руководителей арабской страны, что Лонд",
+      "image": ""
+    },
+    {
+      "region": "Мир",
+      "source": "ТАСС",
+      "title": "МВД РФ объявило в розыск генерала ВСУ Нечаева",
+      "link": "https://tass.ru/armiya-i-opk/28452245",
+      "date": "Fri, 25 Dec 2026",
+      "description": "По какой статье его разыскивают, не уточняется",
+      "image": ""
+    },
+    {
+      "region": "Мир",
+      "source": "ТАСС",
+      "title": "Трамп заявил, что нельзя допустить появления у Кубы наступательного оружия",
+      "link": "https://tass.ru/mezhdunarodnaya-panorama/28452243",
       "date": "Fri, 25 Dec 2026",
       "description": "",
       "image": ""
@@ -24,46 +60,10 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "ФАС напомнила фасовщикам сахара о требовании трансляции снижения закупочных цен",
-      "link": "https://tass.ru/ekonomika/28452177",
+      "title": "Трамп заявил, что ВС США скоро получат истребители шестого поколения F-47",
+      "link": "https://tass.ru/mezhdunarodnaya-panorama/28452239",
       "date": "Fri, 25 Dec 2026",
-      "description": "Служба обратила внимание компаний, что в августе - сентябре 2026 года произошло снижение стоимости закупки сахара, но сопоставимог",
-      "image": ""
-    },
-    {
-      "region": "Мир",
-      "source": "ТАСС",
-      "title": "Обрушение перекрытий в школе 1937 года постройки. Главное о ЧП в Новомосковске",
-      "link": "https://tass.ru/proisshestviya/28452157",
-      "date": "Fri, 25 Dec 2026",
-      "description": "Детей в здании не было, никто не пострадал",
-      "image": ""
-    },
-    {
-      "region": "Мир",
-      "source": "ТАСС",
-      "title": "В ФРГ предупредили о риске массовых беспорядков при попытке запрета АдГ",
-      "link": "https://tass.ru/mezhdunarodnaya-panorama/28452179",
-      "date": "Fri, 25 Dec 2026",
-      "description": "",
-      "image": ""
-    },
-    {
-      "region": "Мир",
-      "source": "ТАСС",
-      "title": "В ЛНР в 2026 году число совершенных киберпреступлений снизилось в два раза",
-      "link": "https://tass.ru/proisshestviya/28452167",
-      "date": "Fri, 25 Dec 2026",
-      "description": "",
-      "image": ""
-    },
-    {
-      "region": "Мир",
-      "source": "ТАСС",
-      "title": "LANA: в Ливии возобновил работу аэропорт Триполи после 12 лет простоя",
-      "link": "https://tass.ru/obschestvo/28452173",
-      "date": "Fri, 25 Dec 2026",
-      "description": "Первый пассажирский терминал торжественно открыл глава базирующегося в Триполи Правительства национального единства Абдель Хамид Д",
+      "description": "Американский лидер сообщил, что Соединенные Штаты оформили заказ на производство 14 ледоколов",
       "image": ""
     },
     {
@@ -87,7 +87,7 @@
     {
       "region": "Мир",
       "source": "BBC World",
-      "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
+      "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
       "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
       "date": "Thu, 24 Dec 2026",
       "description": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
@@ -105,20 +105,20 @@
     {
       "region": "Мир",
       "source": "BBC World",
+      "title": "Demand for cash jumps in Canada after cyber-attack warning",
+      "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+      "date": "Thu, 24 Dec 2026",
+      "description": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e1b4/live/cbc11d60-ffcf-11f1-8c18-2bb946ba07a4.jpg"
+    },
+    {
+      "region": "Мир",
+      "source": "BBC World",
       "title": "Belgium's king uses Christmas message to call for end to political crisis",
       "link": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
       "date": "Thu, 24 Dec 2026",
       "description": "King Philippe accuses \"partisan interests\" of prevailing over \"the common good\" in his speech following the resignation of the pri",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1155/live/9e1df120-ffb2-11f1-8339-b1ccc0a8b0b9.jpg"
-    },
-    {
-      "region": "Мир",
-      "source": "BBC World",
-      "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
-      "link": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
-      "date": "Thu, 24 Dec 2026",
-      "description": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pu",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c6f8/live/525d6c80-ffd4-11f1-857b-116d6e26972c.jpg"
     },
     {
       "region": "Европа",
@@ -231,6 +231,15 @@
     {
       "region": "Азия",
       "source": "Straits Times",
+      "title": "Air India to more than double Mumbai overseas flights to counter Pakistan airspace curbs",
+      "link": "https://www.straitstimes.com/asia/south-asia/air-india-to-more-than-double-mumbai-overseas-flights-to-counter-pakistan-airspace-curbs",
+      "date": "Fri, 25 Dec 2026",
+      "description": "From April 2027, the airline will raise long-haul services to 16 from seven, and short-haul to 27 from 14.",
+      "image": ""
+    },
+    {
+      "region": "Азия",
+      "source": "Straits Times",
       "title": "Japan weather agency warns of heavy snow in coming days",
       "link": "https://www.straitstimes.com/asia/east-asia/japan-weather-agency-warns-of-heavy-snow-in-coming-days",
       "date": "Thu, 24 Dec 2026",
@@ -271,15 +280,6 @@
       "link": "https://www.straitstimes.com/asia/east-asia/china-calls-for-stronger-military-ties-as-saudi-defence-minister-visits-beijing",
       "date": "Thu, 24 Dec 2026",
       "description": "The Saudi Defence Minister arrived in Beijing for an official visit.",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Straits Times",
-      "title": "Indian police arrest two more over fatal coal mine blast",
-      "link": "https://www.straitstimes.com/asia/south-asia/indian-police-arrest-two-more-over-fatal-coal-mine-blast",
-      "date": "Thu, 24 Dec 2026",
-      "description": "A total of 10 people have now been arrested since the Dec 13 blast.",
       "image": ""
     },
     {
@@ -339,6 +339,33 @@
     {
       "region": "Таиланд",
       "source": "The Thaiger",
+      "title": "Thailand bank holidays 2027: all 18 dates and what stays open",
+      "link": "https://thethaiger.com/guides/finance/thailand-bank-holidays-2027",
+      "date": "Fri, 25 Dec 2026",
+      "description": "Banks in Thailand will close for 18 public holidays in 2027, including eight long weekends. The longest closure runs for four days",
+      "image": "https://thethaiger.com/wp-content/uploads/2026/12/thailand-bank-holidays-2027.jpg"
+    },
+    {
+      "region": "Таиланд",
+      "source": "The Thaiger",
+      "title": "Thailand weather today, 25 December: thundershowers in 9 provinces",
+      "link": "https://thethaiger.com/hot-news/weather/thailand-weather-today-25-december-2026",
+      "date": "Thu, 24 Dec 2026",
+      "description": "Heavy rain is forecast in 9 provinces today, with the lower South worst affected by scattered thundershowers, while Bangkok gets m",
+      "image": "https://thethaiger.com/wp-content/uploads/2026/09/weather-today-storm.jpg"
+    },
+    {
+      "region": "Таиланд",
+      "source": "The Thaiger",
+      "title": "Thailand&#8217;s Buddhist holy days in 2027 and how to become a Buddhist",
+      "link": "https://thethaiger.com/travel/guides-travel/buddhist-holy-days-thailand-2027",
+      "date": "Thu, 24 Dec 2026",
+      "description": "Thailand will have 50 Buddhist holy days in 2027, starting on New Year&#8217;s Day. They come about once a week and give foreigner",
+      "image": "https://thethaiger.com/wp-content/uploads/2026/12/buddhist-holy-days-thailand-2027.jpg"
+    },
+    {
+      "region": "Таиланд",
+      "source": "The Thaiger",
       "title": "Full Moon Party 2027 from Koh Samui: dates, boat times and fares",
       "link": "https://thethaiger.com/travel/guides-travel/full-moon-party-2027-koh-samui-boats",
       "date": "Thu, 24 Dec 2026",
@@ -362,33 +389,6 @@
       "date": "Thu, 24 Dec 2026",
       "description": "A snack sold from carts across Thailand is now the worst rated deep fried dish in the world. TasteAtlas, the food database that ra",
       "image": "https://thethaiger.com/wp-content/uploads/2026/12/thailand-fried-silkworms-worst-rated-cover.jpg"
-    },
-    {
-      "region": "Таиланд",
-      "source": "The Thaiger",
-      "title": "Thai Labour Ministry outlines improved labour welfare for 2027",
-      "link": "https://thethaiger.com/news/national/thai-labour-ministry-outlines-improved-labour-welfare-for-2027",
-      "date": "Thu, 24 Dec 2026",
-      "description": "Thailand’s Ministry of Labour outlined a package of proposed labour rights and welfare measures for 2027, including longer annual",
-      "image": "https://thethaiger.com/wp-content/uploads/2026/12/Thaiger-News-Cover-Picture-with-Template-2026-12-24T173100.374.jpg"
-    },
-    {
-      "region": "Таиланд",
-      "source": "The Thaiger",
-      "title": "Phuket jet ski zoning rules revoked after province finds it lacked power",
-      "link": "https://thethaiger.com/news/phuket/phuket-jet-ski-zoning-notice-revoked-backdated",
-      "date": "Thu, 24 Dec 2026",
-      "description": "Phuket has formally revoked the notice that set out where rented jet skis could operate off its east coast, after finding that the",
-      "image": "https://thethaiger.com/wp-content/uploads/2026/12/phuket-jet-ski-zoning-revoked-cover.jpg"
-    },
-    {
-      "region": "Таиланд",
-      "source": "The Thaiger",
-      "title": "BTS Green Line joins MRTA in push for a unified rail network",
-      "link": "https://thethaiger.com/news/bangkok/bts-green-line-joins-mrta-in-push-for-a-unified-rail-network",
-      "date": "Thu, 24 Dec 2026",
-      "description": "The Bangkok Metropolitan Administration (BMA) has signed a memorandum of understanding (MOU) to transfer the BTS Green Line, its e",
-      "image": "https://thethaiger.com/wp-content/uploads/2026/12/bts-green-line-1.jpg"
     },
     {
       "region": "Таиланд",
@@ -438,56 +438,101 @@
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Вблизи Ормузского пролива загорелись еще два танкера",
-      "link": "https://lenta.ru/news/2026/12/25/vblizi-ormuzskogo-proliva-zagorelis-esche-dva-tankera/",
+      "title": "Решение отказавшейся от поставок оружия Киеву страны вызвало беспокойство у России",
+      "link": "https://lenta.ru/news/2026/12/25/reshenie-otkazavsheysya-ot-postavok-oruzhiya-kievu-strany-vyzvalo-bespokoystvo-u-rossii/",
       "date": "Fri, 25 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/25/00/20261225004838022/pic_77a56d94d577391fae020f5649b2fbde.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/25/02/20261225024445965/pic_b36907e948d2ca440c9c34348cc62e84.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Появились новые данные об атаках ВСУ после объявления перемирия",
-      "link": "https://lenta.ru/news/2026/12/25/poyavilis-dannye-ob-atake-vsu-posle-ob-yavleniya-peremiriya/",
+      "title": "Curiosity установил рекорд продолжительности миссии на Марсе",
+      "link": "https://lenta.ru/news/2026/12/25/curiosity-ustanovil-rekord-prodolzhitelnosti-missii-na-marse/",
       "date": "Fri, 25 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/25/00/20261225005138702/pic_7e565b10e5d2162489d53a1b6df6d420.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/24/12/20261224123607492/pic_789488736468bd4fc931e9912a39a055.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Россиянам напомнили о приближающейся трехдневной рабочей неделе",
-      "link": "https://lenta.ru/news/2026/12/25/rossiyanam-napomnili-o-priblizhayuscheysya-trehdnevnoy-rabochey-nedele/",
+      "title": "«Я не уважаю тех, кто не держит свое слово». Маск обвинил конгрессмена в госизмене из-за критики ограничения Starlink на Украине",
+      "link": "https://lenta.ru/news/2026/12/25/long-ya-ne-uvazhayu-teh-kto-ne-derzhit-svoe-slovo-mask-otvetil-kongressmenu-na-kritiku-ogranicheniya-starlink-na-ukraine/",
       "date": "Fri, 25 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/25/00/20261225004619363/pic_b6bf5c950dbb2b542d87ba9fdaa06fb7.jpeg"
+      "image": "https://icdn.lenta.ru/images/2026/12/25/02/20261225020441798/pic_3327c97c0d4ebe7677cfc8ccc7393c73.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Переспавшая с 583 мужчинами модель рассказала о вражде со свекром",
-      "link": "https://lenta.ru/news/2026/12/25/perespavshaya-s-583-muzhchinami-model-rasskazala-o-vrazhde-so-svekrom/",
+      "title": "Конгрессмен рассказал о нордических инопланетянах на авиабазе США",
+      "link": "https://lenta.ru/news/2026/12/25/kongressmen-rasskazal-o-nordicheskih-inoplanetyanah-na-aviabaze-ssha/",
       "date": "Fri, 25 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/24/17/20261224170829403/pic_fe06e3d48e92c67ffc606199373d207f.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/24/15/20261224155810002/pic_a289e1af60f95dfe5ca32ce1b11b46db.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Названы опасные сочетания бытовых электроприборов",
-      "link": "https://lenta.ru/news/2026/12/25/energy-danger/",
+      "title": "Трамп выразил надежду в соблюдении перемирия России и Украины",
+      "link": "https://lenta.ru/news/2026/12/25/tramp-vyrazil-nadezhdu-v-soblyudenii-peremiriya-rossii-i-ukrainy/",
       "date": "Fri, 25 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/24/12/20261224120834986/pic_f31028d7c002847f9e993f14e06787cd.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/25/01/20261225014358059/pic_17c599dd8d53151ec6a7f33519713482.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Названо число оставшихся без тепла домов в Киеве",
-      "link": "https://lenta.ru/news/2026/12/25/nazvano-chislo-ostavshihsya-bez-tepla-domov-v-kieve/",
+      "title": "Появились подробности о новогодней ели в кабинете Путина",
+      "link": "https://lenta.ru/news/2026/12/25/poyavilis-podrobnosti-o-novogodney-eli-v-kabinete-putina/",
       "date": "Fri, 25 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/25/00/20261225002132536/pic_30cabfc574630da197dd0595f20d5e92.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/25/01/20261225013256075/pic_e82ada3b5214f0e2d0a30ef04cb0ffa1.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "Елка не радует, а дедлайны горят. Советы психолога, как создать новогоднее настроение",
+      "link": "https://www.amic.ru/news/elka-ne-raduet-a-dedlayny-goryat-sovety-psihologa-kak-sozdat-novogodnee-nastroenie-599390",
+      "date": "Fri, 25 Dec 2026",
+      "description": "Эксперт рассказала, как переключиться с рабочих задач на праздник, даже если сил уже ни на что нет",
+      "image": "https://www.amic.ru/images/news/news/599390_size2.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "Почему католики отмечают Рождество 25 декабря и какие традиции у этого праздника?",
+      "link": "https://www.amic.ru/news/pochemu-katoliki-otmechayut-rozhdestvo-25-dekabrya-i-kakie-tradicii-u-etogo-prazdnika-599464",
+      "date": "Fri, 25 Dec 2026",
+      "description": "Рассказываем, зачем верующие оставляют на праздничном столе свободное место",
+      "image": "https://www.amic.ru/images/news/news/599464_size2.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "Наградите себя за труд. Астрологический прогноз для каждого знака зодиака на 25 декабря",
+      "link": "https://www.amic.ru/news/nagradite-sebya-za-trud-astrologicheskiy-prognoz-dlya-kazhdogo-znaka-zodiaka-na-25-dekabrya-599403",
+      "date": "Fri, 25 Dec 2026",
+      "description": "Важно не только бесконечно гнаться за целями, но и уделять время самому себе",
+      "image": "https://www.amic.ru/images/news/news/599403_size2.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "Хищник в \"двушке\". Семья из Барнаула спасла и приютила раненого коршуна",
+      "link": "https://www.amic.ru/news/hischnik-v-dvushke-semya-iz-barnaula-spasla-i-priyutila-ranenogo-korshuna-599378",
+      "date": "Fri, 25 Dec 2026",
+      "description": "Птице ампутировали крыло. Теперь она привыкает к жизни с людьми и удивляет своих спасителей",
+      "image": "https://www.amic.ru/images/news/news/599378_size2.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "Снег и метели. Какую погоду ждать в Алтайском крае 25 декабря",
+      "link": "https://www.amic.ru/news/sneg-i-meteli-kakuyu-pogodu-zhdat-v-altayskom-krae-25-dekabrya-599502",
+      "date": "Fri, 25 Dec 2026",
+      "description": "Порывы ветра достигнут 13 м/с",
+      "image": "https://www.amic.ru/images/news/news/378773_size2.jpg"
     },
     {
       "region": "Барнаул",
@@ -497,51 +542,6 @@
       "date": "Thu, 24 Dec 2026",
       "description": "О главных событиях Алтайского края за 24 декабря",
       "image": "https://www.amic.ru/images/news/news/599501_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "\"Делали икру\". Сибиряк показал содержимое личного дневника отца с записями 1982 года",
-      "link": "https://www.amic.ru/news/delali-ikru-sibiryak-raskryl-soderzhimoe-lichnogo-dnevnika-otca-s-zapisyami-1982-goda-599500",
-      "date": "Thu, 24 Dec 2026",
-      "description": "Новосибирец объяснил реалии того времени, опираясь на отрывки записей",
-      "image": "https://www.amic.ru/images/news/news/599500_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "Путин установил почетное звание \"Заслуженный реставратор\"",
-      "link": "https://www.amic.ru/news/putin-ustanovil-pochetnoe-zvanie-zasluzhennyy-restavrator-599499",
-      "date": "Thu, 24 Dec 2026",
-      "description": "Звание могут присвоить не ранее чем через 15 лет с начала карьеры",
-      "image": "https://www.amic.ru/images/news/news/599499_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "Выяснились подробности жизни кошки, которую турист выбросил с 40-метровой скалы в Ялте",
-      "link": "https://www.amic.ru/news/vyyasnilis-podrobnosti-zhizni-koshki-kotoruyu-turist-vybrosil-s-40-metrovoy-skaly-599498",
-      "date": "Thu, 24 Dec 2026",
-      "description": "Сейчас Муся восполняет витамины крымской рыбой",
-      "image": "https://www.amic.ru/images/news/news/599498_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "Эксперт объяснил, как отличить образовательный продукт от маркетинга",
-      "link": "https://www.amic.ru/news/ekspert-obyasnil-kak-otlichit-obrazovatelnyy-produkt-ot-marketinga-599496",
-      "date": "Thu, 24 Dec 2026",
-      "description": "В первую очередь должны насторожить обещания быстрого результата",
-      "image": "https://www.amic.ru/images/news/news/595319_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "\"Поклонники наскучались\". Рэпер Macan выступает в Барнауле после года в армии",
-      "link": "https://www.amic.ru/news/poklonniki-naskuchalis-reper-macan-vystupaet-v-barnaule-posle-goda-v-armii-599497",
-      "date": "Thu, 24 Dec 2026",
-      "description": "Корреспондент amic.ru поделился видео с концерта",
-      "image": "https://www.amic.ru/images/news/news/599497_size2.jpg"
     }
   ]
 }
