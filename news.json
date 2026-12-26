@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26 07:01",
+  "updated": "2026-12-26 09:00",
   "categories": [
     "Мир",
     "Европа",
@@ -15,8 +15,8 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "На расчистку Южно-Сахалинска вывели больше 100 единиц техники",
-      "link": "https://tass.ru/obschestvo/28455379",
+      "title": "В аэропорту Новосибирска из-за метели и ветра задержали прилет 16 рейсов",
+      "link": "https://tass.ru/obschestvo/28455455",
       "date": "Sat, 26 Dec 2026",
       "description": "",
       "image": ""
@@ -24,46 +24,46 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "ТАСС: сотрудники ТЦК под видом гидов ведут мужчин в замаскированные \"бусики\"",
-      "link": "https://tass.ru/armiya-i-opk/28455377",
+      "title": "В Москве приговорили к 11 годам присягнувшего ИГИЛ гражданина Таджикистана",
+      "link": "https://tass.ru/proisshestviya/28455453",
       "date": "Sat, 26 Dec 2026",
-      "description": "В российских силовых структурах подчеркнули, что при этом деньги за оплату бегства с Украины никто не возвращает",
+      "description": "Джамхир Абдуллоев планировал выехать в Сирию, но его задержали на одной из станций метро по административному делу, сообщил 2-й За",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "В ГД внесут законопроект о дежурных группах в детсадах на праздники",
-      "link": "https://tass.ru/obschestvo/28455375",
+      "title": "В России ГОСТ на рис заработает с 2027 года",
+      "link": "https://tass.ru/ekonomika/28455451",
       "date": "Sat, 26 Dec 2026",
-      "description": "Зампредседателя Госдумы Мария Воропаева отметила, что для многих сотрудников различных служб праздничные дни являются рабочими",
-      "image": ""
+      "description": "Стандарт распространяется на нешелушеное зерно риса, предназначенное для использования в продовольственных целях",
+      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20261226/9682265.jpg"
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Сразу несколько компаний Ростеха освоили выпуск дронов-перехватчиков",
-      "link": "https://tass.ru/armiya-i-opk/28455373",
+      "title": "Чемезов указал на отличную эффективность лазера против БПЛА",
+      "link": "https://tass.ru/ekonomika/28455447",
       "date": "Sat, 26 Dec 2026",
-      "description": "Эти аппараты дешевле зенитных ракет в десятки раз, отметил гендиректор госкорпорации Сергей Чемезов",
-      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20261226/9682199.jpg"
+      "description": "Невидимый луч достигает цели мгновенно, увернуться от него невозможно, уточнил гендиректор Ростеха",
+      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20261226/9682261.jpg"
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "На Сахалине ограничили движение общественного транспорта по 12 направлениям",
-      "link": "https://tass.ru/obschestvo/28455369",
+      "title": "В Дудинке в каждой квартире проверят системы отопления и водоснабжения",
+      "link": "https://tass.ru/obschestvo/28455443",
       "date": "Sat, 26 Dec 2026",
-      "description": "Причиной стали сильная метель и ветер",
-      "image": ""
+      "description": "Это будут делать после устранения повреждений, сообщили в правительстве региона",
+      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20261226/9682241.jpg"
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Онищенко посоветовал считать новогоднее застолье ранним завтраком",
-      "link": "https://tass.ru/obschestvo/28455367",
+      "title": "Адвокат Рыбалко назвала признаки подмены трудовых отношений договором ГПХ",
+      "link": "https://tass.ru/ekonomika/28455439",
       "date": "Sat, 26 Dec 2026",
-      "description": "Академик РАН отметил, что главное в праздновании Нового года - это не переедать",
+      "description": "Об этом могут говорить регулярные выплаты, выполнение постоянной трудовой функции под контролем работодателя и подчинение внутренн",
       "image": ""
     },
     {
@@ -71,9 +71,9 @@
       "source": "BBC World",
       "title": "Россия нанесла ракетный удар по Киеву после истечения рождественского перемирия",
       "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "date": "Fri, 25 Dec 2026",
+      "date": "Sat, 26 Dec 2026",
       "description": "Мэр Киева Виталий Кличко сообщил о взрывах в городе, призвав жителей укрыться.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/61da/live/15756a50-008a-11f2-bc93-6998beb19a10.jpg"
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3dc4/live/f3b90420-00c6-11f2-a7c2-7d9db0231cd7.jpg"
     },
     {
       "region": "Мир",
@@ -125,8 +125,17 @@
       "source": "DW Европа",
       "title": "ДВ",
       "link": "https://www.dw.com/russian/?maca=rus-rss-ru-eu-4384-rdf",
-      "date": "2026-12-25T14:08",
+      "date": "2026-12-25T23:48",
       "description": "Новости, аналитика и услуги из Германии и Европы – на 30 языках",
+      "image": ""
+    },
+    {
+      "region": "Европа",
+      "source": "DW Европа",
+      "title": "Над Финляндией \"с высокой вероятностью\" была сбита крылатая ракета РФ",
+      "link": "https://www.dw.com/ru/над-финляндией-с-высокой-вероятностью-была-сбита-крылатая-ракета-рф/a-80296095?maca=rus-rss-ru-eu-4384-rdf",
+      "date": "2026-12-25T14:08",
+      "description": "Как заявил президент Финляндии Александр Стубб, сбитый над страной объект, скорее всего, был российской крылатой ракетой Х-101. Ри",
       "image": ""
     },
     {
@@ -163,15 +172,6 @@
       "link": "https://www.dw.com/ru/папа-римский-на-рождество-призвал-к-миру-на-всей-планете/a-80293699?maca=rus-rss-ru-eu-4384-rdf",
       "date": "2026-12-24T23:45",
       "description": "Папа римский призвал к миру на рождественской мессе в Соборе Святого Петра в Ватикане. По словам Льва XIV, \"путь жизни состоит в л",
-      "image": ""
-    },
-    {
-      "region": "Европа",
-      "source": "DW Европа",
-      "title": "В Нидерландах запретили продажу умных очков Meta из-за тайной съемки",
-      "link": "https://www.dw.com/ru/в-нидерландах-запретили-продажу-умных-очков-meta-из-за-тайной-съемки/a-80293166?maca=rus-rss-ru-eu-4384-rdf",
-      "date": "2026-12-24T17:23",
-      "description": "Суд Амстердама обязал Meta прекратить продажу умных очков в Нидерландах из-за риска скрытой съемки людей. Компании также запретили",
       "image": ""
     },
     {
@@ -231,6 +231,24 @@
     {
       "region": "Азия",
       "source": "Straits Times",
+      "title": "Правительство Японии инвестирует до 176,5 миллионов долларов в отечественный стартап в области искусственного интеллекта Sakana AI",
+      "link": "https://www.straitstimes.com/asia/east-asia/japanese-government-to-invest-up-to-176-5-million-in-domestic-ai-start-up-sakana-ai",
+      "date": "Sat, 26 Dec 2026",
+      "description": "Проект направлен на укрепление японских навыков искусственного интеллекта для обороны и критической инфраструктуры.",
+      "image": ""
+    },
+    {
+      "region": "Азия",
+      "source": "Straits Times",
+      "title": "Рейс Pelita Air совершил вынужденную посадку в Сурабае после того, как салон заполнился дымом",
+      "link": "https://www.straitstimes.com/asia/se-asia/pelita-air-flight-makes-emergency-landing-in-surabaya-after-smoke-fills-cabin",
+      "date": "Sat, 26 Dec 2026",
+      "description": "Самолет вернулся в международный аэропорт Джуанда и благополучно приземлился в 6:25 утра.",
+      "image": ""
+    },
+    {
+      "region": "Азия",
+      "source": "Straits Times",
       "title": "Ким из Северной Кореи назвал открытие горнолыжного курорта «революционным» успехом",
       "link": "https://www.straitstimes.com/asia/east-asia/north-koreas-kim-marks-ski-resort-opening-as-revolutionary-success",
       "date": "Sat, 26 Dec 2026",
@@ -258,28 +276,10 @@
     {
       "region": "Азия",
       "source": "Straits Times",
-      "title": "По меньшей мере пять рабочих погибли в результате взрыва угольной шахты в индийском городе Мегхалая, сообщают местные СМИ",
+      "title": "По меньшей мере пять рабочих погибли при взрыве на угольной шахте в индийском городе Мегхалая, сообщают местные СМИ",
       "link": "https://www.straitstimes.com/asia/at-least-five-workers-killed-in-coal-mine-explosion-in-indias-meghalaya-local-media-reported",
       "date": "Sat, 26 Dec 2026",
-      "description": "25 декабря – По меньшей мере пять рабочих погибли, еще несколько человек оказались в ловушке после взрыва на незаконной угольной шахте",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Straits Times",
-      "title": "Индонезия закроет свои популярные пешеходные тропы на гору Ринджани на три месяца с 1 января",
-      "link": "https://www.straitstimes.com/asia/se-asia/indonesia-to-close-its-popular-mount-rinjani-hiking-trails-for-three-months-from-jan-1",
-      "date": "Fri, 25 Dec 2026",
-      "description": "Это происходит на фоне опасений по поводу экстремальных погодных условий и содействия восстановлению экосистем.",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Straits Times",
-      "title": "Шейх Хасина, свергнутый премьер-министр Бангладеш, планирует вернуться домой, несмотря на смертный приговор",
-      "link": "https://www.straitstimes.com/asia/sheikh-hasina-bangladeshs-ousted-pm-plans-to-return-home-despite-death-sentence",
-      "date": "Fri, 25 Dec 2026",
-      "description": "НЬЮ-ДЕЛИ/ДАКА, 25 декабря – Шейх Хасина, которая руководила Бангладеш в течение двух десятилетий с все более железной хваткой, пережила военное правление",
+      "description": "25 декабря – По меньшей мере пять рабочих погибли, еще несколько человек оказались в ловушке после взрыва на незаконной угольной шахте.",
       "image": ""
     },
     {
@@ -339,6 +339,15 @@
     {
       "region": "Таиланд",
       "source": "The Thaiger",
+      "title": "9 мест, где можно увидеть последний закат в Таиланде в 2026 году, а затем обратный отсчет до 2027 года",
+      "link": "https://thethaiger.com/guides/last-sunset-2026-thailand-countdown-2027",
+      "date": "Sat, 26 Dec 2026",
+      "description": "В четверг, 31 декабря, произойдет последний закат 2026 года, и эти девять мест Таиланда имеют хорошие возможности для того, чтобы его увидеть. Большинство из них закрыты",
+      "image": "https://thethaiger.com/wp-content/uploads/2026/12/last-sunset-2026-thailand-cover.jpg"
+    },
+    {
+      "region": "Таиланд",
+      "source": "The Thaiger",
       "title": "Таиланд почтит память жертв цунами 2004 года в 22-ю годовщину",
       "link": "https://thethaiger.com/news/phuket/thailand-2004-tsunami-22nd-anniversary-andaman-warning-buoy",
       "date": "Fri, 25 Dec 2026",
@@ -378,17 +387,8 @@
       "title": "Иностранец подвергся критике за катание детей на Пхукете",
       "link": "https://thethaiger.com/news/phuket/foreign-man-faces-criticism-over-child-riding-in-phuket",
       "date": "Fri, 25 Dec 2026",
-      "description": "Видео, на котором ребенок лет шести или семи лет управляет красным мотоциклом в центре Пхукета, а за ним едет иностранец, вызвало",
+      "description": "Видео, на котором ребенок лет шести или семи лет управляет красным мотоциклом в центре Пхукета, а за ним едет иностранец,",
       "image": "https://thethaiger.com/wp-content/uploads/2026/12/Thaiger-News-Cover-Picture-with-Template-2026-12-25T163117.373.jpg"
-    },
-    {
-      "region": "Таиланд",
-      "source": "The Thaiger",
-      "title": "Пассажиры Ирана протестуют после отмены рейса Пхукет-Тегеран",
-      "link": "https://thethaiger.com/news/phuket/iranian-passengers-protest-after-phuket-tehran-flight-cancellation",
-      "date": "Fri, 25 Dec 2026",
-      "description": "Иранцы, пытавшиеся вернуться домой с Пхукета, столкнулись с сотрудниками Mahan Air после того, как авиакомпания почти отменила специальный рейс в Тегеран.",
-      "image": "https://thethaiger.com/wp-content/uploads/2026/12/Thaiger-News-Cover-Picture-with-Template-2026-12-25T155707.219.jpg"
     },
     {
       "region": "Таиланд",
@@ -438,56 +438,74 @@
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Академик дал россиянам совет насчет новогоднего застолья",
-      "link": "https://lenta.ru/news/2026/12/26/rossiyanam-dali-sovet-naschet-novogodnego-zastolya/",
+      "title": "Раскрыта цель замены Зеленского на Залужного",
+      "link": "https://lenta.ru/news/2026/12/26/raskryta-tsel-zameny-zelenskogo-na-zaluzhnogo/",
       "date": "Sat, 26 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/26/02/20261226023434995/pic_62bd1c3c23db967abbb12660661e50d3.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/26/04/20261226043918997/pic_f9d4f7489ac2785a8c3b28596ebaf835.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Украинский депутат сообщил о требованиях МВФ поднять тарифы за коммунальные услуги",
-      "link": "https://lenta.ru/news/2026/12/25/ukrainskiy-deputat-soobschil-o-trebovaniyah-mvf-podnyat-tarify-za-kommunalnye-uslugi/",
+      "title": "Украинцам предсказали банкротство из-за планов властей",
+      "link": "https://lenta.ru/news/2026/12/25/ukraintsam-predskazali-bankrotstvo-iz-za-planov-vlastey/",
       "date": "Sat, 26 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/26/01/20261226015333973/pic_44bea974fa950c3911faf73150bc6c3d.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/26/04/20261226040730574/pic_cc530f27279d9bd20d84b88694500563.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Названа возможная дата прекращения финансирования Украины Европой",
-      "link": "https://lenta.ru/news/2026/12/26/nazvana-vozmozhnaya-data-prekrascheniya-finansirovaniya-ukrainy-evropoy/",
+      "title": "Академик оценил необходимость мыть мандарины перед едой",
+      "link": "https://lenta.ru/news/2026/12/26/akademik-otsenil-neobhodimost-myt-mandariny-pered-edoy/",
       "date": "Sat, 26 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/26/02/20261226021037629/pic_65c7fb3da08eecb9ec1fdd24505e8a59.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/26/04/20261226040407660/pic_2ae3c3f22cf9d0178ac107b6ca8d8c6f.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Назван разрыв между средними пенсиями в регионах",
-      "link": "https://lenta.ru/news/2026/12/26/nazvan-razryv-mezhdu-srednimi-pensiyami-v-regionah/",
+      "title": "Удар по Курской области и более 3 тысяч нарушений. В зоне проведения СВО завершилось перемирие по случаю католического Рождества",
+      "link": "https://lenta.ru/news/2026/12/26/long-udar-po-kurskoy-oblasti-i-bolee-3-tysyach-narusheniy-v-zone-provedeniya-svo-zavershilos-peremirie-po-sluchayu-katolicheskogo-rozhdestva/",
       "date": "Sat, 26 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/26/02/20261226020552163/pic_cf52add568b0de42cb604a38da146095.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/26/04/20261226040325086/pic_b3a63aa56b13b8093df9ded14da97d72.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Путин поздравил Трампа с Рождеством. В предыдущем разговоре лидеры согласовали праздничные перемирия на Украине",
-      "link": "https://lenta.ru/news/2026/12/26/long-putin-pozdravil-trampa-s-rozhdestvom-v-predyduschem-razgovore-lidery-soglasovali-prazdnichnye-peremiriya-na-ukraine/",
+      "title": "Раскрыты намерения Каллас в отношении России",
+      "link": "https://lenta.ru/news/2026/12/26/raskryty-namereniya-kallas-v-otnoshenii-rossii/",
       "date": "Sat, 26 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/26/00/20261226001224986/pic_f78af0c50473adeb0170f1d930c7cd46.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/26/04/20261226040256204/pic_2705965369dac056177b2c25249d10bc.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Синоптики пообещали россиянам янтарное лето",
-      "link": "https://lenta.ru/news/2026/12/26/sinoptiki-poobeschali-rossiyanam-yantarnoe-leto/",
+      "title": "Стало известно о новом способе мобилизации украинцев под видом выезда из страны",
+      "link": "https://lenta.ru/news/2026/12/26/stalo-izvestno-o-novom-sposobe-mobilizatsii-ukraintsev-pod-vidom-vyezda-iz-strany/",
       "date": "Sat, 26 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/26/01/20261226015131309/pic_df4aaba82b852aff39e8c90bbd634d47.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/26/03/20261226033516668/pic_23f8125e97eab1c73c21e75f5cba479b.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "Психотерапевт назвал причину отсутствия новогоднего настроения",
+      "link": "https://www.amic.ru/news/psihoterapevt-nazval-prichinu-otsutstviya-novogodnego-nastroeniya-599589",
+      "date": "Sat, 26 Dec 2026",
+      "description": "Атмосферу праздника может портить накопившееся напряжение",
+      "image": "https://www.amic.ru/images/news/news/554136_size2.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "\"Не побег от медведя\". Советы хореографа, как красиво ходить на каблуках в новогоднюю ночь",
+      "link": "https://www.amic.ru/news/ne-pobeg-ot-medvedya-sovety-horeografa-kak-krasivo-hodit-na-kablukah-v-novogodnyuyu-noch-599564",
+      "date": "Sat, 26 Dec 2026",
+      "description": "Как сделать походку грациозной, избавиться от \"деревянных\" рук и научиться приковывать взгляды",
+      "image": "https://www.amic.ru/images/news/news/599564_size2.jpg"
     },
     {
       "region": "Барнаул",
@@ -524,24 +542,6 @@
       "date": "Sat, 26 Dec 2026",
       "description": "Синоптики прогнозируют снегопад",
       "image": "https://www.amic.ru/images/news/news/551965_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "Такой день. Открытие главной елки на площади Свободы и итоги года от мэра Барнаула",
-      "link": "https://www.amic.ru/news/takoy-den-599587",
-      "date": "Fri, 25 Dec 2026",
-      "description": "О главных событиях России и Алтайского края за 25 декабря",
-      "image": "https://www.amic.ru/images/news/news/599587_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "Из Сибири в Узбекистан планируют проложить нефтепровод",
-      "link": "https://www.amic.ru/news/iz-sibiri-v-uzbekistan-planiruyut-prolozhit-nefteprovod-599596",
-      "date": "Fri, 25 Dec 2026",
-      "description": "Однако сроки строительства пока не уточняются",
-      "image": "https://www.amic.ru/images/news/news/584598_size2.jpg"
     }
   ]
 }
