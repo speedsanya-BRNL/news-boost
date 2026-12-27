@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27 17:01",
+  "updated": "2026-12-27 19:01",
   "categories": [
     "Мир",
     "Европа",
@@ -15,55 +15,55 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Channels TV: на юго-востоке Нигерии в давке погибли как минимум 11 человек",
-      "link": "https://tass.ru/proisshestviya/28457397",
+      "title": "Татьяна Тарасова умерла в возрасте 79 лет",
+      "link": "https://tass.ru/sport/28457571",
       "date": "Sun, 27 Dec 2026",
-      "description": "Еще 11 госпитализированы",
+      "description": "",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "В Нальчике прошло возложение цветов в День спасателя",
-      "link": "https://tass.ru/obschestvo/28457389",
+      "title": "В музее декоративного искусства рассказали о выставке, которую осмотрел Путин",
+      "link": "https://tass.ru/kultura/28457563",
       "date": "Sun, 27 Dec 2026",
-      "description": "Участие в памятной церемонии приняли глава Кабардино-Балкарии Казбек Коков и врио начальника республиканского главка МЧС Станислав",
+      "description": "Проект \"Единство народов России\" ориентирован на самобытность каждого округа, отметила директор учреждения Татьяна Рыбкина",
+      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20260709/9211489.jpg"
+    },
+    {
+      "region": "Мир",
+      "source": "ТАСС",
+      "title": "В ФРГ заявили о необходимости новых КПП и скорейшей помощи жителям Газы",
+      "link": "https://tass.ru/mezhdunarodnaya-panorama/28457559",
+      "date": "Sun, 27 Dec 2026",
+      "description": "Министр иностранных дел Германии Йоханн Вадефуль назвал сложившуюся в анклаве ситуацию совершенно невыносимой",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "На Камчатке начали проверку после сообщения о нападении собаки на мать и ребенка",
-      "link": "https://tass.ru/proisshestviya/28457363",
+      "title": "Венская филармония отказалась объясняться с Киевом за приглашение дирижера из РФ",
+      "link": "https://tass.ru/obschestvo/28457555",
       "date": "Sun, 27 Dec 2026",
-      "description": "Женщина получила раны в области лица",
+      "description": "Председатель правления оркестра Даниэль Фрошауэр отметил, что дирижеров для новогоднего концерта \"никогда не выбирают по националь",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Собянин поздравил московских спасателей с профессиональным праздником",
-      "link": "https://tass.ru/obschestvo/28457361",
+      "title": "Путин на неделе проведет несколько важных встреч",
+      "link": "https://tass.ru/politika/28457557",
       "date": "Sun, 27 Dec 2026",
-      "description": "Мэр Москвы поблагодарил их за верность долгу и тысячи спасенных жизней",
-      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20250526/8254489.jpg"
+      "description": "Журналист \"Вестей\" Павел Зарубин также анонсировал традиционное новогоднее обращение президента РФ",
+      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20261105/9543581.jpg"
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Часть Сумской области осталась без света",
-      "link": "https://tass.ru/proisshestviya/28457393",
+      "title": "В Новосибирске столкнулись четыре машины",
+      "link": "https://tass.ru/proisshestviya/28457553",
       "date": "Sun, 27 Dec 2026",
-      "description": "Причины случившегося не называются",
-      "image": ""
-    },
-    {
-      "region": "Мир",
-      "source": "ТАСС",
-      "title": "Волонтеры кол-центра обзвонят жителей Дудинки",
-      "link": "https://tass.ru/obschestvo/28457373",
-      "date": "Sun, 27 Dec 2026",
-      "description": "Добровольцы составят списки тех, кому нужна гуманитарная помощь",
+      "description": "Пострадали три человека",
       "image": ""
     },
     {
@@ -125,8 +125,17 @@
       "source": "DW Европа",
       "title": "DW",
       "link": "https://www.dw.com/russian/?maca=rus-rss-ru-eu-4384-rdf",
-      "date": "2026-12-27T09:13",
+      "date": "2026-12-27T10:36",
       "description": "News, Analysis and Service from Germany and Europe - in 30 Languages",
+      "image": ""
+    },
+    {
+      "region": "Европа",
+      "source": "DW Европа",
+      "title": "Сербия выбирает президента",
+      "link": "https://www.dw.com/ru/сербия-выбирает-президента-без-кандидата-от-партии-вучича/a-80300319?maca=rus-rss-ru-eu-4384-rdf",
+      "date": "2026-12-27T09:13",
+      "description": "За пост президента на выборах борются Радомир Саичич от \"Студенческого списка\", Ивица Дачич от Социалистической партии и Боголюб К",
       "image": ""
     },
     {
@@ -166,13 +175,31 @@
       "image": ""
     },
     {
-      "region": "Европа",
-      "source": "DW Европа",
-      "title": "Финляндия вновь заявила о нарушении воздушного пространства",
-      "link": "https://www.dw.com/ru/финляндия-вновь-заявила-о-нарушении-воздушного-пространства/a-80297648?maca=rus-rss-ru-eu-4384-rdf",
-      "date": "2026-12-26T10:46",
-      "description": "Спустя два дня после того, как над Финляндией \"с высокой вероятностью\" была сбита российская крылатая ракета Х-101, военный самоле",
-      "image": ""
+      "region": "США",
+      "source": "NPR News",
+      "title": "Get stronger in 2027. Sign up for our 5-day Guide to Building Strength",
+      "link": "https://www.npr.org/2026/12/27/g-s1-160746/get-stronger-in-2027-sign-up-for-our-5-day-guide-to-building-strength",
+      "date": "Sun, 27 Dec 2026",
+      "description": "Over the course of a week, we&apos;ll send you the essentials of gaining muscle and strength, based on the latest research and int",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x1688+0+0/resize/3000x1688!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fc3%2Ff9%2Fee8fc6f64ad8b2890cd0e1ad126a%2F9fd46c61-0f9b-4643-95e6-ff0a555a9ceb.jpg"
+    },
+    {
+      "region": "США",
+      "source": "NPR News",
+      "title": "Quiz: It&apos;s our good news in global health exam! Please, no peeking at your phone!",
+      "link": "https://www.npr.org/2026/12/27/g-s1-160423/quiz-global-health-good-news",
+      "date": "Sun, 27 Dec 2026",
+      "description": "It was a tough year for global health: the Ebola outbreak, the measles resurgence, the impact of the foreign aid upheaval. But the",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3772x2348+0+0/resize/3772x2348!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F40%2Ffc%2Fcf65f0af460993ba33decfe7ee57%2Fgettyimages-167251908.jpg"
+    },
+    {
+      "region": "США",
+      "source": "NPR News",
+      "title": "The president is now in charge of picking the head of the Copyright Office",
+      "link": "https://www.npr.org/2026/12/27/nx-s1-6082775/the-president-is-now-in-charge-of-picking-the-head-of-the-copyright-office",
+      "date": "Sun, 27 Dec 2026",
+      "description": "Some copyright insiders worry that the change might politicize the usually even-handed office, during a time when there are a numb",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4245x2830+0+0/resize/4245x2830!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fdb%2Fef%2F04abe640484e9e5e2af1eeb2a7ee%2Fap24318749787861.jpg"
     },
     {
       "region": "США",
@@ -202,31 +229,22 @@
       "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8453x5635+0+0/resize/8453x5635!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F39%2Ff2%2F9a34a77141c9a1cc89679d05159e%2Fap26358752116764.jpg"
     },
     {
-      "region": "США",
-      "source": "NPR News",
-      "title": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
-      "link": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news",
-      "date": "Sat, 26 Dec 2026",
-      "description": "Health officials say Israeli fire has killed at least four people in Gaza. Meanwhile, strikes in Yemen have killed at least six pe",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fde%2F33%2Ff4f9e7fe4f24b9d53570fced2901%2Fap26360445108592.jpg"
+      "region": "Азия",
+      "source": "Straits Times",
+      "title": "Iran prioritises military spending as war squeezes finances",
+      "link": "https://www.straitstimes.com/asia/iran-prioritises-military-spending-as-war-squeezes-finances",
+      "date": "Sun, 27 Dec 2026",
+      "description": "DUBAI, Dec 27 - Iran plans to devote almost 13% of its public budget to bolstering its military capabilities next year, President",
+      "image": ""
     },
     {
-      "region": "США",
-      "source": "NPR News",
-      "title": "From flying docs to studious shepherds: 12 of our favorite Global South photos",
-      "link": "https://www.npr.org/2026/12/26/g-s1-158451/photos-photography-global-ebola-nuns",
-      "date": "Sat, 26 Dec 2026",
-      "description": "In this age of video, the still photograph still exerts tremendous power. Here are highlights of our 2026 photo coverage from our",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2596x1460+0+0/resize/2596x1460!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F92%2Fdb%2F0ec1b11c42f5a73e6752ff29529b%2Fphoto-quad2.jpg"
-    },
-    {
-      "region": "США",
-      "source": "NPR News",
-      "title": "Perspective: Another year, another chat with the man in the big red suit",
-      "link": "https://www.npr.org/2026/12/26/nx-s1-6077383/perspective-another-year-another-chat-with-the-man-in-the-big-red-suit",
-      "date": "Sat, 26 Dec 2026",
-      "description": "Santa comes in to Scott Simon&apos;s home like Frank Costanza, late to Festivus with the Airing of Grievances. What did Scott do w",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/640x481+0+0/resize/640x481!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fda%2Fc0%2Fe5caf691407ebb8294d232a91f88%2Fss-xmas-essay.jpg"
+      "region": "Азия",
+      "source": "Straits Times",
+      "title": "India’s AI data centre boom hits a crossroads as officials urge states to weigh costs",
+      "link": "https://www.straitstimes.com/asia/south-asia/indias-ai-data-centre-boom-hits-a-crossroads-as-officials-urge-states-to-weigh-costs",
+      "date": "Sun, 27 Dec 2026",
+      "description": "India has escaped the latest US export restrictions to keep advanced AI chips out of countries of concern.",
+      "image": ""
     },
     {
       "region": "Азия",
@@ -262,24 +280,6 @@
       "link": "https://www.straitstimes.com/asia/australianz/electrolux-says-cyberattack-on-australian-online-stores-may-impact-18000-customers",
       "date": "Sun, 27 Dec 2026",
       "description": "It is the latest in a string of cyber incidents affecting Australian firms and government agencies.",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Straits Times",
-      "title": "Three siblings die in South Korea fire as parents shop for Christmas gifts",
-      "link": "https://www.straitstimes.com/asia/east-asia/three-siblings-die-in-south-korea-fire-as-parents-shop-for-christmas-gifts",
-      "date": "Sun, 27 Dec 2026",
-      "description": "Investigators have so far found no signs of foul play.",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Straits Times",
-      "title": "Four killed in Nepal helicopter crash",
-      "link": "https://www.straitstimes.com/asia/south-asia/four-killed-in-nepal-helicopter-crash",
-      "date": "Sun, 27 Dec 2026",
-      "description": "The dead included the pilot of the helicopter, a technician and two passengers.",
       "image": ""
     },
     {
@@ -339,6 +339,15 @@
     {
       "region": "Таиланд",
       "source": "The Thaiger",
+      "title": "Thailand reveals tariff concessions under EFTA trade deal",
+      "link": "https://thethaiger.com/news/business/thailand-tariff-concessions-efta-trade-deal",
+      "date": "Sun, 27 Dec 2026",
+      "description": "Thailand&#8217;s free trade agreement (FTA) with four European countries will take effect on January 1, 2027, reducing or eliminat",
+      "image": "https://thethaiger.com/wp-content/uploads/2026/12/สำเนาของ-23-34-24-2.jpg"
+    },
+    {
+      "region": "Таиланд",
+      "source": "The Thaiger",
       "title": "Chiang Mai&#8217;s 40-year-old street food market at risk of closure",
       "link": "https://thethaiger.com/news/chiang-mai/chiang-mai-kad-luang-street-food-closure",
       "date": "Sun, 27 Dec 2026",
@@ -383,111 +392,138 @@
     },
     {
       "region": "Таиланд",
-      "source": "The Thaiger",
-      "title": "Russian among four suspects held over fake police scam",
-      "link": "https://thethaiger.com/hot-news/crime/russian-arrested-fake-police-scam-phitsanulok",
+      "source": "Khaosod English",
+      "title": "Hlun Solo’s brother questions missing belongings returned from Georgia",
+      "link": "https://www.khaosodenglish.com/news/2026/12/27/hlun-solos-brother-questions-missing-belongings-returned-from-georgia/",
       "date": "Sun, 27 Dec 2026",
-      "description": "Four suspects, including a Russian national, have been arrested over a fake police scam that tricked a victim into transferring ne",
-      "image": "https://thethaiger.com/wp-content/uploads/2026/12/สำเนาของ-23-34-8-2.jpg"
+      "description": "27 December 2026 — The brother of Thai travel YouTuber Hlun Solo says some of his belongings are missing after Georgian officials",
+      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/0-feat-59.jpg"
     },
     {
       "region": "Таиланд",
       "source": "Khaosod English",
-      "title": "Sihasak vows to keep talking as Thailand works to mend ties with Cambodia",
-      "link": "https://www.khaosodenglish.com/politics/2026/12/27/sihasak-vows-to-keep-talking-as-thailand-works-to-mend-ties-with-cambodia/",
+      "title": "Thailand weather forecast: Temperatures to drop as heavy rain hits South",
+      "link": "https://www.khaosodenglish.com/news/2026/12/27/thailand-weather-forecast-temperatures-to-drop-as-heavy-rain-hits-south/",
       "date": "Sun, 27 Dec 2026",
-      "description": "BANGKOK — 27 December 2026, Deputy Prime Minister and Foreign Minister Sihasak Phuangketkeow says he will continue diplomatic effo",
-      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/54548-3.jpg"
+      "description": "The Thai Meteorological Department has forecast another drop in temperatures across much of Thailand, with strong winds in the upp",
+      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/0-feat-58.jpg"
     },
     {
       "region": "Таиланд",
       "source": "Khaosod English",
-      "title": "Young wild elephant found dead after fight with rival in Chonburi",
-      "link": "https://www.khaosodenglish.com/news/2026/12/27/young-wild-elephant-found-dead-after-fight-with-rival-in-chonburi/",
+      "title": "Suvarnabhumi struggles with 100,000 daily arrivals as passenger numbers exceed capacity",
+      "link": "https://www.khaosodenglish.com/news/2026/12/27/suvarnabhumi-struggles-with-100000-daily-arrivals-as-passenger-numbers-exceed-capacity/",
       "date": "Sun, 27 Dec 2026",
-      "description": "CHONBURI — 27 December 2026, A wild elephant estimated to be 15 years old was found dead in a forest in Chonburi province after a",
-      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/0-feat-55.jpg"
+      "description": "BANGKOK — Thai authorities are stepping up efforts to ease congestion at Suvarnabhumi Airport as international passenger arrivals",
+      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/969131903_1691553003017335_2638942884106243760_n.jpg"
     },
     {
       "region": "Таиланд",
       "source": "Khaosod English",
-      "title": "Thailand to review 450-baht tourist entry fee for land and sea arrivals",
-      "link": "https://www.khaosodenglish.com/tourism/2026/12/27/thailand-to-review-450-baht-tourist-entry-fee-for-land-and-sea-arrivals/",
+      "title": "Truck carrying 16 tonnes of rubber catches fire in Phatthalung",
+      "link": "https://www.khaosodenglish.com/news/2026/12/27/truck-carrying-16-tonnes-of-rubber-catches-fire-in-phatthalung/",
       "date": "Sun, 27 Dec 2026",
-      "description": "BANGKOK — Thailand is reviewing its proposed 450-baht tourism fee for foreign visitors entering the country by land and sea amid c",
-      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/news114878_JMEMKktiPA1772505928.jpg"
+      "description": "PHATTHALUNG — 27 December 2026, a truck carrying 16 tonnes of rubber sheets from Chiang Mai to Songkhla caught fire at an intersec",
+      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/0-feat-57.jpg"
     },
     {
       "region": "Таиланд",
       "source": "Khaosod English",
-      "title": "Thailand eyes expanding Tomorrowland from three days to two weeks after successful debut",
-      "link": "https://www.khaosodenglish.com/life/events/2026/12/27/thailand-eyes-expanding-tomorrowland-from-three-days-to-two-weeks-after-successful-debut/",
+      "title": "Powerful waves hit Tak Bai, flooding Narathiwat 50 homes as residents flee",
+      "link": "https://www.khaosodenglish.com/news/2026/12/27/powerful-waves-hit-tak-bai-flooding-50-narathiwat-homes-as-residents-flee/",
       "date": "Sun, 27 Dec 2026",
-      "description": "BANGKOK — Thailand is looking to expand Tomorrowland to two weeks following the successful debut of the world-renowned electronic",
-      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/939741639_1737085017785236_2085650352075961649_n.jpg"
-    },
-    {
-      "region": "Таиланд",
-      "source": "Khaosod English",
-      "title": "Anutin arrives in China for Mekong-Lancang summit, Myanmar leader talks",
-      "link": "https://www.khaosodenglish.com/politics/2026/12/27/anutin-arrives-in-china-for-mekong-lancang-summit-myanmar-leader-talks/",
-      "date": "Sun, 27 Dec 2026",
-      "description": "GUILIN, China — 27 December 2026, Prime Minister and Interior Minister Anutin Charnvirakul arrived in Guilin on Sunday to attend t",
-      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/0-feat-54.jpg"
+      "description": "NARATHIWAT— 27 December 2026, Powerful waves battered coastal communities in Tak Bai district, flooding about 50 homes and forcing",
+      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/0-feat-56.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "МИД России отреагировал на призыв Стубба вести переговоры с Путиным",
-      "link": "https://lenta.ru/news/2026/12/27/mid-rossii-otreagiroval-na-prizyv-stubba-vesti-peregovory-s-putinym/",
+      "title": "Стали известны подробности о состоянии солиста «Непары»",
+      "link": "https://lenta.ru/news/2026/12/27/stali-izvestny-podrobnosti-o-sostoyanii-solista-nepary/",
       "date": "Sun, 27 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/27/12/20261227125722015/pic_dbb83cdc0b7b9f1046e60dcbd692aec5.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/27/14/20261227145541104/pic_9121f5e7f0f0efb2c1c20648aab0fe43.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Вратарь дебютировал за клуб в АПЛ спустя 19 лет после прихода в него",
-      "link": "https://lenta.ru/news/2026/12/27/vratar-debyutiroval-za-klub-v-apl-spustya-19-let-posle-prihoda-v-nego/",
+      "title": "Россиянам назвали вызывающее псевдоаллергию новогоднее сочетание",
+      "link": "https://lenta.ru/news/2026/12/27/rossiyanam-nazvali-vyzyvayuschee-psevdoallergiyu-novogodnee-sochetanie/",
       "date": "Sun, 27 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/27/12/20261227124721635/pic_17c3c9cb8842c6c1032b142b6a173f42.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/27/14/20261227145347971/pic_d0daa3e8a624ac0f93cf6907c10c038d.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Раскрыты планы о разделении Киева",
-      "link": "https://lenta.ru/news/2026/12/27/raskryty-plany-o-razdelenii-kieva/",
+      "title": "Блогеру пригрозили судом в Саудовской Аравии после жалобы на местную клинику",
+      "link": "https://lenta.ru/news/2026/12/27/blogeru-prigrozili-sudom-v-saudovskoy-aravii-posle-zhaloby-na-mestnuyu-kliniku/",
       "date": "Sun, 27 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/27/12/20261227124726745/pic_4d2f58cbeab112ef85df48eed02ad8ec.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/27/14/20261227141846624/pic_591c5a8b9fc679eb2024071113189413.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "В Курской области задержали беглого полковника ФСБ",
-      "link": "https://lenta.ru/news/2026/12/27/frolov-fsb/",
+      "title": "Путин понадеялся на скорый мир на Украине",
+      "link": "https://lenta.ru/news/2026/12/27/putin-ponadeyalsya-na-skoryy-mir-na-ukraine/",
       "date": "Sun, 27 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/27/12/20261227124654814/pic_b427a422ca4ea0e80472c9a701e1407e.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/27/14/20261227143104213/pic_d727c080dce1f6ebf7a1fe1cba87bd16.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Гражданам одной страны решили доплачивать за езду на электросамокатах",
-      "link": "https://lenta.ru/news/2026/12/27/grazhdanam-odnoy-strany-reshili-doplachivat-za-ezdu-na-elektrosamokatah/",
+      "title": "Путин ответил на вопрос о встрече Нового года",
+      "link": "https://lenta.ru/news/2026/12/27/putin-newyear/",
       "date": "Sun, 27 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/27/12/20261227122630570/pic_1210e88d42aaecc4f10101db38d7ad03.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/27/14/20261227142930184/pic_9ad319f5752ac7bae1d190f4df98503c.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Джеймс сыграл против сына и бывшего клуба в НБА",
-      "link": "https://lenta.ru/news/2026/12/27/dzheyms-sygral-protiv-syna-i-byvshego-kluba-v-nba/",
+      "title": "Надзирательница спрятала в себе наркотики для заключенного-любовника",
+      "link": "https://lenta.ru/news/2026/12/27/nadziratelnitsa-spryatala-v-sebe-narkotiki-dlya-zaklyuchennogo-lyubovnika/",
       "date": "Sun, 27 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/assets/webpack/images/lenta_og.8735b949.png"
+      "image": "https://icdn.lenta.ru/images/2026/12/25/15/20261225155352454/pic_3748be421a9269390d75df727cc29eae.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "Жители Алтайского края лишились почти 4 млн рублей из‑за мошенников при покупке авто",
+      "link": "https://www.amic.ru/news/zhiteli-altayskogo-kraya-lishilis-pochti-4-mln-rubley-izza-moshennikov-pri-pokupke-avto-599642",
+      "date": "Sun, 27 Dec 2026",
+      "description": "Мужчина нашел предложение через сайт, заключил договор после получения документов от \"менеджера\", но позже обнаружил несоответстви",
+      "image": "https://www.amic.ru/images/news/news/584891_size2.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "Психолог объяснил, почему перед Новым годом растет число разводов",
+      "link": "https://www.amic.ru/news/psiholog-obyasnil-pochemu-pered-novym-godom-rastet-chislo-razvodov-599641",
+      "date": "Sun, 27 Dec 2026",
+      "description": "Праздник становится для многих символическим рубежом для начала новой жизни",
+      "image": "https://www.amic.ru/images/news/news/571168_size2.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "России с 27 декабря ввели технологический сбор на электронику",
+      "link": "https://www.amic.ru/news/rossii-s-27-dekabrya-vveli-tehnologicheskiy-sbor-na-elektroniku-599640",
+      "date": "Sun, 27 Dec 2026",
+      "description": "Ставки дифференцированы в зависимости от данных в \"Честном знаке\"",
+      "image": "https://www.amic.ru/images/news/news/589157_size2.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "Диетолог рассказала, кому стоит отказаться от бездрожжевого хлеба",
+      "link": "https://www.amic.ru/news/dietolog-rasskazala-komu-stoit-otkazatsya-ot-bezdrozhzhevogo-hleba-599639",
+      "date": "Sun, 27 Dec 2026",
+      "description": "При целиакии допустим только безглютеновый вариант",
+      "image": "https://www.amic.ru/images/news/news/565763_size2.jpg"
     },
     {
       "region": "Барнаул",
@@ -506,42 +542,6 @@
       "date": "Sun, 27 Dec 2026",
       "description": "Зампред комитета по транспорту Юрий Григорьев считает, что цены должны учитывать затраты перевозчиков и не расти из‑за спроса и бл",
       "image": "https://www.amic.ru/images/news/news/557973_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "В Алтайском крае за пять лет не зафиксировано ни одного помилования",
-      "link": "https://www.amic.ru/news/v-altayskom-krae-za-pyat-let-ne-zafiksirovano-ni-odnogo-pomilovaniya-599635",
-      "date": "Sun, 27 Dec 2026",
-      "description": "При этом более четырех тысяч человек вышли на свободу по условно-досрочному освобождению",
-      "image": "https://www.amic.ru/images/news/news/579556_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "РПЦ разрешила постящимся подать на стол оливье с грибами",
-      "link": "https://www.amic.ru/news/rpc-razreshila-postyaschimsya-podat-na-stol-olive-s-gribami-599634",
-      "date": "Sun, 27 Dec 2026",
-      "description": "Пироги, запеченный картофель и другие блюда допустимы в разные дни поста",
-      "image": "https://www.amic.ru/images/news/news/554166_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "В Алтайском крае более 100 пар поженились в последнюю \"красивую\" дату 2026 года",
-      "link": "https://www.amic.ru/news/v-altayskom-krae-bolee-100-par-pozhenilis-v-poslednyuyu-krasivuyu-datu-2026-goda-599633",
-      "date": "Sun, 27 Dec 2026",
-      "description": "Губернатор Виктор Томенко пожелал молодоженам счастья",
-      "image": "https://www.amic.ru/images/news/news/599633_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "Эксперты рассказали, в каких сферах в 2026 году стали предлагать меньше денег",
-      "link": "https://www.amic.ru/news/eksperty-raskryli-v-kakih-sferah-v-2026-godu-stali-predlagat-menshe-deneg-599632",
-      "date": "Sun, 27 Dec 2026",
-      "description": "Динамика отражает изменение структуры вакансий, а не фактических доходов всех работников",
-      "image": "https://www.amic.ru/images/news/news/575165_size2.jpg"
     }
   ]
 }
