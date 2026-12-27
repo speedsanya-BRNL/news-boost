@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27 19:01",
+  "updated": "2026-12-27 21:01",
   "categories": [
     "Мир",
     "Европа",
@@ -15,8 +15,17 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Татьяна Тарасова умерла в возрасте 79 лет",
-      "link": "https://tass.ru/sport/28457571",
+      "title": "ТАСС: представление врио губернатора Мурманской области ожидают 28 декабря",
+      "link": "https://tass.ru/politika/28457737",
+      "date": "Sun, 27 Dec 2026",
+      "description": "Президент России Владимир Путин подписал указ о назначении Семена Машкауцана временно исполняющим обязанности руководителя региона",
+      "image": ""
+    },
+    {
+      "region": "Мир",
+      "source": "ТАСС",
+      "title": "В Черном море поражено судно, доставлявшее на Украину грузы военного назначения",
+      "link": "https://tass.ru/armiya-i-opk/28457749",
       "date": "Sun, 27 Dec 2026",
       "description": "",
       "image": ""
@@ -24,65 +33,47 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "В музее декоративного искусства рассказали о выставке, которую осмотрел Путин",
-      "link": "https://tass.ru/kultura/28457563",
+      "title": "ВС РФ поразили электроподстанцию в Ковеле Волынской области",
+      "link": "https://tass.ru/armiya-i-opk/28457747",
       "date": "Sun, 27 Dec 2026",
-      "description": "Проект \"Единство народов России\" ориентирован на самобытность каждого округа, отметила директор учреждения Татьяна Рыбкина",
-      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20260709/9211489.jpg"
-    },
-    {
-      "region": "Мир",
-      "source": "ТАСС",
-      "title": "В ФРГ заявили о необходимости новых КПП и скорейшей помощи жителям Газы",
-      "link": "https://tass.ru/mezhdunarodnaya-panorama/28457559",
-      "date": "Sun, 27 Dec 2026",
-      "description": "Министр иностранных дел Германии Йоханн Вадефуль назвал сложившуюся в анклаве ситуацию совершенно невыносимой",
+      "description": "",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Венская филармония отказалась объясняться с Киевом за приглашение дирижера из РФ",
-      "link": "https://tass.ru/obschestvo/28457555",
+      "title": "В Киеве объявили воздушную тревогу",
+      "link": "https://tass.ru/mezhdunarodnaya-panorama/28457743",
       "date": "Sun, 27 Dec 2026",
-      "description": "Председатель правления оркестра Даниэль Фрошауэр отметил, что дирижеров для новогоднего концерта \"никогда не выбирают по националь",
+      "description": "Сирены также работают в нескольких областях Украины",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Путин на неделе проведет несколько важных встреч",
-      "link": "https://tass.ru/politika/28457557",
+      "title": "Премьера шоу Авербуха не будет перенесена в связи со смертью Тарасовой",
+      "link": "https://tass.ru/sport/28457739",
       "date": "Sun, 27 Dec 2026",
-      "description": "Журналист \"Вестей\" Павел Зарубин также анонсировал традиционное новогоднее обращение президента РФ",
-      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20261105/9543581.jpg"
+      "description": "Заслуженный тренер СССР умерла в возрасте 79 лет",
+      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20261227/9684439.jpg"
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "В Новосибирске столкнулись четыре машины",
-      "link": "https://tass.ru/proisshestviya/28457553",
+      "title": "Заслуженного тренера СССР Тарасову внесли в базу украинского сайта \"Миротворец\"",
+      "link": "https://tass.ru/sport/28457735",
       "date": "Sun, 27 Dec 2026",
-      "description": "Пострадали три человека",
+      "description": "Татьяна Тарасова умерла в воскресенье на 80-м году жизни",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "BBC World",
-      "title": "Hezbollah's top military commander killed in Israeli air strike",
+      "title": "Funeral taking place for Hezbollah commander killed in Israeli strike",
       "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
       "date": "Sun, 27 Dec 2026",
       "description": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a24/live/58f0f0b0-01cf-11f2-857b-116d6e26972c.jpg"
-    },
-    {
-      "region": "Мир",
-      "source": "BBC World",
-      "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
-      "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
-      "date": "Sun, 27 Dec 2026",
-      "description": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bbca/live/6a21fa70-01a5-11f2-a80c-658aed1e6a74.jpg"
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2488/live/fe05b970-01f5-11f2-aefa-21b6bf996b48.jpg"
     },
     {
       "region": "Мир",
@@ -96,20 +87,29 @@
     {
       "region": "Мир",
       "source": "BBC World",
-      "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
-      "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "date": "Sat, 26 Dec 2026",
-      "description": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhi",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1db7/live/5f52c010-0165-11f2-83aa-1be806eb3ef7.jpg"
+      "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+      "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+      "date": "Sun, 27 Dec 2026",
+      "description": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bbca/live/6a21fa70-01a5-11f2-a80c-658aed1e6a74.jpg"
     },
     {
       "region": "Мир",
       "source": "BBC World",
-      "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-      "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
-      "date": "Sat, 26 Dec 2026",
-      "description": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6630/live/dca7bb10-012e-11f2-b23c-992667df8a33.jpg"
+      "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
+      "link": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
+      "date": "Sun, 27 Dec 2026",
+      "description": "The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4a14/live/40acc630-01e5-11f2-b488-ff1f5519e1dd.jpg"
+    },
+    {
+      "region": "Мир",
+      "source": "BBC World",
+      "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
+      "link": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
+      "date": "Sun, 27 Dec 2026",
+      "description": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/780b/live/dab3a470-01f8-11f2-857b-116d6e26972c.jpg"
     },
     {
       "region": "Мир",
@@ -125,8 +125,17 @@
       "source": "DW Европа",
       "title": "DW",
       "link": "https://www.dw.com/russian/?maca=rus-rss-ru-eu-4384-rdf",
-      "date": "2026-12-27T10:36",
+      "date": "2026-12-27T13:33",
       "description": "News, Analysis and Service from Germany and Europe - in 30 Languages",
+      "image": ""
+    },
+    {
+      "region": "Европа",
+      "source": "DW Европа",
+      "title": "ОБСЕ определила кандидатов на председательство в ближайшие 4 года",
+      "link": "https://www.dw.com/ru/обсе-определила-кандидатов-на-председательство-в-ближайшие-4-года/a-80300652?maca=rus-rss-ru-eu-4384-rdf",
+      "date": "2026-12-27T10:36",
+      "description": "Для председательства в ОБСЕ в период с 2027 по 2030 годы были предложены: Норвегия, Азербайджан, Австрия и Армения, сообщил действ",
       "image": ""
     },
     {
@@ -166,13 +175,13 @@
       "image": ""
     },
     {
-      "region": "Европа",
-      "source": "DW Европа",
-      "title": "Андрей Мельник: АдГ встречала бы Владимира Путина в Берлине с цветами",
-      "link": "https://www.dw.com/ru/андрей-мельник-адг-встречала-бы-владимира-путина-в-берлине-с-цветами/a-80297792?maca=rus-rss-ru-eu-4384-rdf",
-      "date": "2026-12-26T11:42",
-      "description": "Постпред Украины при ООН обвинил \"Альтернативу для Германии\" в целенаправленном отстаивании интересов Владимира Путина в Германии.",
-      "image": ""
+      "region": "США",
+      "source": "NPR News",
+      "title": "Dementia symptoms can cause a psychiatric crisis. Healthcare systems aren&apos;t prepared",
+      "link": "https://www.npr.org/2026/12/27/nx-s1-6035816/dementia-psychiatric-crisis-suicide-alzheimers-aging-montana",
+      "date": "Sun, 27 Dec 2026",
+      "description": "Dementia causes memory problems, but can also include psychiatric symptoms that endanger the patient or others. Healthcare systems",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5712x4284+0+0/resize/5712x4284!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Faa%2Fd4%2F9981a7b64108a119d7c1b7f3fb49%2Fdementia.jpg"
     },
     {
       "region": "США",
@@ -220,13 +229,40 @@
       "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5616x3744+0+0/resize/5616x3744!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F83%2F0d%2Fe5d180e34231936c728a20a1bd2e%2Fap26360760612942.jpg"
     },
     {
-      "region": "США",
-      "source": "NPR News",
-      "title": "Nor&apos;easter could disrupt travel as millions head home after Christmas",
-      "link": "https://www.npr.org/2026/12/26/nx-s1-6092745/post-christmas-noreaster-winter-storm",
-      "date": "Sat, 26 Dec 2026",
-      "description": "The storm is set to arrive nearly three days after storms brought heavy rain and blizzard-like conditions to parts of the country.",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8453x5635+0+0/resize/8453x5635!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F39%2Ff2%2F9a34a77141c9a1cc89679d05159e%2Fap26358752116764.jpg"
+      "region": "Азия",
+      "source": "Straits Times",
+      "title": "Indian state promises security for Sheikh Hasina's planned Bangladesh return",
+      "link": "https://www.straitstimes.com/asia/indian-state-promises-security-for-sheikh-hasinas-planned-bangladesh-return",
+      "date": "Sun, 27 Dec 2026",
+      "description": "KOLKATA/DHAKA, Dec 27 - Indian authorities in the border state of West Bengal will ensure the safety of ousted former Bangladeshi",
+      "image": ""
+    },
+    {
+      "region": "Азия",
+      "source": "Straits Times",
+      "title": "Thailand could face five months of PM2.5 haze from January 2027",
+      "link": "https://www.straitstimes.com/asia/se-asia/thailand-could-face-five-months-of-pm2-5-haze-from-january-2027",
+      "date": "Sun, 27 Dec 2026",
+      "description": "The haze season comes as severe drought prolongs the period when farmers burn crop residues.",
+      "image": ""
+    },
+    {
+      "region": "Азия",
+      "source": "Straits Times",
+      "title": "Singaporean woman among two killed in motorcycle crash along Johor’s Senai-Desaru Expressway",
+      "link": "https://www.straitstimes.com/asia/se-asia/singaporean-woman-among-two-killed-in-motorcycle-crash-along-johors-senai-desaru-expressway",
+      "date": "Sun, 27 Dec 2026",
+      "description": "A 24-year-old Singaporean woman and a Malaysian man were pronounced dead at the scene.",
+      "image": ""
+    },
+    {
+      "region": "Азия",
+      "source": "Straits Times",
+      "title": "3,900 stranded overnight at Hokkaido airport after heavy snowfall",
+      "link": "https://www.straitstimes.com/asia/east-asia/3900-stranded-overnight-at-hokkaido-airport-after-heavy-snowfall",
+      "date": "Sun, 27 Dec 2026",
+      "description": "A total of 162 flights were cancelled on Dec 26 and incoming flights suspended for four hours.",
+      "image": ""
     },
     {
       "region": "Азия",
@@ -234,7 +270,7 @@
       "title": "Iran prioritises military spending as war squeezes finances",
       "link": "https://www.straitstimes.com/asia/iran-prioritises-military-spending-as-war-squeezes-finances",
       "date": "Sun, 27 Dec 2026",
-      "description": "DUBAI, Dec 27 - Iran plans to devote almost 13% of its public budget to bolstering its military capabilities next year, President",
+      "description": "The draft budget for Iran's fiscal year puts the government’s public budget at 110,162 trillion rials (S$49 billion).",
       "image": ""
     },
     {
@@ -244,42 +280,6 @@
       "link": "https://www.straitstimes.com/asia/south-asia/indias-ai-data-centre-boom-hits-a-crossroads-as-officials-urge-states-to-weigh-costs",
       "date": "Sun, 27 Dec 2026",
       "description": "India has escaped the latest US export restrictions to keep advanced AI chips out of countries of concern.",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Straits Times",
-      "title": "Thailand faces 5.2 million shortfall on initial 2026 tourist target",
-      "link": "https://www.straitstimes.com/asia/se-asia/thailand-faces-5-2-million-shortfall-on-initial-2026-tourist-target",
-      "date": "Sun, 27 Dec 2026",
-      "description": "Thailand entered 2026 with plans to generate 3 trillion baht (S$114.83 billion) in tourism revenue.",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Straits Times",
-      "title": "From ‘anti-China’ to ‘anti-war’: A Bollywood film caught in India-China geopolitical complexity",
-      "link": "https://www.straitstimes.com/asia/south-asia/from-anti-china-to-anti-war-a-bollywood-film-caught-in-india-china-geopolitical-complexity",
-      "date": "Sun, 27 Dec 2026",
-      "description": "The film, starring Salman Khan, reportedly even underwent a name change.",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Straits Times",
-      "title": "Sabah’s ex-chief minister urges Philippines to end claim over Malaysian state once and for all",
-      "link": "https://www.straitstimes.com/asia/se-asia/sabahs-ex-chief-minister-urges-philippines-to-end-claim-over-malaysian-state-once-and-for-all",
-      "date": "Sun, 27 Dec 2026",
-      "description": "Shafie Apdal was commenting on a statement by the Philippines reiterating Manila’s alleged claim over Sabah.",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Straits Times",
-      "title": "Electrolux says cyberattack on Australian online stores may impact 18,000 customers",
-      "link": "https://www.straitstimes.com/asia/australianz/electrolux-says-cyberattack-on-australian-online-stores-may-impact-18000-customers",
-      "date": "Sun, 27 Dec 2026",
-      "description": "It is the latest in a string of cyber incidents affecting Australian firms and government agencies.",
       "image": ""
     },
     {
@@ -438,56 +438,92 @@
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Стали известны подробности о состоянии солиста «Непары»",
-      "link": "https://lenta.ru/news/2026/12/27/stali-izvestny-podrobnosti-o-sostoyanii-solista-nepary/",
+      "title": "Йеменские хуситы ударили по нефтепроводу в Саудовской Аравии",
+      "link": "https://lenta.ru/news/2026/12/27/yemenskie-husity-udarili-po-nefteprovodu-v-saudovskoy-aravii/",
       "date": "Sun, 27 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/27/14/20261227145541104/pic_9121f5e7f0f0efb2c1c20648aab0fe43.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/27/16/20261227164340481/pic_be4036e48843bda172964dcfa4e78680.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Россиянам назвали вызывающее псевдоаллергию новогоднее сочетание",
-      "link": "https://lenta.ru/news/2026/12/27/rossiyanam-nazvali-vyzyvayuschee-psevdoallergiyu-novogodnee-sochetanie/",
+      "title": "Фицо собрался в Москву",
+      "link": "https://lenta.ru/news/2026/12/27/fico-moscow/",
       "date": "Sun, 27 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/27/14/20261227145347971/pic_d0daa3e8a624ac0f93cf6907c10c038d.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/27/16/20261227163239592/pic_5683691b1676b463c592076c92fb8123.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Блогеру пригрозили судом в Саудовской Аравии после жалобы на местную клинику",
-      "link": "https://lenta.ru/news/2026/12/27/blogeru-prigrozili-sudom-v-saudovskoy-aravii-posle-zhaloby-na-mestnuyu-kliniku/",
+      "title": "Премьер Гренландии четырежды отклонил предложение Трампа",
+      "link": "https://lenta.ru/news/2026/12/27/trampu-otkazali-v-peregovorah/",
       "date": "Sun, 27 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/27/14/20261227141846624/pic_591c5a8b9fc679eb2024071113189413.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/27/16/20261227163212626/pic_a21c867c6b239482ccb49ac9ecad36d4.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Путин понадеялся на скорый мир на Украине",
-      "link": "https://lenta.ru/news/2026/12/27/putin-ponadeyalsya-na-skoryy-mir-na-ukraine/",
+      "title": "Польша усилила досмотры на границе с Россией",
+      "link": "https://lenta.ru/news/2026/12/27/nazvano-vremya-ozhidaniya-na-rossiysko-polskoy-granitse/",
       "date": "Sun, 27 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/27/14/20261227143104213/pic_d727c080dce1f6ebf7a1fe1cba87bd16.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/27/15/20261227153613155/pic_156772339480540e7b10cda1c68cb0f1.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Путин ответил на вопрос о встрече Нового года",
-      "link": "https://lenta.ru/news/2026/12/27/putin-newyear/",
+      "title": "В российском регионе в результате ударов ВСУ повреждено 160 домов",
+      "link": "https://lenta.ru/news/2026/12/27/v-rossiyskom-regione-posle-udarov-vsu-povrezhdeno-160-domov/",
       "date": "Sun, 27 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/27/14/20261227142930184/pic_9ad319f5752ac7bae1d190f4df98503c.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/27/16/20261227162004135/pic_86643f32cceec3e0bd78ede3eafc4b97.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Надзирательница спрятала в себе наркотики для заключенного-любовника",
-      "link": "https://lenta.ru/news/2026/12/27/nadziratelnitsa-spryatala-v-sebe-narkotiki-dlya-zaklyuchennogo-lyubovnika/",
+      "title": "В Финляндии раскрыли попытки Великобритании сорвать урегулирование на Украине",
+      "link": "https://lenta.ru/news/2026/12/27/v-finlyandii-raskryli-popytki-velikobritanii-sorvat-uregulirovanie-na-ukraine/",
       "date": "Sun, 27 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/25/15/20261225155352454/pic_3748be421a9269390d75df727cc29eae.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/27/16/20261227160555924/pic_ea65a910f0d0ffef59ef3b84d565f4c4.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "Такой день. Коммунальная авария и фильм о барнаульском маньяке",
+      "link": "https://www.amic.ru/news/takoy-den-kommunalnaya-avariya-i-film-pro-barnaulskogo-manyaka-599649",
+      "date": "Sun, 27 Dec 2026",
+      "description": "О главных событиях алтайского края за 27 декабря",
+      "image": "https://www.amic.ru/images/news/news/572022_size2.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "Роскомнадзор не нашел нарушений в сериале \"Сталин\"",
+      "link": "https://www.amic.ru/news/roskomnadzor-ne-nashel-narusheniy-v-seriale-stalin-599647",
+      "date": "Sun, 27 Dec 2026",
+      "description": "Проверку провели после обращения Таврического муфтията из‑за эпизода с оправданием депортации народов Крыма",
+      "image": "https://www.amic.ru/images/news/news/564094_size2.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "Путин заявил, что мир на Украине должен наступить как можно скорее",
+      "link": "https://www.amic.ru/news/putin-zayavil-chto-mir-na-ukraine-dolzhen-nastupit-kak-mozhno-skoree-599645",
+      "date": "Sun, 27 Dec 2026",
+      "description": "Президент также сказал о готовности России к восстановлению отношений с Европой",
+      "image": "https://www.amic.ru/images/news/news/585552_size2.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "Умерла заслуженный тренер СССР по фигурному катанию Татьяна Тарасова",
+      "link": "https://www.amic.ru/news/umerla-zasluzhennyy-trener-sssr-tatyana-tarasova-599646",
+      "date": "Sun, 27 Dec 2026",
+      "description": "Ей было 79 лет",
+      "image": "https://www.amic.ru/images/news/news/599646_size2.jpg"
     },
     {
       "region": "Барнаул",
@@ -506,42 +542,6 @@
       "date": "Sun, 27 Dec 2026",
       "description": "Праздник становится для многих символическим рубежом для начала новой жизни",
       "image": "https://www.amic.ru/images/news/news/571168_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "России с 27 декабря ввели технологический сбор на электронику",
-      "link": "https://www.amic.ru/news/rossii-s-27-dekabrya-vveli-tehnologicheskiy-sbor-na-elektroniku-599640",
-      "date": "Sun, 27 Dec 2026",
-      "description": "Ставки дифференцированы в зависимости от данных в \"Честном знаке\"",
-      "image": "https://www.amic.ru/images/news/news/589157_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "Диетолог рассказала, кому стоит отказаться от бездрожжевого хлеба",
-      "link": "https://www.amic.ru/news/dietolog-rasskazala-komu-stoit-otkazatsya-ot-bezdrozhzhevogo-hleba-599639",
-      "date": "Sun, 27 Dec 2026",
-      "description": "При целиакии допустим только безглютеновый вариант",
-      "image": "https://www.amic.ru/images/news/news/565763_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "В Барнауле из‑за аварии более 50 домов остались без холодной воды",
-      "link": "https://www.amic.ru/news/v-barnaule-izza-avarii-bolee-50-domov-ostalis-bez-holodnoy-vody-599637",
-      "date": "Sun, 27 Dec 2026",
-      "description": "Восстановить водоснабжение планируют к 21:00",
-      "image": "https://www.amic.ru/images/news/news/450601_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "В Госдуме призвали установить предельные тарифы на ж/д и авиабилеты",
-      "link": "https://www.amic.ru/news/v-gosdume-prizvali-ustanovit-predelnye-tarify-na-zhd-i-aviabilety-599636",
-      "date": "Sun, 27 Dec 2026",
-      "description": "Зампред комитета по транспорту Юрий Григорьев считает, что цены должны учитывать затраты перевозчиков и не расти из‑за спроса и бл",
-      "image": "https://www.amic.ru/images/news/news/557973_size2.jpg"
     }
   ]
 }
