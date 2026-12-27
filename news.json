@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27 23:01",
+  "updated": "2026-12-28 01:01",
   "categories": [
     "Мир",
     "Европа",
@@ -15,118 +15,127 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "В Москве прошла премьера семейного фильма \"Дом ходуном\"",
-      "link": "https://tass.ru/kultura/28457855",
+      "title": "В аэропорту Геленджика ввели дополнительные ограничения",
+      "link": "https://tass.ru/ekonomika/28457955",
       "date": "Sun, 27 Dec 2026",
-      "description": "В числе гостей были пресс-секретарь президента РФ Дмитрий Песков с олимпийской чемпионкой по фигурному катанию Татьяной Навкой",
+      "description": "",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Игрок \"Челси\" Жоао Педро оформил хет-трик и получил травму в матче с \"Ковентри\"",
-      "link": "https://tass.ru/sport/28457861",
+      "title": "Мишустин выразил соболезнования родным и близким Тарасовой",
+      "link": "https://tass.ru/obschestvo/28457953",
       "date": "Sun, 27 Dec 2026",
-      "description": "Бразилец впервые вышел на поле после травмы, полученной в октябре",
+      "description": "Премьер-министр отметил, что имя тренера навсегда вписано в историю отечественного и мирового спорта",
+      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20241223/7980945.jpg"
+    },
+    {
+      "region": "Мир",
+      "source": "ТАСС",
+      "title": "В Минске заявили, что страны Запада начали с уважением относиться к Белоруссии",
+      "link": "https://tass.ru/mezhdunarodnaya-panorama/28457951",
+      "date": "Sun, 27 Dec 2026",
+      "description": "Запад видит сильную экономику, монолитную власть и Вооруженные силы республики, отметил начальник департамента международного воен",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "В Латвии хотят запретить получение российско-латвийского гражданства детьми",
-      "link": "https://tass.ru/obschestvo/28457857",
+      "title": "В Екатеринбурге открылся зимний фестиваль \"Энергия РМК\"",
+      "link": "https://tass.ru/kultura/28457921",
       "date": "Sun, 27 Dec 2026",
-      "description": "Окончательное решение по этому вопросу примет парламент страны",
+      "description": "Для жителей и гостей города открыли несколько тематических площадок",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Bild: 13% немцев считают помощь Киеву приоритетной задачей правительства ФРГ",
-      "link": "https://tass.ru/obschestvo/28457763",
+      "title": "В Белоруссии заявили, что страна не втягивается в гонку вооружений",
+      "link": "https://tass.ru/mezhdunarodnaya-panorama/28457947",
       "date": "Sun, 27 Dec 2026",
-      "description": "По данным газеты, для большинства жителей ключевыми остаются социально-экономические вопросы",
+      "description": "При этом республика модернизирует свою армию, заявил министр обороны Виктор Хренин",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Иран раскритиковал политику Ирака в отношении вооруженных формирований",
-      "link": "https://tass.ru/mezhdunarodnaya-panorama/28457851",
+      "title": "Пушилин: восстановление ДНР продолжится несмотря на перераспределение ресурсов",
+      "link": "https://tass.ru/politika/28457949",
       "date": "Sun, 27 Dec 2026",
-      "description": "По данным телеканала Al Hadath, особое недовольство Тегерана вызвала политика страны в отношении шиитской группировки \"Катаиб Хезб",
+      "description": "",
       "image": ""
-    },
-    {
-      "region": "Мир",
-      "source": "ТАСС",
-      "title": "В Петербурге задержали мужчину за сожжение своей одежды на территории детсада",
-      "link": "https://tass.ru/proisshestviya/28457839",
-      "date": "Sun, 27 Dec 2026",
-      "description": "При виде росгвардейцев он пытался скрыться",
-      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20261227/9684561.jpg"
     },
     {
       "region": "Мир",
       "source": "BBC World",
-      "title": "Funeral taking place for Hezbollah commander killed in Israeli strike",
+      "title": "Похороны командира Хезболлы, погибшего в результате израильского удара",
       "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
       "date": "Sun, 27 Dec 2026",
-      "description": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+      "description": "Это знаменует собой самую значительную атаку Израиля на «Хезболлу» с тех пор, как Гади Айзенкот стал премьер-министром в начале этого месяца.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2488/live/fe05b970-01f5-11f2-aefa-21b6bf996b48.jpg"
     },
     {
       "region": "Мир",
       "source": "BBC World",
-      "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+      "title": "Посол США говорит, что режим Кубы «шаткий», поскольку военная деятельность привлекает внимание",
       "link": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
       "date": "Sun, 27 Dec 2026",
-      "description": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbe",
+      "description": "Замечания посла ООН Майка Вальца прозвучали на фоне растущих слухов о том, что США рассматривают возможность принятия военных действий против своего Карибского бассейна",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2a86/live/d0243600-0167-11f2-a655-b7e2774b9899.jpg"
     },
     {
       "region": "Мир",
       "source": "BBC World",
-      "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
-      "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
-      "date": "Sun, 27 Dec 2026",
-      "description": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bbca/live/6a21fa70-01a5-11f2-a80c-658aed1e6a74.jpg"
-    },
-    {
-      "region": "Мир",
-      "source": "BBC World",
-      "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
-      "link": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
-      "date": "Sun, 27 Dec 2026",
-      "description": "The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4a14/live/40acc630-01e5-11f2-b488-ff1f5519e1dd.jpg"
-    },
-    {
-      "region": "Мир",
-      "source": "BBC World",
-      "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
+      "title": "Жара в Боливии, связанная с Эль-Ниньо, унесла жизни 13 человек, заявил президент",
       "link": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
       "date": "Sun, 27 Dec 2026",
-      "description": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
+      "description": "Президент Родриго Пас говорит, что он «глубоко опечален» гибелью людей, поскольку температура достигла 40°C.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/780b/live/dab3a470-01f8-11f2-857b-116d6e26972c.jpg"
     },
     {
       "region": "Мир",
       "source": "BBC World",
-      "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+      "title": "Рекордный гималайский снег и дождь повышают угрозу лавин и оползней",
       "link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
       "date": "Sun, 27 Dec 2026",
-      "description": "At least 10 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
+      "description": "За последние 48 часов в регионе погибло по меньшей мере 12 человек, при этом эксперты связывают Эль-Ниньо с более сильными осадками.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2d6d/live/b359e8e0-0206-11f2-83aa-1be806eb3ef7.jpg"
+    },
+    {
+      "region": "Мир",
+      "source": "BBC World",
+      "title": "Более 20 человек погибли в давке на камерунском стадионе перед концертом Тиаколы",
+      "link": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+      "date": "Sun, 27 Dec 2026",
+      "description": "По словам очевидцев, люди начали толкаться у входа в помещение, в результате чего некоторые падали и были затоптаны.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2cf5/live/0432b3d0-01a5-11f2-a80c-658aed1e6a74.jpg"
+    },
+    {
+      "region": "Мир",
+      "source": "BBC World",
+      "title": "Множество раненых в результате столкновений протестующих в поддержку Нетаньяху с израильской полицией",
+      "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+      "date": "Sun, 27 Dec 2026",
+      "description": "Полиция по охране общественного порядка использует светошумовые гранаты, когда сотни демонстрантов прорываются через баррикады на главную магистраль Тель-Авива.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bbca/live/6a21fa70-01a5-11f2-a80c-658aed1e6a74.jpg"
     },
     {
       "region": "Европа",
       "source": "DW Европа",
-      "title": "DW",
+      "title": "ДВ",
       "link": "https://www.dw.com/russian/?maca=rus-rss-ru-eu-4384-rdf",
+      "date": "2026-12-27T15:50",
+      "description": "Новости, аналитика и услуги из Германии и Европы – на 30 языках",
+      "image": ""
+    },
+    {
+      "region": "Европа",
+      "source": "DW Европа",
+      "title": "В Молдове у границы с Украиной взорвался дрон",
+      "link": "https://www.dw.com/ru/в-молдове-у-границы-с-украиной-взорвался-дрон/a-80300940?maca=rus-rss-ru-eu-4384-rdf",
       "date": "2026-12-27T13:33",
-      "description": "News, Analysis and Service from Germany and Europe - in 30 Languages",
+      "description": "За пределами села Михайлены в Бричанском районе Молдовы обнаружили кратер диаметром около 5 метров после падения БПЛА и взрыва, со",
       "image": ""
     },
     {
@@ -166,126 +175,117 @@
       "image": ""
     },
     {
-      "region": "Европа",
-      "source": "DW Европа",
-      "title": "В Польшу вновь залетел БПЛА из РФ, а ВВС перехватили самолет-разведчик",
-      "link": "https://www.dw.com/ru/в-польшу-вновь-залетел-бпла-из-рф-а-ввс-перехватили-самолет-разведчик/a-80299514?maca=rus-rss-ru-eu-4384-rdf",
-      "date": "2026-12-27T02:25",
-      "description": "Российский БПЛА рухнул вблизи границы Польши с Украиной, но обошлось без ущерба и пострадавших. Подобные инциденты становятся все ",
-      "image": ""
-    },
-    {
       "region": "США",
       "source": "NPR News",
-      "title": "Israel kills Hezbollah military chief in major attack in Lebanon",
+      "title": "Израиль убил военного руководителя «Хезболлы» в результате крупного нападения в Ливане",
       "link": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon",
       "date": "Sun, 27 Dec 2026",
-      "description": "The Israeli military hit a senior member of Hezbollah&apos;s military wing in the Mount Lebanon area near Beirut on Saturday, the",
+      "description": "В субботу израильские военные нанесли удар по высокопоставленному члену военного крыла «Хезболлы» в районе Горного Ливана недалеко от Бейрута,",
       "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F97%2F04%2F69984d3848a69d342b854ba83f6b%2Fap26360749655859.jpg"
     },
     {
       "region": "США",
       "source": "NPR News",
-      "title": "Dementia symptoms can cause a psychiatric crisis. Healthcare systems aren&apos;t prepared",
+      "title": "Симптомы деменции могут вызвать психиатрический кризис. Системы здравоохранения не готовы",
       "link": "https://www.npr.org/2026/12/27/nx-s1-6035816/dementia-psychiatric-crisis-suicide-alzheimers-aging-montana",
       "date": "Sun, 27 Dec 2026",
-      "description": "Dementia causes memory problems, but can also include psychiatric symptoms that endanger the patient or others. Healthcare systems",
+      "description": "Деменция вызывает проблемы с памятью, но может также включать психиатрические симптомы, которые представляют угрозу для пациента или окружающих. Системы здравоохранения",
       "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5712x4284+0+0/resize/5712x4284!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Faa%2Fd4%2F9981a7b64108a119d7c1b7f3fb49%2Fdementia.jpg"
     },
     {
       "region": "США",
       "source": "NPR News",
-      "title": "Get stronger in 2027. Sign up for our 5-day Guide to Building Strength",
+      "title": "Станьте сильнее в 2027 году. Подпишитесь на наше 5-дневное руководство по укреплению силы",
       "link": "https://www.npr.org/2026/12/27/g-s1-160746/get-stronger-in-2027-sign-up-for-our-5-day-guide-to-building-strength",
       "date": "Sun, 27 Dec 2026",
-      "description": "Over the course of a week, we&apos;ll send you the essentials of gaining muscle and strength, based on the latest research and int",
+      "description": "В течение недели мы будем присылать вам все необходимое для набора мышечной массы и силы, основанное на последних исследованиях и международных исследованиях",
       "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x1688+0+0/resize/3000x1688!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fc3%2Ff9%2Fee8fc6f64ad8b2890cd0e1ad126a%2F9fd46c61-0f9b-4643-95e6-ff0a555a9ceb.jpg"
     },
     {
       "region": "США",
       "source": "NPR News",
-      "title": "Quiz: It&apos;s our good news in global health exam! Please, no peeking at your phone!",
+      "title": "Викторина: Это наши хорошие новости о глобальном медицинском обследовании! Пожалуйста, не подглядывайте в телефон!",
       "link": "https://www.npr.org/2026/12/27/g-s1-160423/quiz-global-health-good-news",
       "date": "Sun, 27 Dec 2026",
-      "description": "It was a tough year for global health: the Ebola outbreak, the measles resurgence, the impact of the foreign aid upheaval. But the",
+      "description": "Это был тяжелый год для глобального здравоохранения: вспышка Эболы, возрождение кори, последствия потрясений в сфере иностранной помощи. Но",
       "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3772x2348+0+0/resize/3772x2348!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F40%2Ffc%2Fcf65f0af460993ba33decfe7ee57%2Fgettyimages-167251908.jpg"
     },
     {
       "region": "США",
       "source": "NPR News",
-      "title": "The president is now in charge of picking the head of the Copyright Office",
+      "title": "Президент теперь отвечает за выбор главы Бюро авторских прав",
       "link": "https://www.npr.org/2026/12/27/nx-s1-6082775/the-president-is-now-in-charge-of-picking-the-head-of-the-copyright-office",
       "date": "Sun, 27 Dec 2026",
-      "description": "Some copyright insiders worry that the change might politicize the usually even-handed office, during a time when there are a numb",
+      "description": "Некоторые инсайдеры авторского права опасаются, что это изменение может политизировать обычно беспристрастный офис в то время, когда",
       "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4245x2830+0+0/resize/4245x2830!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fdb%2Fef%2F04abe640484e9e5e2af1eeb2a7ee%2Fap24318749787861.jpg"
     },
     {
       "region": "США",
       "source": "NPR News",
-      "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
+      "title": "Сербия голосует на президентских выборах после смертоносных взрывов на заводе",
       "link": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts",
       "date": "Sun, 27 Dec 2026",
-      "description": "The presidential vote is seen as important for Serbia&apos;s student movement as it assumes control over the country&apos;s admini",
+      "description": "Президентские выборы считаются важными для студенческого движения Сербии, поскольку они берут на себя контроль над администрацией страны.",
       "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7638x5092+0+0/resize/7638x5092!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F50%2F4a%2F97f7ac994bd5bb3b320b3d03fe0f%2Fap26358647747288.jpg"
     },
     {
       "region": "Азия",
       "source": "Straits Times",
-      "title": "Indian state promises security for Sheikh Hasina's planned Bangladesh return",
+      "title": "Индийское государство обещает безопасность запланированного возвращения шейха Хасины в Бангладеш",
       "link": "https://www.straitstimes.com/asia/indian-state-promises-security-for-sheikh-hasinas-planned-bangladesh-return",
       "date": "Sun, 27 Dec 2026",
-      "description": "KOLKATA/DHAKA, Dec 27 - Indian authorities in the border state of West Bengal will ensure the safety of ousted former Bangladeshi",
+      "description": "КОЛУКАТА/ДАКА, 27 декабря – Индийские власти приграничного штата Западная Бенгалия обеспечат безопасность изгнанного бывшего бангладешца",
       "image": ""
     },
     {
       "region": "Азия",
       "source": "Straits Times",
-      "title": "Thailand could face five months of PM2.5 haze from January 2027",
+      "title": "Таиланд может столкнуться с дымкой PM2,5 в течение пяти месяцев, начиная с января 2027 года",
       "link": "https://www.straitstimes.com/asia/se-asia/thailand-could-face-five-months-of-pm2-5-haze-from-january-2027",
       "date": "Sun, 27 Dec 2026",
-      "description": "The haze season comes as severe drought prolongs the period when farmers burn crop residues.",
+      "description": "Сезон дымки наступает из-за сильной засухи, которая продлевает период, когда фермеры сжигают остатки урожая.",
       "image": ""
     },
     {
       "region": "Азия",
       "source": "Straits Times",
-      "title": "Singaporean woman among two killed in motorcycle crash along Johor’s Senai-Desaru Expressway",
+      "title": "Сингапурская женщина среди двоих погибших в аварии на мотоцикле на скоростной автомагистрали Сенай-Десару в Джохоре",
       "link": "https://www.straitstimes.com/asia/se-asia/singaporean-woman-among-two-killed-in-motorcycle-crash-along-johors-senai-desaru-expressway",
       "date": "Sun, 27 Dec 2026",
-      "description": "A 24-year-old Singaporean woman and a Malaysian man were pronounced dead at the scene.",
+      "description": "24-летняя сингапурская женщина и малайзийский мужчина скончались на месте происшествия.",
       "image": ""
     },
     {
       "region": "Азия",
       "source": "Straits Times",
-      "title": "3,900 stranded overnight at Hokkaido airport after heavy snowfall",
+      "title": "3900 человек застряли на ночь в аэропорту Хоккайдо из-за сильного снегопада",
       "link": "https://www.straitstimes.com/asia/east-asia/3900-stranded-overnight-at-hokkaido-airport-after-heavy-snowfall",
       "date": "Sun, 27 Dec 2026",
-      "description": "A total of 162 flights were cancelled on Dec 26 and incoming flights suspended for four hours.",
+      "description": "Всего 26 декабря было отменено 162 рейса, а входящие рейсы приостановлены на четыре часа.",
       "image": ""
     },
     {
       "region": "Азия",
       "source": "Straits Times",
-      "title": "Iran prioritises military spending as war squeezes finances",
+      "title": "Иран отдает приоритет военным расходам, поскольку война сжимает финансы",
       "link": "https://www.straitstimes.com/asia/iran-prioritises-military-spending-as-war-squeezes-finances",
       "date": "Sun, 27 Dec 2026",
-      "description": "The draft budget for Iran's fiscal year puts the government’s public budget at 110,162 trillion rials (S$49 billion).",
+      "description": "В проекте бюджета на финансовый год Ирана государственный бюджет правительства оценивается в 110 162 триллиона риалов (49 миллиардов сингапурских долларов).",
       "image": ""
     },
     {
       "region": "Азия",
       "source": "Straits Times",
-      "title": "India’s AI data centre boom hits a crossroads as officials urge states to weigh costs",
+      "title": "Бум центров обработки данных искусственного интеллекта в Индии находится на перепутье, поскольку чиновники призывают штаты взвесить затраты",
       "link": "https://www.straitstimes.com/asia/south-asia/indias-ai-data-centre-boom-hits-a-crossroads-as-officials-urge-states-to-weigh-costs",
       "date": "Sun, 27 Dec 2026",
-      "description": "India has escaped the latest US export restrictions to keep advanced AI chips out of countries of concern.",
+      "description": "Индия избежала последних экспортных ограничений США, чтобы не допустить попадания передовых чипов искусственного интеллекта в вызывающие беспокойство страны.",
       "image": ""
     },
     {
       "region": "Китай",
       "source": "CGTN Китай",
-      "title": "Top legislature to advance fair-competition, state-assets rules",
+      "title": "Высший законодательный орган будет продвигать правила честной конкуренции и государственных активов",
       "link": "https://news.cgtn.com/news/2026-12-24/Top-legislature-to-advance-fair-competition-state-assets-rules-1T8LHCaerRe/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
       "date": "Thu, 24 Dec 2026",
       "description": "",
@@ -294,25 +294,25 @@
     {
       "region": "Китай",
       "source": "CGTN Китай",
-      "title": "Sister partnership launches between China, US schools",
+      "title": "Начинается сестринское партнерство между школами Китая и США",
       "link": "https://newsus.cgtn.com/news/2026-12-25/Sister-partnership-launches-between-China-US-schools-1T99QwryIG4/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
       "date": "Thu, 24 Dec 2026",
-      "description": "Ronald Sakolsky describes the inaugural sister school agreement between California’s West County Mandarin Immersion School and the",
+      "description": "Рональд Сакольский описывает первое соглашение между школами-побратимами между Мандаринской школой погружения в Западном округе Калифорнии и",
       "image": "https://newsus.cgtn.com/news/2026-12-25/Sister-partnership-launches-between-China-US-schools-1T99QwryIG4/img/85818088bd7b41d8af421542deeee048/85818088bd7b41d8af421542deeee048-1280.jpeg"
     },
     {
       "region": "Китай",
       "source": "CGTN Китай",
-      "title": "Brazil apologizes for persecuting 9 Chinese under military regime",
+      "title": "Бразилия приносит извинения за преследование девяти китайцев при военном режиме",
       "link": "https://news.cgtn.com/news/2026-12-23/Brazil-apologizes-for-persecuting-9-Chinese-under-military-regime-1T6mXky7iY8/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
       "date": "Wed, 23 Dec 2026",
-      "description": "Brazil's Superior Military Court and Ministry of Justice and Public Security on Tuesday formally apologized to nine Chinese nation",
+      "description": "Высший военный суд Бразилии и Министерство юстиции и общественной безопасности во вторник официально извинились перед девятью китайскими нациями",
       "image": "https://news.cgtn.com/news/2026-12-23/Brazil-apologizes-for-persecuting-9-Chinese-under-military-regime-1T6mXky7iY8/img/25fb5396bde34c73a64432074b55b2ed/25fb5396bde34c73a64432074b55b2ed-750.png"
     },
     {
       "region": "Китай",
       "source": "CGTN Китай",
-      "title": "China top court clarifies cross-border civil, commercial dispute rules",
+      "title": "Верховный суд Китая разъяснил правила трансграничных гражданских и коммерческих споров",
       "link": "https://news.cgtn.com/news/2026-12-22/China-top-court-clarifies-cross-border-civil-commercial-dispute-rules-1T3CyzTZ1HG/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
       "date": "Tue, 22 Dec 2026",
       "description": "",
@@ -321,173 +321,173 @@
     {
       "region": "Китай",
       "source": "CGTN Китай",
-      "title": "China urges US to work with China to maintain stable trade ties",
+      "title": "Китай призывает США работать с Китаем для поддержания стабильных торговых связей",
       "link": "https://news.cgtn.com/news/2026-12-24/China-urges-US-to-work-with-China-to-maintain-stable-trade-ties-1T8x7Oj4T1m/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
       "date": "Thu, 24 Dec 2026",
-      "description": "A Chinese Foreign Ministry spokesperson on Thursday called on the United States to work with China to maintain the stable developm",
+      "description": "Представитель Министерства иностранных дел Китая в четверг призвал Соединенные Штаты работать с Китаем для поддержания стабильного развития",
       "image": "https://news.cgtn.com/news/2026-12-24/China-urges-US-to-work-with-China-to-maintain-stable-trade-ties-1T8x7Oj4T1m/img/af157e43cb6147fcacc1f7363abadc5e/af157e43cb6147fcacc1f7363abadc5e-1280.png"
     },
     {
       "region": "Китай",
       "source": "CGTN Китай",
-      "title": "China slams Japanese court's ruling on embassy intrusion case",
+      "title": "Китай раскритиковал решение японского суда по делу о проникновении в посольство",
       "link": "https://news.cgtn.com/news/2026-12-24/China-slams-Japanese-court-s-ruling-on-embassy-intrusion-case-1T8wJ6p5tg4/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
       "date": "Thu, 24 Dec 2026",
-      "description": "China on Thursday expressed strong dissatisfaction with a Japanese court ruling in the case involving a Self-Defense Forces (SDF)",
+      "description": "Китай в четверг выразил резкое недовольство решением японского суда по делу о Силах самообороны (SDF).",
       "image": "https://news.cgtn.com/news/2026-12-24/China-slams-Japanese-court-s-ruling-on-embassy-intrusion-case-1T8wJ6p5tg4/img/b45010d28d3747dabca5f049921c4b17/b45010d28d3747dabca5f049921c4b17-1920.png"
     },
     {
       "region": "Таиланд",
       "source": "The Thaiger",
-      "title": "Thailand reveals tariff concessions under EFTA trade deal",
+      "title": "Таиланд раскрывает тарифные уступки в рамках торгового соглашения ЕАСТ",
       "link": "https://thethaiger.com/news/business/thailand-tariff-concessions-efta-trade-deal",
       "date": "Sun, 27 Dec 2026",
-      "description": "Thailand&#8217;s free trade agreement (FTA) with four European countries will take effect on January 1, 2027, reducing or eliminat",
+      "description": "Соглашение о свободной торговле Таиланда (FTA) с четырьмя европейскими странами вступит в силу 1 января 2027 года, сокращая или отменяя",
       "image": "https://thethaiger.com/wp-content/uploads/2026/12/สำเนาของ-23-34-24-2.jpg"
     },
     {
       "region": "Таиланд",
       "source": "The Thaiger",
-      "title": "Chiang Mai&#8217;s 40-year-old street food market at risk of closure",
+      "title": "40-летний рынок уличной еды в Чиангмае находится под угрозой закрытия",
       "link": "https://thethaiger.com/news/chiang-mai/chiang-mai-kad-luang-street-food-closure",
       "date": "Sun, 27 Dec 2026",
-      "description": "Street food vendors at Chiang Mai&#8217;s Kad Luang night market are urging Chiang Mai City Municipality to reconsider an order re",
+      "description": "Уличные торговцы едой на ночном рынке Кад Луанг в Чиангмае призывают муниципалитет города Чиангмая пересмотреть приказ",
       "image": "https://thethaiger.com/wp-content/uploads/2026/12/สำเนาของ-23-34-21-2.jpg"
     },
     {
       "region": "Таиланд",
       "source": "The Thaiger",
-      "title": "Thailand pushes to extend Tomorrowland to two full weeks",
+      "title": "Таиланд настаивает на продлении Tomorrowland до двух полных недель",
       "link": "https://thethaiger.com/news/national/thailand-tomorrowland-two-week-expansion",
       "date": "Sun, 27 Dec 2026",
-      "description": "Thailand is in talks to extend the Tomorrowland festival to two full weeks, with the government estimating that a longer event cou",
+      "description": "Таиланд ведет переговоры о продлении фестиваля Tomorrowland до двух полных недель, при этом, по оценкам правительства, возможно более продолжительное мероприятие",
       "image": "https://thethaiger.com/wp-content/uploads/2026/12/สำเนาของ-23-34-20-2.jpg"
     },
     {
       "region": "Таиланд",
       "source": "The Thaiger",
-      "title": "Trat islands expect tourist surge over New Year holidays",
+      "title": "На островах Трат ожидается всплеск туристов в новогодние праздники",
       "link": "https://thethaiger.com/hot-news/tourism/trat-ferries-new-year-tourist-surge-rough-seas",
       "date": "Sun, 27 Dec 2026",
-      "description": "Several Trat ferries are filling up ahead of the New Year holidays as Thai and foreign tourists flock to Koh Kood, Koh Mak and Koh",
+      "description": "Несколько паромов в Трате заполняются в преддверии новогодних праздников, поскольку тайские и иностранные туристы стекаются на острова Ко Куд, Ко Мак и Ко",
       "image": "https://thethaiger.com/wp-content/uploads/2026/12/สำเนาของ-23-34-16-2.jpg"
     },
     {
       "region": "Таиланд",
       "source": "The Thaiger",
-      "title": "Pattaya host bar raided as 29 people test positive for drugs",
+      "title": "В баре в Паттайе прошел обыск: 29 человек дали положительный результат на наркотики",
       "link": "https://thethaiger.com/news/pattaya/pattaya-host-bar-raid-29-positive-drug-tests",
       "date": "Sun, 27 Dec 2026",
-      "description": "More than 100 officials raided a Pattaya host bar shortly after 5am yesterday, December 26, finding more than 150 customers still",
+      "description": "Более 100 чиновников совершили обыск в баре в Паттайе вскоре после 5 утра вчера, 26 декабря, и обнаружили более 150 клиентов",
       "image": "https://thethaiger.com/wp-content/uploads/2026/12/สำเนาของ-23-34-12-2.jpg"
     },
     {
       "region": "Таиланд",
       "source": "The Thaiger",
-      "title": "Phuket court jails Russian father 4 months over son&#8217;s motorcycle ride",
+      "title": "Суд Пхукета заключил в тюрьму российского отца на 4 месяца за поездку сына на мотоцикле",
       "link": "https://thethaiger.com/news/phuket/russian-father-jailed-son-motorcycle-phuket",
       "date": "Sun, 27 Dec 2026",
-      "description": "A Russian father in Phuket received an unsuspended four-month prison sentence and lost the rented motorcycle after admitting he le",
+      "description": "Русский отец на Пхукете получил четыре месяца тюремного заключения без отсрочки и потерял арендованный мотоцикл после того, как признался, что совершил преступление.",
       "image": "https://thethaiger.com/wp-content/uploads/2026/12/thaiger-Phuket-court-jails-Russian-father-over-sons-motorbike-ride.jpg"
     },
     {
       "region": "Таиланд",
       "source": "Khaosod English",
-      "title": "Hlun Solo’s brother questions missing belongings returned from Georgia",
+      "title": "Брат Хлуна Соло задается вопросом о пропавших вещах, возвращенных из Грузии",
       "link": "https://www.khaosodenglish.com/news/2026/12/27/hlun-solos-brother-questions-missing-belongings-returned-from-georgia/",
       "date": "Sun, 27 Dec 2026",
-      "description": "27 December 2026 — The brother of Thai travel YouTuber Hlun Solo says some of his belongings are missing after Georgian officials",
+      "description": "27 декабря 2026 г. — Брат тайского туристического ютубера Хлуна Соло заявил, что некоторые из его вещей пропали после того, как грузинские чиновники",
       "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/0-feat-59.jpg"
     },
     {
       "region": "Таиланд",
       "source": "Khaosod English",
-      "title": "Thailand weather forecast: Temperatures to drop as heavy rain hits South",
+      "title": "Прогноз погоды в Таиланде: температура упадет из-за сильного дождя, обрушившегося на юг",
       "link": "https://www.khaosodenglish.com/news/2026/12/27/thailand-weather-forecast-temperatures-to-drop-as-heavy-rain-hits-south/",
       "date": "Sun, 27 Dec 2026",
-      "description": "The Thai Meteorological Department has forecast another drop in temperatures across much of Thailand, with strong winds in the upp",
+      "description": "Метеорологический департамент Таиланда прогнозирует очередное понижение температуры на большей части территории Таиланда с сильными ветрами",
       "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/0-feat-58.jpg"
     },
     {
       "region": "Таиланд",
       "source": "Khaosod English",
-      "title": "Suvarnabhumi struggles with 100,000 daily arrivals as passenger numbers exceed capacity",
+      "title": "Суварнабхуми борется с ежедневным прибытием 100 000 человек, поскольку количество пассажиров превышает пропускную способность",
       "link": "https://www.khaosodenglish.com/news/2026/12/27/suvarnabhumi-struggles-with-100000-daily-arrivals-as-passenger-numbers-exceed-capacity/",
       "date": "Sun, 27 Dec 2026",
-      "description": "BANGKOK — Thai authorities are stepping up efforts to ease congestion at Suvarnabhumi Airport as international passenger arrivals",
+      "description": "БАНГКОК — Власти Таиланда активизируют усилия по уменьшению заторов в аэропорту Суварнабхуми из-за прибытия международных пассажиров",
       "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/969131903_1691553003017335_2638942884106243760_n.jpg"
     },
     {
       "region": "Таиланд",
       "source": "Khaosod English",
-      "title": "Truck carrying 16 tonnes of rubber catches fire in Phatthalung",
+      "title": "Грузовик с 16 тоннами каучука загорелся в Пхатталунге",
       "link": "https://www.khaosodenglish.com/news/2026/12/27/truck-carrying-16-tonnes-of-rubber-catches-fire-in-phatthalung/",
       "date": "Sun, 27 Dec 2026",
-      "description": "PHATTHALUNG — 27 December 2026, a truck carrying 16 tonnes of rubber sheets from Chiang Mai to Songkhla caught fire at an intersec",
+      "description": "ПХАТТАЛУНГ — 27 декабря 2026 г. грузовик, перевозивший 16 тонн резиновых листов из Чиангмая в Сонгкхлу, загорелся на перекрестке",
       "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/0-feat-57.jpg"
     },
     {
       "region": "Таиланд",
       "source": "Khaosod English",
-      "title": "Powerful waves hit Tak Bai, flooding Narathiwat 50 homes as residents flee",
+      "title": "Мощные волны обрушились на Такбай, затопив 50 домов Наратхивата, жители которых бегут",
       "link": "https://www.khaosodenglish.com/news/2026/12/27/powerful-waves-hit-tak-bai-flooding-50-narathiwat-homes-as-residents-flee/",
       "date": "Sun, 27 Dec 2026",
-      "description": "NARATHIWAT— 27 December 2026, Powerful waves battered coastal communities in Tak Bai district, flooding about 50 homes and forcing",
+      "description": "НАРАТИВАТ — 27 декабря 2026 г. Мощные волны обрушились на прибрежные поселения в районе Так Бай, затопив около 50 домов и вынудив",
       "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/0-feat-56.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Роднина высказалась о смерти Тарасовой",
-      "link": "https://lenta.ru/news/2026/12/27/rodnina-vyskazalas-o-smerti-tarasovoy/",
+      "title": "Аэропорт польского Люблина закрыли из-за работы ПВО",
+      "link": "https://lenta.ru/news/2026/12/27/pvo-poland/",
       "date": "Sun, 27 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/27/18/20261227180239997/pic_f6e9a5ed2d22a8b5686b5708287f2f2a.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/27/20/20261227205342971/pic_5d71c4a5c121786fbd5c6769690bd75d.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Степашин порассуждал о британском величии",
-      "link": "https://lenta.ru/news/2026/12/27/not-great/",
+      "title": "Густой туман парализовал авиасообщение в Москве",
+      "link": "https://lenta.ru/news/2026/12/27/gustoy-tuman-paralizoval-aviasoobschenie-v-moskve/",
       "date": "Sun, 27 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/27/18/20261227183842920/pic_f285808bd0640fb0c00882e9537c3432.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/27/20/20261227202631697/pic_26d729204d8e4a7c617bf52ff1b0357d.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Зеленский заявил о сложной транспортной ситуации в Киеве",
-      "link": "https://lenta.ru/news/2026/12/27/kiev-transport/",
+      "title": "В Красноярске воры обокрали многоэтажку",
+      "link": "https://lenta.ru/news/2026/12/27/mnogoetazhka/",
       "date": "Sun, 27 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/27/18/20261227183037842/pic_23c1396c8d182cd405455e7a91b9f361.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/27/20/20261227203939962/pic_6020411f4ba6563447d6d53ed54a3836.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Мафия в одной стране оказалась на грани исчезновения",
-      "link": "https://lenta.ru/news/2026/12/27/mafiya-v-odnoy-strane-okazalas-na-grani-ischeznoveniya/",
+      "title": "В Кремле оценили мем о расстреле россиян",
+      "link": "https://lenta.ru/news/2026/12/27/rasstrel/",
       "date": "Sun, 27 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/27/18/20261227182254154/pic_f8bdcc2fda887d206c274897bc3382ff.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/27/19/20261227195743054/pic_bd0487d331a28079a3c5813bc2ef3656.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Правительственный борт Словакии вылетел в Москву",
-      "link": "https://lenta.ru/news/2026/12/27/fico-flight/",
+      "title": "Дзюдоист с братом спасли лыжников из-под лавины во Франции",
+      "link": "https://lenta.ru/news/2026/12/27/dzyudoist-s-bratom-spasli-lyzhnikov-iz-pod-laviny-vo-frantsii/",
       "date": "Sun, 27 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/27/18/20261227180856214/pic_fcd422d12a761c6ea95d9be40668acd2.jpg"
+      "image": "https://icdn.lenta.ru/assets/webpack/images/lenta_og.8735b949.png"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Фицо назвал заинтересованных в продолжении украинского конфликта",
-      "link": "https://lenta.ru/news/2026/12/27/fitso-nazval-zainteresovannyh-v-prodolzhenii-ukrainskogo-konflikta/",
+      "title": "Экс-участника Олимпиады-2008 задержали по делу о наркоторговле",
+      "link": "https://lenta.ru/news/2026/12/27/eks-uchastnika-olimpiady-2008-zaderzhali-po-delu-o-narkotorgovle/",
       "date": "Sun, 27 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/27/18/20261227180352287/pic_109e94751403fdd7ddc3e832fe61064e.jpg"
+      "image": "https://icdn.lenta.ru/assets/webpack/images/lenta_og.8735b949.png"
     },
     {
       "region": "Барнаул",
