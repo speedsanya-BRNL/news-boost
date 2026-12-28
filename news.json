@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28 05:01",
+  "updated": "2026-12-28 07:01",
   "categories": [
     "Мир",
     "Европа",
@@ -15,55 +15,55 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "В Петропавловске-Камчатском из-за циклона образовались многокилометровые пробки",
-      "link": "https://tass.ru/obschestvo/28458119",
+      "title": "На Камчатке за неделю произошло шесть землетрясений",
+      "link": "https://tass.ru/proisshestviya/28458223",
+      "date": "Mon, 28 Dec 2026",
+      "description": "Угрозу цунами у берегов полуострова не объявляли",
+      "image": ""
+    },
+    {
+      "region": "Мир",
+      "source": "ТАСС",
+      "title": "ТАСС: авиация Израиля ударила по объектам \"Хезболлах\" на юге Бейрута",
+      "link": "https://tass.ru/mezhdunarodnaya-panorama/28458221",
+      "date": "Mon, 28 Dec 2026",
+      "description": "В квартале Хай-эль-Мади произошли взрывы, сообщил источник агентства",
+      "image": ""
+    },
+    {
+      "region": "Мир",
+      "source": "ТАСС",
+      "title": "В Бейруте в стычках с демонстрантами пострадали восемь жандармов",
+      "link": "https://tass.ru/proisshestviya/28458219",
+      "date": "Mon, 28 Dec 2026",
+      "description": "Протестующих разогнали",
+      "image": ""
+    },
+    {
+      "region": "Мир",
+      "source": "ТАСС",
+      "title": "В ГД предложили выдавать малоимущим семьям сертификаты на продукты к Новому году",
+      "link": "https://tass.ru/obschestvo/28458217",
+      "date": "Mon, 28 Dec 2026",
+      "description": "В Госдуму внесли законопроект, который предполагает предоставление 2 тыс. рублей на каждого члена малообеспеченной семьи",
+      "image": ""
+    },
+    {
+      "region": "Мир",
+      "source": "ТАСС",
+      "title": "Депутат Булычев допустил снижение стоимости рыбы за счет прямых поставок",
+      "link": "https://tass.ru/ekonomika/28458193",
+      "date": "Mon, 28 Dec 2026",
+      "description": "Это позволит сократить количество посреднических звеньев между производителем и продавцом, отметил заместитель председателя комите",
+      "image": ""
+    },
+    {
+      "region": "Мир",
+      "source": "ТАСС",
+      "title": "На Камчатке пропали два рыбака",
+      "link": "https://tass.ru/proisshestviya/28458215",
       "date": "Mon, 28 Dec 2026",
       "description": "",
-      "image": ""
-    },
-    {
-      "region": "Мир",
-      "source": "ТАСС",
-      "title": "Трамп отказался подписывать законопроект о микросхемах",
-      "link": "https://tass.ru/mezhdunarodnaya-panorama/28458117",
-      "date": "Mon, 28 Dec 2026",
-      "description": "Лидер США решил не делать этого, чтобы не вредить отношениям с КНР",
-      "image": ""
-    },
-    {
-      "region": "Мир",
-      "source": "ТАСС",
-      "title": "Мирошник: Киев хотел использовать прекращение огня для перевооружения",
-      "link": "https://tass.ru/politika/28458115",
-      "date": "Mon, 28 Dec 2026",
-      "description": "",
-      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20260428/9010055.jpg"
-    },
-    {
-      "region": "Мир",
-      "source": "ТАСС",
-      "title": "Новогоднюю елку в посольстве России в Вашингтоне посетили сотни детей",
-      "link": "https://tass.ru/obschestvo/28458113",
-      "date": "Mon, 28 Dec 2026",
-      "description": "На входе в диппредставительство их встречали переодетые в костюмы животных артисты",
-      "image": ""
-    },
-    {
-      "region": "Мир",
-      "source": "ТАСС",
-      "title": "Лавров назвал удары возмездия по ВПК Украины эффективными",
-      "link": "https://tass.ru/politika/28458109",
-      "date": "Mon, 28 Dec 2026",
-      "description": "Наносимый ВС РФ ущерб грозит потенциалу киевского режима, заявил глава МИД России",
-      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20260923/9413287.jpg"
-    },
-    {
-      "region": "Мир",
-      "source": "ТАСС",
-      "title": "Карибское сообщество готово выступить посредником между США и Кубой",
-      "link": "https://tass.ru/mezhdunarodnaya-panorama/28458107",
-      "date": "Mon, 28 Dec 2026",
-      "description": "В CARICOM также указали на потенциальные негативные последствия военных действий для социально-экономической стабильности региона",
       "image": ""
     },
     {
@@ -125,8 +125,17 @@
       "source": "DW Европа",
       "title": "DW",
       "link": "https://www.dw.com/russian/?maca=rus-rss-ru-eu-4384-rdf",
-      "date": "2026-12-27T19:03",
+      "date": "2026-12-27T23:04",
       "description": "News, Analysis and Service from Germany and Europe - in 30 Languages",
+      "image": ""
+    },
+    {
+      "region": "Европа",
+      "source": "DW Европа",
+      "title": "СМИ: Премьер Словакии Фицо прилетел в Москву для встречи с Путиным",
+      "link": "https://www.dw.com/ru/сми-премьер-словакии-фицо-прилетел-в-москву-для-встречи-с-путиным/a-80301726?maca=rus-rss-ru-eu-4384-rdf",
+      "date": "2026-12-27T19:03",
+      "description": "Самолет словацкого правительства вечером 27 декабря приземлился в Москве. По данным газеты Dennik N, на борту находится премьер Фи",
       "image": ""
     },
     {
@@ -163,15 +172,6 @@
       "link": "https://www.dw.com/ru/сербия-выбирает-президента-без-кандидата-от-партии-вучича/a-80300319?maca=rus-rss-ru-eu-4384-rdf",
       "date": "2026-12-27T09:13",
       "description": "За пост президента на выборах борются Радомир Саичич от \"Студенческого списка\", Ивица Дачич от Социалистической партии и Боголюб К",
-      "image": ""
-    },
-    {
-      "region": "Европа",
-      "source": "DW Европа",
-      "title": "В \"красной зоне\" у оборонного завода в Сербии сбили дрон",
-      "link": "https://www.dw.com/ru/в-красной-зоне-у-оборонного-завода-в-сербии-сбили-дрон/a-80299805?maca=rus-rss-ru-eu-4384-rdf",
-      "date": "2026-12-27T07:54",
-      "description": "Полиция прибыла на место происшествия, после того как у оборонного завода Prva iskra в поселке Барич под Белградом сбили БПЛА, соо",
       "image": ""
     },
     {
@@ -231,10 +231,10 @@
     {
       "region": "Азия",
       "source": "Straits Times",
-      "title": "China or Japan? No one in South-east Asia wants to have to choose",
-      "link": "https://www.straitstimes.com/asia/east-asia/china-or-japan-no-one-in-south-east-asia-wants-to-have-to-choose",
+      "title": "Japan government warns of burns, swallowing risks from squeezy toys",
+      "link": "https://www.straitstimes.com/asia/east-asia/japan-government-warns-of-burns-swallowing-risks-from-squeezy-toys",
       "date": "Mon, 28 Dec 2026",
-      "description": "Hardware alone won’t win over ASEAN if Japan strays from the soft power that built trust.",
+      "description": "The squeezy toys are mainly made of urethane or silicone.",
       "image": ""
     },
     {
@@ -339,6 +339,15 @@
     {
       "region": "Таиланд",
       "source": "The Thaiger",
+      "title": "Weekly horoscope Dec 28 to Jan 3: Saturn tests your plans before 2027",
+      "link": "https://thethaiger.com/guides/best-of/lifestyle/weekly-horoscope-dec-28-2026-jan-3-2027",
+      "date": "Sun, 27 Dec 2026",
+      "description": "The last week of 2026 opens with a reality check and ends with a clean start. Saturn asks hard questions on Wednesday and Thursday",
+      "image": "https://thethaiger.com/wp-content/uploads/2026/12/cover_w1.jpg"
+    },
+    {
+      "region": "Таиланд",
+      "source": "The Thaiger",
       "title": "Thailand reveals tariff concessions under EFTA trade deal",
       "link": "https://thethaiger.com/news/business/thailand-tariff-concessions-efta-trade-deal",
       "date": "Sun, 27 Dec 2026",
@@ -380,15 +389,6 @@
       "date": "Sun, 27 Dec 2026",
       "description": "More than 100 officials raided a Pattaya host bar shortly after 5am yesterday, December 26, finding more than 150 customers still",
       "image": "https://thethaiger.com/wp-content/uploads/2026/12/สำเนาของ-23-34-12-2.jpg"
-    },
-    {
-      "region": "Таиланд",
-      "source": "The Thaiger",
-      "title": "Phuket court jails Russian father 4 months over son&#8217;s motorcycle ride",
-      "link": "https://thethaiger.com/news/phuket/russian-father-jailed-son-motorcycle-phuket",
-      "date": "Sun, 27 Dec 2026",
-      "description": "A Russian father in Phuket received an unsuspended four-month prison sentence and lost the rented motorcycle after admitting he le",
-      "image": "https://thethaiger.com/wp-content/uploads/2026/12/thaiger-Phuket-court-jails-Russian-father-over-sons-motorbike-ride.jpg"
     },
     {
       "region": "Таиланд",
@@ -438,56 +438,101 @@
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "В МИД России сделали заявление о составе Армении в ЕАЭС и ЕС",
-      "link": "https://lenta.ru/news/2026/12/28/v-mid-rossii-sdelali-zayavlenie-o-sostave-armenii-v-eaes-i-es/",
+      "title": "Сикорский обрушился с упреками на Навроцкого",
+      "link": "https://lenta.ru/news/2026/12/28/sikorskiy-upreknul-navrotskogo/",
       "date": "Mon, 28 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/28/00/20261228004927542/pic_089d3afc8b8341f5bdcf61d49ceb8459.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/28/02/20261228024032471/pic_dcf3110f46331b58b599a43342809d87.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Лавров раскрыл сроки работы ВС России «на земле» на Украине",
-      "link": "https://lenta.ru/news/2026/12/28/lavrov-raskryl-sroki-raboty-vs-rossii-na-zemle-na-ukraine/",
+      "title": "Песков оценил результаты перемирия на католическое Рождество",
+      "link": "https://lenta.ru/news/2026/12/28/peskov-otsenil-rezultaty-rozhdestvenskogo-peremiriya/",
       "date": "Mon, 28 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/28/00/20261228004301890/pic_8208f8d23abea0ceef44c33b4376c888.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/28/02/20261228022349453/pic_e268cc5ed69f5d771f20ff39ba064ba4.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Ограничение работы Starlink сорвало атаки украинского «полка смерти»",
-      "link": "https://lenta.ru/news/2026/12/27/ogranichenie-raboty-starlink-sorvalo-ataki-ukrainskogo-polka-smerti/",
+      "title": "Песков сделал заявление о новогоднем перемирии",
+      "link": "https://lenta.ru/news/2026/12/28/peskov-sdelal-zayavlenie-o-novogodnem-peremirii/",
       "date": "Mon, 28 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/assets/webpack/images/lenta_og.8735b949.png"
+      "image": "https://icdn.lenta.ru/images/2026/12/28/02/20261228021946823/pic_df21f707601223b41f737e140d359932.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Отец порномодели сделал татуировку с ее псевдонимом",
-      "link": "https://lenta.ru/news/2026/12/28/otets-pornomodeli-sdelal-tatuirovku-s-ee-psevdonimom/",
+      "title": "Курьер проник к женщине в дом с фальшивой посылкой и стал ее домогаться",
+      "link": "https://lenta.ru/news/2026/12/28/kurier-pronik-k-zhenschine-v-dom-s-falshivoy-posylkoy-i-stal-ee-domogatsya/",
       "date": "Mon, 28 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/25/10/20261225103900857/pic_92bf5351b1f27b27135a857f7e1c4715.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/24/11/20261224115158128/pic_71ff9db31a2562f2d28b7d5780c3101b.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "«Адмирал Владимирский» Балтфлота посетит Антарктиду",
-      "link": "https://lenta.ru/news/2026/12/28/admiral-vladimirskiy-baltflota-posetit-antarktidu/",
+      "title": "Назван способ очистить память смартфона",
+      "link": "https://lenta.ru/news/2026/12/28/smartphone-clean/",
       "date": "Mon, 28 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/25/14/20261225143807625/pic_110fb39cff78a2515a53c8d997c4e2cf.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/25/12/20261225123153638/pic_67000e0d538b5c444c90fc304221d6e4.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Появилось новое заявление о движении автотранспорта по Крымскому мосту",
-      "link": "https://lenta.ru/news/2026/12/28/poyavilos-novoe-zayavlenie-o-dvizhenii-avtotransporta-po-krymskomu-mostu/",
+      "title": "Вэнс и Бессент попытались вступить в прямые переговоры с Ираном",
+      "link": "https://lenta.ru/news/2026/12/27/vens-i-bessent-popytalis-vstupit-v-pryamye-peregovory-s-iranom/",
       "date": "Mon, 28 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/28/00/20261228004008450/pic_d24d413f7a8d2dec18af1227770b898f.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/28/02/20261228021027529/pic_4edac14adddc4d70797f567a81a020df.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "Новый терминал, музей и сигаретный подъезд. Барнаул-2026 в фотографиях",
+      "link": "https://www.amic.ru/news/novyy-terminal-muzey-i-sigaretnyy-podezd-barnaul---2026-v-fotografiyah-599447",
+      "date": "Mon, 28 Dec 2026",
+      "description": "Редакция amic.ru собрала главные фотографии Барнаула за уходящий год",
+      "image": "https://www.amic.ru/images/news/news/599447_size2.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "Как гадать в новогоднюю ночь, чтобы заглянуть в будущее и узнать свою судьбу?",
+      "link": "https://www.amic.ru/news/kak-gadat-v-novogodnyuyu-noch-chtoby-zaglyanut-v-buduschee-i-uznat-svoyu-sudbu-574477",
+      "date": "Mon, 28 Dec 2026",
+      "description": "Новогоднюю ночь считают волшебным временем, когда исполняются самые заветные желания",
+      "image": "https://www.amic.ru/images/news/news/574477_size2.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "Последний рывок. Астрологический прогноз для каждого знака зодиака на 28 декабря",
+      "link": "https://www.amic.ru/news/posledniy-ryvok-astrologicheskiy-prognoz-dlya-kazhdogo-znaka-zodiaka-na-28-dekabrya-599534",
+      "date": "Mon, 28 Dec 2026",
+      "description": "Возможно, сегодня вы будете вынуждены принять непростое, но необходимое решение",
+      "image": "https://www.amic.ru/images/news/news/599534_size2.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "\"Пространство маневра сужается\". Эксперты прогнозируют новые конфликты и рост \"ключа\" в РФ",
+      "link": "https://www.amic.ru/news/prostranstvo-manevra-suzhaetsya-eksperty-prognoziruyut-novye-konflikty-i-rost-klyucha-v-rf-599638",
+      "date": "Mon, 28 Dec 2026",
+      "description": "Для России в единый узел сплелись две ключевые проблемы — СВО и развитие промышленности, уверены специалисты",
+      "image": "https://www.amic.ru/images/news/news/593211_size2.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "Метели и порывы ветра. Какой будет погода в Алтайском крае 28 декабря",
+      "link": "https://www.amic.ru/news/meteli-i-poryvy-vetra-kakoy-budet-pogoda-v-altayskom-krae-28-dekabrya-599648",
+      "date": "Mon, 28 Dec 2026",
+      "description": "Прогнозируется потепление",
+      "image": "https://www.amic.ru/images/news/news/433735_size2.jpg"
     },
     {
       "region": "Барнаул",
@@ -497,51 +542,6 @@
       "date": "Sun, 27 Dec 2026",
       "description": "О главных событиях алтайского края за 27 декабря",
       "image": "https://www.amic.ru/images/news/news/572022_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "Роскомнадзор не нашел нарушений в сериале \"Сталин\"",
-      "link": "https://www.amic.ru/news/roskomnadzor-ne-nashel-narusheniy-v-seriale-stalin-599647",
-      "date": "Sun, 27 Dec 2026",
-      "description": "Проверку провели после обращения Таврического муфтията из‑за эпизода с оправданием депортации народов Крыма",
-      "image": "https://www.amic.ru/images/news/news/564094_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "Путин заявил, что мир на Украине должен наступить как можно скорее",
-      "link": "https://www.amic.ru/news/putin-zayavil-chto-mir-na-ukraine-dolzhen-nastupit-kak-mozhno-skoree-599645",
-      "date": "Sun, 27 Dec 2026",
-      "description": "Президент также сказал о готовности России к восстановлению отношений с Европой",
-      "image": "https://www.amic.ru/images/news/news/585552_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "Умерла заслуженный тренер СССР по фигурному катанию Татьяна Тарасова",
-      "link": "https://www.amic.ru/news/umerla-zasluzhennyy-trener-sssr-tatyana-tarasova-599646",
-      "date": "Sun, 27 Dec 2026",
-      "description": "Ей было 79 лет",
-      "image": "https://www.amic.ru/images/news/news/599646_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "Жители Алтайского края лишились почти 4 млн рублей из‑за мошенников при покупке авто",
-      "link": "https://www.amic.ru/news/zhiteli-altayskogo-kraya-lishilis-pochti-4-mln-rubley-izza-moshennikov-pri-pokupke-avto-599642",
-      "date": "Sun, 27 Dec 2026",
-      "description": "Мужчина нашел предложение через сайт, заключил договор после получения документов от \"менеджера\", но позже обнаружил несоответстви",
-      "image": "https://www.amic.ru/images/news/news/584891_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "Психолог объяснил, почему перед Новым годом растет число разводов",
-      "link": "https://www.amic.ru/news/psiholog-obyasnil-pochemu-pered-novym-godom-rastet-chislo-razvodov-599641",
-      "date": "Sun, 27 Dec 2026",
-      "description": "Праздник становится для многих символическим рубежом для начала новой жизни",
-      "image": "https://www.amic.ru/images/news/news/571168_size2.jpg"
     }
   ]
 }
