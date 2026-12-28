@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28 21:00",
+  "updated": "2026-12-28 23:01",
   "categories": [
     "Мир",
     "Европа",
@@ -15,118 +15,145 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Восстановление подъезда дома после атаки БПЛА на Ставрополье может занять полгода",
-      "link": "https://tass.ru/proisshestviya/28461067",
+      "title": "ФНС передали полномочия по взносам на страхование от несчастных случаев",
+      "link": "https://tass.ru/obschestvo/28461645",
       "date": "Mon, 28 Dec 2026",
-      "description": "",
+      "description": "Изменения внесли в Уголовно-процессуальный кодекс",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Обучающихся поврежденной после удара ВСУ школы в Карачеве перевели в другой корпус",
-      "link": "https://tass.ru/obschestvo/28461097",
+      "title": "Голикова: маткапитал за 20 лет получили 15,7 млн семей",
+      "link": "https://tass.ru/obschestvo/28461641",
       "date": "Mon, 28 Dec 2026",
-      "description": "",
+      "description": "В 2026 году сертификаты на материнский капитал получили 600 тыс. семей, сообщила вице-премьер",
+      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20250620/8302751.jpg"
+    },
+    {
+      "region": "Мир",
+      "source": "ТАСС",
+      "title": "Президент Болгарии назвала применение военной силы на Кубе опасным прецедентом",
+      "link": "https://tass.ru/mezhdunarodnaya-panorama/28461607",
+      "date": "Mon, 28 Dec 2026",
+      "description": "Подобные действия углубляют конфронтацию и ставят под сомнение основы международного порядка, отметила Илияна Йотова",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Жильцам поврежденного при атаке БПЛА дома на Ставрополье разрешат забрать вещи",
-      "link": "https://tass.ru/obschestvo/28461093",
+      "title": "В Петербурге предложили пять названий для будущих станций метро",
+      "link": "https://tass.ru/obschestvo/28461571",
       "date": "Mon, 28 Dec 2026",
-      "description": "Доступ в здание организуют при содействии МЧС",
+      "description": "Топонимическая комиссия города проголосовала за наименования \"Полюстрово\", \"Смольнинская\", \"Знаменская\", \"Ямская\" и \"Новоизмайловс",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Роспотребнадзор опроверг данные о росте заболеваемости ОРВИ в Дудинке",
-      "link": "https://tass.ru/obschestvo/28461071",
+      "title": "На Украине прекратит работу крупнейший производитель пожарной спецтехники",
+      "link": "https://tass.ru/ekonomika/28461635",
       "date": "Mon, 28 Dec 2026",
-      "description": "В городе на этой неделе зарегистрировано на 20,5% меньше обращений за медпомощью, чем в предыдущую неделю",
+      "description": "Тысяча сотрудников компании уйдут в вынужденный отпуск",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Баскетболистка \"Энергии\" Курушина погибла в ДТП",
-      "link": "https://tass.ru/sport/28461081",
+      "title": "Кризисный штаб ФРГ призвал отказаться от поездок на Кубу",
+      "link": "https://tass.ru/mezhdunarodnaya-panorama/28461593",
       "date": "Mon, 28 Dec 2026",
-      "description": "",
-      "image": ""
-    },
-    {
-      "region": "Мир",
-      "source": "ТАСС",
-      "title": "В Запорожской области подписали 13 инвестсоглашений на 51,8 млрд рублей",
-      "link": "https://tass.ru/ekonomika/28461063",
-      "date": "Mon, 28 Dec 2026",
-      "description": "Планируют создать 374 рабочих места",
+      "description": "При этом в МИД Германии подчеркнули, что находящимся на острове согражданам рекомендуется оставаться в безопасных местах до дальне",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "BBC World",
-      "title": "Свергнутый премьер-министр Шейх Хасина обещает попробовать еще раз после неудачной попытки вернуться в Бангладеш",
+      "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
       "link": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
       "date": "Mon, 28 Dec 2026",
-      "description": "Несмотря на смертный приговор, 79-летний лидер заявила, что хочет вернуться из ссылки.",
+      "description": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c338/live/5db2aeb0-02a4-11f2-842d-97e6dbca8917.jpg"
     },
     {
       "region": "Мир",
       "source": "BBC World",
-      "title": "Трамп заявил, что не подпишет законопроект, который устанавливает жесткие ограничения на экспорт чипов искусственного интеллекта",
+      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
       "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
       "date": "Mon, 28 Dec 2026",
-      "description": "Дональд Трамп сказал, что законопроект нанесет ущерб отношениям США с Китаем, но он все равно позволит им двигаться вперед без h",
+      "description": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without h",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg"
     },
     {
       "region": "Мир",
       "source": "BBC World",
-      "title": "Сингапур становится первой страной, обвиняющей Megaspeed в скандале с чипами Nvidia",
+      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
       "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
       "date": "Mon, 28 Dec 2026",
-      "description": "Фирма находится под пристальным вниманием в связи с предполагаемой контрабандой чипов и романом бывшего руководителя с Дженсеном Хуангом.",
+      "description": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c1ff/live/6ce91760-026e-11f2-a70b-6d17543dc6e0.jpg"
     },
     {
       "region": "Мир",
       "source": "BBC World",
-      "title": "Зеленский приветствует удар по России с использованием только украинских баллистических и крылатых ракет",
+      "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
       "link": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
       "date": "Sun, 27 Dec 2026",
-      "description": "Украинский лидер заявил, что страна достигла своей цели и ввела в эксплуатацию свои самодельные баллистические ракеты до того, как",
+      "description": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before th",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4425/live/dcbd5350-0249-11f2-986a-536e62c96b00.jpg"
     },
     {
       "region": "Мир",
       "source": "BBC World",
-      "title": "Студенческое движение Сербии объявляет о победе на президентских выборах",
+      "title": "Serbia's student-led movement declares victory in presidential election",
       "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
       "date": "Mon, 28 Dec 2026",
-      "description": "По предварительным данным опроса общественного мнения CRTA, кандидат от студенческого списка Радомир Саичич набрал 83,7% голосов.",
+      "description": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e69/live/55fcc310-0234-11f2-83aa-1be806eb3ef7.jpg"
     },
     {
       "region": "Мир",
       "source": "BBC World",
-      "title": "Организаторы задержаны после того, как 21 человек погиб во время давки на концерте Тиаколы в Камеруне",
+      "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
       "link": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
       "date": "Mon, 28 Dec 2026",
-      "description": "По словам правительственного министра, на военный стадион Нгоа-Экелле прибыло гораздо больше зрителей, чем могло вместить это место.",
+      "description": "Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/98f8/live/600bcfa0-0251-11f2-857b-116d6e26972c.jpg"
     },
     {
       "region": "Европа",
       "source": "DW Европа",
-      "title": "ДВ",
+      "title": "DW",
       "link": "https://www.dw.com/russian/?maca=rus-rss-ru-eu-4384-rdf",
+      "date": "2026-12-28T15:13",
+      "description": "News, Analysis and Service from Germany and Europe - in 30 Languages",
+      "image": ""
+    },
+    {
+      "region": "Европа",
+      "source": "DW Европа",
+      "title": "В 2027 году Европе будут нужны смелые дипломатические шаги",
+      "link": "https://www.dw.com/ru/в-2027-году-европе-будут-нужны-смелые-дипломатические-шаги/a-80305889?maca=rus-rss-ru-eu-4384-rdf",
+      "date": "2026-12-28T15:10",
+      "description": "Европе нельзя полагаться лишь на санкции против РФ: чтобы не оказаться в роли ведомого на переговорах по Украине, континенту нужна",
+      "image": ""
+    },
+    {
+      "region": "Европа",
+      "source": "DW Европа",
+      "title": "Путин провел в Кремле неформальную встречу с премьером Словакии Фицо",
+      "link": "https://www.dw.com/ru/путин-провел-в-кремле-неформальную-встречу-с-премьером-словакии-фицо/a-80307218?maca=rus-rss-ru-eu-4384-rdf",
+      "date": "2026-12-28T13:49",
+      "description": "Словакия должна уважать решение ЕС о прекращении поставок российского газа в Европу, заявил на встрече с Владимиром Путиным в Крем",
+      "image": ""
+    },
+    {
+      "region": "Европа",
+      "source": "DW Европа",
+      "title": "Удар США по Кубе: правительство Германии ждет разъяснений",
+      "link": "https://www.dw.com/ru/удар-сша-по-кубе-правительство-германии-ждет-разъяснений/a-80307192?maca=rus-rss-ru-eu-4384-rdf",
       "date": "2026-12-28T13:35",
-      "description": "Новости, аналитика и услуги из Германии и Европы – на 30 языках",
+      "description": "Германия пока не располагает достаточными сведениями, которые позволили бы считать \"военное вмешательство\" США на Кубе оправданным",
       "image": ""
     },
     {
@@ -148,252 +175,117 @@
       "image": ""
     },
     {
-      "region": "Европа",
-      "source": "DW Европа",
-      "title": "Атака США на Кубу: в МИД РФ говорят о незаконном применении силы",
-      "link": "https://www.dw.com/ru/атака-сша-на-кубу-в-мид-рф-говорят-о-незаконном-применении-силы/a-80305292?maca=rus-rss-ru-eu-4384-rdf",
-      "date": "2026-12-28T11:10",
-      "description": "В Гаване требуют уважения к суверенитету и указывают на нарушение Устава ООН. В Италии надеются, что эскалации не будет. \"Нам не н",
-      "image": ""
-    },
-    {
-      "region": "Европа",
-      "source": "DW Европа",
-      "title": "Лидеры ЕС поздравили Саичича с победой на выборах президента Сербии",
-      "link": "https://www.dw.com/ru/лидеры-ес-поздравили-саичича-с-победой-на-выборах-президента-сербии/a-80305275?maca=rus-rss-ru-eu-4384-rdf",
-      "date": "2026-12-28T11:03",
-      "description": "Урсула фон дер Ляйен и Антониу Кошта поздравили Радомира Саичича с победой на президентских выборах в Сербии. Кандидат \"Студенческ",
-      "image": ""
-    },
-    {
-      "region": "Европа",
-      "source": "DW Европа",
-      "title": "WSJ: Подозрительные взрывы в Европе происходят под утро",
-      "link": "https://www.dw.com/ru/wsj-подозрительные-взрывы-в-европе-происходят-под-утро/a-80302561?maca=rus-rss-ru-eu-4384-rdf",
-      "date": "2026-12-28T03:31",
-      "description": "Многие взрывы и поджоги в Европе, которые связывают с Россией, произошли в промежутке между 03:00 и 04:30, выяснила газета The Wal",
-      "image": ""
+      "region": "США",
+      "source": "NPR News",
+      "title": "World leaders react to U.S. attack on Cuba, predominantly with condemnation",
+      "link": "https://www.npr.org/2026/12/28/nx-s1-6093984/world-react-us-attack-cuba",
+      "date": "Mon, 28 Dec 2026",
+      "description": "From U.S. ally France, to regional powers Mexico and Brazil, international condemnation was swift after the U.S. launched \"a preci",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4239x2826+0+0/resize/4239x2826!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F54%2F23%2F1a521b8a474fb57e7d4df60961b3%2Fap26362455428134.jpg"
     },
     {
       "region": "США",
       "source": "NPR News",
-      "title": "США нанесли удар по Кубе. И компания Megaspeed обвинена в предполагаемой незаконной передаче чипов",
+      "title": "U.S. launched strike on Cuba. And, Megaspeed charged for alleged illegal chip transfers",
       "link": "https://www.npr.org/2026/12/28/g-s1-161274/up-first-newsletter-trump-cuba-strikes-megaspeed-nvidia-eisenkot-israel",
       "date": "Mon, 28 Dec 2026",
-      "description": "Президент Трамп заявил, что военный удар по Кубе уничтожил ее программу беспилотников и ракет. И Megaspeed предъявлены обвинения",
+      "description": "President Trump said the military strike against Cuba eliminated its drone and missile program. And, Megaspeed faces charges over",
       "image": "undefined"
     },
     {
       "region": "США",
       "source": "NPR News",
-      "title": "Сингапур обвиняет Megaspeed в предполагаемой передаче чипов Nvidia AI",
+      "title": "Singapore charges Megaspeed for alleged transfers of Nvidia AI chips",
       "link": "https://www.npr.org/2026/12/28/nx-s1-6092782/singapore-charges-megaspeed-for-alleged-transfers-of-nvidia-ai-chips",
       "date": "Mon, 28 Dec 2026",
-      "description": "Сингапур выдвинул уголовные обвинения против Megaspeed, сингапурской компании, занимающейся центрами обработки данных, которая оказалась в центре скандала с Nvidia.",
+      "description": "Singapore brings criminal charges against Megaspeed, a Singapore-based data center company at the center of the Nvidia scandal.",
       "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6092782"
     },
     {
       "region": "США",
       "source": "NPR News",
-      "title": "Вспоминая актеров, писателей и художников, которых мы потеряли в 2026 году",
+      "title": "Remembering the actors, writers and artists we lost in 2026",
       "link": "https://www.npr.org/2026/12/28/nx-s1-6022250/obituaries-2026",
       "date": "Mon, 28 Dec 2026",
-      "description": "2026 год подходит к концу, и мы вспоминаем некоторых культурных икон, которых мы потеряли в этом году — актеров, писателей",
+      "description": "As 2026 comes to a close, we&apos;re taking a moment to remember some of the cultural icons we lost this year — the actors, writer",
       "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2400x1350+0+0/resize/2400x1350!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe8%2Fc8%2F3fcf2e1e4cd0a80dd94e50c0eb70%2F6-images.png"
     },
     {
       "region": "США",
       "source": "NPR News",
-      "title": "Как неудачные казни и расстрел определили смертную казнь в 2026 году",
+      "title": "How botched executions and a firing squad defined the death penalty in 2026",
       "link": "https://www.npr.org/2026/12/28/nx-s1-6088104/death-penalty-2026-year-executions",
       "date": "Mon, 28 Dec 2026",
-      "description": "Неудачные смертельные инъекции и первая за более чем полвека расстрел военными попали в заголовки газет в 2026 году",
+      "description": "Botched lethal injections and the military&apos;s first firing squad execution in more than half a century made headlines in 2026,",
       "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4457x2972+0+0/resize/4457x2972!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fa0%2F9f%2Fc7d5542a49389ecd43645d75afea%2Fap26274095205700.jpg"
     },
     {
       "region": "США",
       "source": "NPR News",
-      "title": "Врачи описывают свои собственные страдания, пытаясь лечить пациентов-иммигрантов, боящихся ICE",
+      "title": "Doctors describe their own distress trying to treat immigrant patients fearful of ICE",
       "link": "https://www.npr.org/2026/12/28/nx-s1-6084175/ice-immigration-raids-denver-primary-care-doctors-moral-injury",
       "date": "Mon, 28 Dec 2026",
-      "description": "Рейды ICE на общины иммигрантов нарушили работу системы здравоохранения. Новое исследование показывает вторичное влияние на врачей, которые чувствуют себя плохо",
+      "description": "ICE raids on immigrant communities have disrupted healthcare. A new study shows the secondary impact on their doctors, who feel di",
       "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5712x4284+0+0/resize/5712x4284!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6d%2F94%2F6eda90a44b169a1e54e9f54095ce%2Fweld-mobile-health-hurtado-1.jpg"
     },
     {
-      "region": "США",
-      "source": "NPR News",
-      "title": "Потеряли моджо? Черпайте вдохновение у этих решительных людей, которых мы описали в 2026 году.",
-      "link": "https://www.npr.org/2026/12/28/g-s1-156764/inspiration-profiles-global-health",
-      "date": "Mon, 28 Dec 2026",
-      "description": "В этом году мы рассказали о людях, которые помогают сделать мир лучше: от мальчика-подростка до преподавателя по вопросам менструального цикла.",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4824x2714+0+0/resize/4824x2714!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F87%2F02%2F6103e9544ce49951d4b5e585a981%2Finspiring-quad2.jpg"
-    },
-    {
-      "region": "США",
-      "source": "США (СМИ)",
-      "title": "Удар США по Кубе. Чего добивается Трамп и падет ли кубинский режим? Главное",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdk5TRDBIbXR0bzFkU0duM0xMR2FDd1lPYlc0NE5XMXhjeWlaeGpDaExrWGJtV2syd0VBQ1g3SmNabGpGNXpkT2J4WElIWE9SUk01T3gxNFI2QV94MUJrNEdNU3hqODE2cGlma3lHU3hsbWw1QmR6S2dfRmt0bk5GSUxMeTg0QndMek8xa1F3OWtZQ29ReTlSeFZnY21FdjJRd3kyMVBDb3F2MDYxUVU2eGdLaGtjZlYtVFl0eW5xTdIBxAFBVV95cUxPdVZCeUZoc253YTJiQVZpQUVWNTdZeG9oTGFQNGZMVXVhOWs4a3h0bDNMMTFhcDZhaWxCUnViSUJVbng0V3BQeWc0OTlOSU9EbHZCaDBUa21Vcml0dUl6U28tUlVzMURYelZHU0ZKaDZtX2JCQkpRZG91WU1xNVI2RVM2QlJxN0gtUUhvMHJ2V3BndXZoakppTHBMMTNTa1JaSmJtNUlrWUNWUW5sVE03aTlPWmV0bzdmTC00ajFJQXBwMVU0?oc=5",
-      "date": "Mon, 28 Dec 2026",
-      "description": "",
-      "image": ""
-    },
-    {
-      "region": "США",
-      "source": "США (СМИ)",
-      "title": "Стратегический резерв нефти США сократился до минимума с 1982 года",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOREI0NURHMi13OUhvWGx5b2M5RXpibUV3cmZOc1ZUWWhSN1ZRNjhuOU91UW5oZDdNYURUS255bVMwc00tNnBOamJJdDBZOEdOREV6NW9fN3c3cjlJQnU0cUVCZkthV1hUVjlGR2RYcUNockFDNm5FaXhTZDIxUXR0Uw?oc=5",
-      "date": "Mon, 28 Dec 2026",
-      "description": "",
-      "image": ""
-    },
-    {
-      "region": "США",
-      "source": "США (СМИ)",
-      "title": "Трамп заявил о «высокоточном» ударе США по военным объектам Кубы",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAxZUIwUlNDeFIybDhtY0d2R3pkV2NYSFRGSnhHWkhDQnVCdHhZZ0VqdXBLVXlsR29BLW1Sb014ZVJTZG5CdFFXUHNHdncwdWJ4Z3d2TUVVXzdGVmRmcGc?oc=5",
-      "date": "Mon, 28 Dec 2026",
-      "description": "",
-      "image": ""
-    },
-    {
-      "region": "США",
-      "source": "США (СМИ)",
-      "title": "Дональд Трамп заявил об ударе США по Кубе",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE12T01xbnhrRHl6V2VrMXJDa1VXdmI5ektKWVdrQ1A2MTYzQzlyY0tQcENjbHNQQUxlYmNGUTV3Rkk3TUFPeDY2dTRUNWtwbDVZcVZkSWdRMGpvdVNPcnVTT2R6cjF1OXhmUGJHcE1GOXRMSTA?oc=5",
-      "date": "Mon, 28 Dec 2026",
-      "description": "",
-      "image": ""
-    },
-    {
-      "region": "США",
-      "source": "США (СМИ)",
-      "title": "США нанесли удар по Кубе: главное",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9SZE92bEtENk1oUy1ONGxTZFM4MGwzQUptWWJud2NsWVZ4UW53TWpaZDEwSWd2SG9LenE5TU1lZEhkb3JrYU9GSmE5TzJfY0xJTVNLTmdXMlNVSzMwVlJNVVROb3Ryd9IBQkFVX3lxTE90dzdrTmplR3JiR2ZQcGVSbUxXOEJ6N2dCanQ0Q0FxVEY4Y1Bnay0xNU44NGF3RG1UWWp5dm9XZGJEZw?oc=5",
-      "date": "Mon, 28 Dec 2026",
-      "description": "",
-      "image": ""
-    },
-    {
-      "region": "США",
-      "source": "США (СМИ)",
-      "title": "Как в России отреагировали на удары США по Кубе",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZ2lQQXFPaElyMnlraDdiUUtmRXZOaGg4c1JJWTlRUWJ0Yk12N2Y2amVra09XUHU0RlE5VnpaZHh0ZHA5M1NZUUZmS1ZqR3VuYjB5cUNiUDRON3h6RWYySkctNENKaVAtZkthSFpNSUlkQUhCV1o5OElYcUNURnpraThJU2NCMHFwd1NR?oc=5",
-      "date": "Mon, 28 Dec 2026",
-      "description": "",
-      "image": ""
-    },
-    {
       "region": "Азия",
       "source": "Straits Times",
-      "title": "Нападение США на Кубу разделяет союзников Вашингтона",
-      "link": "https://www.straitstimes.com/asia/us-attack-on-cuba-divides-washingtons-allies",
-      "date": "Mon, 28 Dec 2026",
-      "description": "28 декабря – Мексика и Франция присоединились к союзникам Гаваны по холодной войне, России и Китаю, осудив нападение США на Кубу в понедельник, но",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Straits Times",
-      "title": "Китай «решительно осуждает» удар США по Кубе и призывает немедленно прекратить военные операции",
+      "title": "China ‘strongly condemns’ US strike on Cuba, urges immediate stop to military operations",
       "link": "https://www.straitstimes.com/asia/east-asia/china-strongly-condemns-us-strike-on-cuba-urges-immediate-stop-to-military-operations",
       "date": "Mon, 28 Dec 2026",
-      "description": "Пекин заявил, что забастовка нарушает международное право и суверенитет Кубы.",
+      "description": "Beijing said the strike violated international law and infringed on Cuba’s sovereignty.",
       "image": ""
     },
     {
       "region": "Азия",
       "source": "Straits Times",
-      "title": "Южнокорейские студенты высказались о политике... Интернет превратил их в идолов",
+      "title": "South Korean students spoke out on politics... The internet turned them into idols",
       "link": "https://www.straitstimes.com/asia/east-asia/south-korean-students-spoke-out-on-politics-the-internet-turned-them-into-idols",
       "date": "Mon, 28 Dec 2026",
-      "description": "Некоторые студенты получили прозвища и похвалы за свою внешность, но другие столкнулись с личными нападками.",
+      "description": "Some students gained nicknames and praise for their looks, but others faced personal attacks.",
       "image": ""
     },
     {
       "region": "Азия",
       "source": "Straits Times",
-      "title": "Число погибших возросло до 9 из-за сильного дождя и снега в Кашмире, находящемся под управлением Индии",
+      "title": "Death toll rises to 9 in heavy rain, snow in Indian-administered Kashmir",
       "link": "https://www.straitstimes.com/asia/south-asia/death-toll-rises-to-9-in-heavy-rain-snow-in-indian-administered-kashmir",
       "date": "Mon, 28 Dec 2026",
-      "description": "Лавины и отключения электроэнергии привели к остановке региона.",
+      "description": "Avalanches and power outages bring the region to a standstill.",
       "image": ""
     },
     {
       "region": "Азия",
       "source": "Straits Times",
-      "title": "Полиция Китая сообщила, что «несколько человек получили ранения» после того, как машина врезалась в пешеходный переход",
+      "title": "China police say ‘multiple people injured’ after car ploughs through pedestrian crossing",
       "link": "https://www.straitstimes.com/asia/east-asia/china-police-say-multiple-people-injured-after-car-ploughs-through-pedestrian-crossing",
       "date": "Mon, 28 Dec 2026",
-      "description": "25-летнего водителя задержали.",
+      "description": "The 25-year-old driver has been taken into custody.",
       "image": ""
     },
     {
       "region": "Азия",
       "source": "Straits Times",
-      "title": "Суд Таиланда отстранил от должности 25 сенаторов, обвиненных в фальсификации результатов голосования",
+      "title": "Thai court suspends 25 senators accused of vote rigging",
       "link": "https://www.straitstimes.com/asia/se-asia/thai-court-suspends-25-senators-accused-of-vote-rigging-media",
       "date": "Mon, 28 Dec 2026",
-      "description": "Сенат Таиланда тщательно изучает законопроекты, принятые нижней палатой, и назначает глав ключевых правительственных органов.",
+      "description": "Thailand’s senate scrutinises Bills passed by the lower house and appoints heads of key government bodies.",
       "image": ""
     },
     {
       "region": "Азия",
-      "source": "Азия (СМИ)",
-      "title": "Возможный переход российского футбола в Азию поддержали 25 из 28 членов АФК - sport-interfax.ru",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9yRmljUklxS3FZTXdVLWVya1RNTElmSURMRmJzaDdyWjFEZ3BmOWFhTHF0YzhMRlRKYndZeGNVNndsSk9jX0hHUWhWUkYyd9IBU0FVX3lxTE85U3BvNTUySF96VUhxcVJreTkxTllBRkY0ek9CbWZsV3pnazF0MWs5aXhNV0xUc1JIU3NXakRIX3RlVV96SDhnZUhnQkwyZEgtcmgw?oc=5",
+      "source": "Straits Times",
+      "title": "Thai court suspends 25 senators in vote manipulation case",
+      "link": "https://www.straitstimes.com/asia/thai-court-suspends-25-senators-in-vote-manipulation-case",
       "date": "Mon, 28 Dec 2026",
-      "description": "",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Азия (СМИ)",
-      "title": "Победители и проигравшие в Азии в 2026 году: итоги года",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ZRDhQbFBwREZlLU0xanBuSE5KcFlQZjd1Wk9BdnNLQVN6ZFhIWEZtaEEzQTBtUm05YUFKd2JRVW1Gc2FLdTZwV05ZSXhNOENCWmUzWDBRZm5kdndWNHJJd0VsQkNTTHc1YXdTdjBkMGo?oc=5",
-      "date": "Mon, 28 Dec 2026",
-      "description": "",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Азия (СМИ)",
-      "title": "Украина рассчитывает на поддержку стран Центральной Азии в 2027 году",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOa0tRcnRjc2dEM1dDOWNtWVBtVzItVWtyY2Zfb29GbWhDcmUxRFVTZmxMSnBoQ3RBWWhzLVNGV09HTmNkc2VUbGJjTVJFUFdZcE5FZVNOd3dUZTl1bkpkUE9LZlFTWk5iNEIwOFNrVXUxQXdCRHVCbE9yY0RHdTFkcGdBYkUxVC03N1VfTVBtOHM3YmpFSkN3cjYtbkJzbWxMcnltQWV30gGqAUFVX3lxTE45cjRLM1JSMzJWMTAwWUZ0bXpFQWVjTWV1TEw1Mk93MnN6ZWpZVkpfU1c3SzV2YmZLSThXLU5Dd0xFTDVhdnJ2YnhBWGhzcUN2Z2xPcWtxWGRZR1RRd0hTdnB1dG5EcEhBMFZuQll1bUJYN2lDWjhSRldZSy1LOEt0NGpEUW1RdVIxM0ZpYzdBa0s5WXpHY3ZVSFc5WHNDYkM3TkpIOVpaTmJ3?oc=5",
-      "date": "Sun, 27 Dec 2026",
-      "description": "",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Азия (СМИ)",
-      "title": "В Душанбе начался суд по делу о похищении младенца из роддома - Азия-Плюс",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTWE0TGE1TVNwY2E2aU9KWWlkQmdaZWdGa25Kc1dlaDMwd3Z2STlMQ2dzUENmRE1nY25wZzJodzI5N3hINFFsVUFVRkNGTUxQTjl6Y0U5aW9GXzQ0RHh3QXdtTWdKak9rbXBfTzdldTBRdWtTSG01OW5BbTI5TmFLYTF3QmJLa3VPdURTelY4N1h5Vl9EVUVjWnMyQTRpUkRkWFVR?oc=5",
-      "date": "Mon, 28 Dec 2026",
-      "description": "",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Азия (СМИ)",
-      "title": "Россия и страны Центральной Азии обсудили вопросы безопасности и сотрудничества",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYXVLTVNqVGdHTTZDbTJqc2RyWHpLaElWVGRMZHNaZXV4YXpjQTNxX2ZhSzNnVjM0SkZqdC1QUXB6Mk9KZmRaRk5KbnpQWGg1ZnZBdmRwOFMxd2NaSDB1YmozeTB5SEFCeXZvc3VBeEVlTHh3Yk56dXBJbzhMSHZOTFo2ZThCTVBmZGtwVktocl9fOEotb291d0FBd0xzTUd1eWh1LUVUb1BqQm4za3h3cg?oc=5",
-      "date": "Mon, 28 Dec 2026",
-      "description": "",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Азия (СМИ)",
-      "title": "На телеканале «Большая Азия» вышел сотый выпуск программы «Беларусь. Азиатский вектор»",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORTFkQzkxdVpRSVdyMjRhZGhra0lKQkh6UGpjTE5STG9Kc2lZbVo2WGU5a21jc0J0WUJTaHJvdm5qaEtkQnFLdlZKTnRLd2MzQjNDOUlKZThyWXVIM01qNkRXeDgxRzZDTmRsZmVHVk9ZQlItNmw1N0dMQWo2UVhnSlp1NGlaUF9iTlV6amxuVU01OVFDUHFnUzhqSTdRYWNPb1N5TQ?oc=5",
-      "date": "Mon, 28 Dec 2026",
-      "description": "",
+      "description": "BANGKOK, Dec 28 - Thailand's Supreme Court accepted a petition from the Election Commission on Monday against 77 people accused of",
       "image": ""
     },
     {
       "region": "Китай",
       "source": "CGTN Китай",
-      "title": "Китай предупреждает Японию, что отмена военных преступлений является признаком повторения истории",
+      "title": "China warns Japan overturning war crimes sign of history repetition",
       "link": "https://news.cgtn.com/news/2026-12-25/China-warns-Japan-overturning-war-crimes-sign-of-history-repetition-1Ta8XOYASJy/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
       "date": "Fri, 25 Dec 2026",
       "description": "",
@@ -402,16 +294,16 @@
     {
       "region": "Китай",
       "source": "CGTN Китай",
-      "title": "На совещании руководства КПК особое внимание уделяется действиям по подготовке к съезду партии",
+      "title": "CPC leadership meeting stresses actions to pave way for Party congress",
       "link": "https://news.cgtn.com/news/2026-12-25/CPC-leadership-meeting-stresses-actions-to-pave-way-for-Party-congress-1Talu9teeIw/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
       "date": "Fri, 25 Dec 2026",
-      "description": "Встреча руководства Коммунистической партии Китая (КПК) подчеркнула необходимость продолжать полное и строгое партийное самоуправление",
+      "description": "A meeting of the Communist Party of China (CPC) leadership has stressed the need to persevere in full and rigorous Party self-gove",
       "image": "https://news.cgtn.com/news/2026-12-25/CPC-leadership-meeting-stresses-actions-to-pave-way-for-Party-congress-1Talu9teeIw/img/fa51dfe19e794df286552079f1d0451e/fa51dfe19e794df286552079f1d0451e-750.png"
     },
     {
       "region": "Китай",
       "source": "CGTN Китай",
-      "title": "Главный политический советник Китая совершил официальный визит доброй воли в Камбоджу",
+      "title": "China's top political advisor pays official goodwill visit to Cambodia",
       "link": "https://news.cgtn.com/news/2026-12-23/China-s-top-political-advisor-pays-official-goodwill-visit-to-Cambodia-1T6Dqo9HyTK/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
       "date": "Wed, 23 Dec 2026",
       "description": "",
@@ -420,7 +312,7 @@
     {
       "region": "Китай",
       "source": "CGTN Китай",
-      "title": "Прошлое и настоящее, почему они поддерживают КПК",
+      "title": "Past to present, why they stand with the CPC",
       "link": "https://news.cgtn.com/news/2026-12-24/Past-to-present-why-they-stand-with-the-CPC-1T7c6W0Tylq/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
       "date": "Thu, 24 Dec 2026",
       "description": "",
@@ -429,7 +321,7 @@
     {
       "region": "Китай",
       "source": "CGTN Китай",
-      "title": "Пятеро пропали без вести, один ранен при взрыве на химическом заводе в провинции Шаньси на севере Китая",
+      "title": "5 missing, 1 injured in chemical factory blast in N China's Shanxi",
       "link": "https://news.cgtn.com/news/2026-12-24/5-missing-1-injured-in-chemical-factory-blast-in-N-China-s-Shanxi-1T7SGGlxehy/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
       "date": "Wed, 23 Dec 2026",
       "description": "",
@@ -438,272 +330,200 @@
     {
       "region": "Китай",
       "source": "CGTN Китай",
-      "title": "Резюме выступлений Председателя Си Цзиньпина в ШОС, БРИКС, АТЭС, G20",
+      "title": "A recap of President Xi's remarks at SCO, BRICS, APEC, G20",
       "link": "https://news.cgtn.com/news/2026-12-25/A-recap-of-President-Xi-s-remarks-at-SCO-BRICS-APEC-G20-1T3gwh7X8nm/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
       "date": "Fri, 25 Dec 2026",
       "description": "",
       "image": "https://video.cgtn.com/news/2026-12-25/A-recap-of-President-Xi-s-remarks-at-SCO-BRICS-APEC-G20-1T3gwh7X8nm/video/wu_1kabd94dgi591nvu6bp12vfb46a/wu_1kabd94dgi591nvu6bp12vfb46a-1280.png"
     },
     {
-      "region": "Китай",
-      "source": "Китай (СМИ)",
-      "title": "Китай осудил удары США по Кубе",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1KUjdyQUd4LVVycmJnVGJpcXpnTG9GeVhOX1pmdXJ2ZGJPNzdXVVJiNHItWUhxYnI3RUhlYzYzT3lHNnk2aU54WkpFV3YzQdIBS0FVX3lxTFBpY0Z5ZkVrbUc3M04tR05ob2tNX1dUdDJ6VTFCbmUyT21NZlgtVTBVTkxMTjhyVm02ME1RdlFWWWFlVXFFSnFIS25BZw?oc=5",
+      "region": "Таиланд",
+      "source": "The Thaiger",
+      "title": "Seacon Square countdown 2027: two free concerts with set times",
+      "link": "https://thethaiger.com/guides/best-of/lifestyle/seacon-square-countdown-2027",
       "date": "Mon, 28 Dec 2026",
-      "description": "",
-      "image": ""
-    },
-    {
-      "region": "Китай",
-      "source": "Китай (СМИ)",
-      "title": "«Россия и Китай не станут спасать Кубу»: бразильский аналитик оценил шансы острова",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWWE2TG9fWXh4MUZHa3o0bHpEeHd5Yzc5SWpHODV6UFlaR3J2blBoMm53RVg1ZmdheGVpR1gybld6UHNjTGNnbElaWGtScGwtOVBWajd3OWU1ZWJDY2NlRkdVWkxGUnZEYXRIUF9ubzhMQjJ0QW1iM05WVE42OU92VzdnMUhrZE5HNXhIcTJsb3BLYTlvZTAxU1lYZzVBSFpSLWxSLTFZXzRCWTA?oc=5",
-      "date": "Mon, 28 Dec 2026",
-      "description": "",
-      "image": ""
-    },
-    {
-      "region": "Китай",
-      "source": "Китай (СМИ)",
-      "title": "Китай высказался по поводу удара США по Гаване",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQkpfTW44dU1ScjhKWmw1Y3hITjBRell0eHdNam5hNVZ3NlViSkRVdE9aWTZaQlQwR3NIbTdLVWloamV5R2hxdWhjNm94MVVPdzQtQTZKcERtbTJGODhkb090NVhiSUNzWnpKbnk3b0RFbHlGenF6U3hpSEhxRFVvbk92dU1GTzBKTnN4VE11QnBkeFE?oc=5",
-      "date": "Mon, 28 Dec 2026",
-      "description": "",
-      "image": ""
-    },
-    {
-      "region": "Китай",
-      "source": "Китай (СМИ)",
-      "title": "Китай и Индия забрали 80% морского экспорта российской нефти",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNLXJuUmdjMWJRa1pKM0ZtdmdUbWF3dkIwemlfSm03MlFGYUh6cFJtOEFwY1ZOam9pNWFWRDRUd0xxRnc2Q0h1UkkxQWZZMHROaDVWWWN1TjFjS2NaSHhpS2VhZ3hpWXg0WjJZY1BUb0JZX2JQZnIyWkZqdVpYYnJDamtQTFpRS1ZRZU9KNk1fNkFIMy1MRDU4MQ?oc=5",
-      "date": "Mon, 28 Dec 2026",
-      "description": "",
-      "image": ""
-    },
-    {
-      "region": "Китай",
-      "source": "Китай (СМИ)",
-      "title": "Китай переворачивает мировую алмазную индустрию с ног на голову",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcHprY1VuNTJFZzlQTlBlVFRoR0hyZGRyQnRIcUJpQlItZnVLdzdEVlNOMExkdzJKU3B1eXZkZHc1amN4VDZsaElORFExQlJyblE4aGNxeE1FVC1HTDU1QzF5cWtsbVdEUjZWOVpucHFnT3psdTJSemN6RFB0THZxZS1TN1o1ZFlfc2ZFWVFzbHVyd0xDR3lrWUxPLXBsZDdtV05HWF9wUUx4cmRCQUFHVjlHSGExdWtJY1FSV2x3?oc=5",
-      "date": "Sat, 26 Dec 2026",
-      "description": "",
-      "image": ""
-    },
-    {
-      "region": "Китай",
-      "source": "Китай (СМИ)",
-      "title": "Китай научился создавать суперсовременные процессоры 1,4 нм без литографов ASML",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5PRkNYNWVjLTRKU1hxOGtmZC1INExnU3NpSWhRVjE1V0Q1bTJvOTIwbXRWUzl2c2puNVdHamhaenN1X1ozLUpXQTRKaXJEVS1MVExkRUJ3ZjNldDZlQmNxdXBQMUd3TGFUanpIOFFGN1ZVbEJF?oc=5",
-      "date": "Mon, 28 Dec 2026",
-      "description": "",
-      "image": ""
+      "description": "The Seacon Square countdown 2027 gives east Bangkok two free concerts, on December 30 and 31, without a trip into the city centre.",
+      "image": "https://thethaiger.com/wp-content/uploads/2026/12/seacon-square-countdown-2027-cover.jpg"
     },
     {
       "region": "Таиланд",
       "source": "The Thaiger",
-      "title": "Обратный отсчет Банг Саена до 2027 года: бесплатный пляжный концерт недалеко от Бангкока",
+      "title": "Bang Saen countdown 2027: a free beach concert close to Bangkok",
       "link": "https://thethaiger.com/guides/best-of/lifestyle/bang-saen-countdown-2027",
       "date": "Mon, 28 Dec 2026",
-      "description": "Обратный отсчет Банг Саен до 2027 года — это бесплатный концерт в Лаем Тхаен, мысе в конце пляжа Банг Саен, с 17:00 в четверг, Де",
+      "description": "The Bang Saen countdown 2027 is a free concert at Laem Thaen, the headland at the end of Bang Saen beach, from 5pm on Thursday, De",
       "image": "https://thethaiger.com/wp-content/uploads/2026/12/bang-saen-countdown-2027-cover.jpg"
     },
     {
       "region": "Таиланд",
       "source": "The Thaiger",
-      "title": "Обратный отсчет Asiatique 2027: Пальмы, Картошка, фейерверки и бесплатные лодки",
+      "title": "Asiatique countdown 2027: Palmy, Potato, fireworks and free boats",
       "link": "https://thethaiger.com/guides/best-of/lifestyle/asiatique-countdown-2027",
       "date": "Mon, 28 Dec 2026",
-      "description": "Обратный отсчет Asiatique 2027 — это бесплатный концерт на берегу реки Чао Прайя в четверг, 31 декабря, с 19:00 до 00:15. Пальми,",
+      "description": "The Asiatique countdown 2027 is a free concert beside the Chao Phraya River on Thursday, December 31, from 7pm to 12.15am. Palmy,",
       "image": "https://thethaiger.com/wp-content/uploads/2026/12/asiatique-countdown-2027-cover.jpg"
     },
     {
       "region": "Таиланд",
       "source": "The Thaiger",
-      "title": "Обратный отсчет Удонтхани до 2027 года: концерт UD Town бесплатный до 19:00",
+      "title": "Udon Thani countdown 2027: UD Town concert is free before 7pm",
       "link": "https://thethaiger.com/guides/best-of/lifestyle/udon-thani-countdown-2027",
       "date": "Mon, 28 Dec 2026",
-      "description": "Обратный отсчет Удонтхани 2027 года состоится в The Land, UD Town, в четверг, 31 декабря. Стоящие билеты стоят 100 бат, но в любом случае",
+      "description": "The Udon Thani countdown 2027 takes place at The Land, UD Town, on Thursday, December 31. Standing tickets cost 100 baht, but anyo",
       "image": "https://thethaiger.com/wp-content/uploads/2026/12/udon-thani-countdown-2027-cover.jpg"
     },
     {
       "region": "Таиланд",
       "source": "The Thaiger",
-      "title": "Светящиеся крылья ангела стали фототрендом в старом городе Бангкока",
+      "title": "Light-up angel wings become photo trend in Bangkok&#8217;s old town",
       "link": "https://thethaiger.com/news/bangkok/light-up-angel-wings-bangkok-old-town-photo-trend",
       "date": "Mon, 28 Dec 2026",
-      "description": "Тайские и иностранные гости арендуют разноцветные светящиеся крылья на перекрестке Та Тьен, чтобы сделать ночные фотографии на фоне достопримечательностей",
+      "description": "Thai and foreign visitors are renting multicoloured light-up wings at Tha Tien Junction to take night photos against the landmarks",
       "image": "https://thethaiger.com/wp-content/uploads/2026/12/Thaiger-News-Cover-Picture-with-Template-2026-12-28T180449.423.jpg"
     },
     {
       "region": "Таиланд",
       "source": "The Thaiger",
-      "title": "Обратный отсчет округа EM до 2027 года: выступления и вечеринка для детей в 20:00",
+      "title": "EM District countdown 2027: stage times and an 8pm party for kids",
       "link": "https://thethaiger.com/guides/best-of/lifestyle/em-district-countdown-2027",
       "date": "Mon, 28 Dec 2026",
-      "description": "Обратный отсчет округа EM до 2027 года дает Пром Фонгу две новогодние вечеринки в одну ночь. Главное событие четверга, 31 декабря,",
+      "description": "The EM District countdown 2027 gives Phrom Phong two New Year parties on the same night. The main event on Thursday, December 31 r",
       "image": "https://thethaiger.com/wp-content/uploads/2026/12/em-district-countdown-2027-cover.jpg"
     },
     {
       "region": "Таиланд",
-      "source": "The Thaiger",
-      "title": "82-летний немец умер в доме тайской жены в Бурираме перед отлетом домой",
-      "link": "https://thethaiger.com/news/northern-thailand/82-year-old-german-man-dies-in-buriram-before-flight-back-home",
-      "date": "Mon, 28 Dec 2026",
-      "description": "82-летний немец умер в доме своей тайской жены в Бурираме за несколько часов до вылета домой. Его жена говорит, что он принял холодный душ.",
-      "image": "https://thethaiger.com/wp-content/uploads/2026/12/Thaiger-News-Cover-Picture-with-Template-2026-12-28T170839.156.jpg"
-    },
-    {
-      "region": "Таиланд",
       "source": "Khaosod English",
-      "title": "Беглец, связанный с Гуном Джомпалангом, как сообщается, бежал из Таиланда через Пойпет",
+      "title": "Fugitive linked to Gun Jompalang reportedly fled Thailand via Poipet",
       "link": "https://www.khaosodenglish.com/news/2026/12/28/fugitive-linked-to-gun-jompalang-reportedly-fled-thailand-via-poipet/",
       "date": "Mon, 28 Dec 2026",
-      "description": "28 декабря 2026 г. Сообщается, что полиция выслеживает Тани, также известного как «Джимми», близкого соратника активиста Гана Джомпаланга,",
+      "description": "28 December 2026, Police are reportedly tracking down Thani, also known as “Jimmy”, a close associate of activist Gun Jompalang, a",
       "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/IMG_9315.jpeg"
     },
     {
       "region": "Таиланд",
       "source": "Khaosod English",
-      "title": "Таиланд и Камбоджа проведут переговоры по обороне после трехсторонней встречи в Китае",
+      "title": "Thailand, Cambodia to hold defence talks following trilateral meeting in China",
       "link": "https://www.khaosodenglish.com/news/2026/12/28/thailand-cambodia-to-hold-defence-talks-following-trilateral-meeting-in-china/",
       "date": "Mon, 28 Dec 2026",
-      "description": "Гуйлинь, КИТАЙ — 28 декабря 2026 г. Таиланд, Китай и Камбоджа завершили трехсторонние переговоры, заключив соглашение для Таиланда и",
+      "description": "GUILIN, CHINA — 28 December 2026, Thailand, China and Cambodia have concluded trilateral talks with an agreement for the Thai and",
       "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/Thailand-Cambodia-to-hold-defence-talks-following-trilateral-meeting-in-China.jpg"
     },
     {
       "region": "Таиланд",
       "source": "Khaosod English",
-      "title": "Монах убит, переходя дорогу во время раздачи милостыни в Канчанабури",
+      "title": "Monk killed while crossing road on alms round in Kanchanaburi",
       "link": "https://www.khaosodenglish.com/news/2026/12/28/monk-killed-while-crossing-road-on-alms-round-in-kanchanaburi/",
       "date": "Mon, 28 Dec 2026",
-      "description": "КАНЧАНАБУРИ — 28 декабря 2026 г. 66-летний буддийский монах был убит после того, как его сбила машина, когда он переходил дорогу на своем м",
+      "description": "KANCHANABURI — 28 December 2026, a 66-year-old Buddhist monk was killed after being struck by a car while crossing a road on his m",
       "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/kannnn1-1.jpg"
     },
     {
       "region": "Таиланд",
       "source": "Khaosod English",
-      "title": "Полиция Таиланда сообщает об отсутствии прогресса в рассмотрении Красного уведомления Хун Сена",
+      "title": "Thai police report no progress on Hun Sen Red Notice",
       "link": "https://www.khaosodenglish.com/politics/2026/12/28/thai-police-report-no-progress-on-hun-sen-red-notice/",
       "date": "Mon, 28 Dec 2026",
-      "description": "БАНГКОК — 28 декабря 2026 г. Полиция Таиланда заявляет, что дальнейшего прогресса в попытках получить «красное уведомление» Интерпола для Камбо не наблюдается",
+      "description": "BANGKOK — 28 December 2026, Thai police say there has been no further progress on efforts to seek an Interpol Red Notice for Cambo",
       "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/Thai-police-report-no-progress-on-Hun-Sen-Red-Notice.jpg"
     },
     {
       "region": "Таиланд",
       "source": "Khaosod English",
-      "title": "В Японии казнены двое заключенных, приговоренных к смертной казни, включая убийцу из дома престарелых в 2016 году",
+      "title": "Japan executes 2 death row inmates including 2016 care home killer",
       "link": "https://www.khaosodenglish.com/news/international/2026/12/28/japan-executes-2-death-row-inmates-including-2016-care-home-killer/",
       "date": "Mon, 28 Dec 2026",
-      "description": "ТОКИО (AP) – Япония в понедельник казнила двух заключенных, приговоренных к смертной казни, в том числе мужчину, осужденного за убийство 19 инвалидов ножом в",
+      "description": "TOKYO (AP) — Japan on Monday executed two death row inmates, including a man convicted of killing 19 disabled people in a knife at",
       "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/AP26362053768589-KSE-Web.jpg"
     },
     {
-      "region": "Паттайя",
-      "source": "Паттайя (СМИ)",
-      "title": "В Паттайе ледибой разбил иностранцу голову каблуком: у каждого своя версия ссоры",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNM2VLbzVJMklFVUpLSFRqTnNiT2VUcU5FcDVsNTlPUkkzWklyckpaVk1LQ3JoYXZxeEM4eXVzWEpsbFNfZk52eF9aZWNWbWRxOWJBaFRUcEZnTU5YSFdxTDBIT0Vidl9VSGJCUHVZeEFQZ0tYQmJoZWhYVTBWdFVKQUN4bHpuelM5bE1aaNIBkgFBVV95cUxPbDBCbWg1ZWFkWW1tZjZUQTh3NnRJUUNLM3I4UVltN3VSQkdEMGIwZ3FUMEI0V0taT1ZGOUliTmV0RTBzWFphZHNob2NZS0FjLWUxbGxpcS11cjhvZm9DLXpCbEdaZnBMaVlmSlFxRWszNllZWERxMFk2WUdrWEhELWxrZTZmTy1VakJEVnFmR3hRZw?oc=5",
+      "region": "Россия",
+      "source": "Лента.ру",
+      "title": "Кастро и президент Кубы отказались покидать страну",
+      "link": "https://lenta.ru/news/2026/12/28/kastro-i-prezident-kuby-otkazalis-pokidat-stranu/",
       "date": "Mon, 28 Dec 2026",
       "description": "",
-      "image": ""
-    },
-    {
-      "region": "Паттайя",
-      "source": "Паттайя (СМИ)",
-      "title": "Суд в Паттайе вынес смертный приговор по делу об убийстве россиян Назимовых",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNU3YwN0lqVmVMdk96bGZNRzF4NmxKOXZEVTFLeEJTSmlfLXJnbDZQVmNLa0FOdjdrWGRlVGlxeklfSVNLYWl1M1lSUUFLZlVic0tLWVR3ZkFIeURHQUgxb044VXV5SklaQ01ja0xjaFNJZzBMN1JzRlJrNVZERmg2emN3V0VlZ3BrTVNUYm5CRVVZMUZ3QTI0amdyMlZ2T3pNSVE?oc=5",
-      "date": "Tue, 22 Dec 2026",
-      "description": "",
-      "image": ""
-    },
-    {
-      "region": "Паттайя",
-      "source": "Паттайя (СМИ)",
-      "title": "В пригороде Паттайи погиб 34-летний россиянин, сбив собаку",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWjd0eVJVYVBaeEZtN1BXV0JmSDZfWmJPaVJiZ0ZEQnlWcUEyaXA4ZnV5VGZ4dGJWdnI1N2h1V29JUFUwT0t6YmtuMXpCbzQ1WXF4UGV6aW16MkRSazU0Mm9GQk5lSDRRR0JZYzRYa2R6ZmxmbXM4azJtTGVmMDZoVGRmNXFRLXF2R0RWVE15aUg1ckV3Znh5Yldn?oc=5",
-      "date": "Mon, 28 Dec 2026",
-      "description": "",
-      "image": ""
-    },
-    {
-      "region": "Паттайя",
-      "source": "Паттайя (СМИ)",
-      "title": "Бывшего киберспортсмена Симпанена застрелили в Паттайе",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcXBobzhoclNpd0RDdlc5QjRKWVlWeFJia3JlN1dZaHJLVExzTms2WXRiRTFtZE5sNzJ1bFNlSDNlczM2TEo0RUFYaHJXajExR1p2ZmhmY2lpSWVLUVcwbnlLQWJQZTk4Q3RLckc4V19MQWxJVWYzaFpVWDFzei15eWNFUFFURjJ6M1pCaU45NWR1YWZvYS1nVnFDYTE?oc=5",
-      "date": "Sat, 26 Dec 2026",
-      "description": "",
-      "image": ""
-    },
-    {
-      "region": "Паттайя",
-      "source": "Паттайя (СМИ)",
-      "title": "Убийц россиян Назимовых в Таиланде приговорили к смертной казни",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMm56YlhqOG55dXFjUHZaMm5BWm92ZmdoWjlHcmE4YlMtQ0lPUkNYVVcxYjNuRWFTRmJKN3ZoNEczbERMSTRVUVdEN3FiMEtkVEh4VE9nM2FlOWoyc0NKa3pITnlYWUdLVmlycFVyZzllS3pYMHdpQmRKU1JKRkthUzFJcXFxdzRBSEFXcUtYT2hUUdIBQkFVX3lxTE5VeUFhMExwWHoxdmx4LVREdHJOM2p3WGRreGY3NXBlTDduc0NoUWRwVk5yVXZYaDdsSXhLVHNZTzlKUQ?oc=5",
-      "date": "Tue, 22 Dec 2026",
-      "description": "",
-      "image": ""
-    },
-    {
-      "region": "Паттайя",
-      "source": "Паттайя (СМИ)",
-      "title": "Первая казнь в Таиланде за 8 лет: суд Паттайи приговорил к смерти убийц российских туристов",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5mcXg3TUs1Vi1jb2QwSWlMMTZ2SXVZYjZWenFlRnlZTEdueGNMR1JTbnNiakROS3ZmQmxYalNTaHNYRXkxNTRZeXRVZw?oc=5",
-      "date": "Thu, 24 Dec 2026",
-      "description": "",
-      "image": ""
+      "image": "https://icdn.lenta.ru/images/2026/12/28/18/20261228183652437/pic_f87062ffe98cc82797dc870bef5d07e2.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Москвичей позвали провести новогоднюю ночь в Парке Горького",
-      "link": "https://lenta.ru/news/2026/12/28/moskvichey-pozvali-provesti-novogodnyuyu-noch-v-parke-gorkogo/",
+      "title": "Раскрыты подробности смертельного избиения россиянина подростками",
+      "link": "https://lenta.ru/news/2026/12/28/raskryty-podrobnosti-smertelnogo-izbieniya-rossiyanina-podrostkami/",
       "date": "Mon, 28 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/28/16/20261228165549852/pic_a1972704b3ef9328e74905ba05709d33.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/28/18/20261228185749302/pic_391ea050a9e2591cc4442f39ff7d3a9f.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Лондон обозначил свою позицию после атаки США на Кубу",
-      "link": "https://lenta.ru/news/2026/12/28/london-oboznachil-svoyu-pozitsiyu-posle-ataki-ssha-na-kubu/",
+      "title": "Стала известна позиция Вэнса по атаке на Кубу",
+      "link": "https://lenta.ru/news/2026/12/28/stala-izvestna-pozitsiya-vensa-po-atake-na-kubu/",
       "date": "Mon, 28 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/28/16/20261228165011731/pic_5b8fe681006ca8ed9d30eed5af83e78d.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/28/18/20261228184654627/pic_c66dcc01bf2f4d992e6950539cd8b0ab.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Доктор Мясников назвал «самое тупое» в новогоднюю ночь",
-      "link": "https://lenta.ru/news/2026/12/28/doktor-myasnikov-nazval-samoe-tupoe-v-novogodnyuyu-noch/",
+      "title": "Внучка Софии Ротару показала внешность матери на фото из 90-х",
+      "link": "https://lenta.ru/news/2026/12/28/vnuchka-sofii-rotaru-pokazala-vneshnost-materi-na-foto-iz-90-h/",
       "date": "Mon, 28 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/28/10/20261228102649752/pic_b77673263d245a9545f7f122f76b3396.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/28/14/20261228140601089/pic_35c663ac80a2f88f983c2da679807ffa.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "В России террорист получил пожизненный срок",
-      "link": "https://lenta.ru/news/2026/12/28/v-rossii-terrorist-poluchil-pozhiznennyy-srok/",
+      "title": "Стало известно о проблемах при ликвидации коммунального коллапса в Дудинке",
+      "link": "https://lenta.ru/news/2026/12/28/stalo-izvestno-o-problemah-pri-likvidatsii-kommunalnogo-kollapsa-v-dudinke/",
       "date": "Mon, 28 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/28/16/20261228164801649/pic_8b064318760c276a71b0bd6180bf945b.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/28/18/20261228184429888/pic_7f60fd6416d62e0de346a6b410823f27.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Елочный беспредел распространился на Москву",
-      "link": "https://lenta.ru/news/2026/12/28/elochnyy-bespredel-rasprostranilsya-na-moskvu/",
+      "title": "Глава МИД Польши высказался об инциденте с падением беспилотника",
+      "link": "https://lenta.ru/news/2026/12/28/pol-drone/",
       "date": "Mon, 28 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/28/16/20261228164257028/pic_42ac9afd29de18ec9254280c8f526ef3.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/28/18/20261228184826546/pic_d18acaed36f25a4826bba7d30664c915.jpg"
     },
     {
-      "region": "Россия",
-      "source": "Лента.ру",
-      "title": "В Евросоюзе выступили с призывом по Кубе и забыли упомянуть США",
-      "link": "https://lenta.ru/news/2026/12/28/v-evrosoyuze-vystupili-s-prizyvom-po-kube-i-zabyli-upomyanut-ssha/",
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "Профориентационная акция \"Ночь на заводе\" станет всероссийской в 2027 году",
+      "link": "https://www.amic.ru/news/proforientacionnaya-akciya-noch-na-zavode-stanet-vserossiyskoy-v-2027-godu-599714",
       "date": "Mon, 28 Dec 2026",
-      "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/28/16/20261228163858579/pic_5b8fe681006ca8ed9d30eed5af83e78d.jpg"
+      "description": "Как указал министр образования, особое значение сейчас имеет взаимодействие школ с предприятиями",
+      "image": "https://www.amic.ru/images/news/news/498868_size2.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "Куба разорвала дипломатические отношения с США",
+      "link": "https://www.amic.ru/news/kuba-razorvala-diplomaticheskie-otnosheniya-s-ssha-599716",
+      "date": "Mon, 28 Dec 2026",
+      "description": "Решение принято после удара штатов по столице Кубы",
+      "image": "https://www.amic.ru/images/news/news/598426_size2.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "Губернаторам сибирских регионов поручили провести проверки коммунальных сетей",
+      "link": "https://www.amic.ru/news/sibirskim-gubernatoram-poruchili-provesti-proverki-kommunalnyh-setey-599715",
+      "date": "Mon, 28 Dec 2026",
+      "description": "Поручение озвучили после коммунальной аварии в Дудинке",
+      "image": "https://www.amic.ru/images/news/news/558643_size2.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "Первый в Алтайском крае Центр медицины здорового долголетия открылся в Барнауле",
+      "link": "https://www.amic.ru/news/pervyy-v-altayskom-krae-centr-mediciny-zdorovogo-dolgoletiya-otkrylsya-v-barnaule-599713",
+      "date": "Mon, 28 Dec 2026",
+      "description": "Он начал работу с 28 декабря",
+      "image": "https://www.amic.ru/images/news/news/599713_size2.jpg"
     },
     {
       "region": "Барнаул",
@@ -722,96 +542,6 @@
       "date": "Mon, 28 Dec 2026",
       "description": "Женщина привезла морские \"сувениры\", которые находятся под угрозой исчезновения",
       "image": "https://www.amic.ru/images/news/news/599710_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "Какие милые фильмы стоит посмотреть на новогодних каникулах?",
-      "link": "https://www.amic.ru/news/kakie-milye-filmy-mozhno-posmotret-na-novogodnih-kanikulah-555044",
-      "date": "Mon, 28 Dec 2026",
-      "description": "Amic.ru собрал пять милых фильмов, которые можно посмотреть на каникулах всей семьей",
-      "image": "https://www.amic.ru/images/news/news/555044_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "Из-за смертельного ДТП перекрыли федеральную трассу в Новосибирской области",
-      "link": "https://www.amic.ru/news/iz-za-smertelnogo-dtp-perekryli-federalnuyu-trassu-v-novosibirskoy-oblasti-599709",
-      "date": "Mon, 28 Dec 2026",
-      "description": "В аварии погиб водитель-мужчина",
-      "image": "https://www.amic.ru/images/news/news/599709_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "Барнаульцы назвали подарки, о которых мечтают на Новый год",
-      "link": "https://www.amic.ru/news/barnaulcy-nazvali-podarki-o-kotoryh-mechtayut-na-novyy-god-599707",
-      "date": "Mon, 28 Dec 2026",
-      "description": "Самым желанным для горожан праздничным сюрпризом стали деньги",
-      "image": "https://www.amic.ru/images/news/news/599303_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "Куда звонить в Барнауле на новогодних праздниках, если произошло ЧП? Инфографика",
-      "link": "https://www.amic.ru/news/kuda-zvonit-v-barnaule-na-novogodnih-prazdnikah-esli-proizoshlo-chp-infografika-598952",
-      "date": "Mon, 28 Dec 2026",
-      "description": "Собрали все самые важные номера, которые должны быть под рукой",
-      "image": "https://www.amic.ru/images/news/news/598952_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Барнаул (СМИ)",
-      "title": "В Барнауле назвали победителей регионального этапа Всероссийского конкурса проектов в сфере социального предпринимательства",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPV0E1RmZTaFZwU0E0NGhQR1dLZzJPbHI0VmUxWVBIbEVEaEU0eFNKOXlidjFTY1F6NWRvZlYxRjctNlRxOHI5YXRaZ2RlcHRKTk56ZnFocE92c2I1V0NxblAzc2NXTW95T0FVOGlKMGMzbGJOYXB5OVVkempDS0VEMDcwRGx2ZWtBOXlZZks3UTlpT3RhNF84Skcwb25KbDNHVTUzeThKdGVaUm9UcFQ2WXEybmpiT1BoYUtBS1VYQzhvbTFOSEdWdlF6anQ?oc=5",
-      "date": "Mon, 28 Dec 2026",
-      "description": "",
-      "image": ""
-    },
-    {
-      "region": "Барнаул",
-      "source": "Барнаул (СМИ)",
-      "title": "Быть вместе: в Барнауле подвели итоги работы сообщества дошкольных работников",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWHZ1QkRVZW5ucDVGbFFwYlBPZFZra3IyRHVtbGk4b2VUNEJuaDRRS3BJX3FSSjloWTlCSllsSXdYVE53QU1FcFBsQW9TN3ZQWU1GVjV1Mmt2RC1BVUJyaGN3N3ZYaXN3S1dNTFBWbGlHTk9XVE1KaTZBdzduOXdsbTM4TFJUY0RJbzN0TUJhUVpzYWZZdUVJLVhxb2JsYnpoYkxrc2VQMjh3dmVvUWxkSzVR?oc=5",
-      "date": "Mon, 28 Dec 2026",
-      "description": "",
-      "image": ""
-    },
-    {
-      "region": "Барнаул",
-      "source": "Барнаул (СМИ)",
-      "title": "Когда закроется аэропорт Барнаула?",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSm5wYktxQW83Vi1tenJQcjJDUnlkaHJ2eXkwV1NCVXI0TVpkX0hrN0hjTTZqbUlBMlBxMkMyVE9Fdnp3RElTVHhOZzdEVXJEd3hvcEhoT0l4TkxmWkxET3p5RzNZSUlFcFhEcHdTTUZXZVY2eWk3bjF6OVhGUUdOLWdqMXNJTDU3VWFVaDZsbjhwbm5kdzE3TjBhWU56dkJBN0pMbGNUVTlRM3FQV2Vv0gFLQVVfeXFMT3VNajdDRmtYZ1F3QzI3WkJnSE9mSVNXSHQtcE5NWktRZ1RsRHF3bmJhUm5mekVhQlBoOXhOWFpFMF9aX2dZWUxTSDVF?oc=5",
-      "date": "Mon, 28 Dec 2026",
-      "description": "",
-      "image": ""
-    },
-    {
-      "region": "Барнаул",
-      "source": "Барнаул (СМИ)",
-      "title": "В Барнауле обозначили сроки закрытия аэропорта на ремонт",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9za2ExeEUzSXBTMGRsWTdVcjJrOVdsLWlNOWYzWUdxRG5CNHdkNGFUVG9CSTd3VTUzMmxaMV92Tk9lZ2Q2QXRFT2l0cDBtWXJp?oc=5",
-      "date": "Mon, 28 Dec 2026",
-      "description": "",
-      "image": ""
-    },
-    {
-      "region": "Барнаул",
-      "source": "Барнаул (СМИ)",
-      "title": "Выяснились сроки закрытия барнаульского аэропорта на ремонт",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUG51T3lyU0hKel8xMEpranBFdkd6bHZ1WUdkZy1ZX1lfYkZkai0ySF9PS0tSa2lmRXJoY3Rrb1RHTDBpY2dzM2pNSXpNMldhS2JRb0szZE15WGtJQWdxdGFKeDhzeUxCZXRPWUZoNG9RVE5kdmNwMHNGc2duQXZsNG9qZ3dhZzJaRGo5a0wzZDdlQUhnX2lRTw?oc=5",
-      "date": "Mon, 28 Dec 2026",
-      "description": "",
-      "image": ""
-    },
-    {
-      "region": "Барнаул",
-      "source": "Барнаул (СМИ)",
-      "title": "Пассажир иномарки погиб при столкновении с КАМАЗом в Барнауле",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNaVlleWlUTi1pSE01QTJTTzc1LXlVbUQ3TjUtTkZQU3ZBWkJkQUlZNkNZcENtY1R4OVpkdnk3WW83T1ZvUDRWNmlwd3lGOVMwN2VwaDNsaXllOUt4bGNhMlpkTndHYnZkYWxERjRhd0kzUDZmNS00aXA1c2t1VUtBbHRyaHowNWhDTXVBUkRnRQ?oc=5",
-      "date": "Sun, 27 Dec 2026",
-      "description": "",
-      "image": ""
     }
   ]
 }
