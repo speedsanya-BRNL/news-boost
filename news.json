@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31 03:01",
+  "updated": "2026-12-31 05:01",
   "categories": [
     "Мир",
     "Европа",
@@ -15,56 +15,65 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Омбудсмен Армении изучает ситуацию с Робертом Кочаряном",
-      "link": "https://tass.ru/obschestvo/28468803",
-      "date": "Wed, 30 Dec 2026",
-      "description": "Институт ЗПЧ также находится в регулярном контакте с компетентными органами по этому вопросу",
+      "title": "Эксперт Дизен: заявление Каллас по Кубе отражает империалистические амбиции ЕС",
+      "link": "https://tass.ru/mezhdunarodnaya-panorama/28468941",
+      "date": "Thu, 31 Dec 2026",
+      "description": "Профессор Университета Юго-Восточной Норвегии подчеркнул, что Евросоюз прикрывает агрессивную политику риторикой о демократии и пр",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "На Кубе проверили готовность \"всего народа к войне\"",
-      "link": "https://tass.ru/mezhdunarodnaya-panorama/28468797",
-      "date": "Wed, 30 Dec 2026",
-      "description": "Министр иностранных дел республики Бруно Родригес Паррилья посетил зону обороны Талья-Пьедра вместе с премьер-министром Мануэлем М",
+      "title": "Гутерриш покинул штаб-квартиру ООН",
+      "link": "https://tass.ru/mezhdunarodnaya-panorama/28468937",
+      "date": "Thu, 31 Dec 2026",
+      "description": "",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Первого замминистра Минсельхоза Фастову освободили от должности",
-      "link": "https://tass.ru/ekonomika/28468799",
-      "date": "Wed, 30 Dec 2026",
-      "description": "Ее уход связан с личной просьбой",
+      "title": "Президент Эстонии отрицает наличие у НАТО планов напасть на РФ",
+      "link": "https://tass.ru/mezhdunarodnaya-panorama/28468939",
+      "date": "Thu, 31 Dec 2026",
+      "description": "Замглавы МИД РФ Александр Панкин ранее заявил, что Североатлантический альянс активизировал разведывательную деятельность",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "В Белгородской области при атаке ВСУ погибли два человека",
-      "link": "https://tass.ru/proisshestviya/28468789",
-      "date": "Wed, 30 Dec 2026",
-      "description": "Еще один пострадал",
+      "title": "Трамп подписал закон, запрещающий связанные с войной и смертями ставки",
+      "link": "https://tass.ru/mezhdunarodnaya-panorama/28468935",
+      "date": "Thu, 31 Dec 2026",
+      "description": "Также запрещается упоминание в ставках убийств и операций американских вооруженных сил",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "В Нацбанке Белоруссии назвали причину сбоя в операциях с картами \"Мир\"",
-      "link": "https://tass.ru/ekonomika/28468787",
-      "date": "Wed, 30 Dec 2026",
-      "description": "Это произошло из-за высокой нагрузки на Национальную систему платежных карт",
+      "title": "Идущая из Москвы семейная пара добралась до Владивостока",
+      "link": "https://tass.ru/obschestvo/28468933",
+      "date": "Thu, 31 Dec 2026",
+      "description": "",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Белый дом: Трамп привержен содействию завершению конфликта на Украине",
-      "link": "https://tass.ru/mezhdunarodnaya-panorama/28468783",
+      "title": "Шара Буллет победил Мусаси в схватке по грэпплингу на турнире в Ереване",
+      "link": "https://tass.ru/sport/28468927",
+      "date": "Thu, 31 Dec 2026",
+      "description": "Поединок завершился досрочной победой россиянина в первом раунде",
+      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20261231/9695687.jpg"
+    },
+    {
+      "region": "Мир",
+      "source": "BBC World",
+      "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+      "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
       "date": "Wed, 30 Dec 2026",
-      "description": "Боевые действия на Украине спровоцировала политика предыдущей администрации Соединенных Штатов во главе с Джо Байденом, отметила п",
-      "image": ""
+      "description": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg"
     },
     {
       "region": "Мир",
@@ -83,15 +92,6 @@
       "date": "Wed, 30 Dec 2026",
       "description": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b6da/live/06b49130-046d-11f2-bf77-69cfcc2b6d8b.jpg"
-    },
-    {
-      "region": "Мир",
-      "source": "BBC World",
-      "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
-      "link": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
-      "date": "Wed, 30 Dec 2026",
-      "description": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a5e/live/7e0d7a90-043f-11f2-867a-3f6d23f2a099.jpg"
     },
     {
       "region": "Мир",
@@ -125,8 +125,17 @@
       "source": "DW Европа",
       "title": "DW",
       "link": "https://www.dw.com/russian/?maca=rus-rss-ru-eu-4384-rdf",
-      "date": "2026-12-30T19:09",
+      "date": "2026-12-30T20:47",
       "description": "News, Analysis and Service from Germany and Europe - in 30 Languages",
+      "image": ""
+    },
+    {
+      "region": "Европа",
+      "source": "DW Европа",
+      "title": "FT: Россия блокирует участие Европы в переговорах об Украине",
+      "link": "https://www.dw.com/ru/ft-россия-блокирует-участие-европы-в-переговорах-об-украине/a-80323237?maca=rus-rss-ru-eu-4384-rdf",
+      "date": "2026-12-30T19:09",
+      "description": "Попытки Европы присоединиться к переговорам о прекращении войны в Украине зашли в тупик, сообщает Financial Times. Москва и европе",
       "image": ""
     },
     {
@@ -163,15 +172,6 @@
       "link": "https://www.dw.com/ru/запасной-вход-в-ес-как-россияне-получают-гражданства-третьих-стран/a-80183105?maca=rus-rss-ru-eu-4384-rdf",
       "date": "2026-12-30T06:00",
       "description": "Паспорта Сербии, Молдовы и Румынии открывают некоторым россиянам безвизовый въезд в ЕС. Однако среди их получателей все чаще встре",
-      "image": ""
-    },
-    {
-      "region": "Европа",
-      "source": "DW Европа",
-      "title": "Экс-посол ФРГ в Тбилиси: Грузия уничтожает свое европейское будущее",
-      "link": "https://www.dw.com/ru/экс-посол-фрг-в-тбилиси-грузия-уничтожает-свое-европейское-будущее/a-80316344?maca=rus-rss-ru-eu-4384-rdf",
-      "date": "2026-12-30T04:30",
-      "description": "На рассмотрении в бундестаге находятся две резолюции о Грузии - от правящей коалиции и от ультраправой АдГ. Бывший посол ФРГ расск",
       "image": ""
     },
     {
@@ -438,56 +438,56 @@
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Более 34 тысяч жителей российского региона остались без воды в преддверии Нового года",
-      "link": "https://lenta.ru/news/2026/12/30/bolee-34-tysyach-zhiteley-rossiyskogo-regiona-ostalis-bez-vody-v-preddverii-novogo-goda/",
-      "date": "Wed, 30 Dec 2026",
+      "title": "Названа «отправная точка» для разговора России с Западом по безопасности",
+      "link": "https://lenta.ru/news/2026/12/31/nazvana-otpravnaya-tochka-dlya-razgovora-rossii-s-zapadom-po-bezopasnosti/",
+      "date": "Thu, 31 Dec 2026",
       "description": "",
       "image": "https://icdn.lenta.ru/assets/webpack/images/lenta_og.8735b949.png"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Игрок клуба НХЛ рассказал о российской песне для иностранных одноклубников",
-      "link": "https://lenta.ru/news/2026/12/30/igrok-kluba-nhl-rasskazal-o-rossiyskoy-pesne-dlya-inostrannyh-odnoklubnikov/",
-      "date": "Wed, 30 Dec 2026",
+      "title": "Зеленский окончательно порвал с Залужным",
+      "link": "https://lenta.ru/news/2026/12/30/zelenskiy-okonchatelno-porval-s-zaluzhnym/",
+      "date": "Thu, 31 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/30/19/20261230192524127/pic_0dcdcbbc0ce85b67603c59700a3916cf.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/31/00/20261231005716723/pic_add0c95cae55f6b51518a212bbf3cd88.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Военно-транспортный самолет Ил-76МД с российскими военными приземлился в Подмосковье",
-      "link": "https://lenta.ru/news/2026/12/30/voenno-transportnyy-samolet-il-76md-s-rossiyskimi-voennymi-prizemlilsya-v-podmoskovie/",
-      "date": "Wed, 30 Dec 2026",
+      "title": "Россиянка пострадала при атаке БПЛА",
+      "link": "https://lenta.ru/news/2026/12/31/rossiyanka-postradala-pri-atake-bpla/",
+      "date": "Thu, 31 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/30/22/20261230224521173/pic_04789384375133e6579cc78c36e604d3.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/31/00/20261231003852983/pic_50bed84a88c9c6eeac934faac539d232.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Названа причина смерти известного российского кардиохирурга",
-      "link": "https://lenta.ru/news/2026/12/30/nazvana-prichina-smerti-izvestnogo-rossiyskogo-kardiohirurga/",
-      "date": "Wed, 30 Dec 2026",
+      "title": "Российский игрок клуба НХЛ раскритиковал Нью-Йорк",
+      "link": "https://lenta.ru/news/2026/12/31/rossiyskiy-igrok-kluba-nhl-raskritikoval-nyu-york/",
+      "date": "Thu, 31 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/30/22/20261230222713177/pic_8eb919920ed91a05c58f23b7f9fc3b6a.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/30/23/20261230235725025/pic_160bd5e317cd574584aaf4b5c8fd8a5e.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "На Украине предложили выбирать президента через Pornhub",
-      "link": "https://lenta.ru/news/2026/12/30/na-ukraine-predlozhili-vybirat-prezidenta-cherez-pornhub/",
-      "date": "Wed, 30 Dec 2026",
+      "title": "Армия США получила новый Abrams",
+      "link": "https://lenta.ru/news/2026/12/31/armiya-ssha-poluchila-novyy-abrams/",
+      "date": "Thu, 31 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/30/22/20261230221937717/pic_354df993dd11905b348f568baa3f5201.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/30/14/20261230142712421/pic_afdbf2cd8e0c9afc7e49e0e3b3caef6f.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Российские мужчины внезапно покорили сердца бразильянок",
-      "link": "https://lenta.ru/news/2026/12/30/rossiyskie-muzhchiny-vnezapno-pokorili-serdtsa-brazilyanok/",
-      "date": "Wed, 30 Dec 2026",
+      "title": "Минобороны вынесло предупреждение Киеву после наступления перемирия",
+      "link": "https://lenta.ru/news/2026/12/31/minoborony-vyneslo-preduprezhdenie-kievu-posle-nastupleniya-peremiriya/",
+      "date": "Thu, 31 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/30/10/20261230105809636/pic_3fc0871dcd9930b1404df0b7d1fe094b.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/31/00/20261231003720488/pic_fc4352aed493e121c53dceeca64f2b31.jpg"
     },
     {
       "region": "Барнаул",
