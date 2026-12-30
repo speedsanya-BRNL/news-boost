@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30 11:01",
+  "updated": "2026-12-30 13:01",
   "categories": [
     "Мир",
     "Европа",
@@ -15,8 +15,26 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Тенге сильнее других валют укрепился к доллару в 2026 году",
-      "link": "https://tass.ru/ekonomika/28466125",
+      "title": "SpaceX планирует создать сеть связи Lunarlink на Луне",
+      "link": "https://tass.ru/kosmos/28466357",
+      "date": "Wed, 30 Dec 2026",
+      "description": "Компания подала заявку в Федеральную комиссию по связи США на отправку 605 спутников, сообщило агентство Reuters",
+      "image": ""
+    },
+    {
+      "region": "Мир",
+      "source": "ТАСС",
+      "title": "В России предложили создать единую систему оценки транспортной доступности",
+      "link": "https://tass.ru/ekonomika/28466353",
+      "date": "Wed, 30 Dec 2026",
+      "description": "По словам вице-премьера Андрея Никитина, дорога от районного центра или опорного населенного пункта до столицы региона должна зани",
+      "image": ""
+    },
+    {
+      "region": "Мир",
+      "source": "ТАСС",
+      "title": "\"Торонто\" обыграл \"Анахайм\" в первом матче при бывшем тренере \"Шанхая\"",
+      "link": "https://tass.ru/sport/28466355",
       "date": "Wed, 30 Dec 2026",
       "description": "",
       "image": ""
@@ -24,56 +42,38 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Абхазия прислала для детей из Дудинки партию мандаринов",
-      "link": "https://tass.ru/obschestvo/28466123",
+      "title": "Ким Чен Ын назвал \"врагами\" тех, кто призывает к денуклеаризации",
+      "link": "https://tass.ru/mezhdunarodnaya-panorama/28466349",
       "date": "Wed, 30 Dec 2026",
-      "description": "",
+      "description": "Лидер КНДР подчеркнул, что отказ от ядерного оружия абсолютно невозможен, если не поменяется весь мир",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "В Ростовской области ночью отразили атаку БПЛА",
-      "link": "https://tass.ru/proisshestviya/28466121",
+      "title": "На Запорожье число пострадавших при ударе по автобусу и домам увеличилось до 14",
+      "link": "https://tass.ru/proisshestviya/28466351",
       "date": "Wed, 30 Dec 2026",
-      "description": "",
+      "description": "Атака ВСУ произошла в центре села Ивановка",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Посол РФ: шесть россиян вызволили из кол-центров в Мьянме в 2026 году",
-      "link": "https://tass.ru/obschestvo/28466119",
+      "title": "В Тюменской области завели уголовные дела после гибели людей при пожарах",
+      "link": "https://tass.ru/proisshestviya/28466321",
       "date": "Wed, 30 Dec 2026",
-      "description": "",
-      "image": ""
-    },
-    {
-      "region": "Мир",
-      "source": "ТАСС",
-      "title": "ТАСС: под Харьковом ликвидирован командир батареи радиолокационной разведки ВСУ",
-      "link": "https://tass.ru/armiya-i-opk/28466115",
-      "date": "Wed, 30 Dec 2026",
-      "description": "ВС РФ поразили контрольно-наблюдательный пункт противника в районе Томаховки, сообщили в российских силовых структурах",
-      "image": ""
-    },
-    {
-      "region": "Мир",
-      "source": "ТАСС",
-      "title": "Московский зоопарк принял бурого медведя Потапыча из Абхазии",
-      "link": "https://tass.ru/obschestvo/28466113",
-      "date": "Wed, 30 Dec 2026",
-      "description": "",
+      "description": "Погибли шесть человек, в том числе четверо детей",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "BBC World",
-      "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+      "title": "Trump suggests Iran could have supplied weaponry to Cuba after US faces criticism at UN",
       "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
       "date": "Wed, 30 Dec 2026",
-      "description": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e62/live/4c3a4000-03b0-11f2-83aa-1be806eb3ef7.jpg"
+      "description": "The US president has sought to justify Monday's strike on Cuba, which the UN chief says violated international law.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d445/live/d4d50450-040e-11f2-83aa-1be806eb3ef7.jpg"
     },
     {
       "region": "Мир",
@@ -105,10 +105,10 @@
     {
       "region": "Мир",
       "source": "BBC World",
-      "title": "Adoption rights campaigner Philomena Lee dies aged 93",
+      "title": "Adoption rights campaigner Philomena Lee dies",
       "link": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
       "date": "Wed, 30 Dec 2026",
-      "description": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena.",
+      "description": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world c",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1592/live/30b478e0-03e3-11f2-980a-3786c72e5a8a.jpg"
     },
     {
@@ -125,8 +125,17 @@
       "source": "DW Европа",
       "title": "DW",
       "link": "https://www.dw.com/russian/?maca=rus-rss-ru-eu-4384-rdf",
-      "date": "2026-12-29T17:14",
+      "date": "2026-12-30T04:30",
       "description": "News, Analysis and Service from Germany and Europe - in 30 Languages",
+      "image": ""
+    },
+    {
+      "region": "Европа",
+      "source": "DW Европа",
+      "title": "Туск опроверг слова Путина о непричастности РФ к падению БПЛА в Польше",
+      "link": "https://www.dw.com/ru/туск-опроверг-слова-путина-о-непричастности-рф-к-падению-бпла-в-польше/a-80316862?maca=rus-rss-ru-eu-4384-rdf",
+      "date": "2026-12-29T17:14",
+      "description": "Премьер Польши Дональд Туск опроверг слова Владимира Путина о непричастности России к падению дрона у города Хрубешув. Он показал ",
       "image": ""
     },
     {
@@ -163,15 +172,6 @@
       "link": "https://www.dw.com/ru/ес-отказывается-от-газа-из-рф-может-ли-германия-его-вернуть/a-80309504?maca=rus-rss-ru-eu-4384-rdf",
       "date": "2026-12-29T04:31",
       "description": "С 1 января Евросоюз запрещает импорт российского СПГ. В Германии тем временем дорожает газ, а отдельные политики призывают возобно",
-      "image": ""
-    },
-    {
-      "region": "Европа",
-      "source": "DW Европа",
-      "title": "После удара США по Кубе страны ЕС и двух Америк призвали к деэскалации",
-      "link": "https://www.dw.com/ru/после-удара-сша-по-кубе-страны-ес-и-двух-америк-призвали-к-деэскалации/a-80311177?maca=rus-rss-ru-eu-4384-rdf",
-      "date": "2026-12-29T01:38",
-      "description": "Глава дипломатии ЕС Кая Каллас призвала к деэскалации после американского удара по Кубе. Ее заявление поддержали 26 стран Евросоюз",
       "image": ""
     },
     {
@@ -231,6 +231,24 @@
     {
       "region": "Азия",
       "source": "Straits Times",
+      "title": "China blames Taiwan for betraying its own interests over US chip Bill",
+      "link": "https://www.straitstimes.com/asia/east-asia/china-blames-taiwan-for-betraying-its-own-interests-over-us-chip-bill",
+      "date": "Wed, 30 Dec 2026",
+      "description": "Trump has also warned that the bill could lead to an “inevitable” Chinese invasion of Taiwan.",
+      "image": ""
+    },
+    {
+      "region": "Азия",
+      "source": "Straits Times",
+      "title": "Struggling Indian airline SpiceJet extends flight suspension",
+      "link": "https://www.straitstimes.com/asia/south-asia/struggling-indian-airline-spicejet-extends-flight-suspension",
+      "date": "Wed, 30 Dec 2026",
+      "description": "A deepening financial crisis threatens the survival of the once-major carrier.",
+      "image": ""
+    },
+    {
+      "region": "Азия",
+      "source": "Straits Times",
       "title": "North Korea's Kim calls US Cuba strike 'barbaric' despite 'good feelings' for Trump",
       "link": "https://www.straitstimes.com/asia/north-koreas-kim-calls-us-cuba-strike-barbaric-but-flags-good-feelings-for-trump",
       "date": "Wed, 30 Dec 2026",
@@ -262,24 +280,6 @@
       "link": "https://www.straitstimes.com/asia/se-asia/penang-confirms-data-breach-shuts-down-affected-server",
       "date": "Wed, 30 Dec 2026",
       "description": "A hacker claimed to have obtained more than 100,000 MyKad records.",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Straits Times",
-      "title": "North Korea stole record $9.1 billion in cryptocurrency in 2026: Seoul",
-      "link": "https://www.straitstimes.com/asia/east-asia/north-korea-stole-record-9-1-billion-in-cryptocurrency-in-2026-seoul",
-      "date": "Wed, 30 Dec 2026",
-      "description": "Increasing use of AI in both cyberattacks and cyberdefence will heighten the risk of large-scale, cascading damage.",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Straits Times",
-      "title": "North Korea condemns US ‘violation’ of Cuba sovereignty",
-      "link": "https://www.straitstimes.com/asia/east-asia/north-koreas-kim-condemns-us-attack-on-cuba-as-gravest-form-of-violation-of-sovereignty",
-      "date": "Wed, 30 Dec 2026",
-      "description": "Kim said he still had “excellent personal relations” with Trump, even as he condemned the US attack on Cuba.",
       "image": ""
     },
     {
@@ -339,56 +339,83 @@
     {
       "region": "Таиланд",
       "source": "The Thaiger",
-      "title": "PM says one pill means dealing under Thailand&#8217;s draft drug rule",
-      "link": "https://thethaiger.com/news/national/thailand-draft-drug-rule-one-pill-dealing-2027",
-      "date": "Wed, 30 Dec 2026",
-      "description": "Thailand's draft drug rule is due to take effect in 2027, and agencies are preparing for it while Prime Minister Anutin says he is",
-      "image": "https://thethaiger.com/wp-content/uploads/2026/12/draft-drug-rule.jpg"
-    },
-    {
-      "region": "Таиланд",
-      "source": "The Thaiger",
-      "title": "Speedboat carrying 20 foreigners and 3 crew sinks at Krabi sea",
-      "link": "https://thethaiger.com/news/south/speedboat-carrying-20-foreigners-and-3-crew-sinks-at-krabi-sea",
-      "date": "Wed, 30 Dec 2026",
-      "description": "A tour speedboat sank between Koh Rok and Koh Haa off Krabi after its captain said waves cracked the hull, and a nearby boat picke",
-      "image": "https://thethaiger.com/wp-content/uploads/2026/12/Thaiger-News-Cover-Picture-with-Template-2026-12-30T102454.425.jpg"
-    },
-    {
-      "region": "Таиланд",
-      "source": "The Thaiger",
-      "title": "New Year chanting in Bangkok 2027: nine places to go, times and trains",
-      "link": "https://thethaiger.com/guides/best-of/lifestyle/new-year-chanting-bangkok-2027",
+      "title": "Hitchhiking in Thailand still works, but a raised thumb can confuse drivers",
+      "link": "https://thethaiger.com/travel/guides-travel/hitchhiking-in-thailand",
       "date": "Wed, 30 Dec 2026",
       "description": "",
-      "image": "https://thethaiger.com/wp-content/uploads/2026/12/new-year-chanting-bangkok-2027-cover.jpg"
+      "image": "https://thethaiger.com/wp-content/uploads/2026/12/hitchhiking-in-thailand.jpg"
     },
     {
       "region": "Таиланд",
       "source": "The Thaiger",
-      "title": "Life by the sea takes a leafier turn at CEWA Rawai",
-      "link": "https://thethaiger.com/property/cewa-rawai-sansiri-beachfront-condo-phuket-2",
+      "title": "Thai League referee reforms to follow English Premier League",
+      "link": "https://thethaiger.com/news/national/thai-league-referee-reforms-to-follow-english-premier-league",
       "date": "Wed, 30 Dec 2026",
-      "description": "Sansiri opens show units and reservations for its 382-unit, pet-friendly CEWA Rawai project in January 2027, with prices from 4.99",
-      "image": "https://thethaiger.com/wp-content/uploads/2026/12/image-1-web-46.jpg"
+      "description": "The Football Association of Thailand will copy the Premier League's approach to judging referees, bring in outsiders such as Kiati",
+      "image": "https://thethaiger.com/wp-content/uploads/2026/12/Thaiger-News-Cover-Picture-with-Template-2026-12-30T114609.674.jpg"
     },
     {
       "region": "Таиланд",
       "source": "The Thaiger",
-      "title": "Thailand ranks 46th best country in the world as governance drags it down",
-      "link": "https://thethaiger.com/news/national/thailand-46th-best-country-in-the-world-2026",
+      "title": "Boy who sold doughnuts at a red light is now a Thai army officer",
+      "link": "https://thethaiger.com/news/national/doughnut-seller-red-light-thai-army-officer",
       "date": "Wed, 30 Dec 2026",
-      "description": "Thailand is the 46th best country in the world, according to the 2026 Best Countries ranking from U.S. News &#38; World Report, wh",
-      "image": "https://thethaiger.com/wp-content/uploads/2026/12/thailand-46th-best-country-world-2026-landmarks.jpg"
+      "description": "A Thai schoolboy who sold doughnuts at a Nakhon Ratchasima traffic light in shoes worn through at the sole has been commissioned a",
+      "image": "https://thethaiger.com/wp-content/uploads/2026/12/doughnut-seller-thai-army-officer-2026.jpg"
     },
     {
       "region": "Таиланд",
       "source": "The Thaiger",
-      "title": "Thai Airways Japan fuel surcharge rises 340 baht from Jan 1, 2027",
-      "link": "https://thethaiger.com/news/world/aviation/thai-airways-raises-japan-fuel-surcharge-from-january-2027",
+      "title": "Foreign Ministry says 45 Thais now recruited into Russian military",
+      "link": "https://thethaiger.com/news/national/45-thais-recruited-russian-military-foreign-ministry",
       "date": "Wed, 30 Dec 2026",
-      "description": "Thai Airways is adding US$10 to the fuel surcharge in every cabin on Bangkok flights to five Japanese cities. Tickets issued by De",
-      "image": "https://thethaiger.com/wp-content/uploads/2026/12/Thaiger-News-Cover-Picture-with-Template-2026-12-30T095016.773.jpg"
+      "description": "Thai diplomats in Moscow have given Russia a list of 45 Thais believed to be serving in its military and have asked for help traci",
+      "image": "https://thethaiger.com/wp-content/uploads/2026/12/thais-russian-military-1.jpg"
+    },
+    {
+      "region": "Таиланд",
+      "source": "The Thaiger",
+      "title": "Thailand video news &#124; Koh Samui tour bus crash leaves 11 tourists injured, Thailand extends work permits for 2.37 million migrant workers, Bangkok Planetarium reopens with free shows next week",
+      "link": "https://thethaiger.com/video-podcasts/thailand-video-news-30-12-2026",
+      "date": "Wed, 30 Dec 2026",
+      "description": "In Thailand video news, Alex and Jay cover news stories from across Thailand. The stories include a tour bus carrying 45 foreign t",
+      "image": "https://thethaiger.com/wp-content/uploads/2026/12/gmt-web-30122026.jpg"
+    },
+    {
+      "region": "Таиланд",
+      "source": "The Thaiger",
+      "title": "Bangkok&#8217;s Red Cross Fair moves to January with 14 days of food and games",
+      "link": "https://thethaiger.com/guides/best-of/lifestyle/red-cross-fair-2027-bangkok",
+      "date": "Wed, 30 Dec 2026",
+      "description": "The Red Cross Fair 2027 takes over Lumphini Park in Bangkok from January 18 to 31, with food, games and charity raffles from 11am",
+      "image": "https://thethaiger.com/wp-content/uploads/2026/12/red-cross-fair-2027-bangkok-cover.jpg"
+    },
+    {
+      "region": "Таиланд",
+      "source": "Khaosod English",
+      "title": "Anutin plays flute and exchanges New Year greetings with protesters",
+      "link": "https://www.khaosodenglish.com/news/2026/12/30/anutin-plays-flute-and-exchanges-new-year-greetings-with-protesters/",
+      "date": "Wed, 30 Dec 2026",
+      "description": "BANGKOK — 30 December 2026, Prime Minister and Interior Minister Anutin Charnvirakul paid respects to the monument of Prince of Ch",
+      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/Anutin-plays-flute-and-exchanges-New-Year-greetings-with-protesters.jpg"
+    },
+    {
+      "region": "Таиланд",
+      "source": "Khaosod English",
+      "title": "Thailand opens five toll-free motorways for New Year 2027",
+      "link": "https://www.khaosodenglish.com/news/transpo/2026/12/30/thailand-opens-five-toll-free-motorways-for-new-year-2027/",
+      "date": "Wed, 30 Dec 2026",
+      "description": "BANGKOK — 30 December 2026, the Thai government has opened five motorway routes covering a combined distance of 545 kilometres for",
+      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/Thailand-opens-five-toll-free-motorways-for-New-Year-2027.jpg"
+    },
+    {
+      "region": "Таиланд",
+      "source": "Khaosod English",
+      "title": "Thailand PM2.5 pollution exceeds standard in 43 provinces, including Bangkok",
+      "link": "https://www.khaosodenglish.com/news/2026/12/30/thailand-pm2-5-pollution-exceeds-standard-in-43-provinces-including-bangkok/",
+      "date": "Wed, 30 Dec 2026",
+      "description": "PM2.5 pollution exceeded Thailand’s air quality standard in 43 provinces, including Bangkok, on Wednesday morning, with readings i",
+      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/0-0-0-feat.jpg"
     },
     {
       "region": "Таиланд",
@@ -409,55 +436,10 @@
       "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/0-feat-69.jpg"
     },
     {
-      "region": "Таиланд",
-      "source": "Khaosod English",
-      "title": "Chinese couple arrested for selling ketamine vape pods in Pattaya",
-      "link": "https://www.khaosodenglish.com/news/2026/12/30/chinese-couple-arrested-for-selling-ketamine-vape-pods-in-pattaya/",
-      "date": "Wed, 30 Dec 2026",
-      "description": "CHONBURI — 29 December 2026, Pattaya police arrested a Chinese couple suspected of illegally selling ketamine-laced vape pods foll",
-      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/Chinese-couple-arrested-for-selling-ketamine-vape-pods-in-Pattaya.jpg"
-    },
-    {
-      "region": "Таиланд",
-      "source": "Khaosod English",
-      "title": "Bangkok PM2.5 exceeds safety standard, with Pathum Wan recording highest level",
-      "link": "https://www.khaosodenglish.com/news/bangkok/2026/12/30/bangkok-pm2-5-exceeds-safety-standard-with-pathum-wan-recording-highest-level/",
-      "date": "Wed, 30 Dec 2026",
-      "description": "30 December 2026 — Bangkok’s average PM2.5 level exceeded Thailand’s air quality standard on Wednesday morning, with Pathum Wan re",
-      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/0-0-feat-6.jpg"
-    },
-    {
-      "region": "Таиланд",
-      "source": "Khaosod English",
-      "title": "Ukrainian tourist found dead in Pattaya police station toilet",
-      "link": "https://www.khaosodenglish.com/news/2026/12/30/ukrainian-tourist-found-dead-in-pattaya-police-station-toilet/",
-      "date": "Wed, 30 Dec 2026",
-      "description": "CHONBURI — 30 December 2026, a Ukrainian female tourist was found dead inside a women&#8217;s toilet at Pattaya City Police Statio",
-      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/Ukrainian-tourist-found-dead-in-Pattaya-police-station-toilet.jpg"
-    },
-    {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Дроны атаковали еще один российский город",
-      "link": "https://lenta.ru/news/2026/12/30/drony-atakovali-esche-odin-rossiyskiy-gorod/",
-      "date": "Wed, 30 Dec 2026",
-      "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/30/06/20261230065542296/pic_deb6fd8ea06651581796933f361830cc.jpg"
-    },
-    {
-      "region": "Россия",
-      "source": "Лента.ру",
-      "title": "Рубио назвал цель США на Кубе",
-      "link": "https://lenta.ru/news/2026/12/30/rubio-nazval-tsel-ssha-na-kube/",
-      "date": "Wed, 30 Dec 2026",
-      "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/30/06/20261230064303008/pic_84fefdea936a68aea1627d68a8eddb41.jpg"
-    },
-    {
-      "region": "Россия",
-      "source": "Лента.ру",
-      "title": "Лавров назвал главного выгодополучателя милитаризации Европы",
-      "link": "https://lenta.ru/news/2026/12/30/lavrov-nazval-glavnogo-vygodopoluchatelya-militarizatsii-evropy/",
+      "title": "У россиянки в организме обнаружили редкую аномалию",
+      "link": "https://lenta.ru/news/2026/12/30/u-rossiyanki-v-organizme-obnaruzhili-redkuyu-anomaliyu/",
       "date": "Wed, 30 Dec 2026",
       "description": "",
       "image": "https://icdn.lenta.ru/assets/webpack/images/lenta_og.8735b949.png"
@@ -465,83 +447,101 @@
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "В России раскрыли выгоду Зеленского от конфликта на Украине",
-      "link": "https://lenta.ru/news/2026/12/29/v-rossii-raskryli-vygodu-zelenskogo-ot-konflikta-na-ukraine/",
+      "title": "Лавров призвал США прекратить безответственное и высокомерное поведение",
+      "link": "https://lenta.ru/news/2026/12/30/lavrov-prizval-ssha-prekratit-bezotvetstvennoe-i-vysokomernoe-povedenie/",
       "date": "Wed, 30 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/29/09/20261229090851101/pic_d1c7183fd33948feec302bf895547529.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/30/08/20261230083423646/pic_1885e661e07f2cd344b0de073044286f.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Шеф-повар раскрыл рецепт полезного салата оливье",
-      "link": "https://lenta.ru/news/2026/12/30/shef-povar-raskryl-retsept-poleznogo-salata-olivie/",
+      "title": "Стало известно число поврежденных за год мостов и переправ на Украине",
+      "link": "https://lenta.ru/news/2026/12/30/stalo-izvestno-chislo-povrezhdennyh-za-god-mostov-i-pereprav-na-ukraine/",
       "date": "Wed, 30 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/29/16/20261229161115842/pic_b3447a6adb6500638c9e01c26860d6ab.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/30/08/20261230084446421/pic_ce77b6ec8b10026e8c67786e8a58f52d.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Названы причины плохой работы посудомоечной машины",
-      "link": "https://lenta.ru/news/2026/12/30/posudomoika/",
+      "title": "Раскрыта реакция Маска на связанную с Россией просьбу Зеленского",
+      "link": "https://lenta.ru/news/2026/12/30/raskryta-reaktsiya-maska-na-svyazannuyu-s-rossiey-prosbu-zelenskogo/",
       "date": "Wed, 30 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/29/15/20261229155414659/pic_26cfe4ae9c478ec4b82de8bd64770857.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/30/08/20261230084855149/pic_25a2d0f3e16a9d50f0fb361d0aac5b70.jpg"
+    },
+    {
+      "region": "Россия",
+      "source": "Лента.ру",
+      "title": "Ким Чен Ын описал чувства к Трампу после ударов США по Кубе",
+      "link": "https://lenta.ru/news/2026/12/30/kim-chen-yn-opisal-svoi-chuvstva-po-otnosheniyu-k-trampu-posle-udarov-po-kube/",
+      "date": "Wed, 30 Dec 2026",
+      "description": "",
+      "image": "https://icdn.lenta.ru/images/2026/12/30/08/20261230085416401/pic_5505acf5730e4ec9f5f2eedf59ac0bf4.jpg"
+    },
+    {
+      "region": "Россия",
+      "source": "Лента.ру",
+      "title": "Названы худшие гаджеты года",
+      "link": "https://lenta.ru/news/2026/12/30/gadgets/",
+      "date": "Wed, 30 Dec 2026",
+      "description": "",
+      "image": "https://icdn.lenta.ru/images/2026/12/29/18/20261229181431298/pic_0976d4b30ad3ac3f3d8d698b1c1f19ac.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "В барнаульском аэропорту задерживаются несколько рейсов на вылет и прилет",
-      "link": "https://www.amic.ru/news/v-barnaulskom-aeroportu-zaderzhivayutsya-neskolko-reysov-na-vylet-i-prilet-599813",
+      "title": "Арестовали бывшего главу компании \"Русский холод\" на фоне банкротства и долгов",
+      "link": "https://www.amic.ru/news/arestovali-byvshego-glavu-kompanii-russkiy-holod-na-fone-bankrotstva-i-dolgov-599829",
       "date": "Wed, 30 Dec 2026",
-      "description": "Информация об этом размещена на онлайн-табло",
-      "image": "https://www.amic.ru/images/news/news/555224_size2.jpg"
+      "description": "По данным канала Baza, у него дома и на территории фабрик провели обыски",
+      "image": "https://www.amic.ru/images/news/news/599829_size2.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "Росстат может получить доступ к персональным данным для переписи населения с 2028 года",
-      "link": "https://www.amic.ru/news/rosstat-mozhet-poluchit-dostup-k-personalnym-dannym-dlya-perepisi-naseleniya-s-2028-goda-599806",
+      "title": "\"Герофарм\" получил право выпускать аналог \"Оземпика\" до конца 2028 года",
+      "link": "https://www.amic.ru/news/gerofarm-poluchil-pravo-vypuskat-analog-ozempika-do-konca-2028-goda-599816",
       "date": "Wed, 30 Dec 2026",
-      "description": "Часть данных в переписных листах хотят заполнять автоматически из госсистем",
-      "image": "https://www.amic.ru/images/news/news/576831_size2.jpg"
+      "description": "Разрешение выдано без согласия правообладателя в целях обеспечения населения лекарствами",
+      "image": "https://www.amic.ru/images/news/news/586909_size2.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "Онищенко предложил выйти на работу 2 января и сделать 31 декабря коротким днем",
-      "link": "https://www.amic.ru/news/onischenko-predlozhil-vyyti-na-rabotu-2-yanvarya-i-sdelat-31-dekabrya-korotkim-dnem-599805",
+      "title": "Почти треть жителей Алтая планирует полностью посвятить новогодние праздники отдыху",
+      "link": "https://www.amic.ru/news/pochti-tret-zhiteley-altaya-planiruet-polnostyu-posvyatit-novogodnie-prazdniki-otdyhu-599819",
       "date": "Wed, 30 Dec 2026",
-      "description": "Академик РАН напомнил о традиции трудиться до 31 декабря включительно",
-      "image": "https://www.amic.ru/images/news/news/581434_size2.jpg"
+      "description": "Чаще других намерены отдыхать сотрудники сферы маркетинга, рекламы и PR",
+      "image": "https://www.amic.ru/images/news/news/599819_size2.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "Девять раз за год медики Алтайского края нажимали тревожную кнопку в 2026 году",
-      "link": "https://www.amic.ru/news/devyat-raz-za-god-mediki-altayskogo-kraya-nazhimali-trevozhnuyu-knopku-v-2026-godu-599804",
+      "title": "Россиянам перечислили способы увеличить пенсионные баллы",
+      "link": "https://www.amic.ru/news/rossiyanam-perechislili-sposoby-uvelichit-pensionnye-bally-599822",
       "date": "Wed, 30 Dec 2026",
-      "description": "Министр здравоохранения рассказал о рисках для медработников",
-      "image": "https://www.amic.ru/images/news/news/486025_size2.jpg"
+      "description": "В течение одного календарного года допускается начисление максимум 10 ИПК",
+      "image": "https://www.amic.ru/images/news/news/580168_size2.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "Температура и сильная боль в горле. Вирусолог назвала главные симптомы \"Цикады\"",
-      "link": "https://www.amic.ru/news/temperatura-i-silnaya-bol-v-gorle-virusolog-nazvala-glavnye-simptomy-cikady-599803",
+      "title": "Россиянин 30 лет скрывался на Алтае по паспорту СССР, чтобы не поймали за вымогательство",
+      "link": "https://www.amic.ru/news/rossiyanin-30-let-skryvalsya-na-altae-po-pasportu-sssr-chtoby-ne-poymali-za-vymogatelstvo-599817",
       "date": "Wed, 30 Dec 2026",
-      "description": "Эксперт перечислила ключевые симптомы подварианта \"Омикрона\" и объяснила, какие меры помогут снизить риск заражения",
-      "image": "https://www.amic.ru/images/news/news/523859_size2.jpg"
+      "description": "Фигурант сам пришел с повинной, все годы он не обращался в госорганы",
+      "image": "https://www.amic.ru/images/news/news/599817_size2.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "Смартфоны и ноутбуки. Россияне назвали самые желанные подарки на Новый год",
-      "link": "https://www.amic.ru/news/smartfony-i-noutbuki-rossiyane-nazvali-samye-zhelannye-podarki-na-novyy-god-599796",
+      "title": "Барнаульский подросток получил гитару и первый урок от музыканта \"Комнаты культуры\"",
+      "link": "https://www.amic.ru/news/barnaulskiy-podrostok-poluchil-gitaru-i-pervyy-urok-ot-muzykanta-komnaty-kultury-599814",
       "date": "Wed, 30 Dec 2026",
-      "description": "Несмотря на интерес к дорогим гаджетам, большинство россиян рассчитывают на сравнительно скромные праздничные расходы",
-      "image": "https://www.amic.ru/images/news/news/571839_size2.jpg"
+      "description": "Мальчик несколько лет хотел освоить инструмент, чтобы играть любимые бардовские и патриотические песни",
+      "image": "https://www.amic.ru/images/news/news/599814_size2.jpg"
     }
   ]
 }
