@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30 17:01",
+  "updated": "2026-12-30 19:01",
   "categories": [
     "Мир",
     "Европа",
@@ -15,17 +15,26 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "ТАСС: самолет НАТО второй раз за неделю летает у Калининградской области",
-      "link": "https://tass.ru/mezhdunarodnaya-panorama/28467247",
+      "title": "В Москве фиксируют снижение заболеваемости гриппом и ОРВИ",
+      "link": "https://tass.ru/obschestvo/28467659",
       "date": "Wed, 30 Dec 2026",
-      "description": "Борт находится в воздушном пространстве Литвы и Польши, сообщил источник",
+      "description": "Все медицинские организации обеспечены необходимым количеством лекарственных препаратов, средств индивидуальной защиты, дезинфицир",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Боксер Бетербиев проведет следующий бой с немцем Хассо",
-      "link": "https://tass.ru/sport/28467249",
+      "title": "В Хабаровском крае осудили собиравшегося кормить собак найденным осетром",
+      "link": "https://tass.ru/proisshestviya/28467647",
+      "date": "Wed, 30 Dec 2026",
+      "description": "Мужчина хранил более 311 кг рыбы, занесенной в Красную книгу",
+      "image": ""
+    },
+    {
+      "region": "Мир",
+      "source": "ТАСС",
+      "title": "Цена нефти Brent опустилась ниже $85 впервые с 16 декабря",
+      "link": "https://tass.ru/ekonomika/28467657",
       "date": "Wed, 30 Dec 2026",
       "description": "",
       "image": ""
@@ -33,38 +42,29 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Никитин: развитие Восточного полигона зависит от строительства тоннелей",
-      "link": "https://tass.ru/ekonomika/28467241",
+      "title": "Путин отметил совместную работу Совфеда и кабмина",
+      "link": "https://tass.ru/politika/28467651",
       "date": "Wed, 30 Dec 2026",
-      "description": "Вице-премьер отметил, что РЖД продолжают расширять возможности для провоза грузов в восточном направлении",
+      "description": "По словам президента, она необходима, чтобы принимаемые властями решения и на региональном уровне, и на общефедеральном были взвеш",
+      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20261105/9543581.jpg"
+    },
+    {
+      "region": "Мир",
+      "source": "ТАСС",
+      "title": "В Мюнхене в очередной раз облили краской могилу Бандеры",
+      "link": "https://tass.ru/obschestvo/28467645",
+      "date": "Wed, 30 Dec 2026",
+      "description": "Украинские дипломаты обратились в местную полицию",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Глава Ставрополья призвал жителей отказаться от фейерверков в Новый год",
-      "link": "https://tass.ru/obschestvo/28467069",
-      "date": "Wed, 30 Dec 2026",
-      "description": "Владимир Владимиров также обратился к педагогам и родителям с просьбой поговорить об использовании пиротехники с детьми",
-      "image": ""
-    },
-    {
-      "region": "Мир",
-      "source": "ТАСС",
-      "title": "В Новороссийске при атаке ВСУ повреждены восемь многоквартирных домов",
-      "link": "https://tass.ru/proisshestviya/28467237",
+      "title": "Названа дата прощания с академиком Бузишвили",
+      "link": "https://tass.ru/obschestvo/28467649",
       "date": "Wed, 30 Dec 2026",
       "description": "",
       "image": ""
-    },
-    {
-      "region": "Мир",
-      "source": "ТАСС",
-      "title": "Матыцин считает, что память о Тарасовой могут увековечить в специальной премии",
-      "link": "https://tass.ru/sport/28467233",
-      "date": "Wed, 30 Dec 2026",
-      "description": "Заслуженный тренер СССР умерла 27 декабря на 80-м году жизни",
-      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20261230/9693075.jpg"
     },
     {
       "region": "Мир",
@@ -72,17 +72,8 @@
       "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
       "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
       "date": "Wed, 30 Dec 2026",
-      "description": "The strikes have drawn fierce international criticism, with UN chief Guterres saying they were in \"violation of international law\"",
+      "description": "The attack has drawn international criticism, with UN chief Guterres saying it was in \"violation of international law\".",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d90b/live/986bc090-042b-11f2-b462-6bbda1ac84cb.jpg"
-    },
-    {
-      "region": "Мир",
-      "source": "BBC World",
-      "title": "Cuba backlash puts distance between US and European allies",
-      "link": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
-      "date": "Wed, 30 Dec 2026",
-      "description": "The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9f0b/live/5879ab60-0420-11f2-b462-6bbda1ac84cb.png"
     },
     {
       "region": "Мир",
@@ -92,6 +83,15 @@
       "date": "Tue, 29 Dec 2026",
       "description": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/47a5/live/194ac520-03d3-11f2-9789-d34d7df2383c.jpg"
+    },
+    {
+      "region": "Мир",
+      "source": "BBC World",
+      "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
+      "date": "Wed, 30 Dec 2026",
+      "description": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a5e/live/7e0d7a90-043f-11f2-867a-3f6d23f2a099.jpg"
     },
     {
       "region": "Мир",
@@ -125,8 +125,17 @@
       "source": "DW Европа",
       "title": "DW",
       "link": "https://www.dw.com/russian/?maca=rus-rss-ru-eu-4384-rdf",
-      "date": "2026-12-30T06:00",
+      "date": "2026-12-30T10:25",
       "description": "News, Analysis and Service from Germany and Europe - in 30 Languages",
+      "image": ""
+    },
+    {
+      "region": "Европа",
+      "source": "DW Европа",
+      "title": "Запасной вход в ЕС: как россияне получают гражданства третьих стран",
+      "link": "https://www.dw.com/ru/запасной-вход-в-ес-как-россияне-получают-гражданства-третьих-стран/a-80183105?maca=rus-rss-ru-eu-4384-rdf",
+      "date": "2026-12-30T06:00",
+      "description": "Паспорта Сербии, Молдовы и Румынии открывают некоторым россиянам безвизовый въезд в ЕС. Однако среди их получателей все чаще встре",
       "image": ""
     },
     {
@@ -166,67 +175,94 @@
       "image": ""
     },
     {
-      "region": "Европа",
-      "source": "DW Европа",
-      "title": "Финляндия закупит радары для борьбы с дронами на 80 млн евро",
-      "link": "https://www.dw.com/ru/финляндия-закупит-радары-для-борьбы-с-дронами-на-80-млн-евро/a-80312044?maca=rus-rss-ru-eu-4384-rdf",
-      "date": "2026-12-29T09:51",
-      "description": "Минобороны Финляндии закупит у нидерландской Robin Radar Systems радары для обнаружения беспилотников. Контракт оценивается пример",
+      "region": "США",
+      "source": "NPR News",
+      "title": "Five moments that defined the U.S.-Cuba relationship",
+      "link": "https://www.npr.org/2026/12/30/g-s1-161498/five-moments-that-defined-the-u-s-cuba-relationship",
+      "date": "Wed, 30 Dec 2026",
+      "description": "Trump&apos;s strikes in Havana takes the U.S. and Cuba relationship \"back to the early 60s\" era of military conflict, historian sa",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5788x3859+0+0/resize/5788x3859!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F10%2Fd5%2F5c491cb8446bbb2d22f90ee35d89%2Fap26363628382532.jpg"
+    },
+    {
+      "region": "США",
+      "source": "NPR News",
+      "title": "Fish, post offices and DIY fertilizer are part of the solution in 2026",
+      "link": "https://www.npr.org/2026/12/30/g-s1-157064/solutions-fixes-problems-fertilizer-healthcare-glasses",
+      "date": "Wed, 30 Dec 2026",
+      "description": "Insightful humans are thinking hard about things that are going wrong — and trying to make them go right. The solutions involve fi",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2400x1350+0+0/resize/2400x1350!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F77%2F70%2Fefebae1a4a04b9ea92ccb0b143ca%2Fsolutions-quad2.jpg"
+    },
+    {
+      "region": "США",
+      "source": "NPR News",
+      "title": "2026 was a roller-coaster year for fuel prices. What&apos;s next for 2027?",
+      "link": "https://www.npr.org/2026/12/30/nx-s1-6088960/2026-oil-diesel-gasoline-prices",
+      "date": "Wed, 30 Dec 2026",
+      "description": "2026 was a bumpy ride for drivers, as they navigated high and fast-changing fuel prices. They made their displeasure known in the",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5261x3632+0+0/resize/5261x3632!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F51%2Fc4%2F2ba859ac474eafda3b0e980f1d00%2Fgas-prices-flag.jpg"
+    },
+    {
+      "region": "США",
+      "source": "NPR News",
+      "title": "A Trump-friendly planning panel wants to greenlight his projects on New Year&apos;s Eve",
+      "link": "https://www.npr.org/2026/12/30/nx-s1-6088981/ncpc-new-years-meeting-lawsuit-trump-construction",
+      "date": "Wed, 30 Dec 2026",
+      "description": "The National Capital Planning Commission plans to consider Trump&apos;s golf course and other projects on New Year&apos;s Eve, jus",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F5e%2F59%2F22285e2a4f2794212d9c27e4e6d8%2Fgettyimages-2298114613.jpg"
+    },
+    {
+      "region": "США",
+      "source": "NPR News",
+      "title": "How the social safety net has shrunk under Trump",
+      "link": "https://www.npr.org/2026/12/30/nx-s1-6065802/snap-medicaid-trump-safety-net",
+      "date": "Wed, 30 Dec 2026",
+      "description": "Millions fewer people get federal food benefits or Medicaid compared to last year. But Democrats would need support from Republica",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F30%2F43%2Fd45024e047d79c2651a544f9b4f4%2Fgettyimages-2302247997.jpg"
+    },
+    {
+      "region": "США",
+      "source": "NPR News",
+      "title": "Smoke shops seem to be popping up everywhere, as cities try to fight back",
+      "link": "https://www.npr.org/2026/12/30/nx-s1-6091343/smoke-shops-vaping-youth-smoking-nicotine-marijuana-kratom-baltimore",
+      "date": "Wed, 30 Dec 2026",
+      "description": "Local officials are trying to rein in retail smoke shops in cities like Baltimore, which has about 15 per square mile. Residents s",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2698x2056+0+0/resize/2698x2056!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F46%2F1f%2Fdd57415b448692d830a7d0218e09%2Fimg-9699-cropped.jpg"
+    },
+    {
+      "region": "Азия",
+      "source": "Straits Times",
+      "title": "Kyrgyzstan backs ban on surrogacy for foreigners after babies found in raids",
+      "link": "https://www.straitstimes.com/asia/kyrgyzstan-backs-ban-on-surrogacy-for-foreigners-after-babies-found-in-raids",
+      "date": "Wed, 30 Dec 2026",
+      "description": "BISHKEK, Dec 30 - Kyrgyzstan's parliament approved on Wednesday a ban on foreign nationals using the services of surrogate mothers",
       "image": ""
     },
     {
-      "region": "США",
-      "source": "NPR News",
-      "title": "Morning news brief",
-      "link": "https://www.npr.org/2026/12/30/nx-s1-6090531/morning-news-brief",
+      "region": "Азия",
+      "source": "Straits Times",
+      "title": "Financial system remains secure despite cyberattacks, says Malaysia’s Finance Minister",
+      "link": "https://www.straitstimes.com/asia/se-asia/financial-system-remains-secure-despite-cyberattacks-says-malaysias-finance-minister",
       "date": "Wed, 30 Dec 2026",
-      "description": "Experts cast doubt on President Trump&apos;s justification for attack on Cuba, U.N. Security Council members condemn U.S. strike o",
-      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6090531"
+      "description": "He added that there have been no reports of anyone losing money as a result of the recent cyberattacks.",
+      "image": ""
     },
     {
-      "region": "США",
-      "source": "NPR News",
-      "title": "Monster storms take aim at California with huge amounts of rain and snow possible",
-      "link": "https://www.npr.org/2026/12/30/g-s1-161654/monster-storms-california",
+      "region": "Азия",
+      "source": "Straits Times",
+      "title": "Powerful rebel armies sit out Myanmar’s preliminary peace talks",
+      "link": "https://www.straitstimes.com/asia/se-asia/powerful-rebel-armies-sit-out-myanmars-preliminary-peace-talks",
       "date": "Wed, 30 Dec 2026",
-      "description": "A series of monster storms forecast to bring several days of soaking rains and extraordinary amounts of snow bore down on Californ",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6464x4309+0+0/resize/6464x4309!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F3e%2F27%2F723d85a04b28bfe51b31e3d498de%2Fap26364072921496.jpg"
+      "description": "The absence of at least three major groups point to the risk of failure of a new peace plan.",
+      "image": ""
     },
     {
-      "region": "США",
-      "source": "NPR News",
-      "title": "UN Condemns U.S. Strikes while Miami cheers",
-      "link": "https://www.npr.org/2026/12/29/nx-s1-6094504/un-condemns-u-s-strikes-while-miami-cheers",
-      "date": "Tue, 29 Dec 2026",
-      "description": "International criticism of the U.S. strikes on Cuba is growing, while reactions from Havana and Miami reflect sharply differing vi",
-      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6094504"
-    },
-    {
-      "region": "США",
-      "source": "NPR News",
-      "title": "Report says New Jersey organ transplant organization&apos;s practices put patients at risk",
-      "link": "https://www.npr.org/2026/12/29/nx-s1-6095295/report-says-new-jersey-organ-transplant-organizations-practices-put-patients-at-risk",
-      "date": "Tue, 29 Dec 2026",
-      "description": "According to a new congressional report, an organ procurement organization in New Jersey and a hospital in New York have engaged i",
-      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6095295"
-    },
-    {
-      "region": "США",
-      "source": "NPR News",
-      "title": "Texas Landowners push back against the Trump administration&apos;s border wall plans",
-      "link": "https://www.npr.org/2026/12/29/nx-s1-6073039/border-wall-rio-grande-texas-trump",
-      "date": "Tue, 29 Dec 2026",
-      "description": "The Trump administration wants to build border wall through these landowners&apos; property in south Texas.",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4005x2670+0+0/resize/4005x2670!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F3a%2Ff3%2F032d1d5c4ff9b957685dd73a7ad4%2Fphoto-one.jpg"
-    },
-    {
-      "region": "США",
-      "source": "NPR News",
-      "title": "The last working day for Link, the hospital dog",
-      "link": "https://www.npr.org/2026/12/29/nx-s1-6069964/the-last-working-day-for-link-the-hospital-dog",
-      "date": "Tue, 29 Dec 2026",
-      "description": "It can be difficult to leave a job, and a retirement can have a huge impact on a working environment. That was especially true for",
-      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6069964"
+      "region": "Азия",
+      "source": "Straits Times",
+      "title": "North Korea’s Kim calls Japan grave ‘security threat’: State media",
+      "link": "https://www.straitstimes.com/asia/east-asia/north-koreas-kim-calls-japan-grave-security-threat-state-media",
+      "date": "Wed, 30 Dec 2026",
+      "description": "He also denounced the US attack on Cuba, saying violations of sovereignty are unacceptable.",
+      "image": ""
     },
     {
       "region": "Азия",
@@ -244,42 +280,6 @@
       "link": "https://www.straitstimes.com/asia/south-asia/india-asks-banks-to-simulate-cyberattacks-as-ai-powered-threats-mount-sources-say",
       "date": "Wed, 30 Dec 2026",
       "description": "The directive comes amid a spate of attacks on Indian banks.",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Straits Times",
-      "title": "Chinese banks tighten payment controls after AI-powered cyberattacks, sources say",
-      "link": "https://www.straitstimes.com/asia/east-asia/chinese-banks-tighten-payment-controls-after-ai-powered-cyberattacks-sources-say",
-      "date": "Wed, 30 Dec 2026",
-      "description": "Hackers had siphoned millions of yuan from some businesses.",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Straits Times",
-      "title": "Bangladesh launches security crackdown after Sheikh Hasina’s failed return from India",
-      "link": "https://www.straitstimes.com/asia/south-asia/bangladesh-launches-security-crackdown-after-sheikh-hasinas-failed-return-from-india",
-      "date": "Wed, 30 Dec 2026",
-      "description": "The Home Minister said that the operation was aimed at eliminating “terrorism”.",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Straits Times",
-      "title": "China told Thailand to block my exit, says reporter facing extradition",
-      "link": "https://www.straitstimes.com/asia/se-asia/china-told-thailand-to-block-my-exit-says-reporter-facing-extradition",
-      "date": "Wed, 30 Dec 2026",
-      "description": "Bai Zhaodong arrived in Thailand in 2024 to flee state persecution, and was set to depart for a third country but was stopped.",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Straits Times",
-      "title": "Cafes with animals from otters to owls under scrutiny in Japan",
-      "link": "https://www.straitstimes.com/asia/east-asia/cafes-with-animals-from-otters-to-owls-under-scrutiny-in-japan",
-      "date": "Wed, 30 Dec 2026",
-      "description": "These cafes have multiplied in recent years, drawing visitors to pet and feed animals.",
       "image": ""
     },
     {
@@ -339,6 +339,33 @@
     {
       "region": "Таиланд",
       "source": "The Thaiger",
+      "title": "Escobar Jungle Party just opened one of Southeast Asia’s largest party hostels in Koh Tao",
+      "link": "https://thethaiger.com/travel/escobar-party-hostel-opens-koh-tao",
+      "date": "Wed, 30 Dec 2026",
+      "description": "Escobar Hostel has opened on 5.5 rai of beachfront land in Chalok Baan Kao, Koh Tao, and is one of Southeast Asia's largest party",
+      "image": "https://thethaiger.com/wp-content/uploads/2026/12/image-1-web-48.jpg"
+    },
+    {
+      "region": "Таиланд",
+      "source": "The Thaiger",
+      "title": "Chinese fugitive held in Samut Sakhon after nearly 3-year overstay",
+      "link": "https://thethaiger.com/news/central-thailand/chinese-fugitive-held-in-samut-sakhon-after-nearly-3-year-overstay",
+      "date": "Wed, 30 Dec 2026",
+      "description": "Immigration police found a 44 year old Chinese man living alone in a rented house in Samut Sakhon nearly three years after his per",
+      "image": "https://thethaiger.com/wp-content/uploads/2026/12/Thaiger-News-Cover-Picture-with-Template-2026-12-30T173131.956.jpg"
+    },
+    {
+      "region": "Таиланд",
+      "source": "The Thaiger",
+      "title": "Thai elephant carried British girl to safety in Phuket tsunami",
+      "link": "https://thethaiger.com/news/phuket/british-woman-recalls-elephants-rescue-during-phuket-tsunami",
+      "date": "Wed, 30 Dec 2026",
+      "description": "A young elephant called Ning Nong carried an 8 year old British girl off a Phuket beach as the 2004 tsunami struck, and the woman",
+      "image": "https://thethaiger.com/wp-content/uploads/2026/12/Thaiger-News-Cover-Picture-with-Template-2026-12-30T165833.393.jpg"
+    },
+    {
+      "region": "Таиланд",
+      "source": "The Thaiger",
       "title": "US says Thailand helped ground Mahan Air flights in Phuket",
       "link": "https://thethaiger.com/news/phuket/us-treasury-bessent-mahan-air-phuket-irgc",
       "date": "Wed, 30 Dec 2026",
@@ -365,30 +392,21 @@
     },
     {
       "region": "Таиланд",
-      "source": "The Thaiger",
-      "title": "5 things to do in Bangkok this weekend (Dec 31 to Jan 3)",
-      "link": "https://thethaiger.com/guides/best-of/things-to-do/things-to-do-bangkok-new-year-weekend",
+      "source": "Khaosod English",
+      "title": "Delivery driver apologises after pushing girlfriend and baby from pickup",
+      "link": "https://www.khaosodenglish.com/news/2026/12/30/delivery-driver-apologises-after-pushing-girlfriend-and-baby-from-pickup/",
       "date": "Wed, 30 Dec 2026",
-      "description": "Bangkok sees in 2027 with riverside fireworks, Fatboy Slim at Cloud 11, a poolside techno party, a New Year's Day boat cruise and",
-      "image": "https://thethaiger.com/wp-content/uploads/2026/12/things-to-do-cover.jpg"
+      "description": "BANGKOK — 30 December 2026, A delivery driver who punched his girlfriend and pushed her and her infant from his pickup truck has a",
+      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/0-feat-72.jpg"
     },
     {
       "region": "Таиланд",
-      "source": "The Thaiger",
-      "title": "Princess Sirindhorn&#8217;s 2027 New Year card carries a goat she drew herself",
-      "link": "https://thethaiger.com/news/national/princess-sirindhorn-new-year-card-2027-goat",
+      "source": "Khaosod English",
+      "title": "Chinese suspect in billion-baht fraud case arrested in Chiang Mai",
+      "link": "https://www.khaosodenglish.com/news/2026/12/30/chinese-suspect-in-billion-baht-fraud-case-arrested-in-chiang-mai/",
       "date": "Wed, 30 Dec 2026",
-      "description": "Princess Maha Chakri Sirindhorn has granted a New Year card for 2027 showing a goat she drew herself, marking the Year of the Goat",
-      "image": "https://thethaiger.com/wp-content/uploads/2026/12/princess-sirindhorn-new-year-card-2027-cover.jpg"
-    },
-    {
-      "region": "Таиланд",
-      "source": "The Thaiger",
-      "title": "275 drunk driving cases on first day of Thai New Year crackdown",
-      "link": "https://thethaiger.com/news/national/275-drunk-driving-on-first-day-of-new-year-road-safety-campaign",
-      "date": "Wed, 30 Dec 2026",
-      "description": "Drink driving made up 275 of the 329 cases entering Thailand's probation system on December 29, with Nakhon Sawan, Bangkok and Sam",
-      "image": "https://thethaiger.com/wp-content/uploads/2026/12/Thaiger-News-Cover-Picture-with-Template-2026-12-30T152947.121.jpg"
+      "description": "CHIANG MAI — 30 December 2026, immigration police arrested a Chinese woman wanted in connection with an alleged illegal fundraisin",
+      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/Chinese-suspect-in-billion-baht-fraud-case-arrested-in-Chiang-Mai.jpg"
     },
     {
       "region": "Таиланд",
@@ -418,130 +436,112 @@
       "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/Man-arrested-for-stealing-61-railway-fasteners-to-buy-meth.jpg"
     },
     {
-      "region": "Таиланд",
-      "source": "Khaosod English",
-      "title": "Japanese politician&#8217;s sexy photo shoot aims to spark interest in politics",
-      "link": "https://www.khaosodenglish.com/politics/2026/12/30/japanese-politicians-sexy-photo-shoot-aims-to-spark-interest-in-politics/",
+      "region": "Россия",
+      "source": "Лента.ру",
+      "title": "Убивавших россиян ради квартир членов банды «черных вдов» приговорили к длительным срокам",
+      "link": "https://lenta.ru/news/2026/12/30/ubivavshih-rossiyan-radi-kvartir-chlenov-bandy-chernyh-vdov-prigovorili-k-dlitelnym-srokam/",
       "date": "Wed, 30 Dec 2026",
-      "description": "TOKYO — 30 December 2026, A Tokyo councillor who posed for a magazine photo shoot says she hopes the attention will encourage youn",
-      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/0-0-0feat.jpg"
-    },
-    {
-      "region": "Таиланд",
-      "source": "Khaosod English",
-      "title": "Stranger Things star Joseph Quinn visits Thailand with friends",
-      "link": "https://www.khaosodenglish.com/life/2026/12/30/stranger-things-star-joseph-quinn-visits-thailand-with-friends/",
-      "date": "Wed, 30 Dec 2026",
-      "description": "Internationally acclaimed actor Joseph Quinn, best known for his roles as Eddie Munson in the hit series Stranger Things, Johnny S",
-      "image": "https://www.khaosodenglish.com/wp-content/uploads/2026/12/Stranger-Things-star-Joseph-Quinn-visits-Thailand-with-friends.jpg"
+      "description": "",
+      "image": "https://icdn.lenta.ru/images/2026/12/30/14/20261230144714994/pic_298beae9f7b5f73f0ab9c2654873a66f.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "В саду «Эрмитаж» устроят бесплатный праздник с ледовым шоу в Новый год",
-      "link": "https://lenta.ru/news/2026/12/30/v-sadu-ermitazh-ustroyat-besplatnyy-prazdnik-s-ledovym-shou-v-novyy-god/",
+      "title": "55-летняя Нонна Гришаева раскрыла правду о пластике",
+      "link": "https://lenta.ru/news/2026/12/30/55-letnyaya-nonna-grishaeva-raskryla-pravdu-o-plastike/",
       "date": "Wed, 30 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/30/12/20261230125445183/pic_0aa3ccf03c9068a5976ba280e62ca75b.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/29/20/20261229204148850/pic_199ad411fa408830f1099a0b354da344.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Путин обратился к Алиеву",
-      "link": "https://lenta.ru/news/2026/12/30/putin-obratilsya-k-alievu/",
+      "title": "Рублю предрекли ослабление в новом году",
+      "link": "https://lenta.ru/news/2026/12/30/rublyu-predrekli-oslablenie-v-novom-godu/",
       "date": "Wed, 30 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/30/12/20261230125250008/pic_956f792a80a68e290451e28fe105745e.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/30/14/20261230144128413/pic_f7923a6842d24b481632f4b80c59ca6c.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Пентагон задумал серьезные перемены после анализа ситуации на Украине",
-      "link": "https://lenta.ru/news/2026/12/30/pentagon-zadumal-serieznye-peremeny-posle-analiza-situatsii-na-ukraine/",
+      "title": "На запад Украины из Польши залетели загадочные шары",
+      "link": "https://lenta.ru/news/2026/12/30/na-zapad-ukrainy-iz-polshi-zaleteli-zagadochnye-shary/",
       "date": "Wed, 30 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/30/12/20261230125152845/pic_af108197132a5f860a7f1603dde90cc8.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/30/14/20261230144436750/pic_7925433b7fa1bbd83a60bc557007580a.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "В Госдуме высказались об идее отдыхать в новогодние праздники только до 2 января",
-      "link": "https://lenta.ru/news/2026/12/30/v-gosdume-vyskazalis-ob-idee-otdyhat-v-novogodnie-prazdniki-tolko-do-2-yanvarya/",
+      "title": "Вор в законе и его подельник придумали бизнесмену долг и угрожали его семье",
+      "link": "https://lenta.ru/news/2026/12/30/vor-v-zakone-i-ego-podelnik-pridumali-biznesmenu-dolg-i-ugrozhali-ego-semie/",
       "date": "Wed, 30 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/30/12/20261230124647445/pic_481b0179bae0520d08601fa5c8358164.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/30/14/20261230142321093/pic_734d91a083ec880a5114272f93e50dbf.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "В замерзающую Дудинку доставили десятки тонн грузов",
-      "link": "https://lenta.ru/news/2026/12/30/v-zamerzayuschuyu-dudinku-dostavili-desyatki-tonn-gruzov/",
+      "title": "Белоусов прибыл на полигон Московского военного округа",
+      "link": "https://lenta.ru/news/2026/12/30/belousov-pribyl-na-poligon-moskovskogo-voennogo-okruga/",
       "date": "Wed, 30 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/30/12/20261230124010354/pic_9a93db9d1093470e99a8e52cf0653a4c.jpg"
-    },
-    {
-      "region": "Россия",
-      "source": "Лента.ру",
-      "title": "Вера Полозкова показала внешность отметившего 12-летие сына",
-      "link": "https://lenta.ru/news/2026/12/30/vera-polozkova-pokazala-vneshnost-otmetivshego-12-letie-syna/",
-      "date": "Wed, 30 Dec 2026",
-      "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/30/12/20261230120702537/pic_3acfda8ffcd39ec582e8fc4832d7fa63.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/30/14/20261230144542842/pic_a1504f0639335b671d05607d47453192.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "Эксперт объяснил, почему россиянам ограничат число банковских карт",
-      "link": "https://www.amic.ru/news/ekspert-obyasnil-pochemu-rossiyanam-ogranichat-chislo-bankovskih-kart-599854",
+      "title": "Сексолог назвал неожиданную деталь, которая раздражает мужчин в женщинах",
+      "link": "https://www.amic.ru/news/seksolog-nazval-neozhidannuyu-detal-kotoraya-razdrazhaet-muzhchin-v-zhenschinah-599855",
       "date": "Wed, 30 Dec 2026",
-      "description": "Уже выданные карты продолжат работать, даже если их больше 20, — закрывать их не нужно",
-      "image": "https://www.amic.ru/images/news/news/555232_size2.jpg"
+      "description": "В список вошли длинные ногти и откровенные наряды",
+      "image": "https://www.amic.ru/images/news/news/572196_size2.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "Медик назвал способы восстановления организма после новогодней ночи",
-      "link": "https://www.amic.ru/news/medik-nazval-sposoby-vosstanovleniya-organizma-posle-novogodney-nochi-599846",
+      "title": "Игра на выпивание. Как можно и нельзя употреблять алкоголь, чтобы пережить Новый год",
+      "link": "https://www.amic.ru/news/igra-na-vypivanie-kak-mozhno-i-nelzya-upotreblyat-alkogol-chtoby-perezhit-novyy-god-599856",
       "date": "Wed, 30 Dec 2026",
-      "description": "В утренние часы 1 января оптимально употреблять воду, разделяя ее на небольшие порции, а в качестве завтрака отдать предпочтение к",
-      "image": "https://www.amic.ru/images/news/news/598945_size2.jpg"
+      "description": "Более половины россиян на новогодних праздниках пьют неправильно. Рассказываем об ошибках",
+      "image": "https://www.amic.ru/images/news/news/535854_size2.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "Холод и красота. Барнаул примерил \"наряд из инея\" в канун Нового года",
-      "link": "https://www.amic.ru/news/barnaul-naryadilsya-v-naryad-iz-ineya-v-kanun-novogo-goda-599850",
+      "title": "В Барнауле спасли 17 человек во время крупного пожара",
+      "link": "https://www.amic.ru/news/v-barnaule-spasli-17-chelovek-vo-vremya-krupnogo-pozhara-599858",
       "date": "Wed, 30 Dec 2026",
-      "description": "На ветках елок в городе висят праздничные игрушки",
-      "image": "https://www.amic.ru/images/news/news/599850_size2.jpg"
+      "description": "Площадь возгорания составила 200 кв. метров",
+      "image": "https://www.amic.ru/images/news/news/599858_size2.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "Банки накажут за превышение порога подозрительных операций через СБП",
-      "link": "https://www.amic.ru/news/banki-nakazhut-za-prevyshenie-poroga-podozritelnyh-operaciy-cherez-sbp-599845",
+      "title": "Эндокринолог предупредила водителей о подвохе безалкогольного шампанского",
+      "link": "https://www.amic.ru/news/endokrinolog-predupredila-voditeley-o-podvohe-bezalkogolnogo-shampanskogo-599851",
       "date": "Wed, 30 Dec 2026",
-      "description": "Механизм предусматривает шкалу пороговых значений по количеству неправомерных операций; аналогичная система уже два года работает ",
-      "image": "https://www.amic.ru/images/news/news/556171_size2.jpg"
+      "description": "Употребление полной бутылки безалкогольного шампанского (объем — 750 мл, крепость — 0,5 %) приведет к попаданию в организм примерн",
+      "image": "https://www.amic.ru/images/news/news/579507_size2.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "В России придумали, как обезопасить лесные пикники",
-      "link": "https://www.amic.ru/news/v-rossii-pridumali-kak-obezopasit-lesnye-pikniki-599843",
+      "title": "Праздник без чувства вины: как составить легкое новогоднее меню",
+      "link": "https://www.amic.ru/news/prazdnik-bez-chuvstva-viny-kak-sostavit-legkoe-novogodnee-menyu-599848",
       "date": "Wed, 30 Dec 2026",
-      "description": "Регионам следует уделить пристальное внимание формированию туристических маршрутов или обустройству особых зон",
-      "image": "https://www.amic.ru/images/news/news/581950_size2.jpg"
+      "description": "Оливье совсем не обязательно убирать со стола — можно заменить половину майонеза на 10-процентную сметану или йогурт",
+      "image": "https://www.amic.ru/images/news/news/593195_size2.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "За что можно \"поймать\" штраф в Новый год и правда ли, что на Алтае нельзя шуметь и пускать салют в ночь на 1 января?",
-      "link": "https://www.amic.ru/news/mozhno-li-zapuskat-feyerverki-v-novogodnyuyu-noch-i-shumet-zhitelyam-altayskogo-kraya-515866",
+      "title": "В Кыргызстане расследуют дело о \"суррогатных\" детях, которых могли продавать за границей",
+      "link": "https://www.amic.ru/news/v-kyrgyzstane-rassleduyut-delo-o-surrogatnyh-detyah-kotoryh-mogli-prodavat-za-granicey-599847",
       "date": "Wed, 30 Dec 2026",
-      "description": "Разбираемся, за что могут оштрафовать в новогоднюю ночь и как этого избежать",
-      "image": "https://www.amic.ru/images/news/news/515866_size2.jpg"
+      "description": "В республике нашли 32 таких младенца",
+      "image": "https://www.amic.ru/images/news/news/538485_size2.jpg"
     }
   ]
 }
