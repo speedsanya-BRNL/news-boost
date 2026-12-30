@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30 05:01",
+  "updated": "2026-12-30 07:01",
   "categories": [
     "Мир",
     "Европа",
@@ -15,8 +15,8 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "В семи российских аэропортах отменили ограничения",
-      "link": "https://tass.ru/ekonomika/28465641",
+      "title": "Пошлины на зерновой кофе из недружественных стран вырастут до 25%",
+      "link": "https://tass.ru/ekonomika/28465765",
       "date": "Wed, 30 Dec 2026",
       "description": "",
       "image": ""
@@ -24,46 +24,46 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "В ДНР выросла доля пищепрома и машиностроения среди обрабатывающих производств",
-      "link": "https://tass.ru/ekonomika/28465637",
+      "title": "На Камчатке объявили лавинную опасность в шести округах",
+      "link": "https://tass.ru/obschestvo/28465759",
       "date": "Wed, 30 Dec 2026",
-      "description": "",
+      "description": "Опасность также объявлена и на территориях Кроноцкого заповедника и Ключевской группы вулканов",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "ТАСС: над Кубой частично возобновился транзит самолетов",
-      "link": "https://tass.ru/ekonomika/28465635",
+      "title": "Эксперт Батакки назвал истинную цель США на Кубе",
+      "link": "https://tass.ru/mezhdunarodnaya-panorama/28465763",
       "date": "Wed, 30 Dec 2026",
-      "description": "При этом введенные ранее ограничения полетов над некоторыми районами острова пока продолжают действовать, сообщил источник в авиад",
+      "description": "Вашингтон хочет получить контроль над запасами кобальта и никеля на острове, считает главный редактор журнала Rivista Italiana Dif",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "В ЛНР с начала года водителям назначили штрафов на сумму более 280 млн рублей",
-      "link": "https://tass.ru/obschestvo/28465629",
+      "title": "Авиакомпания Viva планирует возобновить полеты на Кубу со 2 января",
+      "link": "https://tass.ru/ekonomika/28465761",
       "date": "Wed, 30 Dec 2026",
-      "description": "",
+      "description": "Речь идет о рейсах между городами Канкун, Монтеррей, Мерида, Мехико и Гаваной и Камагуэем",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Умер экс-начальник Центрального управления ракетного топлива и горючего МО",
-      "link": "https://tass.ru/armiya-i-opk/28465631",
+      "title": "Политик Мема считает, что расширение НАТО может привести к ядерной эскалации",
+      "link": "https://tass.ru/mezhdunarodnaya-panorama/28465755",
       "date": "Wed, 30 Dec 2026",
-      "description": "Геннадий Очеретин был награжден орденом \"За военные заслуги\", орденом Почета и медалью ордена \"За заслуги перед Отечеством\" II сте",
+      "description": "Возвращение альянса к границам 1997 года является подходящим решением для достижения прочного мира в Европе, заявил член финской н",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "В США после столкновения на взлетно-посадочной полосе загорелись два F-16",
-      "link": "https://tass.ru/proisshestviya/28465627",
+      "title": "В аэропорту Геленджика ввели дополнительные ограничения",
+      "link": "https://tass.ru/ekonomika/28465757",
       "date": "Wed, 30 Dec 2026",
-      "description": "Пилоты эвакуировались, сообщили в пресс-службе ВВС Соединенных Штатов",
+      "description": "Они необходимы для обеспечения безопасности полетов",
       "image": ""
     },
     {
@@ -177,6 +177,15 @@
     {
       "region": "США",
       "source": "NPR News",
+      "title": "Report says New Jersey organ transplant organization&apos;s practices put patients at risk",
+      "link": "https://www.npr.org/2026/12/29/nx-s1-6095295/report-says-new-jersey-organ-transplant-organizations-practices-put-patients-at-risk",
+      "date": "Tue, 29 Dec 2026",
+      "description": "According to a new congressional report, an organ procurement organization in New Jersey and a hospital in New York have engaged i",
+      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6095295"
+    },
+    {
+      "region": "США",
+      "source": "NPR News",
       "title": "Life goes on in Havana the day after",
       "link": "https://www.npr.org/sections/the-picture-show/2026/12/29/g-s1-161590/life-havana-day-after-cuba-us-strikes",
       "date": "Tue, 29 Dec 2026",
@@ -220,13 +229,22 @@
       "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6094020"
     },
     {
-      "region": "США",
-      "source": "NPR News",
-      "title": "U.S. strikes on Cuba send ripples abroad. And, the science of keeping crime down",
-      "link": "https://www.npr.org/2026/12/29/g-s1-161482/up-first-newsletter-trump-cuba-reactions-crime-numbers-ice-doctors-moral-code",
-      "date": "Tue, 29 Dec 2026",
-      "description": "Trump defended the strikes on Cuba as Havana vowed defiance and Cuban Americans expressed mixed reactions. And, U.S. crime is down",
-      "image": "undefined"
+      "region": "Азия",
+      "source": "Straits Times",
+      "title": "North Korea stole record $9.1 billion in cryptocurrency in 2026: Seoul",
+      "link": "https://www.straitstimes.com/asia/east-asia/north-korea-stole-record-9-1-billion-in-cryptocurrency-in-2026-seoul",
+      "date": "Wed, 30 Dec 2026",
+      "description": "Increasing use of AI in both cyberattacks and cyberdefence will heighten the risk of large-scale, cascading damage.",
+      "image": ""
+    },
+    {
+      "region": "Азия",
+      "source": "Straits Times",
+      "title": "North Korea’s Kim condemns US attack on Cuba as ‘gravest form of violation of sovereignty’",
+      "link": "https://www.straitstimes.com/asia/east-asia/north-koreas-kim-condemns-us-attack-on-cuba-as-gravest-form-of-violation-of-sovereignty",
+      "date": "Wed, 30 Dec 2026",
+      "description": "Kim said he still had “excellent personal relations” with Trump, even as he condemned the US attack on Cuba.",
+      "image": ""
     },
     {
       "region": "Азия",
@@ -262,24 +280,6 @@
       "link": "https://www.straitstimes.com/asia/south-asia/india-rejects-bangladesh-criticism-over-hasinas-border-appearance",
       "date": "Tue, 29 Dec 2026",
       "description": "Dhaka had accused New Delhi of facilitating a “carefully staged” event.",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Straits Times",
-      "title": "India’s SpiceJet extends flight suspension for third time as it scrambles for cash, say sources",
-      "link": "https://www.straitstimes.com/asia/south-asia/indias-spicejet-extends-flight-suspension-for-third-time-as-it-scrambles-for-cash-sources-say",
-      "date": "Tue, 29 Dec 2026",
-      "description": "This comes as staff demand unpaid wages, lessors seek to take back planes and banks remain reluctant to lend to the airline.",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Straits Times",
-      "title": "Hasina’s comeback bid pressures Bangladesh’s ruling party to contain unrest without repression",
-      "link": "https://www.straitstimes.com/asia/south-asia/hasinas-comeback-bid-pressures-bangladeshs-ruling-party-to-contain-unrest-without-repression",
-      "date": "Tue, 29 Dec 2026",
-      "description": "After a failed Dec 28 border crossing, the ousted leader could try again in January amid fresh clashes.",
       "image": ""
     },
     {
@@ -339,6 +339,15 @@
     {
       "region": "Таиланд",
       "source": "The Thaiger",
+      "title": "Thailand weather today, 30 December: thundershowers in 7 provinces",
+      "link": "https://thethaiger.com/hot-news/weather/thailand-weather-today-30-december-2026",
+      "date": "Tue, 29 Dec 2026",
+      "description": "TMD's bulletin of 30 December 2026 expects thundershowers in 7 provinces. Bangkok: morning cool weather with fog. 1-2 °c rise in t",
+      "image": "https://thethaiger.com/wp-content/uploads/2026/09/weather-today-storm.jpg"
+    },
+    {
+      "region": "Таиланд",
+      "source": "The Thaiger",
       "title": "Chiang Rai flower festival opens with tulips and 10 nights of live music",
       "link": "https://thethaiger.com/guides/best-of/lifestyle/chiang-rai-flower-festival",
       "date": "Tue, 29 Dec 2026",
@@ -380,15 +389,6 @@
       "date": "Tue, 29 Dec 2026",
       "description": "Kirsty Curtis says her husband of 10 years left for 'work in Scotland' and then married a Thai woman 21 years his junior. He recei",
       "image": "https://thethaiger.com/wp-content/uploads/2026/12/Thaiger-News-Cover-Picture-with-Template-2026-12-29T170133.463.jpg"
-    },
-    {
-      "region": "Таиланд",
-      "source": "The Thaiger",
-      "title": "Free parking at five Thai airports for New Year 2027",
-      "link": "https://thethaiger.com/news/national/free-parking-at-five-thai-airports-for-new-year-2027",
-      "date": "Tue, 29 Dec 2026",
-      "description": "Four AOT airports open free New Year car parks on December 31 until the end of January 3, and Chiang Mai's free parking has been o",
-      "image": "https://thethaiger.com/wp-content/uploads/2026/12/free-airport-parking-1.jpg"
     },
     {
       "region": "Таиланд",
@@ -438,56 +438,101 @@
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "В Лондоне опровергли слухи о желании премьера избавиться от кота Ларри",
-      "link": "https://lenta.ru/news/2026/12/29/v-londone-oprovergli-sluhi-o-zhelanii-premiera-izbavitsya-ot-kota-larri/",
+      "title": "Раскрыта истинная цель атаки США на Кубу",
+      "link": "https://lenta.ru/news/2026/12/30/raskryta-istinnaya-tsel-ataki-ssha-na-kubu/",
       "date": "Wed, 30 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/30/00/20261230005244824/pic_4e4a7477ac8c53e0dfd98d056cd0376e.jpg"
+      "image": "https://icdn.lenta.ru/assets/webpack/images/lenta_og.8735b949.png"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "«Норникель» возьмет под управление коммунальные системы Дудинки",
-      "link": "https://lenta.ru/news/2026/12/30/nornikel-vozmet-pod-upravlenie-kommunalnye-sistemy-dudinki/",
+      "title": "Лавров заявил о посягательствах США на интересы России",
+      "link": "https://lenta.ru/news/2026/12/30/lavrov-zayavil-o-posyagatelstvah-ssha-na-interesy-rossii/",
       "date": "Wed, 30 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/30/00/20261230004156144/pic_62639430933e4b0edaf479f750f785ca.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/30/02/20261230025020747/pic_dd02397936cd9354287cef2657fec27f.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Российский «Корнет» с принципом «выстрелил и забыл» заметили в Ираке",
-      "link": "https://lenta.ru/news/2026/12/30/rossiyskiy-kornet-s-printsipom-vystrelil-i-zabyl-zametili-v-irake/",
+      "title": "Военкор рассказал о серьезных итогах СВО за год",
+      "link": "https://lenta.ru/news/2026/12/30/voenkor-rasskazal-o-serieznyh-itogah-svo-za-god/",
       "date": "Wed, 30 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/29/14/20261229140625867/pic_b0a9803ca65939b4c1064f3a9a1229db.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/30/01/20261230015849502/pic_f378d8933188670d1eb07200f1edf4e2.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Полицейские нагрянули на оргию и поймали 50 свингеров",
-      "link": "https://lenta.ru/news/2026/12/30/politseyskie-nagryanuli-na-orgiyu-i-poymali-50-svingerov/",
+      "title": "Странная находка на австралийском пляже позабавила пользователей",
+      "link": "https://lenta.ru/news/2026/12/30/strannaya-nahodka-na-avstraliyskom-plyazhe-pozabavila-polzovateley-seti/",
       "date": "Wed, 30 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/29/16/20261229163103818/pic_ec30f528617dfd1e677be65f3b467419.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/29/17/20261229170501541/pic_507187f2db32acc3b5a85bb44278226d.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "В Польше разозлились на нового посла Украины",
-      "link": "https://lenta.ru/news/2026/12/30/v-polshe-razozlilis-na-novogo-posla-ukrainy/",
+      "title": "Лавров ответил на вопрос о назначении нового посла в США",
+      "link": "https://lenta.ru/news/2026/12/30/lavrov/",
       "date": "Wed, 30 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/30/00/20261230003212685/pic_2763ccfba5ae3b23396a8ee3be3e0180.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/30/02/20261230023310078/pic_faf7737d51ea00b6a9c0d4cbb4f0fefa.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "В МИД России пообещали жесткий ответ в случае провокаций в Приднестровье",
-      "link": "https://lenta.ru/news/2026/12/30/v-mid-rossii-poobeschali-zhestkiy-otvet-v-sluchae-provokatsiy-v-pridnestrovie/",
+      "title": "В Киеве узнали о снятом запрете на ликвидацию Зеленского. Грозит ли украинскому лидеру физическое устранение?",
+      "link": "https://lenta.ru/news/2026/12/30/long-ustranenie/",
       "date": "Wed, 30 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/30/00/20261230002400971/pic_a95e039c442365860c26cce9a03f7c0f.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/30/02/20261230022454402/pic_f48739181769f469d8226faa68ab3afa.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "Новогоднее настроение включено. Как сверкает праздничный Барнаул",
+      "link": "https://www.amic.ru/news/novogodnee-nastroenie-vklyucheno-kak-sverkaet-prazdnichnyy-barnaul-599740",
+      "date": "Wed, 30 Dec 2026",
+      "description": "Совсем скоро календарь перевернется, и мы встретим 2027 год",
+      "image": "https://www.amic.ru/images/news/news/599740_size2.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "Елка не радует, а дедлайны горят. Советы психолога, как создать новогоднее настроение",
+      "link": "https://www.amic.ru/news/elka-ne-raduet-a-dedlayny-goryat-sovety-psihologa-kak-sozdat-novogodnee-nastroenie-599390",
+      "date": "Wed, 30 Dec 2026",
+      "description": "Эксперт рассказала, как переключиться с рабочих задач на праздник, даже если сил уже ни на что нет",
+      "image": "https://www.amic.ru/images/news/news/599390_size2.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "Без нервов и спешки. Астрологический прогноз для каждого знака зодиака на 30 декабря",
+      "link": "https://www.amic.ru/news/bez-nervov-i-speshki-astrologicheskiy-prognoz-dlya-kazhdogo-znaka-zodiaka-na-30-dekabrya-599706",
+      "date": "Wed, 30 Dec 2026",
+      "description": "Стоит придерживаться размеренного темпа, а не гнаться за каждой задачей",
+      "image": "https://www.amic.ru/images/news/news/599706_size2.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "Играть, гулять и долго не спать. Как алтайские депутаты проведут новогоднюю ночь",
+      "link": "https://www.amic.ru/news/igrat-gulyat-i-dolgo-ne-spat-kak-altayskie-deputaty-provedut-novogodnyuyu-noch-599756",
+      "date": "Wed, 30 Dec 2026",
+      "description": "Почти все опрощенные будут отмечать праздник в кругу семьи",
+      "image": "https://www.amic.ru/images/news/news/599756_size2.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "Мороз и ветер до 13 м/с. Какая погода ждет жителей Алтайского края 30 декабря",
+      "link": "https://www.amic.ru/news/moroz-i-veter-do-13-ms-kakaya-pogoda-zhdet-zhiteley-altayskogo-kraya-30-dekabrya-599798",
+      "date": "Wed, 30 Dec 2026",
+      "description": "В отдельных районах края возможны туман и изморозь в утренние часы",
+      "image": "https://www.amic.ru/images/news/news/494247_size2.jpg"
     },
     {
       "region": "Барнаул",
@@ -497,51 +542,6 @@
       "date": "Tue, 29 Dec 2026",
       "description": "О главных событиях России и Алтайского края за 29 декабря",
       "image": "https://www.amic.ru/images/news/news/553739_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "Политолог рассказал, чем обернется конфликт на Кубе для диалога по Украине",
-      "link": "https://www.amic.ru/news/politolog-rasskazal-chem-obernetsya-konflikt-na-kube-dlya-dialoga-po-ukraine-599785",
-      "date": "Tue, 29 Dec 2026",
-      "description": "Американской стороне будет непросто выступать в роли посредника на фоне собственных военных ударов",
-      "image": "https://www.amic.ru/images/news/news/575325_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "Россиянам перечислили льготы и гарантии для одиноких родителей на 2027 год",
-      "link": "https://www.amic.ru/news/rossiyanam-perechislili-lgoty-i-garantii-dlya-odinokih-roditeley-na-2027-god-599781",
-      "date": "Tue, 29 Dec 2026",
-      "description": "Единственному родителю полагаются усиленные трудовые гарантии, а также право на получение единого пособия и двойного налогового вы",
-      "image": "https://www.amic.ru/images/news/news/555765_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "В Алтайском крае дроны помогли выявить более 100 ветеринарных нарушений",
-      "link": "https://www.amic.ru/news/v-altayskom-krae-drony-pomogli-vyyavit-bolee-100-veterinarnyh-narusheniy-599799",
-      "date": "Tue, 29 Dec 2026",
-      "description": "По итогам проведенных мероприятий Россельхознадзор объявил 90 предостережений о недопустимости нарушения обязательных требований",
-      "image": "https://www.amic.ru/images/news/news/589525_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "Андрей Турчак исполнил мечту мальчика о поездке на Черное море",
-      "link": "https://www.amic.ru/news/andrey-turchak-ispolnil-mechtu-malchika-o-poezdke-na-chernoe-more-599792",
-      "date": "Tue, 29 Dec 2026",
-      "description": "Помимо исполнения новогодней мечты, руководитель региона пообещал уделить внимание вопросам здоровья ребенка",
-      "image": "https://www.amic.ru/images/news/news/599792_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "Нутрициолог рассказала, как встретить Новый год без вреда для фигуры",
-      "link": "https://www.amic.ru/news/nutriciolog-rasskazala-kak-vstretit-novyy-god-bez-vreda-dlya-figury-599783",
-      "date": "Tue, 29 Dec 2026",
-      "description": "Как отметила эксперт, главное — получить удовольствие от праздничного ужина и избежать переедания",
-      "image": "https://www.amic.ru/images/news/news/554166_size2.jpg"
     }
   ]
 }
