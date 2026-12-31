@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31 19:01",
+  "updated": "2026-12-31 21:01",
   "categories": [
     "Мир",
     "Европа",
@@ -15,65 +15,74 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Bild: жители ФРГ остались недовольны новогодним обращением Мерца",
-      "link": "https://tass.ru/obschestvo/28469855",
+      "title": "В Дудинке в 81 из 126 домов восстановили все коммунальные услуги",
+      "link": "https://tass.ru/obschestvo/28470011",
       "date": "Thu, 31 Dec 2026",
-      "description": "Канцлер Германии не затронул действительно волнующие их темы, пишет газета",
+      "description": "За ночь их получили еще четыре дома",
+      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20261231/9696789.jpg"
+    },
+    {
+      "region": "Мир",
+      "source": "ТАСС",
+      "title": "В Литве государственный фонд соцстрахования подвергся хакерской атаке",
+      "link": "https://tass.ru/mezhdunarodnaya-panorama/28470009",
+      "date": "Thu, 31 Dec 2026",
+      "description": "Несанкционированное подключение, как сообщил фонд, было осуществлено с IP-адреса, зарегистрированного в Эстонии",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Захара Краснова назначили министром защиты объектов Нижегородской области",
-      "link": "https://tass.ru/obschestvo/28469851",
+      "title": "Почти 400 ветеранов СВО из ЛНР оздоровились в центрах СФР в 2026 году",
+      "link": "https://tass.ru/obschestvo/28469723",
       "date": "Thu, 31 Dec 2026",
-      "description": "С июня 2026 года он работал заместителем министра",
+      "description": "Программа по работе с ветеранами спецоперации продолжится и в 2027 году",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Си Цзиньпин: встреча лидеров КНР, РФ и США в Шэньчжэне помогла стабильности",
-      "link": "https://tass.ru/mezhdunarodnaya-panorama/28469849",
+      "title": "Сестра Ким Чен Ына поздравила Захарову с Новым годом",
+      "link": "https://tass.ru/obschestvo/28470005",
       "date": "Thu, 31 Dec 2026",
-      "description": "Как уточнил председатель КНР, Пекин изложил свою позицию по ключевым вопросам повестки в таких многосторонних форматах, как Шанхай",
-      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20250622/8306565.jpg"
-    },
-    {
-      "region": "Мир",
-      "source": "ТАСС",
-      "title": "В \"Самокате\" опровергли данные о массовых обращениях из-за икры \"Меридиан\"",
-      "link": "https://tass.ru/ekonomika/28469847",
-      "date": "Thu, 31 Dec 2026",
-      "description": "В онлайн-ретейлере в рамках контроля качества обратили внимание на конкретную партию продукта в одном из дарксторов и инициировали",
+      "description": "По поручению Пхеньяна посол КНДР Син Хон Чхоль доставил новогоднее поздравление",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Billionaires Africa: миллиардера из Мексики обманул мошенник с Украины",
-      "link": "https://tass.ru/obschestvo/28469843",
+      "title": "Посол РФ: Москва выступает за взаимоуважительный диалог с Кишиневом",
+      "link": "https://tass.ru/politika/28469999",
       "date": "Thu, 31 Dec 2026",
-      "description": "Злоумышленники похитили у Рикардо Салинаса Плиего $450 млн под видом банкиров семьи Астор",
+      "description": "Россия будет и дальше делать все возможное для сохранения мира и стабильности на обоих берегах Днестра, заявил Олег Озеров",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Вопрос о возвращении тела Шарифьянова может решиться в течение недели",
-      "link": "https://tass.ru/sport/28469841",
+      "title": "Экономист Барбалат: совокупный долг Молдавии достиг 202% ВВП",
+      "link": "https://tass.ru/mezhdunarodnaya-panorama/28469997",
       "date": "Thu, 31 Dec 2026",
-      "description": "Бывший хоккеист скончался от сердечного приступа в Гонконге",
-      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20261231/9696549.jpg"
+      "description": "В пересчете на одного жителя долг страны составляет около $17,5 тыс., рассказал специалист",
+      "image": ""
     },
     {
       "region": "Мир",
       "source": "BBC World",
-      "title": "At least 28 dead and dozens missing after avalanche buries Kashmir village",
+      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
       "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
       "date": "Thu, 31 Dec 2026",
-      "description": "At least 28 people have been killed and more than 60 missing after a massive avalanche struck a remote Kashmir valley.",
+      "description": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c89f/live/504ecea0-04f4-11f2-b114-f7f97bf34b2c.jpg"
+    },
+    {
+      "region": "Мир",
+      "source": "BBC World",
+      "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+      "link": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+      "date": "Thu, 31 Dec 2026",
+      "description": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wedne",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a4f0/live/76616030-0512-11f2-857b-116d6e26972c.jpg"
     },
     {
       "region": "Мир",
@@ -87,6 +96,15 @@
     {
       "region": "Мир",
       "source": "BBC World",
+      "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+      "link": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+      "date": "Thu, 31 Dec 2026",
+      "description": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a0da/live/427797e0-0516-11f2-83aa-1be806eb3ef7.jpg"
+    },
+    {
+      "region": "Мир",
+      "source": "BBC World",
       "title": "Trump signs legislation to ban Chinese cars from US market",
       "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
       "date": "Thu, 31 Dec 2026",
@@ -96,29 +114,11 @@
     {
       "region": "Мир",
       "source": "BBC World",
-      "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
-      "link": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
-      "date": "Thu, 31 Dec 2026",
-      "description": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9d9f/live/ecc483a0-04ff-11f2-857b-116d6e26972c.jpg"
-    },
-    {
-      "region": "Мир",
-      "source": "BBC World",
       "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
       "link": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss",
       "date": "Thu, 31 Dec 2026",
       "description": "The commission is the first state-level legislative inquiry of its kind, and was scathing of past failures by law enforcement rela",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1a84/live/c75d7ee0-04e2-11f2-8a76-153b45d63ab9.jpg"
-    },
-    {
-      "region": "Мир",
-      "source": "BBC World",
-      "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
-      "link": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss",
-      "date": "Thu, 31 Dec 2026",
-      "description": "The vehicle had been travelling to Georgia for new year's celebrations before it plunged 50m down a slope.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4bdb/live/096f76c0-0502-11f2-b462-6bbda1ac84cb.jpg"
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4f63/live/00411a80-0517-11f2-b462-6bbda1ac84cb.jpg"
     },
     {
       "region": "Европа",
@@ -177,6 +177,15 @@
     {
       "region": "США",
       "source": "NPR News",
+      "title": "California storm disrupts New Year&apos;s plans. And, missed chances to investigate Epstein",
+      "link": "https://www.npr.org/2026/12/31/g-s1-161838/up-first-newsletter-ukraine-russia-california-storm-jeffrey-epstein-google-hacker",
+      "date": "Thu, 31 Dec 2026",
+      "description": "A powerful storm is upending New Year&apos;s plans across California. And, a new report from New Mexico reveals how Jeffrey Epstei",
+      "image": "undefined"
+    },
+    {
+      "region": "США",
+      "source": "NPR News",
       "title": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
       "link": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir",
       "date": "Thu, 31 Dec 2026",
@@ -220,13 +229,22 @@
       "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6090545"
     },
     {
-      "region": "США",
-      "source": "NPR News",
-      "title": "Institutional failure allowed for Epstein abuse at New Mexico ranch, new report shows",
-      "link": "https://www.npr.org/2026/12/30/nx-s1-6096529/epstein-new-mexico-zorro-ranch",
-      "date": "Wed, 30 Dec 2026",
-      "description": "A state commission said convicted sex offender Jeffrey Epstein&apos;s home in New Mexico did not originally face the same legal sc",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x1687+0+0/resize/3000x1687!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F22%2F93%2F8783aebe4b69a11d496059e1ea0a%2Fgettyimages-2265020854.jpg"
+      "region": "Азия",
+      "source": "Straits Times",
+      "title": "Deadly avalanches in the Himalayas",
+      "link": "https://www.straitstimes.com/asia/deadly-avalanches-in-the-himalayas",
+      "date": "Thu, 31 Dec 2026",
+      "description": "Dec 31 - At least 65 people have died and many remain missing after an avalanche struck Indian Kashmir's GG Sheikh village followi",
+      "image": ""
+    },
+    {
+      "region": "Азия",
+      "source": "Straits Times",
+      "title": "Xi says ‘historic’ meeting with Trump, Putin positive for global stability",
+      "link": "https://www.straitstimes.com/asia/east-asia/xi-says-historic-meeting-with-trump-putin-positive-for-global-stability",
+      "date": "Thu, 31 Dec 2026",
+      "description": "The three leaders had pledged UN reform and lower nuclear risks.",
+      "image": ""
     },
     {
       "region": "Азия",
@@ -252,7 +270,7 @@
       "title": "Xi says China attains year's major economic goals, expects growth of about 4.6%",
       "link": "https://www.straitstimes.com/asia/xi-says-china-attains-years-major-economic-goals-expects-growth-of-about-4-6",
       "date": "Thu, 31 Dec 2026",
-      "description": "BEIJING, Dec 31 - China has successfully completed its main goals and tasks for economic and social development in 2026, President",
+      "description": "BEIJING, Dec 31 - China has met its main economic and social development goals in 2026, with growth expected at around 4.6%, Presi",
       "image": ""
     },
     {
@@ -262,24 +280,6 @@
       "link": "https://www.straitstimes.com/asia/east-asia/south-korea-considers-cybersecurity-agency-amid-hacking-wave",
       "date": "Thu, 31 Dec 2026",
       "description": "Cybersecurity responsibilities are currently divided among several ministries and agencies.",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Straits Times",
-      "title": "Malaysia’s Immigration Department dismantles 46 syndicates, collects $1.56 billion in 2026",
-      "link": "https://www.straitstimes.com/asia/se-asia/malaysias-immigration-department-dismantles-46-syndicates-collects-1-56-billion-in-2026",
-      "date": "Thu, 31 Dec 2026",
-      "description": "The department said 13,000 enforcement operations were conducted in the year.",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Straits Times",
-      "title": "Trump signs legislation to ban Chinese cars through at least 2042",
-      "link": "https://www.straitstimes.com/asia/trump-signs-legislation-to-ban-chinese-cars-through-at-least-2042",
-      "date": "Thu, 31 Dec 2026",
-      "description": "Dec 30 - President Donald Trump signed legislation on Wednesday to ban Chinese cars through at least 2042 after US lawmakers sound",
       "image": ""
     },
     {
@@ -348,16 +348,16 @@
     {
       "region": "Таиланд",
       "source": "The Thaiger",
-      "title": "centralwOrld countdown live stream: Channel 3HD from 10pm, YouTube from 5.30pm",
+      "title": "centralwOrld countdown live stream: YouTube from 5.30pm",
       "link": "https://thethaiger.com/news/bangkok/centralworld-countdown-2027-live-stream-channels-times",
       "date": "Thu, 31 Dec 2026",
-      "description": "The centralwOrld countdown is on Channel 3HD tonight from 10pm to 12.30am. The mall&#8217;s own YouTube and Facebook feeds start f",
+      "description": "The centralwOrld countdown is on Channel 3HD tonight from 10pm to 12.30am. The mall’s own YouTube and Facebook feeds start four an",
       "image": "https://thethaiger.com/wp-content/uploads/2026/12/centralworld-countdown-2027-live-cover.jpg"
     },
     {
       "region": "Таиланд",
       "source": "The Thaiger",
-      "title": "ICONSIAM countdown live stream: four TV channels from 11pm, online from 5pm",
+      "title": "ICONSIAM countdown live stream: online from 5pm",
       "link": "https://thethaiger.com/news/bangkok/iconsiam-countdown-2027-live-stream-tv-channels-times",
       "date": "Thu, 31 Dec 2026",
       "description": "The ICONSIAM countdown goes out live on four Thai television channels tonight. Thairath TV, one31, GMM25 and TNN16 all carry it fr",
@@ -438,110 +438,110 @@
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Стала известна потраченная россиянами перед Новым годом сумма на препараты для ЖКТ",
-      "link": "https://lenta.ru/news/2026/12/31/preparaty/",
+      "title": "В европейской стране расправились с девятилетней девочкой на почве расовой ненависти",
+      "link": "https://lenta.ru/news/2026/12/31/v-evropeyskoy-strane-ubili-tsyganskuyu-devochku-na-pochve-rasovoy-nenavisti/",
       "date": "Thu, 31 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/31/14/20261231142849004/pic_380c3230303540bc08a97fcfc0711610.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/31/16/20261231165601838/pic_2c0016ab6715c3e0ba2790edee60c03c.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Стало известно количество встреч Путина в 2026 году",
-      "link": "https://lenta.ru/news/2026/12/31/stalo-izvestno-kolichestvo-vstrech-putina-v-2026-godu/",
+      "title": "Застрявших в пещере Подарок спасли",
+      "link": "https://lenta.ru/news/2026/12/31/zastryavshih-v-peschere-podarok-spasli/",
       "date": "Thu, 31 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/31/14/20261231144800436/pic_cbffbc9f45f537972cbee11d0030a358.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/31/16/20261231164033795/pic_483f53fed29102ea4e14338835bcf2f0.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Названы причины ночной зубной боли",
-      "link": "https://lenta.ru/news/2026/12/31/nazvany-prichiny-nochnoy-boli-zubov/",
+      "title": "Третьяк назвал главное событие 2026 года в российском спорте",
+      "link": "https://lenta.ru/news/2026/12/31/tretyak-nazval-glavnoe-sobytie-2026-goda-v-rossiyskom-sporte/",
       "date": "Thu, 31 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/31/14/20261231143551700/pic_24e755d9b99eb2f617cf52dae0d4bd36.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/31/16/20261231161425257/pic_86281b4bbe936f29e4f0c6c80f54bd38.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Названы главные проблемы и размер убытков крупнейших аграриев Украины",
-      "link": "https://lenta.ru/news/2026/12/31/nazvany-glavnye-problemy-i-razmer-ubytkov-krupneyshih-agrariev-ukrainy/",
+      "title": "Немецкий политик в преддверии Нового года обратилась к соотечественникам из-за Мерца",
+      "link": "https://lenta.ru/news/2026/12/31/vagenkneht-obratilas-k-nemtsam-iz-za-mertsa/",
       "date": "Thu, 31 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/assets/webpack/images/lenta_og.8735b949.png"
+      "image": "https://icdn.lenta.ru/images/2026/12/31/15/20261231155530266/pic_1b84cc873226141016ea87ed0247ee1e.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "В регионе России зафиксировали морозы до минус 60 градусов",
-      "link": "https://lenta.ru/news/2026/12/31/v-regione-rossii-zafiksirovali-morozy-do-minus-60-gradusov/",
+      "title": "ФССР обжаловала недопуск экипажей саней-двоек",
+      "link": "https://lenta.ru/news/2026/12/31/fssr-obzhalovala-nedopusk-ekipazhey-saney-dvoek/",
       "date": "Thu, 31 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/31/14/20261231140510999/pic_f510201fc58aa54f2bfaa7e9f0a94376.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/31/16/20261231161101969/pic_0b7ab269f089b548e04d2208638cc67d.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Сменивший гражданство российский фигурист оценил уход сына Плющенко под флаг Азербайджана",
-      "link": "https://lenta.ru/news/2026/12/31/smenivshiy-grazhdanstvo-rossiyskiy-figurist-otsenil-uhod-syna-plyuschenko-pod-flag-azerbaydzhana/",
+      "title": "Инфантино выразил соболезнования в связи со смертью вратаря «Сантоса»",
+      "link": "https://lenta.ru/news/2026/12/31/infantino-vyrazil-soboleznovaniya-v-svyazi-so-smertyu-vratarya-santosa/",
       "date": "Thu, 31 Dec 2026",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/31/12/20261231125747562/pic_b60897b219481ec513980f7cb8900b40.jpg"
+      "image": "https://icdn.lenta.ru/images/2026/12/31/16/20261231160725233/pic_12dfe7e1f4421136ec0cbd8e427562d3.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "\"Он скучает по шуму дома\". Школьник из Новосибирской области борется с лейкозом",
-      "link": "https://www.amic.ru/news/on-skuchaet-po-shumu-doma-shkolnik-iz-novosibirskoy-oblasti-boretsya-s-leykozom-599895",
+      "title": "Фармацевт оценила риски самолечения при выборе препаратов",
+      "link": "https://www.amic.ru/news/farmacevt-ocenila-riski-samolecheniya-pri-vybore-preparatov-599892",
       "date": "Thu, 31 Dec 2026",
-      "description": "Мальчику диагностировали острый лейкоз — сейчас он в больнице, а семье нужно собрать 505 тысяч рублей на жизненно важный препарат",
-      "image": "https://www.amic.ru/images/news/news/599895_size2.jpg"
+      "description": "Использование комбинированных лекарств способно спровоцировать непреднамеренную передозировку активного компонента",
+      "image": "https://www.amic.ru/images/news/news/587845_size2.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "Антарктида оказалась в топе самых дорогих направлений для новогоднего отдыха россиян",
-      "link": "https://www.amic.ru/news/antarktida-okazalas-v-tope-samyh-dorogih-napravleniy-dlya-novogodnego-otdyha-rossiyan-599891",
+      "title": "Астроном рассказал о небесных событиях новогодней ночи",
+      "link": "https://www.amic.ru/news/astronom-rasskazal-o-nebesnyh-sobytiyah-novogodney-nochi-599887",
       "date": "Thu, 31 Dec 2026",
-      "description": "К числу самых затратных новогодних маршрутов россиян относятся дальние экзотические направления — Антарктида, Индия и Бразилия",
-      "image": "https://www.amic.ru/images/news/news/599891_size2.jpg"
+      "description": "В ночь с 31 декабря на 1 января на небе будут видны яркий Юпитер в созвездии Близнецов, Марс во Льве и убывающая Луна",
+      "image": "https://www.amic.ru/images/news/news/599093_size2.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "Прочитать и запомнить: первая помощь при алкогольном отравлении",
-      "link": "https://www.amic.ru/news/prochitat-i-zapomnit-pervaya-pomosch-pri-alkogolnom-otravlenii-378319",
+      "title": "Жителям Алтайского края рассказали, как изменятся их доходы в 2027 году",
+      "link": "https://www.amic.ru/news/zhitelyam-altayskogo-kraya-rasskazali-kak-izmenyatsya-ih-dohody-v-2027-godu-599896",
       "date": "Thu, 31 Dec 2026",
-      "description": "Узнайте, как распознать алкогольное отравление, заметить симптомы и оказать первую помощь",
-      "image": "https://www.amic.ru/images/news/news/378319_size2.jpg"
+      "description": "С 1 января вырастет МРОТ до 28 935 рублей, пенсии проиндексируют в два этапа, а соцконтракты станут доступнее",
+      "image": "https://www.amic.ru/images/news/news/545869_size2.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "В Барнауле в храмах пройдут молебны на начало нового года",
-      "link": "https://www.amic.ru/news/v-barnaule-v-hramah-proydut-molebny-na-nachalo-novogo-goda-599904",
+      "title": "Роскачество объяснило, сколько алкоголя можно выпить в новогоднюю ночь",
+      "link": "https://www.amic.ru/news/roskachestvo-obyasnilo-skolko-alkogolya-mozhno-vypit-v-novogodnyuyu-noch-599888",
       "date": "Thu, 31 Dec 2026",
-      "description": "Верующие смогут поблагодарить за уходящий год и попросить поддержки на предстоящий",
-      "image": "https://www.amic.ru/images/news/news/398506_size2.jpg"
+      "description": "Безопасной дозы спиртного не существует, однако практический ориентир — не более двух-трех бокалов некрепкого алкоголя за вечер",
+      "image": "https://www.amic.ru/images/news/news/575167_size2.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "\"Хочу просто выспаться\". Барнаульцы признались, как проведут новогодние каникулы",
-      "link": "https://www.amic.ru/news/hochu-prosto-vyspatsya-barnaulcy-priznalis-kak-provedut-novogodnie-kanikuly-599899",
+      "title": "Владимир Путин поздравил россиян с 2027 годом",
+      "link": "https://www.amic.ru/news/vladimir-putin-pozdravil-rossiyan-s-2027-godom-599905",
       "date": "Thu, 31 Dec 2026",
-      "description": "Одни планируют ремонт и сериалы, другие — Сочи и Таиланд, а каждый четвертый вообще будет работать",
-      "image": "https://www.amic.ru/images/news/news/554964_size2.jpg"
+      "description": "В новогоднем обращении президент поблагодарил участников СВО, подчеркнул значение патриотизма и пожелал семьям счастья и благополу",
+      "image": "https://www.amic.ru/images/news/news/599905_size2.jpg"
     },
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "Врач перечислила аллергены, которые чаще всего встречаются на новогоднем столе",
-      "link": "https://www.amic.ru/news/vrach-perechislila-allergeny-kotorye-chasche-vsego-vstrechayutsya-na-novogodnem-stole-599881",
+      "title": "Аграриям готовят новые правила субсидий. Что изменится с 1 января",
+      "link": "https://www.amic.ru/news/agrariyam-gotovyat-novye-pravila-subsidiy--chto-izmenitsya-s-1-yanvarya-599885",
       "date": "Thu, 31 Dec 2026",
-      "description": "В новогодние праздники аллергию могут вызвать икра, рыба и морепродукты, мандарины и другие цитрусовые, а также орехи, молоко и яй",
-      "image": "https://www.amic.ru/images/news/news/593195_size2.jpg"
+      "description": "Регионы смогут выбрать до трех направлений поддержки. Помощь племенному животноводству и сельхозстрахованию — обязательные",
+      "image": "https://www.amic.ru/images/news/news/556668_size2.jpg"
     }
   ]
 }
