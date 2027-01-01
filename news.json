@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01 05:01",
+  "updated": "2027-01-01 07:01",
   "categories": [
     "Мир",
     "Европа",
@@ -15,56 +15,83 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Российские бойцы на позициях посмотрели новогоднее поздравление Путина",
-      "link": "https://tass.ru/armiya-i-opk/28470471",
+      "title": "ВОЗ не выявила связь между тремя случаями заражения коронавирусом MERS в Китае",
+      "link": "https://tass.ru/obschestvo/28470505",
       "date": "Fri, 01 Jan 2027",
-      "description": "",
+      "description": "В докладе организации отмечается, что среди контактировавших с заболевшими случаев инфицирования не было",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Овечкин во второй раз в сезоне набрал два очка в матче НХЛ",
-      "link": "https://tass.ru/sport/28470467",
+      "title": "Армия Ливана провела операцию против участников беспорядков в Бейруте",
+      "link": "https://tass.ru/mezhdunarodnaya-panorama/28470501",
       "date": "Fri, 01 Jan 2027",
-      "description": "",
+      "description": "Военные и жандармы применили силу, вытеснив демонстрантов с набережной Айн-эль-Мрайсе и из прилегающих к ней районов",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "В работе нескольких сервисов произошли сбои",
-      "link": "https://tass.ru/ekonomika/28470465",
+      "title": "На Камчатке из-за циклона закрыли почти 150 км трассы до рыболовецкого поселка",
+      "link": "https://tass.ru/obschestvo/28470499",
       "date": "Fri, 01 Jan 2027",
-      "description": "Пользователи из России отмечают неполадки в функционале \"Кинопоиска\", поисковой системы \"Яндекс\", \"Ростелекома\", Первого канала и ",
+      "description": "Движение ограничили на автодороге Мильково - Ключи - Усть-Камчатск на участке с 267 го по 408 й км",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Запрет на ввоз российского СПГ в ЕС вступил в силу после ажиотажных закупок",
-      "link": "https://tass.ru/ekonomika/28470371",
+      "title": "В аэропорту Краснодара отменили ограничения",
+      "link": "https://tass.ru/ekonomika/28470495",
       "date": "Fri, 01 Jan 2027",
-      "description": "По данным Ассоциации операторов газовой инфраструктуры Европы, уровень заполнения газохранилищ в странах Евросоюза составил на кон",
+      "description": "Аэропорт не принимал и не отправлял самолеты",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Мишустин поздравил россиян с Новым годом и Рождеством",
-      "link": "https://tass.ru/obschestvo/28470461",
+      "title": "Более 500 расчетов РВСН встретили Новый год на боевых постах",
+      "link": "https://tass.ru/armiya-i-opk/28470491",
       "date": "Fri, 01 Jan 2027",
-      "description": "Премьер-министр РФ отметил, что праздники объединяют людей вокруг непреходящих ценностей, а также напоминают о важности поддержки,",
-      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20241223/7980953.jpg"
+      "description": "Военнослужащие Ракетных войск стратегического назначения несут дежурство в постоянной готовности к немедленному выполнению боевых ",
+      "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Кушнер сообщил об обсуждении с РФ и Украиной новых обменов пленными",
-      "link": "https://tass.ru/mezhdunarodnaya-panorama/28470459",
+      "title": "На Земле в январе можно будет увидеть первый в году яркий метеорный поток",
+      "link": "https://tass.ru/kosmos/28470231",
       "date": "Fri, 01 Jan 2027",
-      "description": "Спецпосланник президента США выразил надежду на возвращение гражданских лиц",
-      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20270101/9697271.jpg"
+      "description": "В начале месяца Земля окажется на минимальном расстоянии от Солнца",
+      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20261231/9697157.jpg"
+    },
+    {
+      "region": "Мир",
+      "source": "BBC World",
+      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+      "date": "Thu, 31 Dec 2026",
+      "description": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg"
+    },
+    {
+      "region": "Мир",
+      "source": "BBC World",
+      "title": "'The toughest year for Cubans'",
+      "link": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
+      "date": "Thu, 31 Dec 2026",
+      "description": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a102/live/a490ff10-055d-11f2-83aa-1be806eb3ef7.jpg"
+    },
+    {
+      "region": "Мир",
+      "source": "BBC World",
+      "title": "Trump says US working to get stranded Americans out of Cuba",
+      "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+      "date": "Thu, 31 Dec 2026",
+      "description": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's form",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ad9a/live/dbf4e3e0-0562-11f2-a92c-210c80b6c0cc.jpg"
     },
     {
       "region": "Мир",
@@ -94,39 +121,21 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg"
     },
     {
-      "region": "Мир",
-      "source": "BBC World",
-      "title": "'The toughest year for Cubans'",
-      "link": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
-      "date": "Thu, 31 Dec 2026",
-      "description": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a102/live/a490ff10-055d-11f2-83aa-1be806eb3ef7.jpg"
-    },
-    {
-      "region": "Мир",
-      "source": "BBC World",
-      "title": "Trump signs legislation to ban Chinese cars from US market",
-      "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-      "date": "Thu, 31 Dec 2026",
-      "description": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/99bf/live/746fb2e0-04d1-11f2-955a-b9e0d271b841.jpg"
-    },
-    {
-      "region": "Мир",
-      "source": "BBC World",
-      "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
-      "link": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss",
-      "date": "Thu, 31 Dec 2026",
-      "description": "George Anthony Richardson says images of Boobie Ike are \"substantially\" similar to his own likeness.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8687/live/e8f144a0-0538-11f2-8e14-a1e28a27d465.png"
-    },
-    {
       "region": "Европа",
       "source": "DW Европа",
       "title": "DW",
       "link": "https://www.dw.com/russian/?maca=rus-rss-ru-eu-4384-rdf",
-      "date": "2026-12-31T20:24",
+      "date": "2026-12-31T23:22",
       "description": "News, Analysis and Service from Germany and Europe - in 30 Languages",
+      "image": ""
+    },
+    {
+      "region": "Европа",
+      "source": "DW Европа",
+      "title": "Литва: Добиваемся принятия 23-го пакета санкций против РФ к 24 февраля",
+      "link": "https://www.dw.com/ru/литва-добиваемся-принятия-23-го-пакета-санкций-против-рф-к-24-февраля/a-80327536?maca=rus-rss-ru-eu-4384-rdf",
+      "date": "2026-12-31T20:24",
+      "description": "Литва намерена добиться принятия \"по-настоящему жесткого\" пакета санкций против России к пятой годовщине полномасштабного вторжени",
       "image": ""
     },
     {
@@ -166,13 +175,22 @@
       "image": ""
     },
     {
-      "region": "Европа",
-      "source": "DW Европа",
-      "title": "FT: Россия блокирует участие Европы в переговорах об Украине",
-      "link": "https://www.dw.com/ru/ft-россия-блокирует-участие-европы-в-переговорах-об-украине/a-80323237?maca=rus-rss-ru-eu-4384-rdf",
-      "date": "2026-12-30T19:09",
-      "description": "Попытки Европы присоединиться к переговорам о прекращении войны в Украине зашли в тупик, сообщает Financial Times. Москва и европе",
-      "image": ""
+      "region": "США",
+      "source": "NPR News",
+      "title": "Federal planning panel approves Trump&apos;s D.C. golf course plans, but legal hurdles remain",
+      "link": "https://www.npr.org/2026/12/31/nx-s1-6097400/trump-dc-golf-course-planning-commission-approval",
+      "date": "Thu, 31 Dec 2026",
+      "description": "A Trump-friendly planning commission approved his D.C. golf course plans in a 7 to 4 New Year&apos;s Eve vote. But the controversi",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5932x3957+0+0/resize/5932x3957!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F38%2F4c%2F462da187404bb9f03d02076f24d5%2Fgettyimages-2304972480.jpg"
+    },
+    {
+      "region": "США",
+      "source": "NPR News",
+      "title": "The U.S. raises tariffs on vehicles and auto parts from Canada to 35%",
+      "link": "https://www.npr.org/2026/12/31/nx-s1-6069851/us-canada-auto-tariffs-35-percent",
+      "date": "Thu, 31 Dec 2026",
+      "description": "What the latest tariffs on Canadian imports will mean for the American car industry.",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x1853+0+0/resize/3000x1853!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F83%2F64%2Fecded1b443dab1b96afcf8dee70c%2Fcar-border.jpg"
     },
     {
       "region": "США",
@@ -211,22 +229,40 @@
       "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5724x3816+0+0/resize/5724x3816!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe2%2F88%2F712d5bae43a99d3e139def879a52%2Fap26365355706067.jpg"
     },
     {
-      "region": "США",
-      "source": "NPR News",
-      "title": "4 tiny tweaks to help you get back into an old hobby",
-      "link": "https://www.npr.org/2026/12/31/nx-s1-6095447/4-tiny-tweaks-to-help-you-get-back-into-an-old-hobby",
-      "date": "Thu, 31 Dec 2026",
-      "description": "Flirting with the idea of restarting an old hobby this year? Try these small-but-mighty, science-backed tips. They can help you fi",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x2000+0+0/resize/3000x2000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F84%2F2a%2Faa443b794241adbd6a860f6cf730%2F05-lk-tryagain-extra-3000x2000.png"
+      "region": "Азия",
+      "source": "Straits Times",
+      "title": "North Korean leader Kim Jong Un visits munitions factory: State media",
+      "link": "https://www.straitstimes.com/asia/east-asia/north-korean-leader-kim-jong-un-visits-munitions-factory-kcna-reports",
+      "date": "Fri, 01 Jan 2027",
+      "description": "Kim said North Korea has reached a “very high level of high-tech military technologies”.",
+      "image": ""
     },
     {
-      "region": "США",
-      "source": "NPR News",
-      "title": "Jazz historian Kevin Whitehead remembers a few musicians who died in 2026",
-      "link": "https://www.npr.org/2026/12/31/nx-s1-6088781/fa-kevin-whitehead-jazz-remembrance-2026",
-      "date": "Thu, 31 Dec 2026",
-      "description": "We already covered the passing of Sonny Rollins, Abdullah Ibrahim and Cassandra Wilson. Now Whitehead remembers nine more, includi",
-      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6088781"
+      "region": "Азия",
+      "source": "Straits Times",
+      "title": "ST tests Malaysia’s digital arrival card. The verdict? It was a breeze",
+      "link": "https://www.straitstimes.com/asia/st-tests-malaysias-digital-arrival-card-the-verdict-it-was-a-breeze",
+      "date": "Fri, 01 Jan 2027",
+      "description": "It was unclear whether and how strictly the new requirement is being implemented.",
+      "image": ""
+    },
+    {
+      "region": "Азия",
+      "source": "Straits Times",
+      "title": "Smooth start to Malaysia Digital Arrival Card roll-out for Singaporeans but enforcement unclear",
+      "link": "https://www.straitstimes.com/asia/smooth-start-to-malaysia-digital-arrival-card-rollout-for-singaporeans-but-enforcement-unclear",
+      "date": "Fri, 01 Jan 2027",
+      "description": "A few people who did not fill out the card still cleared immigration without any issue.",
+      "image": ""
+    },
+    {
+      "region": "Азия",
+      "source": "Straits Times",
+      "title": "Will Anwar be forced to call an early election?",
+      "link": "https://www.straitstimes.com/asia/se-asia/will-anwar-be-forced-to-call-an-early-election",
+      "date": "Fri, 01 Jan 2027",
+      "description": "Anwar will want to spend most of 2027 in power to lay the groundwork for a bruising campaign.",
+      "image": ""
     },
     {
       "region": "Азия",
@@ -244,42 +280,6 @@
       "link": "https://www.straitstimes.com/asia/east-asia/could-2027-be-kim-jong-uns-best-window-to-meet-trump",
       "date": "Fri, 01 Jan 2027",
       "description": "Future US administrations may not have as much interest in North Korea as Donald Trump.",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Straits Times",
-      "title": "Will a successor to Xi emerge?",
-      "link": "https://www.straitstimes.com/asia/east-asia/will-a-successor-to-xi-emerge",
-      "date": "Fri, 01 Jan 2027",
-      "description": "Xi will be 74 when the 21st Party Congress takes place in the latter half of 2027.",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Straits Times",
-      "title": "Will Anwar be forced to call an early election?",
-      "link": "https://www.straitstimes.com/asia/se-asia/will-anwar-be-forced-to-call-an-early-election",
-      "date": "Fri, 01 Jan 2027",
-      "description": "Anwar will want to spend most of 2027 in power to lay the groundwork for a bruising campaign.",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Straits Times",
-      "title": "Pakistan military says 18 soldiers killed in clashes with militants in south-west",
-      "link": "https://www.straitstimes.com/asia/south-asia/pakistan-says-45-militants-23-soldiers-killed-in-two-separate-clashes",
-      "date": "Fri, 01 Jan 2027",
-      "description": "Pakistan's Balochistan province has been hit by a wave of separatist-linked attacks in recent months.",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Straits Times",
-      "title": "‘New Year’s capital’ Sydney ushers in 2027 with fireworks",
-      "link": "https://www.straitstimes.com/asia/australianz/new-years-capital-sydney-ushers-in-2027-with-fireworks",
-      "date": "Thu, 31 Dec 2026",
-      "description": "People in Gaza, Ukraine, Congo and Cuba hoped for peace in 2027, but many feared more conflict.",
       "image": ""
     },
     {
@@ -339,6 +339,15 @@
     {
       "region": "Таиланд",
       "source": "The Thaiger",
+      "title": "Thailand weather today, 1 January: thundershowers in 7 provinces",
+      "link": "https://thethaiger.com/hot-news/weather/thailand-weather-today-1-january-2027",
+      "date": "Thu, 31 Dec 2026",
+      "description": "Heavy rain is forecast in 7 provinces today, with the lower South's east and west coasts worst affected by thundershowers. Bangkok",
+      "image": "https://thethaiger.com/wp-content/uploads/2026/09/weather-today-storm.jpg"
+    },
+    {
+      "region": "Таиланд",
+      "source": "The Thaiger",
       "title": "Pattaya countdown live stream: MONO29 from 10.30pm, LYKN at 11pm",
       "link": "https://thethaiger.com/news/national/pattaya-countdown-2027-live-stream-channel-times",
       "date": "Thu, 31 Dec 2026",
@@ -380,15 +389,6 @@
       "date": "Thu, 31 Dec 2026",
       "description": "PM2.5 is above Thailand's safe limit in every part of Bangkok on New Year's Eve, with Pathum Wan at red level and the city average",
       "image": "https://thethaiger.com/wp-content/uploads/2026/12/thaiger-Bangkok-PM2.5-tops-safe-limit-in-all-50-districts.jpg"
-    },
-    {
-      "region": "Таиланд",
-      "source": "The Thaiger",
-      "title": "Tourist complains Thais eat too much pork, then films himself at a Bangkok KFC",
-      "link": "https://thethaiger.com/news/bangkok/tourist-complains-thais-eat-too-much-pork-bangkok-kfc",
-      "date": "Thu, 31 Dec 2026",
-      "description": "A German language TikTok in which a tourist complains that Thais eat too much pork, and that Bangkok has &#8220;too many Thais&#82",
-      "image": "https://thethaiger.com/wp-content/uploads/2026/12/bangkok-pork-kfc-cover.jpg"
     },
     {
       "region": "Таиланд",
@@ -438,56 +438,74 @@
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Стало известно о секретной операции Ирана",
-      "link": "https://lenta.ru/news/2027/01/01/stalo-izvestno-o-sekretnoy-operatsii-irana/",
+      "title": "В США указали на неспособность Европы противостоять России в военном плане",
+      "link": "https://lenta.ru/news/2027/01/01/v-ssha-ukazali-na-nesposobnost-evropy-protivostoyat-rossii-v-voennom-plane/",
       "date": "Fri, 01 Jan 2027",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2027/01/01/00/20270101005300095/pic_ecbbe21bbd7e13ca153e7be3aada9e93.jpg"
+      "image": "https://icdn.lenta.ru/images/2027/01/01/02/20270101024958631/pic_b622366a6f23e0733069f2d2ff79c346.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Россиянам напомнили порядок индексации пенсий в 2027 году",
-      "link": "https://lenta.ru/news/2027/01/01/rossiyanam-napomnili-poryadok-indeksatsii-pensiy-v-2027-godu/",
+      "title": "«Роскосмос» опубликовал снимок Земли в первые минуты 2027 года",
+      "link": "https://lenta.ru/news/2027/01/01/roskosmos-opublikoval-snimok-zemli-v-pervye-minuty-2027-goda/",
       "date": "Fri, 01 Jan 2027",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2027/01/01/00/20270101003935416/pic_91270ef6ff830a21a3ebe9fb2cd4e6ae.jpg"
+      "image": "https://icdn.lenta.ru/images/2027/01/01/02/20270101023005102/pic_3be734441d4d4aac7f37d3925c2c74bd.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Лукашенко объявил 2027 год в Белоруссии Годом любви",
-      "link": "https://lenta.ru/news/2027/01/01/lukashenko-ob-yavil-2027-god-v-belorussii-godom-lyubvi/",
+      "title": "Бесполезность рассола при похмелье объяснила врач",
+      "link": "https://lenta.ru/news/2027/01/01/bespoleznost-rassola-pri-pohmelie-ob-yasnila-vrach/",
       "date": "Fri, 01 Jan 2027",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2027/01/01/00/20270101003045718/pic_a97d6f4941a40a6163c9742a31c63b2a.jpg"
+      "image": "https://icdn.lenta.ru/images/2027/01/01/02/20270101022250226/pic_3162f3a611f8a3244498428a65e10e08.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Украинский шеф-повар раскритиковал оливье и селедку под шубой на новогоднем столе",
-      "link": "https://lenta.ru/news/2027/01/01/ukrainskiy-shef-povar-raskritikoval-olivie-i-seledku-pod-shuboy-na-novogodnem-stole/",
+      "title": "Экс-премьер Израиля поздравил с Новым годом на русском языке",
+      "link": "https://lenta.ru/news/2027/01/01/eks-premier-izrailya-pozdravil-s-novym-godom-na-russkom-yazyke/",
       "date": "Fri, 01 Jan 2027",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2027/01/01/00/20270101003427779/pic_bcdd03470c9af8078033006f2a6842a1.jpg"
+      "image": "https://icdn.lenta.ru/images/2027/01/01/02/20270101021555641/pic_aca9c4b8069365bc686655232f8b3dd9.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Россиянам дали советы по питанию в новогодние праздники",
-      "link": "https://lenta.ru/news/2027/01/01/rossiyanam-dali-sovety-po-pitaniyu-v-novogodnie-prazdniki/",
+      "title": "Прожиточный минимум в России впервые превысил 20 тысяч рублей",
+      "link": "https://lenta.ru/news/2027/01/01/prozhitochnyy-minimum-v-rossii-vpervye-prevysil-20-tysyach-rubley/",
       "date": "Fri, 01 Jan 2027",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2027/01/01/00/20270101001840037/pic_42a1f53453e0b1c211354beaeae7357f.jpg"
+      "image": "https://icdn.lenta.ru/images/2027/01/01/02/20270101021410023/pic_e370bcf6ef3ac74fb3947884013af5e6.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Умерла сценаристка «Кошмара перед Рождеством» и «Эдварда Руки-ножницы»",
-      "link": "https://lenta.ru/news/2026/12/31/umerla-stsenaristka-koshmara-pered-rozhdestvom-i-edvarda-ruki-nozhnitsy/",
+      "title": "В России появятся новые дорожные знаки",
+      "link": "https://lenta.ru/news/2027/01/01/v-rossii-poyavyatsya-novye-dorozhnye-znaki/",
       "date": "Fri, 01 Jan 2027",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2027/01/01/00/20270101004250359/pic_c7230c0113c7349284ac4fa2e556ce95.jpg"
+      "image": "https://icdn.lenta.ru/images/2027/01/01/01/20270101015356268/pic_2f8a5460207a255f8209261cf8c226f2.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "От бумеров до поколения альфа: любимые новогодние фильмы для всей семьи",
+      "link": "https://www.amic.ru/news/ot-bumerov-do-pokoleniya-alfa-lyubimye-novogodnie-filmy-dlya-vsey-semi-575022",
+      "date": "Fri, 01 Jan 2027",
+      "description": "Наша интересная подборка",
+      "image": "https://www.amic.ru/images/news/news/575022_size2.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "Морозы до -30. Какой будет погода 1 января в Алтайском крае",
+      "link": "https://www.amic.ru/news/morozy-do-30-kakoy-budet-pogoda-1-yanvarya-v-altayskom-krae-599877",
+      "date": "Fri, 01 Jan 2027",
+      "description": "Осадков не ожидается",
+      "image": "https://www.amic.ru/images/news/news/433735_size2.jpg"
     },
     {
       "region": "Барнаул",
@@ -524,24 +542,6 @@
       "date": "Thu, 31 Dec 2026",
       "description": "Он призвал беречь родных и близких",
       "image": "https://www.amic.ru/images/news/news/574657_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "Врач назвал перекуры главной угрозой новогоднего застолья",
-      "link": "https://www.amic.ru/news/vrach-nazval-perekury-glavnoy-ugrozoy-novogodnego-zastolya-599893",
-      "date": "Thu, 31 Dec 2026",
-      "description": "За столом число выкуренных сигарет обычно растет, потому что алкоголь ослабляет самоконтроль, при этом никотин лишь создает ощущен",
-      "image": "https://www.amic.ru/images/news/news/583770_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "Фармацевт оценила риски самолечения при выборе препаратов",
-      "link": "https://www.amic.ru/news/farmacevt-ocenila-riski-samolecheniya-pri-vybore-preparatov-599892",
-      "date": "Thu, 31 Dec 2026",
-      "description": "Использование комбинированных лекарств способно спровоцировать непреднамеренную передозировку активного компонента",
-      "image": "https://www.amic.ru/images/news/news/587845_size2.jpg"
     }
   ]
 }
