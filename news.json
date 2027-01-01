@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01 15:01",
+  "updated": "2027-01-01 17:01",
   "categories": [
     "Мир",
     "Европа",
@@ -15,55 +15,55 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "В двух областях Украины более 230 населенных пунктов остались без света",
-      "link": "https://tass.ru/proisshestviya/28470761",
+      "title": "На Херсонщине одобрили инвестпроекты на 1,7 млрд рублей по переработке овощей",
+      "link": "https://tass.ru/ekonomika/28470915",
       "date": "Fri, 01 Jan 2027",
-      "description": "Сроки восстановления энергоснабжения не называются",
+      "description": "После повреждения Каховского канала орошение полей стало невозможным",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Депутат Свищев призвал не использовать гирлянды без автоотключения",
-      "link": "https://tass.ru/obschestvo/28470759",
+      "title": "В Дудинку доставили почти 206 тонн грузов",
+      "link": "https://tass.ru/obschestvo/28470927",
       "date": "Fri, 01 Jan 2027",
-      "description": "Такие устройства представляют опасность при перегреве или коротком замыкании, отметил председатель комиссии по обеспечению жилищны",
+      "description": "В том числе питьевая вода",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "В Токио дерево упало на людей во время новогоднего паломничества",
-      "link": "https://tass.ru/proisshestviya/28470755",
+      "title": "Путин поздравил летчика-космонавта Титова с 80-летием",
+      "link": "https://tass.ru/obschestvo/28470921",
       "date": "Fri, 01 Jan 2027",
-      "description": "Травмы получили пять человек",
+      "description": "Президент пожелал ему здоровья, бодрости духа и всего самого доброго",
+      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20261105/9543583.jpg"
+    },
+    {
+      "region": "Мир",
+      "source": "ТАСС",
+      "title": "Далалоян: российские гимнасты на Олимпиаде-2028 будут бороться за золото",
+      "link": "https://tass.ru/sport/28470925",
+      "date": "Fri, 01 Jan 2027",
+      "description": "Олимпийский чемпион назвал ЧМ-2026 отправной точкой для нынешнего поколения гимнастов",
+      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20270101/9697855.jpg"
+    },
+    {
+      "region": "Мир",
+      "source": "ТАСС",
+      "title": "Теплоснабжение восстановлено в 121 жилом доме в Дудинке",
+      "link": "https://tass.ru/obschestvo/28470919",
+      "date": "Fri, 01 Jan 2027",
+      "description": "Пять домов еще не подключили",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "В Литве россиянам запретили покупать недвижимость у стратегических объектов",
-      "link": "https://tass.ru/nedvizhimost/28470753",
+      "title": "Лекорню: следующий пятилетний президентский срок может стать худшим с 1958 года",
+      "link": "https://tass.ru/mezhdunarodnaya-panorama/28470911",
       "date": "Fri, 01 Jan 2027",
-      "description": "Также гражданам РФ и Белоруссии, которые не осудили действия России на Украине, запрещается публичная деятельность в сфере образов",
-      "image": ""
-    },
-    {
-      "region": "Мир",
-      "source": "ТАСС",
-      "title": "Продюсер \"Марика\" объяснил, почему зрителям понравился сериал",
-      "link": "https://tass.ru/kultura/28470743",
-      "date": "Fri, 01 Jan 2027",
-      "description": "Юрий Сапронов отметил, что люди пошли за фильмом, а не за кинокритиками",
-      "image": ""
-    },
-    {
-      "region": "Мир",
-      "source": "ТАСС",
-      "title": "Свыше 32 тыс. росгвардейцев обеспечивали правопорядок в новогоднюю ночь",
-      "link": "https://tass.ru/obschestvo/28470751",
-      "date": "Fri, 01 Jan 2027",
-      "description": "В Москве к охране общественного порядка привлекались более чем 3,8 тыс. человек",
+      "description": "Франция знает ,что теряет, но не знает, что приобретает, заявил премьер-министр республики",
       "image": ""
     },
     {
@@ -74,6 +74,15 @@
       "date": "Fri, 01 Jan 2027",
       "description": "The death toll is expected to go up as rescue operations at the remote village in Gurez valley enter the second day.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3035/live/1e112a10-0584-11f2-aa76-ddabb8e2293b.jpg"
+    },
+    {
+      "region": "Мир",
+      "source": "BBC World",
+      "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
+      "link": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
+      "date": "Fri, 01 Jan 2027",
+      "description": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0872/live/4b096190-05a7-11f2-857b-116d6e26972c.jpg"
     },
     {
       "region": "Мир",
@@ -92,15 +101,6 @@
       "date": "Thu, 31 Dec 2026",
       "description": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a102/live/a490ff10-055d-11f2-83aa-1be806eb3ef7.jpg"
-    },
-    {
-      "region": "Мир",
-      "source": "BBC World",
-      "title": "Trump says US working to get stranded Americans out of Cuba",
-      "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-      "date": "Fri, 01 Jan 2027",
-      "description": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's form",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ad9a/live/dbf4e3e0-0562-11f2-a92c-210c80b6c0cc.jpg"
     },
     {
       "region": "Мир",
@@ -125,8 +125,17 @@
       "source": "DW Европа",
       "title": "DW",
       "link": "https://www.dw.com/russian/?maca=rus-rss-ru-eu-4384-rdf",
-      "date": "2026-12-31T23:22",
+      "date": "2027-01-01T08:30",
       "description": "News, Analysis and Service from Germany and Europe - in 30 Languages",
+      "image": ""
+    },
+    {
+      "region": "Европа",
+      "source": "DW Европа",
+      "title": "Евросоюз полностью отказался от российского сжиженного природного газа",
+      "link": "https://www.dw.com/ru/евросоюз-полностью-отказался-от-российского-сжиженного-природного-газа/a-80326005?maca=rus-rss-ru-eu-4384-rdf",
+      "date": "2026-12-31T23:22",
+      "description": "Евросоюз больше не импортирует российский сжиженный природный газ. В Еврокомиссии заявили DW, что не ожидают проблем с газоснабжен",
       "image": ""
     },
     {
@@ -166,13 +175,13 @@
       "image": ""
     },
     {
-      "region": "Европа",
-      "source": "DW Европа",
-      "title": "Почему в Армении резко подорожал автогаз",
-      "link": "https://www.dw.com/ru/почему-в-армении-резко-подорожал-автогаз-и-есть-ли-связь-с-рф/a-80323342?maca=rus-rss-ru-eu-4384-rdf",
-      "date": "2026-12-30T20:47",
-      "description": "Автомобильный газ в Армении за последние 10 дней подорожал на 30-40% - до 310 драмов за литр. Ереван нашел обходной путь для росси",
-      "image": ""
+      "region": "США",
+      "source": "NPR News",
+      "title": "Morning news brief",
+      "link": "https://www.npr.org/2027/01/01/nx-s1-6090557/morning-news-brief",
+      "date": "Fri, 01 Jan 2027",
+      "description": "Trump is weighing new attacks on Iran, Taiwan pushes back against Trump&apos;s remarks suggesting the island as a part of China, F",
+      "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6090557"
     },
     {
       "region": "США",
@@ -220,66 +229,57 @@
       "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x1853+0+0/resize/3000x1853!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F83%2F64%2Fecded1b443dab1b96afcf8dee70c%2Fcar-border.jpg"
     },
     {
-      "region": "США",
-      "source": "NPR News",
-      "title": "2026 was the year that AI became impossible to ignore",
-      "link": "https://www.npr.org/2026/12/31/nx-s1-6085750/2026-year-in-ai",
-      "date": "Thu, 31 Dec 2026",
-      "description": "From AI agents going \"rogue\" to record-breaking mega-listings of AI companies on the stock market, AI demanded our attention and t",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6307x4205+0+0/resize/6307x4205!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F48%2Fdb%2F804368ac4591b22c04a1bb13fdc0%2Fap26361049086126.jpg"
-    },
-    {
       "region": "Азия",
       "source": "Straits Times",
-      "title": "Rescuers search for survivors after avalanche buries village in Kashmir, killing at least 65",
-      "link": "https://www.straitstimes.com/asia/south-asia/indian-kashmir-avalanche-toll-at-30-at-least-26-still-missing",
+      "title": "Deep snow, bad weather hamper rescue efforts at Indian Kashmir avalanche site",
+      "link": "https://www.straitstimes.com/asia/deep-snow-bad-weather-hamper-rescue-efforts-at-indian-kashmir-avalanche-site",
       "date": "Fri, 01 Jan 2027",
-      "description": "The avalanche struck likely several days before it was reported, burying homes and cutting off all communication.",
+      "description": "SRINAGAR, India, Jan 1 - Deep snow and freezing temperatures are hampering rescue efforts in a remote avalanche-hit village in Ind",
       "image": ""
     },
     {
       "region": "Азия",
       "source": "Straits Times",
-      "title": "China vows countermeasures over US law banning Chinese cars",
-      "link": "https://www.straitstimes.com/asia/east-asia/china-vows-countermeasures-over-us-law-banning-chinese-cars",
+      "title": "At least four dead and 13 missing after floods hit Indonesia’s Sulawesi island",
+      "link": "https://www.straitstimes.com/asia/se-asia/at-least-four-dead-and-13-missing-after-floods-hit-indonesias-sulawesi-island",
       "date": "Fri, 01 Jan 2027",
-      "description": "US lawmakers said the law is needed to protect American jobs and national security.",
+      "description": "Heavy rainfall caused a river to overflow, inundating houses and cutting off access via a bridge.",
       "image": ""
     },
     {
       "region": "Азия",
       "source": "Straits Times",
-      "title": "Malaysia rings in 2027 with gifts for arriving tourists",
-      "link": "https://www.straitstimes.com/asia/se-asia/malaysia-rings-in-2027-with-gifts-for-arriving-tourists",
+      "title": "Taiwan’s Lai calls for peace with China as Xi urges reunification",
+      "link": "https://www.straitstimes.com/asia/east-asia/taiwans-lai-calls-for-peace-with-china-as-xi-urges-reunification",
       "date": "Fri, 01 Jan 2027",
-      "description": "Visitors received souvenirs and were greeted by official mascots of a tourism campaign.",
+      "description": "Even as Lai emphasised that he wanted peace, he said that Taiwan needed to be able to defend itself.",
       "image": ""
     },
     {
       "region": "Азия",
       "source": "Straits Times",
-      "title": "Malaysia plans to leverage specialised tourism to weather global uncertainties",
-      "link": "https://www.straitstimes.com/asia/se-asia/malaysia-plans-to-leverage-specialised-tourism-to-weather-global-uncertainties",
+      "title": "South Korean voting-systems exporter probed over election woes",
+      "link": "https://www.straitstimes.com/asia/east-asia/south-korean-voting-systems-exporter-probed-over-election-woes",
       "date": "Fri, 01 Jan 2027",
-      "description": "Its focus would include education tourism, healthcare tourism and special-interest tourism.",
+      "description": "Miru is under investigation as part of a wider inquiry into the election commission following June's ballot paper shortages.",
       "image": ""
     },
     {
       "region": "Азия",
       "source": "Straits Times",
-      "title": "Four, including two children, killed in Yong Peng crash in Johor",
-      "link": "https://www.straitstimes.com/asia/se-asia/4-including-2-children-killed-in-yong-peng-crash-in-johor",
+      "title": "Personal information of students, staff at Seoul National University leaked in cyberattack",
+      "link": "https://www.straitstimes.com/asia/east-asia/personal-information-of-students-staff-at-seoul-national-university-leaked-in-cyberattack",
       "date": "Fri, 01 Jan 2027",
-      "description": "The Yong Peng Fire and Rescue department was alerted to the accident at 11.32pm on Dec 31.",
+      "description": "The incident comes a month after the school’s library website was compromised via a hacking attack.",
       "image": ""
     },
     {
       "region": "Азия",
       "source": "Straits Times",
-      "title": "Taiwan president says ‘Taiwan is Taiwan, China is China’ after Trump remark",
-      "link": "https://www.straitstimes.com/asia/east-asia/taiwan-president-says-taiwan-is-taiwan-china-is-china-after-trump-remark",
+      "title": "Macau gambling hub records slowest post-Covid growth",
+      "link": "https://www.straitstimes.com/asia/east-asia/macau-gambling-hub-records-slowest-post-covid-growth",
       "date": "Fri, 01 Jan 2027",
-      "description": "Lai also pointed to investments by TSMC in the US as proof of Taiwan’s separate status from China.",
+      "description": "It reflects weak sentiment among mainland Chinese consumers and tighter rules on cross-border flows.",
       "image": ""
     },
     {
@@ -339,6 +339,15 @@
     {
       "region": "Таиланд",
       "source": "The Thaiger",
+      "title": "Karon Beach firework blast kills Thai man, injures another in Phuket",
+      "link": "https://thethaiger.com/news/phuket/karon-beach-firework-blast-kills-thai-man-phuket",
+      "date": "Fri, 01 Jan 2027",
+      "description": "A firework exploded as two Thai men checked it on Karon Beach during New Year celebrations, killing one and sending the other to P",
+      "image": "https://thethaiger.com/wp-content/uploads/2027/01/thaiger-Firework-kills-man-on-Phukets-Karon-Beach-1.jpg"
+    },
+    {
+      "region": "Таиланд",
+      "source": "The Thaiger",
       "title": "Pattaya New Year countdown packs beach with Thai and foreign crowds",
       "link": "https://thethaiger.com/news/pattaya/pattaya-new-year-countdown-crowds-beach-2027",
       "date": "Fri, 01 Jan 2027",
@@ -383,12 +392,39 @@
     },
     {
       "region": "Таиланд",
-      "source": "The Thaiger",
-      "title": "Two Thai insurers waive car insurance deductible for unnamed drivers",
-      "link": "https://thethaiger.com/news/business/thai-insurers-waive-car-insurance-deductible-unnamed-drivers",
+      "source": "Khaosod English",
+      "title": "WWE star Jade Cargill enjoys Phuket holiday in Chud Thai",
+      "link": "https://www.khaosodenglish.com/life/arts/2027/01/01/wwe-star-jade-cargill-enjoys-phuket-holiday-in-chud-thai/",
       "date": "Fri, 01 Jan 2027",
-      "description": "Mittare Insurance and Thaipaiboon Insurance will no longer charge the deductible when someone not named on a voluntary car policy",
-      "image": "https://thethaiger.com/wp-content/uploads/2027/01/thaiger-Two-Thai-insurers-drop-unnamed-driver-deductible.jpg"
+      "description": "PHUKET — Former WWE Women’s Champion Jade Cargill has shared glimpses of a family holiday in Phuket, posing in traditional Thai dr",
+      "image": "https://www.khaosodenglish.com/wp-content/uploads/2027/01/pagejade0.jpg"
+    },
+    {
+      "region": "Таиланд",
+      "source": "Khaosod English",
+      "title": "Youths throw firecracker at ambulance carrying patient on New Year’s Day, police say",
+      "link": "https://www.khaosodenglish.com/news/crimecourtscalamity/2027/01/01/youths-throw-firecracker-at-ambulance-carrying-patient-on-new-years-day-police-say/",
+      "date": "Fri, 01 Jan 2027",
+      "description": "NAKHON SI THAMMARAT — Police have identified three youths suspected of being involved in an incident in which a firecracker was th",
+      "image": "https://www.khaosodenglish.com/wp-content/uploads/2027/01/news183893_CVddZNbOzT1798789210.jpeg"
+    },
+    {
+      "region": "Таиланд",
+      "source": "Khaosod English",
+      "title": "109 killed in first three days of New Year road safety campaign",
+      "link": "https://www.khaosodenglish.com/news/2027/01/01/109-killed-in-first-three-days-of-new-year-road-safety-campaign/",
+      "date": "Fri, 01 Jan 2027",
+      "description": "BANGKOK — A total of 109 people were killed in 532 road accidents during the first three days of Thailand’s New Year road safety c",
+      "image": "https://www.khaosodenglish.com/wp-content/uploads/2027/01/news126029_lWz2ijNWUt1776262709.jpg"
+    },
+    {
+      "region": "Таиланд",
+      "source": "Khaosod English",
+      "title": "Explore Rattanakosin’s hidden treasures on a New Year heritage trail",
+      "link": "https://www.khaosodenglish.com/tourism/2027/01/01/explore-rattanakosins-hidden-treasures-on-a-new-year-heritage-trail/",
+      "date": "Fri, 01 Jan 2027",
+      "description": "BANGKOK — The Fine Arts Department is inviting the public to explore eight historic and cultural sites around Rattanakosin Island",
+      "image": "https://www.khaosodenglish.com/wp-content/uploads/2027/01/981320270_1716800726567785_2283156041931592221_n.jpg"
     },
     {
       "region": "Таиланд",
@@ -400,94 +436,94 @@
       "image": "https://www.khaosodenglish.com/wp-content/uploads/2027/01/news183850_wpYV6DRl4D1798778514.jpg"
     },
     {
-      "region": "Таиланд",
-      "source": "Khaosod English",
-      "title": "Anutin vows to strengthen economy and invest in Thailand’s future in New Year address",
-      "link": "https://www.khaosodenglish.com/politics/2027/01/01/anutin-vows-to-strengthen-economy-and-invest-in-thailands-future-in-new-year-address/",
+      "region": "Россия",
+      "source": "Лента.ру",
+      "title": "Мишин рассказал, за что благодарен уходящему году",
+      "link": "https://lenta.ru/news/2027/01/01/mishin-rasskazal-za-chto-blagodaren-uhodyaschemu-godu/",
       "date": "Fri, 01 Jan 2027",
-      "description": "BANGKOK — Prime Minister Anutin Charnvirakul has thanked Thais for helping the country overcome challenges in 2026, pledging to st",
-      "image": "https://www.khaosodenglish.com/wp-content/uploads/2027/01/S__176914439.jpg"
-    },
-    {
-      "region": "Таиланд",
-      "source": "Khaosod English",
-      "title": "Thailand-EFTA trade pact takes effect, opening markets for Thai goods",
-      "link": "https://www.khaosodenglish.com/tech/2027/01/01/thailand-efta-trade-pact-takes-effect-opening-markets-for-thai-goods/",
-      "date": "Fri, 01 Jan 2027",
-      "description": "BANGKOK — A free trade agreement between Thailand and the European Free Trade Association (EFTA) took effect on Thursday, opening",
-      "image": "https://www.khaosodenglish.com/wp-content/uploads/2027/01/224900.jpg"
-    },
-    {
-      "region": "Таиланд",
-      "source": "Khaosod English",
-      "title": "BTS and MRT fare cap of 45 baht starts today, but foreigners pay regular fares",
-      "link": "https://www.khaosodenglish.com/news/transpo/2027/01/01/bts-and-mrt-fare-cap-of-45-baht-starts-today-but-foreigners-pay-regular-fares/",
-      "date": "Fri, 01 Jan 2027",
-      "description": "BANGKOK — The government’s 17-45 baht electric train fare scheme starts on Friday, covering the BTS, MRT, SRT Red Line and Airport",
-      "image": "https://www.khaosodenglish.com/wp-content/uploads/2027/01/87.jpg"
-    },
-    {
-      "region": "Таиланд",
-      "source": "Khaosod English",
-      "title": "Thai rock legend Sek Loso hospitalised after 200 gigs in six months",
-      "link": "https://www.khaosodenglish.com/life/entertainment/2027/01/01/thai-rock-legend-sek-loso-hospitalised-after-200-gigs-in-six-months/",
-      "date": "Fri, 01 Jan 2027",
-      "description": "BANGKOK — Thai rock singer Sek Loso has been told to rest his voice for seven days after being diagnosed with laryngitis, his mana",
-      "image": "https://www.khaosodenglish.com/wp-content/uploads/2027/01/941849336_122238874106365285_2764071882947675162_n.jpg"
+      "description": "",
+      "image": "https://icdn.lenta.ru/images/2027/01/01/12/20270101125318381/pic_2858758aeb248ddbe0241105c9ba169f.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Во Франции приготовились к худшему в истории республики периоду",
-      "link": "https://lenta.ru/news/2027/01/01/vo-frantsii-prigotovilis-k-hudshemu-v-istorii-respubliki-periodu/",
+      "title": "Определились все пары 1/4 финала молодежного чемпионата мира по хоккею",
+      "link": "https://lenta.ru/news/2027/01/01/opredelilis-vse-pary-1-4-finala-molodezhnogo-chempionata-mira-po-hokkeyu/",
       "date": "Fri, 01 Jan 2027",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2027/01/01/10/20270101105406902/pic_764a2e6195ea7caa72b2643d5988325c.jpg"
+      "image": "https://icdn.lenta.ru/images/2027/01/01/12/20270101124331297/pic_3c15fa701aef13006bb2cdbadb4efa59.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Фетисов высказался о решении клуба НХЛ отстранить российского хоккеиста Кучерова",
-      "link": "https://lenta.ru/news/2027/01/01/fetisov-vyskazalsya-o-reshenii-kluba-nhl-otstranit-rossiyskogo-hokkeista-kucherova/",
+      "title": "ВС России нанесли по Украине массированный и девять групповых ударов",
+      "link": "https://lenta.ru/news/2027/01/01/vs-rossii-nanesli-po-ukraine-massirovannyy-i-devyat-gruppovyh-udarov/",
       "date": "Fri, 01 Jan 2027",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2027/01/01/10/20270101103631437/pic_818e70c8ef2028c1aee1792c57c91a81.jpg"
+      "image": "https://icdn.lenta.ru/images/2027/01/01/12/20270101123306198/pic_2f7ff991aba842f1f943f41e7c3bc271.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Раскрыты эффективные правила быстрого восстановления после новогодней ночи",
-      "link": "https://lenta.ru/news/2027/01/02/raskryty-effektivnye-pravila-bystrogo-vosstanovleniya-posle-novogodney-nochi/",
+      "title": "Россиянам назвали лучшие способы вложить накопления",
+      "link": "https://lenta.ru/news/2027/01/01/rossiyanam-nazvali-luchshie-sposoby-vlozhit-nakopleniya/",
       "date": "Fri, 01 Jan 2027",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2026/12/08/11/20261208113840838/pic_3580c3454c560cbc3f192892131ea1c3.jpg"
+      "image": "https://icdn.lenta.ru/images/2027/01/01/11/20270101115112579/pic_d23b39c1758358cfa7d803613cef817b.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "На Украине предсказали ужасный 2027 год",
-      "link": "https://lenta.ru/news/2027/01/01/na-ukraine-sdelali-mrachnyy-prognoz-na-2027-god/",
+      "title": "Минобороны заявило об адекватном ответе на все нарушения режима прекращения огня",
+      "link": "https://lenta.ru/news/2027/01/01/minoborony-zayavilo-ob-adekvatnom-otvete-na-vse-narusheniya-rezhima-prekrascheniya-ognya/",
       "date": "Fri, 01 Jan 2027",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2027/01/01/10/20270101103933367/pic_09508fd2cbb238e7dccdb3ae39c8555f.jpg"
+      "image": "https://icdn.lenta.ru/images/2027/01/01/12/20270101122954508/pic_afb282221b07139b13308f46970c023f.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Французский премьер решил созвать кризисное заседание",
-      "link": "https://lenta.ru/news/2027/01/01/frantsuzskiy-premier-reshil-sozvat-krizisnoe-zasedanie/",
+      "title": "Украина больше 4 тысяч раз нарушила режим прекращения огня",
+      "link": "https://lenta.ru/news/2027/01/01/ukraina-bolshe-4-tysyach-raz-narushila-rezhim-prekrascheniya-ognya/",
       "date": "Fri, 01 Jan 2027",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2027/01/01/10/20270101102520690/pic_aeaa7fb3ddc92972971af60ebbc3fcf4.jpg"
+      "image": "https://icdn.lenta.ru/images/2027/01/01/12/20270101122253918/pic_3b6f1de52bf34538739fcc63166838ae.jpg"
     },
     {
-      "region": "Россия",
-      "source": "Лента.ру",
-      "title": "Москвичам пообещали снежное начало года",
-      "link": "https://lenta.ru/news/2027/01/01/moskvicham-poobeschali-sugroby/",
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "Съесть или выкинуть? Как правильно хранить новогодние салаты, чтобы не испортить праздник",
+      "link": "https://www.amic.ru/news/sest-ili-vykinut-kak-pravilno-hranit-novogodnie-salaty-chtoby-ne-isportit-prazdnik-575338",
       "date": "Fri, 01 Jan 2027",
-      "description": "",
-      "image": "https://icdn.lenta.ru/images/2027/01/01/10/20270101100421829/pic_509b7f02eb4c0fe2e656c60974772c23.jpg"
+      "description": "Некоторые блюда запрещено употреблять уже спустя шесть часов после приготовления",
+      "image": "https://www.amic.ru/images/news/news/575338_size2.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "Новый терминал, музей и сигаретный подъезд. Барнаул-2026 в фотографиях",
+      "link": "https://www.amic.ru/news/novyy-terminal-muzey-i-sigaretnyy-podezd-barnaul---2026-v-fotografiyah-599447",
+      "date": "Fri, 01 Jan 2027",
+      "description": "Редакция amic.ru собрала главные фотографии Барнаула за уходящий год",
+      "image": "https://www.amic.ru/images/news/news/599447_size2.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "Выплаты, налоги и денежные переводы. Что изменится в жизни россиян с января 2027 года",
+      "link": "https://www.amic.ru/news/vyplaty-nalogi-i-denezhnye-perevody-chto-izmenitsya-v-zhizni-rossiyan-s-yanvarya-2027-goda-599704",
+      "date": "Fri, 01 Jan 2027",
+      "description": "В первый месяц года вырастут минимальные зарплаты и ряд пособий, а также пошлины и акцизы",
+      "image": "https://www.amic.ru/images/news/news/599704_size2.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "11 туристов, застрявших в пещере под Красноярском, спасли",
+      "link": "https://www.amic.ru/news/11-turistov-zastryavshih-v-peschere-pod-krasnoyarskom-spasli-599909",
+      "date": "Fri, 01 Jan 2027",
+      "description": "Спелеологи и сопровождающие не регистрировались в МЧС перед походом",
+      "image": "https://www.amic.ru/images/news/news/599909_size2.jpg"
     },
     {
       "region": "Барнаул",
@@ -506,42 +542,6 @@
       "date": "Fri, 01 Jan 2027",
       "description": "Некоторые прорицатели считают, что страна выйдет в лидеры нового мирового порядка",
       "image": "https://www.amic.ru/images/news/news/599867_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "Директор барнаульского зоопарка Сергей Писарев провел праздничную экскурсию",
-      "link": "https://www.amic.ru/news/direktor-barnaulskogo-zooparka-sergey-pisarev-provel-prazdnichnuyu-ekskursiyu-599913",
-      "date": "Fri, 01 Jan 2027",
-      "description": "Мероприятие проходит уже не первый год и традиционно собирает много людей",
-      "image": "https://www.amic.ru/images/news/news/599913_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "Российские и китайские автомобили запретили ввозить в США до 2042 года",
-      "link": "https://www.amic.ru/news/rossiyskie-i-kitayskie-avtomobili-zapretili-vvozit-v-ssha-do-2042-goda-599908",
-      "date": "Fri, 01 Jan 2027",
-      "description": "Соответствующий закон подписал американский президент Дональд Трамп",
-      "image": "https://www.amic.ru/images/news/news/599908_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "Россиян предупредили о мошенничестве в сфере ЖКХ",
-      "link": "https://www.amic.ru/news/rossiyan-predupredili-o-moshennichestve-v-sfere-zhkh-599902",
-      "date": "Fri, 01 Jan 2027",
-      "description": "Одна из массовых схем — звонки от имени управляющей компании с обещанием вернуть переплату за отопление по ссылке или через данные",
-      "image": "https://www.amic.ru/images/news/news/558437_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "Тренд на искренность. Как живут и на чем зарабатывают блогеры Алтая",
-      "link": "https://www.amic.ru/news/trend-na-iskrennost-kak-zhivut-i-na-chem-zarabatyvayut-blogery-altaya-589673",
-      "date": "Fri, 01 Jan 2027",
-      "description": "Рассказываем, как увлечение блогом может перерасти во что-то большее",
-      "image": "https://www.amic.ru/images/news/news/589673_size2.jpg"
     }
   ]
 }
