@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02 13:01",
+  "updated": "2027-01-02 15:01",
   "categories": [
     "Мир",
     "Европа",
@@ -15,44 +15,17 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Гассиев может провести бой против американца Миллера",
-      "link": "https://tass.ru/sport/28471943",
+      "title": "Проект \"Добрые игры\" приобщает детей к традиционным ценностям",
+      "link": "https://tass.ru/obschestvo/28472169",
       "date": "Sat, 02 Jan 2027",
-      "description": "Ранее россиянин стал официальным претендентом на бой против обладателя чемпионского титула по версии Всемирной боксерской ассоциац",
-      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20270102/9698673.jpg"
-    },
-    {
-      "region": "Мир",
-      "source": "ТАСС",
-      "title": "Названы страны, где туристы чаще всего просили помощь из-за контакта с животными",
-      "link": "https://tass.ru/obschestvo/28471935",
-      "date": "Sat, 02 Jan 2027",
-      "description": "Это Таиланд, Турция и Египет, заявили в страховой компании \"Согласие\"",
+      "description": "К его реализации с момента запуска присоединились более 22 тыс. детсадов",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Индийские авиакомпании корректируют расписание рейсов",
-      "link": "https://tass.ru/ekonomika/28471941",
-      "date": "Sat, 02 Jan 2027",
-      "description": "Причиной стала новая эскалация на Ближнем Востоке",
-      "image": ""
-    },
-    {
-      "region": "Мир",
-      "source": "ТАСС",
-      "title": "В Якутии отменили четыре межмуниципальных маршрута из-за непогоды",
-      "link": "https://tass.ru/obschestvo/28471927",
-      "date": "Sat, 02 Jan 2027",
-      "description": "При улучшении погодных условий и восстановлении видимости рейсы по указанным маршрутам возобновят",
-      "image": ""
-    },
-    {
-      "region": "Мир",
-      "source": "ТАСС",
-      "title": "ТАСС: воздушное пространство Ирака будет закрыто до конца суток",
-      "link": "https://tass.ru/mezhdunarodnaya-panorama/28471937",
+      "title": "ВСУ били дронами по ВС РФ при режиме прекращения огня",
+      "link": "https://tass.ru/armiya-i-opk/28472181",
       "date": "Sat, 02 Jan 2027",
       "description": "",
       "image": ""
@@ -60,29 +33,65 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "В районе Тель-Авива прозвучали сирены воздушной тревоги",
-      "link": "https://tass.ru/mezhdunarodnaya-panorama/28471933",
+      "title": "МО РФ: ВСУ в целом соблюдали режим прекращения огня",
+      "link": "https://tass.ru/armiya-i-opk/28472179",
       "date": "Sat, 02 Jan 2027",
-      "description": "В небе над городом произошли взрывы",
+      "description": "",
+      "image": ""
+    },
+    {
+      "region": "Мир",
+      "source": "ТАСС",
+      "title": "ВСУ потеряли в зонах ответственности всех группировок войск ВС РФ около 390 бойцов",
+      "link": "https://tass.ru/armiya-i-opk/28472177",
+      "date": "Sat, 02 Jan 2027",
+      "description": "",
+      "image": ""
+    },
+    {
+      "region": "Мир",
+      "source": "ТАСС",
+      "title": "Белорусский депутат предупредил о риске серьезной эскалации на Ближнем Востоке",
+      "link": "https://tass.ru/mezhdunarodnaya-panorama/28472163",
+      "date": "Sat, 02 Jan 2027",
+      "description": "По словам зампредседателя постоянной комиссии по международным делам Палаты представителей Национального собрания Олега Гайдукевич",
+      "image": ""
+    },
+    {
+      "region": "Мир",
+      "source": "ТАСС",
+      "title": "ВС РФ строго соблюдали режим прекращения огня в период с 31 декабря до 2 января",
+      "link": "https://tass.ru/armiya-i-opk/28472173",
+      "date": "Sat, 02 Jan 2027",
+      "description": "",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "BBC World",
-      "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
-      "link": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
-      "date": "Fri, 01 Jan 2027",
-      "description": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dae0/live/4cb38f50-05cc-11f2-83aa-1be806eb3ef7.jpg"
+      "title": "What we know about US and Israel's latest strikes on Iran",
+      "link": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+      "date": "Sat, 02 Jan 2027",
+      "description": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0698/live/19631f60-0655-11f2-83aa-1be806eb3ef7.jpg"
     },
     {
       "region": "Мир",
       "source": "BBC World",
-      "title": "Inside Havana shipyard targeted by US strikes",
-      "link": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
-      "date": "Fri, 01 Jan 2027",
-      "description": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f30/live/4a883720-0609-11f2-83aa-1be806eb3ef7.png"
+      "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+      "link": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
+      "date": "Sat, 02 Jan 2027",
+      "description": "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Ant",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f81d/live/ce8722a0-065b-11f2-b462-6bbda1ac84cb.jpg"
+    },
+    {
+      "region": "Мир",
+      "source": "BBC World",
+      "title": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
+      "link": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss",
+      "date": "Sat, 02 Jan 2027",
+      "description": "The US and Israel launched missile and drone strikes on Friday night against Iran.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/360a/live/de52d7c0-0678-11f2-ae2e-3b4238893bcf.jpg"
     },
     {
       "region": "Мир",
@@ -110,15 +119,6 @@
       "date": "Fri, 01 Jan 2027",
       "description": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d1fd/live/ceec2ad0-05ff-11f2-9482-1fe8b740ebf2.jpg"
-    },
-    {
-      "region": "Мир",
-      "source": "BBC World",
-      "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
-      "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
-      "date": "Fri, 01 Jan 2027",
-      "description": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e1ce/live/b1c52810-0638-11f2-b462-6bbda1ac84cb.jpg"
     },
     {
       "region": "Европа",
@@ -231,6 +231,15 @@
     {
       "region": "Азия",
       "source": "Straits Times",
+      "title": "Malaysia’s KLIA advises passengers to check flight status amid Middle East airspace closures",
+      "link": "https://www.straitstimes.com/asia/se-asia/malaysias-klia-advises-passengers-to-check-flight-status-amid-middle-east-airspace-closures",
+      "date": "Sat, 02 Jan 2027",
+      "description": "Airspace closures in the region could affect flight operations and travel arrangements.",
+      "image": ""
+    },
+    {
+      "region": "Азия",
+      "source": "Straits Times",
       "title": "Stalking the fields: How India’s ‘sugarcane leopards’ are sowing terror among locals",
       "link": "https://www.straitstimes.com/asia/stalking-the-fields-how-indias-sugarcane-leopards-turned-rural-life-into-fear",
       "date": "Sat, 02 Jan 2027",
@@ -271,15 +280,6 @@
       "link": "https://www.straitstimes.com/asia/east-asia/north-korean-economy-supported-by-russia-and-china-ties-but-gains-are-uneven",
       "date": "Sat, 02 Jan 2027",
       "description": "However, a plunging currency and soaring food prices suggest many are missing out on the gains.",
-      "image": ""
-    },
-    {
-      "region": "Азия",
-      "source": "Straits Times",
-      "title": "At least six killed, dozens injured in Bangladesh violence, local media says",
-      "link": "https://www.straitstimes.com/asia/south-asia/at-least-six-killed-dozens-injured-in-bangladesh-violence-local-media-says",
-      "date": "Sat, 02 Jan 2027",
-      "description": "The country has been gripped by unrest since Hasina retreated to New Delhi early this week after being denied entry.",
       "image": ""
     },
     {
@@ -339,6 +339,42 @@
     {
       "region": "Таиланд",
       "source": "The Thaiger",
+      "title": "Driving in Thailand 2027: licences, police stops and rental scams",
+      "link": "https://thethaiger.com/guides/automotive/driving-in-thailand-2027-licence-police-checkpoint-rental-scams",
+      "date": "Sat, 02 Jan 2027",
+      "description": "Renting a scooter in Thailand can take five minutes, often with no licence check at all. Driving in Thailand legally takes more pr",
+      "image": "https://thethaiger.com/wp-content/uploads/2027/01/driving-in-thailand-2027-licence-police-checkpoint-rental-scams-cover.jpg"
+    },
+    {
+      "region": "Таиланд",
+      "source": "The Thaiger",
+      "title": "Where to take the kids on Children&#8217;s Day 2027 in Bangkok",
+      "link": "https://thethaiger.com/guides/best-of/things-to-do/looking-for-childrens-day-events-in-bangkok-2026-heres-where-to-go",
+      "date": "Sat, 02 Jan 2027",
+      "description": "National Children's Day is Saturday, January 9, 2027, with mostly free family events across Bangkok, from the Air Force open day t",
+      "image": "https://thethaiger.com/wp-content/uploads/2027/01/childrens-day-2027-bangkok-cover.jpg"
+    },
+    {
+      "region": "Таиланд",
+      "source": "The Thaiger",
+      "title": "Thailand foreign tourists fall nearly 4% to 31.7 million in 2026",
+      "link": "https://thethaiger.com/hot-news/tourism/thailand-foreign-tourists-fall-2026",
+      "date": "Sat, 02 Jan 2027",
+      "description": "Thailand received 31.68 million foreign tourists in 2026 and their spending fell 2.5%, while more domestic trips kept total touris",
+      "image": "https://thethaiger.com/wp-content/uploads/2027/01/thaiger-Thailands-foreign-tourist-arrivals-fall-3.93-to-31.68-million.jpg"
+    },
+    {
+      "region": "Таиланд",
+      "source": "The Thaiger",
+      "title": "Tesla Thailand prices rise up to 940,000 baht as 35% EV tax starts",
+      "link": "https://thethaiger.com/news/business/tesla-thailand-prices-rise-35-percent-ev-tax",
+      "date": "Sat, 02 Jan 2027",
+      "description": "Tesla has raised the price of every model it sells in Thailand by about 45% after a 35% excise tax on fully imported electric cars",
+      "image": "https://thethaiger.com/wp-content/uploads/2027/01/thaiger-Thailands-35-import-tax-sends-Tesla-prices-soaring.jpg"
+    },
+    {
+      "region": "Таиланд",
+      "source": "The Thaiger",
       "title": "Scuba gear found off Pattaya during search for missing Indian tourist, 31",
       "link": "https://thethaiger.com/news/pattaya/scuba-gear-found-pattaya-missing-indian-tourist",
       "date": "Sat, 02 Jan 2027",
@@ -356,138 +392,129 @@
     },
     {
       "region": "Таиланд",
-      "source": "The Thaiger",
-      "title": "7-Eleven Thailand cuts member points: what you earn and how to join",
-      "link": "https://thethaiger.com/guides/best-of/lifestyle/7-eleven-thailand-all-member-points-2027",
+      "source": "Khaosod English",
+      "title": "‘Too many Thais’ tourist says he loves Thailand and will be back in weeks",
+      "link": "https://www.khaosodenglish.com/news/2027/01/02/too-many-thais-tourist-says-he-loves-thailand-and-will-be-back-in-weeks/",
       "date": "Sat, 02 Jan 2027",
-      "description": "Your 7-Eleven Thailand balance may look a fifth of its old size, but the money is still there. ALL member points moved to a new ra",
-      "image": "https://thethaiger.com/wp-content/uploads/2027/01/7-eleven-thailand-all-member-points-2027-cover.jpg"
-    },
-    {
-      "region": "Таиланд",
-      "source": "The Thaiger",
-      "title": "Phuket orders beach fireworks crackdown after deadly Karon blast",
-      "link": "https://thethaiger.com/news/phuket/phuket-fireworks-crackdown-karon-beach-blast",
-      "date": "Sat, 02 Jan 2027",
-      "description": "Police and district officers are patrolling Phuket beaches and checking shops selling unlicensed fireworks after a New Year blast",
-      "image": "https://thethaiger.com/wp-content/uploads/2027/01/ะ้ฟรเำพ-Phukets-beach-firework-crackdown.jpg"
-    },
-    {
-      "region": "Таиланд",
-      "source": "The Thaiger",
-      "title": "Bangkok ranked 17th in TasteAtlas best food cities list for 2027",
-      "link": "https://thethaiger.com/news/bangkok/bangkok-17th-tasteatlas-best-food-cities-2027",
-      "date": "Sat, 02 Jan 2027",
-      "description": "Bangkok scored 4.23 in the TasteAtlas best food cities list for 2027, with tom kha gai, massaman curry and mango sticky rice picke",
-      "image": "https://thethaiger.com/wp-content/uploads/2027/01/thaiger-Bangkok-jumps-to-17th-on-TasteAtlas-food-cities-list.jpg"
-    },
-    {
-      "region": "Таиланд",
-      "source": "The Thaiger",
-      "title": "Samut Songkhram man trapped by python for an hour",
-      "link": "https://thethaiger.com/news/central-thailand/samut-songkhram-man-trapped-by-python",
-      "date": "Sat, 02 Jan 2027",
-      "description": "A 40 year old man grabbed a 2-metre python by the head at his Samut Songkhram home, and it coiled around his arm and leg until res",
-      "image": "https://thethaiger.com/wp-content/uploads/2027/01/thaiger-Samut-Songkhram-man-trapped-by-python-for-an-hour.jpg"
+      "description": "A German-speaking tourist who sparked widespread criticism after complaining that Bangkok had too many Thai people has issued a cl",
+      "image": "https://www.khaosodenglish.com/wp-content/uploads/2027/01/11.jpg"
     },
     {
       "region": "Таиланд",
       "source": "Khaosod English",
-      "title": "Phnom Penh explains absence of New Year fireworks after public disappointment",
-      "link": "https://www.khaosodenglish.com/news/asean/2027/01/02/phnom-penh-explains-absence-of-new-year-fireworks-after-public-disappointment/",
+      "title": "Foreign arrivals to Cambodia&#8217;s Angkor park slide 18.3 pct in 2026",
+      "link": "https://www.khaosodenglish.com/news/asean/2027/01/02/foreign-arrivals-to-cambodias-angkor-park-slide-18-3-pct-in-2026/",
       "date": "Sat, 02 Jan 2027",
-      "description": "Authorities in the Cambodian capital have explained why no fireworks display was held in front of the Royal Palace on New Year’s E",
-      "image": "https://www.khaosodenglish.com/wp-content/uploads/2027/01/991310421_1632043815623037_3387837558070072979_n.jpg"
+      "description": "PHNOM PENH, Jan. 1 (Xinhua) &#8212; Cambodia&#8217;s famous Angkor Archaeological Park welcomed 776,739 foreign tourists in 2026,",
+      "image": "https://www.khaosodenglish.com/wp-content/uploads/2027/01/05.jpg"
     },
     {
       "region": "Таиланд",
       "source": "Khaosod English",
-      "title": "Falling coconut injures 22-year-old tourist at Bang Saen beach",
-      "link": "https://www.khaosodenglish.com/news/2027/01/01/falling-coconut-injures-22-year-old-tourist-at-bang-saen-beach/",
-      "date": "Fri, 01 Jan 2027",
-      "description": "CHON BURI — A 22-year-old woman was rushed to hospital after a coconut fell from a palm tree about three metres tall and struck he",
-      "image": "https://www.khaosodenglish.com/wp-content/uploads/2027/01/11110.jpg"
+      "title": "Emirates cancels flights to Bangkok and Phuket amid disruptions in Dubai",
+      "link": "https://www.khaosodenglish.com/news/transpo/2027/01/02/emirates-cancels-flights-to-bangkok-and-phuket-amid-disruptions-in-dubai/",
+      "date": "Sat, 02 Jan 2027",
+      "description": "Emirates has cancelled four flights between Dubai and Thailand on 2 January 2027, affecting services to and from Bangkok and Phuke",
+      "image": "https://www.khaosodenglish.com/wp-content/uploads/2027/01/860855720_1665555018296592_8039291908444042712_n.jpg"
     },
     {
       "region": "Таиланд",
       "source": "Khaosod English",
-      "title": "Thai fish sauce reaches more than 80 countries as Squid Brand eyes further growth",
-      "link": "https://www.khaosodenglish.com/tech/2027/01/01/thai-fish-sauce-reaches-more-than-80-countries-as-squid-brand-eyes-further-growth/",
-      "date": "Fri, 01 Jan 2027",
-      "description": "BANGKOK — Thai fish sauce manufacturer Squid Brand is stepping up its global expansion, targeting new groups of consumers with veg",
-      "image": "https://www.khaosodenglish.com/wp-content/uploads/2027/01/586301_0-800x600-1.jpg"
+      "title": "Thailand’s New Year road death toll rises to 165 in four days",
+      "link": "https://www.khaosodenglish.com/news/2027/01/02/thailands-new-year-road-death-toll-rises-to-165-in-four-days/",
+      "date": "Sat, 02 Jan 2027",
+      "description": "BANGKOK — Thailand recorded 165 road deaths and 710 injuries in 762 accidents during the first four days of the New Year holiday r",
+      "image": "https://www.khaosodenglish.com/wp-content/uploads/2027/01/S__96788501_0.jpg"
     },
     {
       "region": "Таиланд",
       "source": "Khaosod English",
-      "title": "Thailand ends 2026 with 31.68 million foreign tourists",
-      "link": "https://www.khaosodenglish.com/featured/2027/01/01/thailand-ends-2026-with-31-68-million-foreign-tourists/",
-      "date": "Fri, 01 Jan 2027",
-      "description": "BANGKOK — Thailand welcomed 31.68 million foreign tourists in 2026, down 3.93% from the previous year, while tourism revenue from",
-      "image": "https://www.khaosodenglish.com/wp-content/uploads/2027/01/2026-12-31T144758Z_154726779_RC22JPAL2YA0_RTRMADP_3_NEW-YEAR-THAILAND-FIREWORKS.jpg"
-    },
-    {
-      "region": "Таиланд",
-      "source": "Khaosod English",
-      "title": "Foreign man subdued with stun gun after damaging shrine outside Bang Lamung police station",
-      "link": "https://www.khaosodenglish.com/news/2027/01/01/foreign-man-subdued-with-stun-gun-after-damaging-shrine-outside-bang-lamung-police-station/",
-      "date": "Fri, 01 Jan 2027",
-      "description": "CHON BURI — Police and district officials used a stun gun to subdue a foreign man after he damaged objects at a shrine outside Ban",
-      "image": "https://www.khaosodenglish.com/wp-content/uploads/2027/01/page330.jpg"
+      "title": "Myanmar MiG-29 fighter jets bomb KNDF office on New Year’s Day",
+      "link": "https://www.khaosodenglish.com/news/international/2027/01/02/myanmar-mig-29-fighter-jets-bomb-kndf-office-on-new-years-day/",
+      "date": "Sat, 02 Jan 2027",
+      "description": "Two Myanmar military MiG-29 fighter jets bombed an office of the Karenni Nationalities Defence Force (KNDF) in Demoso Township on",
+      "image": "https://www.khaosodenglish.com/wp-content/uploads/2027/01/news183983_jo9zsMnHU51798860948.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "США рассекретили «обоснование» атаки на Иран",
-      "link": "https://lenta.ru/news/2027/01/02/ssha-rassekretili-obosnovanie-ataki-na-iran/",
+      "title": "В России назвали истинную причину ударов США по Ирану",
+      "link": "https://lenta.ru/news/2027/01/02/v-rossii-nazvali-istinnuyu-prichinu-udarov-ssha-po-iranu/",
       "date": "Sat, 02 Jan 2027",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2027/01/02/08/20270102083835571/pic_34204b9840df6e2e8497369631a8b3c2.jpg"
+      "image": "https://icdn.lenta.ru/images/2027/01/02/10/20270102105143420/pic_2041ffb98d80fc1ce339b85e6c140039.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Минобороны ОАЭ опубликовало предупреждение об угрозе",
-      "link": "https://lenta.ru/news/2027/01/02/minoborony-oae-opublikovalo-preduprezhdenie/",
+      "title": "Макдэвид возглавил гонку бомбардиров НХЛ",
+      "link": "https://lenta.ru/news/2027/01/02/makdevid-vozglavil-gonku-bombardirov-nhl/",
       "date": "Sat, 02 Jan 2027",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2027/01/02/08/20270102084036203/pic_fcbd8993a93d46431c2394f51d875706.jpg"
+      "image": "https://icdn.lenta.ru/images/2027/01/02/10/20270102105209930/pic_56409f94b13f6a82f7b45ff8084d1ebf.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "В Дубае один человек погиб из-за падения обломков",
-      "link": "https://lenta.ru/news/2027/01/02/v-dubae-odin-chelovek-pogib-iz-za-padeniya-oblomkov/",
+      "title": "Стубб выступил с резким заявлением об окончании украинского конфликта",
+      "link": "https://lenta.ru/news/2027/01/02/stubb-vystupil-s-rezkim-zayavleniem-ob-okonchanii-ukrainskogo-konflikta/",
       "date": "Sat, 02 Jan 2027",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2027/01/02/08/20270102082821252/pic_5a81c3ee8337951960d5bfa70691d720.jpg"
+      "image": "https://icdn.lenta.ru/images/2027/01/02/10/20270102104039551/pic_f2eaec6f034f17a7c78db7179d06d727.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Россиян предупредили о проблемах при покупке нового номера телефона",
-      "link": "https://lenta.ru/news/2027/01/02/rossiyan-predupredili-o-problemah-pri-pokupke-novogo-nomera-telefona/",
+      "title": "Семеро детей стали жертвами сильного пожара в российском регионе",
+      "link": "https://lenta.ru/news/2027/01/02/semero-detey-stali-zhertvami-krupnogo-pozhara-v-rossiyskom-regione/",
       "date": "Sat, 02 Jan 2027",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2027/01/01/19/20270101191421949/pic_eda8e18a3ac19436d8511cd5a92f846d.jpg"
+      "image": "https://icdn.lenta.ru/images/2027/01/02/10/20270102103750397/pic_bfda7ee439e6210ae45c35625d1b3574.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Невролог назвала неочевидные признаки серьезных проблем с мозгом",
-      "link": "https://lenta.ru/news/2027/01/02/nevrolog-nazvala-neochevidnye-priznaki-serieznyh-problem-s-mozgom/",
+      "title": "В Китае резко отреагировали на удары США по Ирану",
+      "link": "https://lenta.ru/news/2027/01/02/v-kitae-rezko-otreagirovali-na-udary-ssha-po-iranu/",
       "date": "Sat, 02 Jan 2027",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2027/01/01/19/20270101193243428/pic_b3d8297b1fd6c3638d6e98b1208c8eeb.jpg"
+      "image": "https://icdn.lenta.ru/images/2027/01/02/10/20270102102316442/pic_ae928ed88392d45655d3439485b7be01.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "В России рассказали о двух прибавках к пенсии в 2027 году",
-      "link": "https://lenta.ru/news/2027/01/02/v-rossii-rasskazali-o-dvuh-pribavkah-k-pensii-v-2027-godu/",
+      "title": "Бразильский футболист умер в 25 лет после полученной на тренировке травмы",
+      "link": "https://lenta.ru/news/2027/01/02/brazilskiy-futbolist-umer-v-25-let-posle-poluchennoy-na-trenirovke-travmy/",
       "date": "Sat, 02 Jan 2027",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2027/01/01/13/20270101131729407/pic_c1b34694c2cc0a439c3b72c065f3449d.jpg"
+      "image": "https://icdn.lenta.ru/images/2027/01/02/10/20270102102128677/pic_f67d26d7fd4ec4d40dd9bf970c6ded63.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "В \"Столото\" рассказали, какой налог заплатит новый лотерейный миллиардер",
+      "link": "https://www.amic.ru/news/v-stoloto-rasskazali-kakoy-nalog-zaplatit-novyy-lotereynyy-milliarder-599925",
+      "date": "Sat, 02 Jan 2027",
+      "description": "Выигрыш в государственную лотерею облагается налогом по прогрессивной шкале",
+      "image": "https://www.amic.ru/images/news/news/581515_size2.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "Выше МРОТ, больше НДС. Законы, потрясшие россиян в 2026 году",
+      "link": "https://www.amic.ru/news/vyshe-mrot-bolshe-nds-zakony-potryasshie-rossiyan-v-2026-godu-599770",
+      "date": "Sat, 02 Jan 2027",
+      "description": "В 2026 году в России ввели ограничения для судимых релокантов и новый НДС на онлайн-покупки",
+      "image": "https://www.amic.ru/images/news/news/599770_size2.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "\"Из гусиного яйца пашот не сделаешь\". Шеф-повар — о съемках в шоу и ресторанах Барнаула",
+      "link": "https://www.amic.ru/news/iz-gusinogo-yayca-pashot-ne-sdelaesh-shef-povar-o-semkah-v-shou-i-restoranah-barnaula-591582",
+      "date": "Sat, 02 Jan 2027",
+      "description": "Большой разговор с Артемом Агафоновым о том, как придумывать новые блюда и чего не хватает барнаульской гастрономии",
+      "image": "https://www.amic.ru/images/news/news/591582_size2.jpg"
     },
     {
       "region": "Барнаул",
@@ -510,38 +537,11 @@
     {
       "region": "Барнаул",
       "source": "Амител",
-      "title": "Рейс Новосибирск - Дубай перенесли почти на сутки из-за закрытия неба над Ираном",
+      "title": "Рейс Новосибирск — Дубай перенесли почти на сутки из-за закрытия неба над Ираном",
       "link": "https://www.amic.ru/news/reys-novosibirsk---dubay-perenesli-pochti-na-sutki-iz-za-zakrytiya-neba-nad-iranom-599923",
       "date": "Sat, 02 Jan 2027",
       "description": "Несколько авиакомпаний корректируют расписание рейсов в связи с закрытием воздушного пространства Ирана и Ирака",
       "image": "https://www.amic.ru/images/news/news/475154_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "Женщина погибла при пожаре в частном доме в Барнауле",
-      "link": "https://www.amic.ru/news/zhenschina-pogibla-pri-pozhare-v-chastnom-dome-v-barnaule-599922",
-      "date": "Sat, 02 Jan 2027",
-      "description": "Предварительная причина происшествия - неосторожное обращение с огнем",
-      "image": "https://www.amic.ru/images/news/news/599922_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "В России начали мониторить цены на продукты, учитываемые при расчете инфляции",
-      "link": "https://www.amic.ru/news/v-rossii-nachali-monitorit-ceny-na-produkty-uchityvaemye-pri-raschete-inflyacii-599920",
-      "date": "Sat, 02 Jan 2027",
-      "description": "В перечень продуктов вошли 24 позиции",
-      "image": "https://www.amic.ru/images/news/news/564265_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "Страсть, разводы и новогодние чудеса. На какие спектакли сходить в Барнауле на каникулах",
-      "link": "https://www.amic.ru/news/strast-razvody-i-novogodnie-chudesa-na-kakie-spektakli-shodit-v-barnaule-na-kanikulah-599460",
-      "date": "Sat, 02 Jan 2027",
-      "description": "Горожане увидят театральные версии любимых советских фильмов, черную комедию и праздничное шоу",
-      "image": "https://www.amic.ru/images/news/news/519119_size2.jpg"
     }
   ]
 }
