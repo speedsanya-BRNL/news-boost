@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02 19:01",
+  "updated": "2027-01-02 21:00",
   "categories": [
     "Мир",
     "Европа",
@@ -15,26 +15,8 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Путин поручил выработать механизмы заключения в РФ сделок с участием ИИ-агентов",
-      "link": "https://tass.ru/ekonomika/28472955",
-      "date": "Sat, 02 Jan 2027",
-      "description": "",
-      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20250128/8033165.jpg"
-    },
-    {
-      "region": "Мир",
-      "source": "ТАСС",
-      "title": "Эксперт Кнутов: США применили \"мать всех бомб\" для психологического давления",
-      "link": "https://tass.ru/politika/28472811",
-      "date": "Sat, 02 Jan 2027",
-      "description": "Директор Музея войск противовоздушной обороны считает, что это \"не произвело на Иран должного впечатления\"",
-      "image": ""
-    },
-    {
-      "region": "Мир",
-      "source": "ТАСС",
-      "title": "МИД РФ: информации о пострадавших россиянах в странах Персидского залива нет",
-      "link": "https://tass.ru/politika/28472929",
+      "title": "МАГАТЭ сообщило, что Иран проинформировал об атаке на комплекс в Натанзе",
+      "link": "https://tass.ru/mezhdunarodnaya-panorama/28473201",
       "date": "Sat, 02 Jan 2027",
       "description": "",
       "image": ""
@@ -42,29 +24,56 @@
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Крянин верит, что у российских лыжниц будут шансы на призы в \"Тур де Ски\"",
-      "link": "https://tass.ru/sport/28472939",
+      "title": "Бернэм: Великобритания не участвовала в ударах США и Израиля по Ирану",
+      "link": "https://tass.ru/mezhdunarodnaya-panorama/28473189",
       "date": "Sat, 02 Jan 2027",
-      "description": "В масс-старте классическим стилем лучшей из россиянок стала Алина Пеклецова",
+      "description": "",
       "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Путин поручил утвердить дорожную карту по цифровизации архивов для обучения ИИ",
-      "link": "https://tass.ru/ekonomika/28472935",
+      "title": "Qatar Airways отменила все рейсы в Доху до конца дня",
+      "link": "https://tass.ru/ekonomika/28473195",
       "date": "Sat, 02 Jan 2027",
       "description": "",
-      "image": "https://cdn-media.tass.ru/fit/400x300_b2b00b17/tass/m2/uploads/i/20250131/8038683.jpg"
+      "image": ""
     },
     {
       "region": "Мир",
       "source": "ТАСС",
-      "title": "Al Hadath: посольство США в Багдаде атаковали с воздуха",
-      "link": "https://tass.ru/mezhdunarodnaya-panorama/28472937",
+      "title": "Иран совершил ракетный обстрел центральных районов Израиля",
+      "link": "https://tass.ru/mezhdunarodnaya-panorama/28473191",
+      "date": "Sat, 02 Jan 2027",
+      "description": "В Тель-Авиве и окрестностях прозвучали сирены воздушной тревоги",
+      "image": ""
+    },
+    {
+      "region": "Мир",
+      "source": "ТАСС",
+      "title": "Phileleftheros: над Кипром перехватили две ракеты",
+      "link": "https://tass.ru/mezhdunarodnaya-panorama/28473183",
       "date": "Sat, 02 Jan 2027",
       "description": "",
       "image": ""
+    },
+    {
+      "region": "Мир",
+      "source": "ТАСС",
+      "title": "При падении обломков сил ПВО посольства США в Багдаде пострадали четыре человека",
+      "link": "https://tass.ru/mezhdunarodnaya-panorama/28473179",
+      "date": "Sat, 02 Jan 2027",
+      "description": "Раненых доставили в больницу",
+      "image": ""
+    },
+    {
+      "region": "Мир",
+      "source": "BBC World",
+      "title": "Jeremy Bowen: Successful wars have clear strategic objectives",
+      "link": "https://www.bbc.co.uk/news/articles/c5399x2vlkvwo?at_medium=RSS&at_campaign=rss",
+      "date": "Sat, 02 Jan 2027",
+      "description": "The United States and Israel have reignited their war against Iran. But what is the objective of this conflict?",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7c5d/live/1125e6d0-069f-11f2-857b-116d6e26972c.jpg"
     },
     {
       "region": "Мир",
@@ -78,15 +87,6 @@
     {
       "region": "Мир",
       "source": "BBC World",
-      "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
-      "link": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
-      "date": "Sat, 02 Jan 2027",
-      "description": "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Ant",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f81d/live/ce8722a0-065b-11f2-b462-6bbda1ac84cb.jpg"
-    },
-    {
-      "region": "Мир",
-      "source": "BBC World",
       "title": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
       "link": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss",
       "date": "Sat, 02 Jan 2027",
@@ -96,7 +96,7 @@
     {
       "region": "Мир",
       "source": "BBC World",
-      "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+      "title": "Cuba says drones targeted in US strikes were for defensive use",
       "link": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
       "date": "Fri, 01 Jan 2027",
       "description": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use",
@@ -177,11 +177,11 @@
     {
       "region": "США",
       "source": "NPR News",
-      "title": "The FDA says estrogen patches are available. Women hunting for them beg to differ",
-      "link": "https://www.npr.org/2027/01/02/nx-s1-6097375/estrogen-patch-estradiol-menopause-fda-shortage",
+      "title": "Trump to hold news conference on renewed attacks on Iran",
+      "link": "https://www.npr.org/2027/01/02/nx-s1-6099132/trump-iran-attacks-news-conference",
       "date": "Sat, 02 Jan 2027",
-      "description": "For months now, women have been having trouble trying to fill prescriptions for estrogen patches to treat menopause symptoms. Incr",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8192x5464+0+0/resize/8192x5464!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F45%2F0a%2F9cea39b44ea4be903d7a53b422a3%2Fgettyimages-2308437954.jpg"
+      "description": "President Trump says he had a \"duty to act\" after the U.S. and Israel launched a wave of strikes that put the region on high alert",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1024x683+0+0/resize/1024x683!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F82%2F98%2F6fb1a32e4362b659b595e5d0cd3d%2Fgettyimages-2311918865.jpg"
     },
     {
       "region": "США",
@@ -191,6 +191,15 @@
       "date": "Sat, 02 Jan 2027",
       "description": "Do call your pharmacist and doctor — but don&apos;t just cut the patch in half.",
       "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8192x5464+0+0/resize/8192x5464!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fbf%2F7a%2F121b25b94e2aa0aefc223af726d1%2Fgettyimages-2308438077.jpg"
+    },
+    {
+      "region": "США",
+      "source": "NPR News",
+      "title": "The FDA says estrogen patches are available. Women hunting for them beg to differ",
+      "link": "https://www.npr.org/2027/01/02/nx-s1-6097375/estrogen-patch-estradiol-menopause-fda-shortage",
+      "date": "Sat, 02 Jan 2027",
+      "description": "For months now, women have been having trouble trying to fill prescriptions for estrogen patches to treat menopause symptoms. Incr",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8192x5464+0+0/resize/8192x5464!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F45%2F0a%2F9cea39b44ea4be903d7a53b422a3%2Fgettyimages-2308437954.jpg"
     },
     {
       "region": "США",
@@ -221,12 +230,66 @@
     },
     {
       "region": "США",
-      "source": "NPR News",
-      "title": "New Year&apos;s storm batters California with more drenching rains and a blizzard in the mountains",
-      "link": "https://www.npr.org/2027/01/01/nx-s1-6098696/new-years-storm-batters-california",
-      "date": "Fri, 01 Jan 2027",
-      "description": "Downpours flooded streets and caused mudslides across southern California. Meanwhile, so much blinding snow fell in the mountains",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8000x5333+0+0/resize/8000x5333!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fc8%2Fe6%2F93d71aa148e0918350903b5d3819%2Fap26365779066793.jpg"
+      "source": "США (СМИ)",
+      "title": "Зачем США и Израиль возобновили удары по Ирану",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQV1ptX3ZhUHNaTzc3dWh5WTZNaE9ZVmw4ck5xMjQ0TF8wUTJlMmVNa1RKd1JpZmNNSWtzWTNBNjZjR2NhZFJ2bzZTZnFucUwwdE1jN2xfWDJfeVZ5cU04bkRNQzVqWkJsV1dHN0N3TkVaZGFHeGktVmRtTjdXaWlvS3hudUVMSnViYXdEZXZ3?oc=5",
+      "date": "Sat, 02 Jan 2027",
+      "description": "",
+      "image": ""
+    },
+    {
+      "region": "США",
+      "source": "США (СМИ)",
+      "title": "Удар США по Кубе. Хроника событий 28 декабря, реакция и комментарии",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBWRjVmZVExVk9IQ05Ca1g0Zm4xVnR5azc0SHMtVWJjTlVYa1NFbEFLNkV6Tmc3WjdqN3JlU0g2S3NOUVA5Si1IaDB2X0xDU0o4cFlTTjlQR0todw?oc=5",
+      "date": "Mon, 28 Dec 2026",
+      "description": "",
+      "image": ""
+    },
+    {
+      "region": "США",
+      "source": "США (СМИ)",
+      "title": "США и Израиль возобновили бомбардировки Ирана. Главное",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQX0hXZUtPM0ZQb3BGTzU2Q0NFbjVueTBKaU5qeTZpQ2szVGZOYTREc0tlRHVKTGlLYUJCWDZoYkE1dkRMRFVHNGVpM2hVQnFFT3czd1Y3Sk12QzhKbEgzbjZlYy1aeFgyWmpFc3I5SE4xUllXaDFKZVNHdGJ4Wmdndg?oc=5",
+      "date": "Sat, 02 Jan 2027",
+      "description": "",
+      "image": ""
+    },
+    {
+      "region": "США",
+      "source": "США (СМИ)",
+      "title": "США и Израиль возобновили масштабные удары по Ирану. Что известно",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNaVB3dWU0X2kwUXhFUERGRFNrVFJ6SmlJVjQ3OGU0SHZTRkFGdktNY3l0V1pwZ1RUZW1tN2E2ZVIxSEp3ZVVXTEMxZllOdHNNZWJVUzM1LUNjbW1OeUtRRVRab1hSWkRYSDFRRjB0OHlpTjktaGl1UW9XYUZuSnItTzdqMXNyem8?oc=5",
+      "date": "Sat, 02 Jan 2027",
+      "description": "",
+      "image": ""
+    },
+    {
+      "region": "США",
+      "source": "США (СМИ)",
+      "title": "Что известно о возобновлении ударов США и Израиля по Ирану",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSjNDM2s0akVIYVlSVlVjOVNWVkxIZUNrQ2FmSTNqUFZ3Nk9sdmhQMGFNdGhpOENWV2ZmQ3JJbmx2MzVxdVdSZmtwNUJLOVloNzhTRnZwd3J5RWRKVGxXTFJIS3lVVVpNUDMxVlUxNWFlY3pmM0VTYlM4Z2gyODdTRUlyMV9PTF85aVZLM2Z1RzNMUnRyU1E?oc=5",
+      "date": "Sat, 02 Jan 2027",
+      "description": "",
+      "image": ""
+    },
+    {
+      "region": "США",
+      "source": "США (СМИ)",
+      "title": "США и Израиль возобновили удары по Ирану – СМИ",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE93QUFsT19JUWctUHJGVVhwWW1fNHl3U0Zwb2VZamQyNkJ3OGR3U0dtLXJoWWc3MTVLSXMxczlIckdpWnpmZzFTNnFvV0FvZk9hNl9jWnNzNXlWZFZWTzEtVldDOGZDTmhGejZhRHBraGFfUFdDZm85WW9ScERrUQ?oc=5",
+      "date": "Sat, 02 Jan 2027",
+      "description": "",
+      "image": ""
+    },
+    {
+      "region": "Азия",
+      "source": "Straits Times",
+      "title": "Heavy snowfall grounds more than 130 flights in Japan",
+      "link": "https://www.straitstimes.com/asia/east-asia/heavy-snowfall-grounds-more-than-130-flights-in-japan",
+      "date": "Sat, 02 Jan 2027",
+      "description": "The Japan Meteorological Agency issued an emergency bulletin on Jan 2 for intense snowfall.",
+      "image": ""
     },
     {
       "region": "Азия",
@@ -275,11 +338,56 @@
     },
     {
       "region": "Азия",
-      "source": "Straits Times",
-      "title": "Indonesia’s Prabowo plans visit to Reliance refinery in India, Bloomberg News reports",
-      "link": "https://www.straitstimes.com/asia/se-asia/indonesias-prabowo-plans-visit-to-reliance-refinery-in-india-bloomberg-news-reports",
+      "source": "Азия (СМИ)",
+      "title": "К 2100 году жители быстрорастущих городов будут чаще сталкиваться с экстремальной жарой и ливнями",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZFRqVHZxSUNhVEozY0Y2VWMxcGU1V1lKTVZhSlZKczhUXzM4eGhuZUFCbFlIU0V2N0t3UnNiZS1EbWpsQkpWY3JuVXg0NWhScDZ3YklXZDd3ZVFlYW10czZET1hEMjR2N291dEI3eDZqRUZDaEM4TUdzZ05kYWtnOVV1VUV3T2JQMWIzLUMyWm1GamlUS2xxbElvSFlGLVJvUGJDM1pwRmo2dnltZ0REeW1ONjI4WW5GT0V0M3lGcnllaW0tZnowdNIBQkFVX3lxTE4yZDdCLTA4SlpUZk9sYnRJTXNFb0d1aG42SDFkcHJnQWVyUndvNUhLSkJJNUFTQ093ZkJacllKVWtLQQ?oc=5",
+      "date": "Wed, 30 Dec 2026",
+      "description": "",
+      "image": ""
+    },
+    {
+      "region": "Азия",
+      "source": "Азия (СМИ)",
+      "title": "Переход России в Азию - спасение или ошибка? Два мнения о будущем российского футбола",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQVTdXSUZOMGZJMExkZFdscGxMeFBuV2ViVDhkdG5pdDgxRUFhang2V1BLNWVMYkZLVXE5SWxRWlZZUGF0TEl4VDEyZHRFVGNoTUlIcFUtVDktUUpXUEJ5Tk9BVDIyR3EwQ2lBdUplUDlRb3hMY0U2U1R1anlFWmRfZnR2cVBwd0EzUThGblQ2Uk5NWE9pS0x4TUM3LVdWSDBxU1JPUTlnTXd3SlZaeHBSLWM4QzhoUFNhN0NMLThuTzhjeFJiNy1zYjVXczBMZFpOQ1BOUnBQRlU?oc=5",
+      "date": "Fri, 01 Jan 2027",
+      "description": "",
+      "image": ""
+    },
+    {
+      "region": "Азия",
+      "source": "Азия (СМИ)",
+      "title": "Как на европейских автоконцернах отразится перенос заводов в Азию",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE92cXR2WDhMX3hGcDJVNWRPWDY4d2xLNFZLM1hQeU5xS09NODVtQnFxUTNxR0kycER3QWNHUmdIMFpfa19KUlJVOS03M1FMWmh1YlJ6NHR0V3lienFTc0hDdHkwUXVVMjV3amFxbUpIV284T1JJTkJRSTE3QdIBgAFBVV95cUxOeWE3endlSy05UlVOX0tLd3o1OUZZb2xDOEFHRjFGVTRYTmpubG91RTNaMmFBdjV5dTg4WnhzYWtDRWpIb3cwQW5ld0NhdEdMNC03Y2JZX1VOSEVvUFNpOUF2aWRac0F4dUtNbzM2VVVfSGVwRy1MaERFOEdacFd5UQ?oc=5",
       "date": "Sat, 02 Jan 2027",
-      "description": "The Indonesian President is expected to visit India in the second half of January.",
+      "description": "",
+      "image": ""
+    },
+    {
+      "region": "Азия",
+      "source": "Азия (СМИ)",
+      "title": "Иран требует вмешательства ООН после ударов США и Израиля - Азия-Плюс",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNckdSQVZaeEVFbXZPWTV4dWs1amRRcU9Ja3paOTUzWmVIVHRLU3M4UTM1NW9QTTJxS2pOTFJkMGtJMFppZ1ktSFd6LWlQNFVCN19rWTlkTFRtN0lYOGxDNVJvZW1vTjVXa2FIQlp1TVdOR0VFNENHTDlicVo2LUJINTR1N2IwSGxhcDlYcTViSVpnSFFHcGtVWg?oc=5",
+      "date": "Sat, 02 Jan 2027",
+      "description": "",
+      "image": ""
+    },
+    {
+      "region": "Азия",
+      "source": "Азия (СМИ)",
+      "title": "Погода в столицах стран Центральной Азии на 1 января 2027 года",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5yMzBuS012NTRpd2V0aV96SmktZ3ZLTlZlTUh2TlRYcThPaDFDdUlWOWdrVnp3OW54MFp6bDY5VFRMckRqeWNGNXNCdEZxNk02?oc=5",
+      "date": "Thu, 31 Dec 2026",
+      "description": "",
+      "image": ""
+    },
+    {
+      "region": "Азия",
+      "source": "Азия (СМИ)",
+      "title": "В центре Азии новогодняя ночь образцово-показательная",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB3MDJIYXdHc09CcFg5aGJEZlhPN1lLT3VYdDNRSG5zOE02ZGVOMHFsVUVza0hWdEhvaFl1TXpiQ0JnbERGWDVEV09ybUwwR2ZuemJfVWMtNHhyWUtteTdsRTJB?oc=5",
+      "date": "Wed, 30 Dec 2026",
+      "description": "",
       "image": ""
     },
     {
@@ -335,6 +443,60 @@
       "date": "Thu, 31 Dec 2026",
       "description": "As the year draws to a close, join CGTN host Julian Waghann as he looks back on a memorable trip to Yugouliang, a village in north",
       "image": "https://news.cgtn.com/news/2026-12-31/CGTN-host-Julian-Waghann-s-cultural-keyword-for-2026-Chinese-village-1Tk8SQ2XJ16/img/wu_1kb5kfotji4i12e7im81etv1fgia/wu_1kb5kfotji4i12e7im81etv1fgia-1280.jpg"
+    },
+    {
+      "region": "Китай",
+      "source": "Китай (СМИ)",
+      "title": "Китай опубликовал проект закона о контроле над искусственным интеллектом",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeWNhS3U2Yk9ZQXFNcDN3ZEhqbXhWdUtGY0Y0VWpjS213QjhxWU5rVjlHazhrNnEzZEhTSjV3RGg0a3dJcmxBTkpmN0p4ZnNXRmgzSEU5Zm5GclBsR1IwSEFXZThPN2pqbE5CYzBVdHRRaTB0VUF4SHptUDNaa3FPTmJMOTZVSWRpVFpkbTN3M1B4SjBTWHZWQmVn0gFCQVVfeXFMT1dDWEJvc2FfclZmeWh4RmluSUxKU0RMdzF3b21YZ1hSOThGTG03Rm84Tl84WmpJQWx1TXJXZFRUa3l3?oc=5",
+      "date": "Fri, 01 Jan 2027",
+      "description": "",
+      "image": ""
+    },
+    {
+      "region": "Китай",
+      "source": "Китай (СМИ)",
+      "title": "Сообразить на троих: Китай предложил США и России новую модель мироустройства",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcXUybnUxUXY5cm5NWTNjXzRVeC1Dc3hQWVhUMi1IUzdUd29Pek5aUmZWT0FDSE1Dc2tkZnZnLTRMbTgyWEY3dGxqcmdlVnBScDZWUE5wbE56V0FkSEJnQWpHaEFTR29fVEFfWDByeGhjNUM2Z1pMeEFvclRjeC1DczR1WXYyRkdIV0lSQUJndHZ4bHB4VjgyY01kY1d1V3gyVzVIWXJPYWM4UQ?oc=5",
+      "date": "Sat, 02 Jan 2027",
+      "description": "",
+      "image": ""
+    },
+    {
+      "region": "Китай",
+      "source": "Китай (СМИ)",
+      "title": "Китай осуждает возобновление атак США и Израиля на Иран",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE96dUUwSldwVEFrRExJb09ucmgxWkYzemx2eDdZc3dMcFlqaXBLSHRiRE1RaTVJOEw3NkxJSXc1NnpvQTZONHE4T0d2M2NIZ9IBS0FVX3lxTE9ZS3B3XzNqNWNieXVka2xaOTkyT0IzYnR6azNLT3ZreUF0em1ZTHl1MFF1OThQS2oyWnJsMHNLOU5ZLVp2al9JczJjZw?oc=5",
+      "date": "Sat, 02 Jan 2027",
+      "description": "",
+      "image": ""
+    },
+    {
+      "region": "Китай",
+      "source": "Китай (СМИ)",
+      "title": "В Китае резко отреагировали на удары США по Ирану",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPX2lQTnFieERVQllqVVdCTklhYjkwMW90Tko2dDlkTG5DaS1JQkctX29UTmVISlRpV0R1Tk1ndlM1Q0JhdVE5bC05TjZoWUFscktXeGFJb01yTkdKUE40RUd6Q2JPTFRxSml1MUpQN1ZLM2VJTk1SZVRxZEc5QnZSR0NKZWY2UXowQnpJNWJ0a9IBlAFBVV95cUxNQkI4RjBuRFVJT0UyeU1JWVhLVlBvZ21pZDc4dXpXTjdvTHNidzZBYXBKMDNOY25jYXZHakVJdEIxRjlGRXlPT3BhRzNWenItam1IQ0lVYTRmVGd5dXhVbTczX3RFTHE5RWhUVTBRTktyYWljMG43RUo0cDVWUmd3YkkycWpla05hY2lKS1ZiYzJTNlUz?oc=5",
+      "date": "Sat, 02 Jan 2027",
+      "description": "",
+      "image": ""
+    },
+    {
+      "region": "Китай",
+      "source": "Китай (СМИ)",
+      "title": "«Главная цель именно Китай»: Дугин отреагировал на удары США по Ирану",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBCR0NPN01vOVhFeWRCZmNiTWpKVzVHY0RHV1JESkkwMmNKZlN2QUcycVJyRjJSV2NVTG9KSGIwaUQyd2M2Q3hCcEZmU1pTZ0ZBekpIZ9IBU0FVX3lxTE03MkRBSVk5OWtPNzlYOXptWERGZVk1bE80TTk1S1otVmdrblVDUG5JYWFpVkFoMmJya3VheXQ4Rmg2Vk5EUXVxRG5VcUhSNV8yWVNZ?oc=5",
+      "date": "Sat, 02 Jan 2027",
+      "description": "",
+      "image": ""
+    },
+    {
+      "region": "Китай",
+      "source": "Китай (СМИ)",
+      "title": "В Китае случайно заметили новый истребитель: аналитики предположили, что это может быть",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdTlRcmhoLXhVSl9jTXFwMHJoR3FuNHA4X0JFbEMwYjUyQmhqNGM2MDJXaHk4bnRlcFY2RlNwMjEwQkR2eldaS004SE9UbVQ3endXZEdUUFBTRlZRZkJ3NHRSZFVvU1hqUXc3TzNQVjlEYVMwa1F5SG80dE92bTRrUkJuTFpFVUFMcUsyYWhibmpMemJmRjNFeDVoODR6YkVjcHVwY2NHR2d2Z9IBxwFBVV95cUxPeFh2WFZWM2ticmkxb1NpNWR4eW4tanVXWVRnRUg3VVJNa0ZCbktjSmtHUkxidGtRUFdybWo5Q3NGalZ6UnQ5ekUwZU1vUzYzMWdRV0pjVldkcmpsZkR0RUVSQnRmZ0I2Z2hVYUEtVThzQ1U1WUl4R2N0UWduTnV6M0M4RHZKWWp1cXBtWFFscFppdWNtelBxR2tKSzBjVVVDOEV2YTVjZzZOWW1XUHVBV2REWjhMYzRvUlhnazNHMVpsNUxxSzg4?oc=5",
+      "date": "Fri, 01 Jan 2027",
+      "description": "",
+      "image": ""
     },
     {
       "region": "Таиланд",
@@ -393,6 +555,33 @@
     {
       "region": "Таиланд",
       "source": "Khaosod English",
+      "title": "Thailand’s mushroom-shaped stone tower holds clues to ancient human civilisation",
+      "link": "https://www.khaosodenglish.com/tourism/2027/01/02/thailands-mushroom-shaped-stone-tower-holds-clues-to-ancient-human-civilisation/",
+      "date": "Sat, 02 Jan 2027",
+      "description": "UDON THANI — Rising 10 metres above a vast sandstone plateau in northeastern Thailand, a mushroom-shaped rock formation known as H",
+      "image": "https://www.khaosodenglish.com/wp-content/uploads/2027/01/41.jpg"
+    },
+    {
+      "region": "Таиланд",
+      "source": "Khaosod English",
+      "title": "Thailand considers 180-day trial of indoor smoking rooms at Suvarnabhumi Airport",
+      "link": "https://www.khaosodenglish.com/news/2027/01/02/thailand-considers-180-day-trial-of-indoor-smoking-rooms-at-suvarnabhumi-airport/",
+      "date": "Sat, 02 Jan 2027",
+      "description": "BANGKOK — Thailand’s Ministry of Public Health is considering allowing indoor smoking rooms at Suvarnabhumi Airport for a 180-day",
+      "image": "https://www.khaosodenglish.com/wp-content/uploads/2027/01/1957099.jpg"
+    },
+    {
+      "region": "Таиланд",
+      "source": "Khaosod English",
+      "title": "Thai woman wins 6 million baht in lottery three days after her death",
+      "link": "https://www.khaosodenglish.com/featured/2027/01/02/thai-woman-wins-6-million-baht-in-lottery-three-days-after-her-death/",
+      "date": "Sat, 02 Jan 2027",
+      "description": "BANGKOK — A phone call intended to deliver life-changing news to a lottery winner took a heartbreaking turn when her son answered",
+      "image": "https://www.khaosodenglish.com/wp-content/uploads/2027/01/S__27131924_0.jpg"
+    },
+    {
+      "region": "Таиланд",
+      "source": "Khaosod English",
       "title": "Tourist shocked by 200-baht crispy pork rice at Chiang Mai eatery, ends up eating instant noodles",
       "link": "https://www.khaosodenglish.com/news/2027/01/02/tourist-shocked-by-200-baht-crispy-pork-rice-at-chiang-mai-eatery-ends-up-eating-instant-noodles/",
       "date": "Sat, 02 Jan 2027",
@@ -410,84 +599,183 @@
     },
     {
       "region": "Таиланд",
-      "source": "Khaosod English",
-      "title": "Bangkok considers charging motorists ฿50–100 to enter six major commercial areas",
-      "link": "https://www.khaosodenglish.com/news/transpo/2027/01/02/bangkok-considers-charging-motorists-%e0%b8%bf50-100-to-enter-six-major-commercial-areas/",
-      "date": "Sat, 02 Jan 2027",
-      "description": "BANGKOK — Motorists could face a congestion charge of between 50 and 100 baht to drive into six major commercial areas in central",
-      "image": "https://www.khaosodenglish.com/wp-content/uploads/2027/01/23.jpg"
+      "source": "Таиланд (СМИ)",
+      "title": "Стал известен любимый курорт россиян в 2026 году",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE53OWlCeng1OU52cE1CN19uNXlDWTg3amtHaHpPS3NFNjlZU3FGcmlWcllLci1GSGdjRjhtZG5EMS1NQXZLSHZJ?oc=5",
+      "date": "Fri, 01 Jan 2027",
+      "description": "",
+      "image": ""
     },
     {
       "region": "Таиланд",
-      "source": "Khaosod English",
-      "title": "Too old at 49? Thai worker struggles to find new job after 17 years at textile factory",
-      "link": "https://www.khaosodenglish.com/featured/2027/01/02/too-old-at-49-thai-worker-struggles-to-find-new-job-after-17-years-at-textile-factory/",
+      "source": "Таиланд (СМИ)",
+      "title": "Таиланд в 2026 году установил рекорд по туристам из России: сколько приехало, позиция в рейтинге, доходы",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNU0lSMlA5S3BxYWF2MWhqM3Z1S0UyNXVLN3ZCMk5OVlBxeEJndmx6MlkzT1JPalN5dkdmd3ZRTjhVbkt1Z1duSS1EdjZ4SThqMzFvVGhMOWdsRDI5anRnTGxWT2ZBS3NGdDFuX0o2QVl2dzFveHJIOHU4WUluZjRyOFhpUWd4NWoteWhjVXJQYzZ6ZFVZVHdyUlVLcmVlZw?oc=5",
       "date": "Sat, 02 Jan 2027",
-      "description": "After 17 years working at Thailand’s first yarn manufacturing company, a 49-year-old woman has found herself unemployed at the sta",
-      "image": "https://www.khaosodenglish.com/wp-content/uploads/2027/01/news184036_2fGdjj0w4M1798877552.jpg"
+      "description": "",
+      "image": ""
     },
     {
       "region": "Таиланд",
-      "source": "Khaosod English",
-      "title": "Thailand sets up war room after renewed US-Israeli strikes on Iran",
-      "link": "https://www.khaosodenglish.com/featured/2027/01/02/thailand-sets-up-war-room-after-renewed-us-israeli-strikes-on-iran/",
+      "source": "Таиланд (СМИ)",
+      "title": "Турпоток из России в Таиланд достиг рекордных 1,9 млн человек",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUTRsekJtbmRhOEtTRjFpVm9uQWY5ekFaNEdRYkR4WjRBRUF2X2t0UFk1djZuUWlmWXVpdmFUakpsc25qcVMzdms2d1N1MDFlVzFJYXpPamp5TXZnQlhfamVITVBPdEM2bVBiWktLdWJHSi1SeVFVaURvMW1WcVlLMmRQZ2N3VkF4VDFXX0U0WmVSS0YxS1E?oc=5",
       "date": "Sat, 02 Jan 2027",
-      "description": "BANGKOK — Thailand’s Ministry of Foreign Affairs has set up a war room to monitor the escalating conflict in the Middle East and s",
-      "image": "https://www.khaosodenglish.com/wp-content/uploads/2027/01/15.jpg"
+      "description": "",
+      "image": ""
+    },
+    {
+      "region": "Таиланд",
+      "source": "Таиланд (СМИ)",
+      "title": "В Таиланде начали пропадать туристы: не могут найти уже 5 млн",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA4SnlXV2lkdDJ4UC1kVlhUamdIUEo4Mlo4OER6OFQwdXZlZGxWMTFBYkEwMFBEQUNnOU0ycGZHSkVwcmZUZW1xRFpfVQ?oc=5",
+      "date": "Thu, 31 Dec 2026",
+      "description": "",
+      "image": ""
+    },
+    {
+      "region": "Таиланд",
+      "source": "Таиланд (СМИ)",
+      "title": "Таиланд объявил количество российских туристов за 2026 год и их место в рейтинге",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1SbG0tcEJ5TGplM3kxbzl6MUVKdTBhNTRoazMxMG5yNzR6RzA5T0prZ1RVcUNYWmdpN08wTEtQVDNYZVN0SlNUS0NWYw?oc=5",
+      "date": "Wed, 30 Dec 2026",
+      "description": "",
+      "image": ""
+    },
+    {
+      "region": "Таиланд",
+      "source": "Таиланд (СМИ)",
+      "title": "Таиланд - Япония матч 1 января 2028 - Результаты, счет матча, Кубок Азии - Новости спорта Sport24",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORWZTOHB5SDJNdHlmR19UNV9jeXBHQmZRSTBSLTZxY0FNMDlvWnVlUW9zWTZUSEo0TDk2R0JobzRDWk1EU2pRV2N5UFB0ak9nNnZ5ZkJFSjY4MjU1M1V4RnFIVEdfMXJ3WXYzbkZBTnJIcnExeFJUT1UzaXVjS1d5dWsxR3ZVbG8ySVNBbEs1bjBjOVRFS2R1Xy1faw?oc=5",
+      "date": "Sat, 02 Jan 2027",
+      "description": "",
+      "image": ""
+    },
+    {
+      "region": "Паттайя",
+      "source": "Паттайя (СМИ)",
+      "title": "Двое мужчин избили туристов из Новосибирска в Паттайе",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5DemRtN2IwOW93dlctNHhKc09reXJmWU02SVRnVUJIZFFYZHVidmxSVldmRHUyOUoyMmJobk5BdnI2NFRNSHF3Z2ZZaGJudlY4c1NidlBxall5YjN0OWdkY3N3Y0VQUDFKNGF5YWp3TQ?oc=5",
+      "date": "Thu, 31 Dec 2026",
+      "description": "",
+      "image": ""
+    },
+    {
+      "region": "Паттайя",
+      "source": "Паттайя (СМИ)",
+      "title": "Двое мужчин избили туристов из Новосибирска в Паттайе - обсуждение новости | МСК1.ру",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9rY3hRbjgzUXEyZVZ3OFN4SHdBbUo0OWFERkUyVE5kb096TXlESmk0ZnhYNFBub1dfQVVwNnlEY0xkTU5tR2xGS18wWHJHZ1Bld0J5NmRhQUJncUJkandpNnNFa2F4MDlGeFUtUg?oc=5",
+      "date": "Thu, 31 Dec 2026",
+      "description": "",
+      "image": ""
+    },
+    {
+      "region": "Паттайя",
+      "source": "Паттайя (СМИ)",
+      "title": "«Даже на Новый год такого не было»: туристы столкнулись с огромными пробками в Паттайе",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5obGdPeDZxUTh1bmlLbDNVa2p2ZkpNaXRZaHhIdk1HWklDMnZhZHEzZ1Z5b0lmWXRzaHpDWXJReUgzRWt3QjJfSW4ySWx5bEN3?oc=5",
+      "date": "Fri, 11 Dec 2026",
+      "description": "",
+      "image": ""
+    },
+    {
+      "region": "Паттайя",
+      "source": "Паттайя (СМИ)",
+      "title": "Паттайя в новогоднюю ночь: люди спят на пляже вместе с чемоданами",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNeHNxWHdzQjVSYlQwVlFCN3JCR1lMejRLM2hVVUdSTFhiZUdoR0lnak9hLWU4NmtmUVFjV2JMSmRwU1pVUGZTTHRhd2xLQlNFSHdGd3NCU0hLeVRWTWM2TkhiMjdPdl8zVHBlM0FxWEdNOTlYM1dudTExZTdvaUJkaVVwX3BSUdIBiwFBVV95cUxPVTEwVzkyaFc5Y0MxbTRhUHlHUVZwdmZULWJSNFRoWnIzWVg4d1RlMkhFcUh5emxkb1V5djBMSkJla2JMUWNIeWtKUC1xY0ZwTnctdy0zRzFUTWQtWE9Bb1VhSEF5Ni1GT1R4X01tSUtFLUxoa001QnBIVGhZdlNTRlNCQmlKazlSQ0pr?oc=5",
+      "date": "Thu, 31 Dec 2026",
+      "description": "",
+      "image": ""
+    },
+    {
+      "region": "Паттайя",
+      "source": "Паттайя (СМИ)",
+      "title": "Украинскую туристку нашли мертвой в туалете полицейского участка в Паттайе",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNR0ZfamdadTd1aDQ2ckZRVzlEWF9jRWtjUWhXQ2I0R0xYMUVKaEFwZmJFZVo1YU9lamowT1FZb2dDdkZsZXlUMVJuZ3pTejN4enJrS19palFoWUh1d2NPaUtJM2RFcDRlZXpxNG9pZGZNNXNLWXVfNDVSWkQ3czZDR0YyVDB5OU1VbUNYLUFxeWxaR1JqSnJNaVMzTGNERmZ3cDROYjRuN0MwLXJUSHJadEtyY2gwTFk0alE?oc=5",
+      "date": "Wed, 30 Dec 2026",
+      "description": "",
+      "image": ""
+    },
+    {
+      "region": "Паттайя",
+      "source": "Паттайя (СМИ)",
+      "title": "Рекордный салют в ОАЭ и столпотворение в Паттайе: как прошла новогодняя ночь 2027 на курортах",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPVzEtVkFRN290anZ5MGxnNFZITTNjWDBHa0VPT3NDVVNoQ1N2Y0lGcWN1OWlRX3hYZ0JPZnJrYUNZamNxMW0zb3kxVE5YdWZ6UTRjcG5Mcm5fbENoczBMOWtEVVNRTmU2clZqRjc2S2hCaUxpcVBiZlRkNUdyNW1BYlJIcU83VjBvWEU0U1F0Zmt3VXV6eXhvZ2IwdnpjNlVXWFNqbHo4alY0RDRNM3JUMm9ka0R6djJ3cXZXS1R6blNlVG9faV92STdB?oc=5",
+      "date": "Fri, 01 Jan 2027",
+      "description": "",
+      "image": ""
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Ситуацию с мобилизацией на Украине сравнили с антиутопией",
-      "link": "https://lenta.ru/news/2027/01/02/situatsiyu-s-mobilizatsiey-na-ukraine-sravnili-s-antiutopiey/",
+      "title": "Глава МИД Ирана раскрыл состояние верховного лидера",
+      "link": "https://lenta.ru/news/2027/01/02/glava-mid-irana-raskryl-sostoyanie-verhovnogo-lidera/",
       "date": "Sat, 02 Jan 2027",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2027/01/02/14/20270102144942471/pic_d32d902e574f54495c4097e70badc28f.jpg"
+      "image": "https://icdn.lenta.ru/images/2027/01/02/16/20270102164924106/pic_2a5384f50d5d49b951c07b6cbb73f70a.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Конфликт на Ближнем Востоке лишил россиян концерта Канье Уэста",
-      "link": "https://lenta.ru/news/2027/01/02/konflikt-na-blizhnem-vostoke-lishil-rossiyan-kontserta-kanie-uesta/",
+      "title": "Стало известно о пропавших в Иране паломниках из России",
+      "link": "https://lenta.ru/news/2027/01/02/stalo-izvestno-o-propavshih-v-irane-palomnikah-iz-rossii/",
       "date": "Sat, 02 Jan 2027",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2027/01/02/14/20270102143612602/pic_fa503b1f52b0429762fd33970e88ab39.jpg"
+      "image": "https://icdn.lenta.ru/images/2027/01/02/16/20270102165101224/pic_f46178bcb6599e36c8aa4ccbc9be216d.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Путин выдвинул требование по автомобилям",
-      "link": "https://lenta.ru/news/2027/01/02/putin-vydvinul-trebovanie-po-avtomobilyam/",
+      "title": "«Уральские авиалинии» запустили рейсы в Дубай по безопасному маршруту",
+      "link": "https://lenta.ru/news/2027/01/02/uralskie-avialinii-zapustili-reysy-v-dubay-po-bezopasnomu-marshrutu/",
       "date": "Sat, 02 Jan 2027",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2027/01/02/14/20270102143942659/pic_72c6b719b1a108e1c45647acf1d346d1.jpg"
+      "image": "https://icdn.lenta.ru/images/2027/01/02/16/20270102162515595/pic_e823e62874afb8fe3004867cda2d3b20.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Иран рассказал о судьбе верховного лидера после удара США и Израиля",
-      "link": "https://lenta.ru/news/2027/01/02/iran-rasskazal-o-sudbe-verhovnogo-lidera-posle-udara-ssha-i-izrailya/",
+      "title": "Израиль остановил поставки газа в Египет",
+      "link": "https://lenta.ru/news/2027/01/02/izrail-ostanovil-postavki-gaza-v-egipet/",
       "date": "Sat, 02 Jan 2027",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2027/01/02/14/20270102142350967/pic_1b8a12cbdcbffaab1e4716653fd7e8a6.jpg"
+      "image": "https://icdn.lenta.ru/images/2027/01/02/16/20270102162610602/pic_040ac288a9130c2a45f9b29466df770f.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "Слуцкий высказался о переходе России в Азиатскую футбольную конфедерацию",
-      "link": "https://lenta.ru/news/2027/01/02/slutskiy-vyskazalsya-o-perehode-rossii-v-aziatskuyu-futbolnuyu-konfederatsiyu/",
+      "title": "Тарпищев назвал Андрееву лучшей теннисисткой 2026 года",
+      "link": "https://lenta.ru/news/2027/01/02/tarpischev-nazval-andreevu-luchshey-tennisistkoy-2026-goda/",
       "date": "Sat, 02 Jan 2027",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2027/01/02/14/20270102141541323/pic_b27fb52ba1f9e41aa1caa230dceb2cf0.jpg"
+      "image": "https://icdn.lenta.ru/images/2027/01/02/16/20270102162009300/pic_1ae2f39894e3e5d88100a02632d38a29.jpg"
     },
     {
       "region": "Россия",
       "source": "Лента.ру",
-      "title": "США и Израиль ударили по ядерному объекту Ирана",
-      "link": "https://lenta.ru/news/2027/01/02/ssha-i-izrail-udarili-po-yadernomu-ob-ektu-irana/",
+      "title": "Россиянам назвали стоимость помощи от новогоднего похмелья",
+      "link": "https://lenta.ru/news/2027/01/02/rossiyanam-nazvali-stoimost-pomoschi-ot-novogodnego-pohmelya/",
       "date": "Sat, 02 Jan 2027",
       "description": "",
-      "image": "https://icdn.lenta.ru/images/2027/01/02/14/20270102143545010/pic_ce9761729774ef319b4ecb1fce39e96f.jpg"
+      "image": "https://icdn.lenta.ru/images/2027/01/02/16/20270102161326037/pic_fb2c61423d483818289c1d4e770e1a06.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "Какие милые фильмы стоит посмотреть на новогодних каникулах?",
+      "link": "https://www.amic.ru/news/kakie-milye-filmy-mozhno-posmotret-na-novogodnih-kanikulah-555044",
+      "date": "Sat, 02 Jan 2027",
+      "description": "Amic.ru собрал пять милых фильмов, которые можно посмотреть на каникулах всей семьей",
+      "image": "https://www.amic.ru/images/news/news/555044_size2.jpg"
+    },
+    {
+      "region": "Барнаул",
+      "source": "Амител",
+      "title": "Россияне в январе смогут увидеть \"самую быструю\" комету \"недалеко\" от Земли",
+      "link": "https://www.amic.ru/news/rossiyane-v-yanvare-smogut-uvidet-samuyu-bystruyu-kometu-nedaleko-ot-zemli-599932",
+      "date": "Sat, 02 Jan 2027",
+      "description": "Лучший момент для наблюдения должен наступить 20 января",
+      "image": "https://www.amic.ru/images/news/news/599932_size2.jpg"
     },
     {
       "region": "Барнаул",
@@ -495,7 +783,7 @@
       "title": "\"Жизнь ничему не учит\". Блогер Настя Ивлеева опять нарвалась на гнев россиян",
       "link": "https://www.amic.ru/news/zhizn-nichemu-ne-uchit-bloger-nastya-ivleeva-opyat-narvalas-na-gnev-rossiyan-599931",
       "date": "Sat, 02 Jan 2027",
-      "description": "Она на видео продемонстрировала новогодний стол с большим количеством черной икры",
+      "description": "На видео продемонстрировала новогодний стол с большим количеством черной икры",
       "image": "https://www.amic.ru/images/news/news/599931_size2.jpg"
     },
     {
@@ -506,15 +794,6 @@
       "date": "Sat, 02 Jan 2027",
       "description": "Конфликт происходит в условиях, когда западные экономики находятся в вялом состоянии",
       "image": "https://www.amic.ru/images/news/news/579532_size2.jpg"
-    },
-    {
-      "region": "Барнаул",
-      "source": "Амител",
-      "title": "В Барнауле женщину напугал мужчина, \"смотревший порно\" рано утром по дороге в зоопарк",
-      "link": "https://www.amic.ru/news/v-barnaule-zhenschinu-napugal-muzhchina-smotrevshiy-porno-na-ostanovke-rano-utrom-2-yanvarya-599929",
-      "date": "Sat, 02 Jan 2027",
-      "description": "Она призвала всех девушек проявить бдительность, особенно в темное время суток",
-      "image": "https://www.amic.ru/images/news/news/573240_size2.jpg"
     },
     {
       "region": "Барнаул",
@@ -536,12 +815,165 @@
     },
     {
       "region": "Барнаул",
-      "source": "Амител",
-      "title": "Около 23 тысяч российских туристов находятся в ОАЭ, где закрыли воздушное пространство",
-      "link": "https://www.amic.ru/news/okolo-23-tysyach-rossiyskih-turistov-nahodyatsya-v-oae-gde-zakryli-vozdushnoe-prostranstvo-599927",
+      "source": "Катунь 24",
+      "title": "«Газель» загорелась на алтайской трассе",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE83U29BZE1BZTROSE9PSkFsVnBnX1hBSzJFRGYyZWtsUTJOY0o5eGw4QjJHTzRoaVRzbGxoSFBmTFdHcGFhVGktQi1nZjZSdw?oc=5",
+      "date": "Wed, 30 Dec 2026",
+      "description": "",
+      "image": ""
+    },
+    {
+      "region": "Барнаул",
+      "source": "Катунь 24",
+      "title": "Итоги конкурса #мойвыбор22 подведут 9 июля в прямом эфире",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9rcTJBVG53Z2ZIT0FSN1p1STRGbjVwbElLMl9ESUJYNjMwNHdOV0c3VXNMVDY0a3ZfcG1Db0NTTUtWbWd4eTVCNDdaS1dtZw?oc=5",
+      "date": "Thu, 31 Dec 2026",
+      "description": "",
+      "image": ""
+    },
+    {
+      "region": "Барнаул",
+      "source": "Катунь 24",
+      "title": "Стала известна предварительная причина пожара на Сереброплавильном заводе в Барнауле",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1jSVREbVpnbmhjbGJtbVAxbG5mZ2xFdFFIbUt2cDQyd3l6M3lnNVRTY045ZXVDREFYQVdBaGt5Zk9hblNFTHNzQ3dBNjFDZkk?oc=5",
+      "date": "Fri, 01 Jan 2027",
+      "description": "",
+      "image": ""
+    },
+    {
+      "region": "Барнаул",
+      "source": "Катунь 24",
+      "title": "Комсомольский проспект превратился в «реку» из-за дождя в Барнауле",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE45M3FMcnJ0Ul9BUVo0NkF1LUhCTHNzMmE4QXRIdHBuWktBZ0VBQjJyekJPLTU1MEVDaWpoUzhNUWZzSk85TnhHMHdxcW8tQQ?oc=5",
       "date": "Sat, 02 Jan 2027",
-      "description": "Туроператоры помогают россиянам с размещением, питанием и питьевой водой",
-      "image": "https://www.amic.ru/images/news/news/596646_size2.jpg"
+      "description": "",
+      "image": ""
+    },
+    {
+      "region": "Барнаул",
+      "source": "Катунь 24",
+      "title": "Прямая трансляция: открытие Года театра в Алтайском крае",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE96NVBaRGdYUzhib3lzVVZfVXNSV1IxM3c4SHc1dGdkU1IzY1FTMVQ2dGJyWHVURmxvdk40QWJ2NWFGLTJlck1ndGhpYjJvZlE?oc=5",
+      "date": "Fri, 01 Jan 2027",
+      "description": "",
+      "image": ""
+    },
+    {
+      "region": "Барнаул",
+      "source": "Катунь 24",
+      "title": "Как бы выглядели улицы Барнаула, если бы их названия буквально отражали действительность? Забавная фотоподборка",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9abmhKajJKSGlaNVFlLVg1c2ZaR0p4WUxZTWVuSzRsX1l1SEVIczlabVRyekZmZm1JcE5XR1d6TzF1V3NZT2VDcm8zdjRBNnhFTWVOT0lYMEtnbV9Fd1FxaTRMZWt1dw?oc=5",
+      "date": "Mon, 12 Oct 2026",
+      "description": "",
+      "image": ""
+    },
+    {
+      "region": "Барнаул",
+      "source": "Алтапресс",
+      "title": "День 1773-й. Самое важное к утру 2 января",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1sMGNPSGdwbVhGYi04U1drTHZ4TGdpOW5peWFoYzJqclYyRHhOczNldXVHcjNrNVloMjFWRUZQcVpBalB4OWVIaHQxSDZRTXVJcXRuXy14RUphTlNsWUpIcnFlR2tfMWtyUmhpdGFxTEh1UGJTS1QxWg?oc=5",
+      "date": "Sat, 02 Jan 2027",
+      "description": "",
+      "image": ""
+    },
+    {
+      "region": "Барнаул",
+      "source": "Алтапресс",
+      "title": "В Алтайском крае продолжает увеличиваться число заболевших ОРВИ",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQT0taUzNkVHFneHhHRGxXT2ZfOWU3QmZVNTljRjFMay12ZDkzbzE5a1EtdC1RNHBXVE9jX3BJUTcweU15VS1vM1dGdzFKNTNMOEV0SnR5MGRoRkVzUDNSeWxHTzBqbFlUNEZHNnRkcFY0cjdfWE5aMEZPd0Y3bkl6cEZRRy0zcnB3Y3hrNkNBejQzenU5SnJKbHp3OGJmWnFaeFlN?oc=5",
+      "date": "Sat, 02 Jan 2027",
+      "description": "",
+      "image": ""
+    },
+    {
+      "region": "Барнаул",
+      "source": "Алтапресс",
+      "title": "Что произошло на Алтае 2 января",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVlBOZHZMVVM1M25CNEhFU2pKS1JYM1ZXNnNDc3BOZ0dKSEhqMWotRjc4V1N4TnBNdnkyR2U2QmN5dm0tamRZZi10ZVpOMFlTRWk2dHI2TG1KNHNLUXVseFVVQjJWcGxkaTZLZmcxeG1zSVdQRUtibmwxTTRxdENlVHlwank5My1yMk1CUDZsT0dFMWdrX05EOWF6NFBKZnJBeFhtOW5qR2dKWHZ3aWFxb3dHcm5ZNDE4enU0?oc=5",
+      "date": "Sat, 02 Jan 2027",
+      "description": "",
+      "image": ""
+    },
+    {
+      "region": "Барнаул",
+      "source": "Алтапресс",
+      "title": "Народные приметы на 2 января",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdlpjTF95bHFET09jTGhReFdPT1JPeE1KVGdCZ0EtaERyUnU3RmJiMmMzN21sUWM0VDlKQnItOWU2blpuTldXQXA0bFdnd2VGZVBjYzJvRF9sblFvcHRxRTY0OFJUOXkxQ3ZjWE9YNUhSNGZvMURXSGxDYndJNVMwZ1VYemJJRUR2WGFJUC1CcW16YThEd3publpVdGtuSTVyNFk3QUhvTVNsQQ?oc=5",
+      "date": "Sat, 02 Jan 2027",
+      "description": "",
+      "image": ""
+    },
+    {
+      "region": "Барнаул",
+      "source": "Алтапресс",
+      "title": "Фоторепортаж с улиц утреннего Барнаула 1 января",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNaktMUkxSV1lyVUVlQkVzS1BkNS1MQ0sxUlF0blh5aE1vRmR2MmNxNmlCdWNYVFlJQTdqX0ptYm9ZdGJNOW5ZY0pxSFZjbjh5QVlMSGhsTVBtaTVOR2VUTFpkbVpMTVNlSEhNTzRTVjBVSjBuUU9SelZvNTRLRldXd0NWNzI2Sm9rTWJEMHh5bjdySUdsQkI5M1M4Wnh3Mk1TUlJsQUVCUGczVU1zdDM5NUVFR1c?oc=5",
+      "date": "Fri, 01 Jan 2027",
+      "description": "",
+      "image": ""
+    },
+    {
+      "region": "Барнаул",
+      "source": "Алтапресс",
+      "title": "Проезд на троллейбусе в Рубцовске может подорожать до 55 рублей",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVkVTc0JqRUZ2Z01tazFiOHNQTmpnMmZqZW9sMXMtZnVZR0UwcVBPSUdwY2pCVFc3LU0wbE9SVTdVeERrSkJpM0k0U0g2ajg5VnYtcERxRTBaRkhoZHVpYk10VjNMZGpxRjQteGVUUHI3SjczdzJyU2tZYVpTRkxPMzQ3Um5vTzBad25zQ0w0djk1WFh6UnRnVndzRnY?oc=5",
+      "date": "Fri, 01 Jan 2027",
+      "description": "",
+      "image": ""
+    },
+    {
+      "region": "Барнаул",
+      "source": "Барнаул (СМИ)",
+      "title": "Женщина погибла при пожаре в частном доме в Барнауле",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYjN3bG9HcWU4RTQ2RXJjQWJxck9JdVBXd2dOVm9wYTNNNTJQY0RZbkJHSEpJUW9ndjA3ZkY0RTI5WmMyei03bVFPNktYcWU1OFNJZXJCalZhakZrb0JqU3hSazlqWjVTX0ZuSndkNkxNTHNLVzIzOTlXbkUybFBFdkFzMm82Rl9yOEQtNzFqazFBQ2PSAUtBVV95cUxQNVRSTDh2a2ZXOWVLd0hwZGFqaE53a3UwUUE2YUdJVjNXQklNbUpqaGNBZHlwb3BZYTJMSWpBeHZ0RGFkRFFJOE5mNEU?oc=5",
+      "date": "Sat, 02 Jan 2027",
+      "description": "",
+      "image": ""
+    },
+    {
+      "region": "Барнаул",
+      "source": "Барнаул (СМИ)",
+      "title": "В Алтайском крае ликвидировали 18 пожаров за 31 декабря",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNa2Z3TVR3TmdZcWk1UUN5dklGMkdLbnpoa2p5TE01M19Nc05walc5MHVhNU4yMGtKZzk4b0ktRTZOUkRRbW03MENhWXU0VE8zN2xDd0V6SWxkZ05rM25FcWJkLXE4aTlNMG5NVXpDdU9pZi14UmRrUktNRkFORkpYSEk3WU9GallEb0w4UXVB?oc=5",
+      "date": "Fri, 01 Jan 2027",
+      "description": "",
+      "image": ""
+    },
+    {
+      "region": "Барнаул",
+      "source": "Барнаул (СМИ)",
+      "title": "Спасатели обнаружили тело женщины в горящем доме в центре Барнаула",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRGFKcS1RZmNmZHlqT0dVSU1relEwUzA1Nl9ILUE5VVBuNEQ3VHlBTGJqOWtlVHExa1hXdklsejAzQ2tLTjFkS0x6N3VRVVI0SG0wV20zajRtU1RyVXZSV29Ja0FoSTJjODhrbWUwTldHcWJSbktPN0ZiWVppMVUwQjFLMHBuSWpLMHVNTXJibmktaHRlajNlSmxlYzA5NlAtdUthVmdsNXJaODMtV2U0MlF1akphUlXSAbwBQVVfeXFMUGdHR2RfbGR1VkNxV3ZMb0h3bVo1US0yTmh6amdJdVRYa3NtNmFmb0R0YmM3MGsxVWpGWTZNazRuVjJoZlN2NVBDZ09nN0FBMEFiT0JraVdHTHUyckhPWlVWMXgtNUlMRF9sbHRWMUphTUZjTkNQcUE5VW5NckpfeWR5YkI3VFRjazRwemhRWjUzS1VCRmR1WWFTUTdjTEdDUE5DY3Rxd1ZuYlVXTF9MMWtGUlpGcmtGYnVMalQ?oc=5",
+      "date": "Sat, 02 Jan 2027",
+      "description": "",
+      "image": ""
+    },
+    {
+      "region": "Барнаул",
+      "source": "Барнаул (СМИ)",
+      "title": "Женщина выпала из окна 9-го этажа в Барнауле, сообщили в соцсетях",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOLU4zQWNBV3V1Tm85U0dDMWdQSlcybll2THNRcV92QnhORXIzZmZ2bWk3VnF5N1JNLUUyd2FDY3JyVkh1QzdqZ1BtYm1KX3VuTC1VaFJRbUZOS0V5aENWdUFfby0wQ0dOU1hnTGtHdWRTb3FRb0tEZ19QWWhnN2JCRDNwalhiV0tr?oc=5",
+      "date": "Fri, 01 Jan 2027",
+      "description": "",
+      "image": ""
+    },
+    {
+      "region": "Барнаул",
+      "source": "Барнаул (СМИ)",
+      "title": "В Барнауле женщина выпала из окна девятого этажа",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVHI2OVp6aW9PVVZuTENUdFU5d3JtTTJWTWFyeGpUZTl1ODlMRGJEcVZlVzNScmtPWUsxTnlLWHFERDIxOG12VVNNWGtLNzQwdWZBSzFiLUx4U1VhM0ROa3NoUThJMGM2VXR0aG9iaFNvZnZaVDN6WXdiR0dxbzhLX1Ntcmc?oc=5",
+      "date": "Sat, 02 Jan 2027",
+      "description": "",
+      "image": ""
+    },
+    {
+      "region": "Барнаул",
+      "source": "Барнаул (СМИ)",
+      "title": "Очевидцы сообщили о падении женщины из окна 9-го этажа в Барнауле",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOGhHSUNKdDRqRE5hUzQ3UXVyLXZfb2FqVU5tZldsdElxNEZyY3VJcXBQSURITnhDbEhjVDNKNDFUX2tfcWJTQjdhS2hGc1BtZk82ZUoyQm5LUXhOLUxWV1A3Ry1WTFZBTzBEYmpoUnRSYXJRa2QxTnRwanpxTmZ3OUhGX0VFMk9WRW5Rc2VHZlQzVFgwUFZ2MEtRSWNpRHpkc0VMR2d0RWRGd2tNT3RwVnFFRdIBuAFBVV95cUxNbGpVREhTZ3ZVZ2RiZW1KX193Uk5rN0VudTlUZEcwdUVNaUU4RXdRa0hfb202czFXdTZyRTVxZTlTclhGTnBLOTZEUGR6bWM1NGt2eEs4Nk1Dcmd0elJOcEMzYkFoVENzTE5MN0YwNzhSV3JvalQtTjFBUEtoQmY1ejhjVGlRVEY0eW9mTUJ5VVVUT1hnRUhlbzdCMTM2V3NfckdBeHpCOWJsNlQ1TVdhZ0pmcG5lV1U4?oc=5",
+      "date": "Fri, 01 Jan 2027",
+      "description": "",
+      "image": ""
     }
   ]
 }
